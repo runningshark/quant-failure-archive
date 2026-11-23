@@ -1,0 +1,5 @@
+{
+ "module": "s01_ma_trend",
+ "params": {},
+ "ma_grid": [20, 50, 100, 150, 200]
+}
