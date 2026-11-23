@@ -1,0 +1,38 @@
+{
+ "module": "s04_meanrev",
+ "params": {},
+ "grid": [
+  {},
+  {
+   "ma": 1
+  },
+  {
+   "ma": 100
+  },
+  {
+   "down": 2
+  },
+  {
+   "down": 4
+  },
+  {
+   "exit_ma": 3
+  },
+  {
+   "exit_ma": 10
+  },
+  {
+   "max_hold": 10
+  },
+  {
+   "stop_atr": 2.0
+  },
+  {
+   "stop_atr": 5.0
+  },
+  {
+   "ma": 100,
+   "max_hold": 10
+  }
+ ]
+}
