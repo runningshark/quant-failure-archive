@@ -1,0 +1,41 @@
+{
+ "study": "第四轮事先登记：每周卖出平值跨式",
+ "threshold_t": 3.1,
+ "registered": 4,
+ "failed": 4,
+ "cumulative_registered": 25,
+ "entries": [
+  {
+   "no": 31,
+   "id": "V1",
+   "name": "BTC 每周卖出平值跨式（不对冲）",
+   "verdict": "失败",
+   "conclusion": "确认失败（权利金刚好抵掉赔付）",
+   "report": "reports/31_V1_btc_short_straddle.md"
+  },
+  {
+   "no": 32,
+   "id": "V2",
+   "name": "ETH 每周卖出平值跨式（不对冲）",
+   "verdict": "失败",
+   "conclusion": "确认失败（权利金抵不掉赔付）",
+   "report": "reports/32_V2_eth_short_straddle.md"
+  },
+  {
+   "no": 33,
+   "id": "V3",
+   "name": "BTC 每周卖出平值跨式（每天对冲）",
+   "verdict": "失败",
+   "conclusion": "确认失败（对冲后仍不显著）",
+   "report": "reports/33_V3_btc_short_straddle_hedged.md"
+  },
+  {
+   "no": 34,
+   "id": "V4",
+   "name": "ETH 每周卖出平值跨式（每天对冲）",
+   "verdict": "失败",
+   "conclusion": "确认失败（对冲后仍为负）",
+   "report": "reports/34_V4_eth_short_straddle_hedged.md"
+  }
+ ]
+}
