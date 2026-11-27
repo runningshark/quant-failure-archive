@@ -1,0 +1,33 @@
+{
+ "study": "第八轮事先登记：成交量和流动性",
+ "threshold_t": 3.3,
+ "registered": 3,
+ "failed": 3,
+ "cumulative_registered": 39,
+ "entries": [
+  {
+   "no": 46,
+   "id": "L1",
+   "name": "非流动性溢价",
+   "verdict": "失败",
+   "conclusion": "确认失败（方向相反）",
+   "report": "reports/46_L1_illiquidity_premium.md"
+  },
+  {
+   "no": 47,
+   "id": "L2",
+   "name": "成交量冲击",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有信号）",
+   "report": "reports/47_L2_volume_shock.md"
+  },
+  {
+   "no": 48,
+   "id": "L3",
+   "name": "量价配合",
+   "verdict": "失败",
+   "conclusion": "指标无效（加了成交量条件反而更差）",
+   "report": "reports/48_L3_volume_confirmed_momentum.md"
+  }
+ ]
+}
