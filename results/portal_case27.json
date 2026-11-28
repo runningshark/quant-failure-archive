@@ -1,0 +1,76 @@
+{
+ "t0": "2026-11-27 15:00:00",
+ "top": {
+  "time": "2026-11-28 02:00:00",
+  "high": 0.05699
+ },
+ "last_close": 0.01666,
+ "signals": [
+  {
+   "signal": "S0 触发就空",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "N1 反转 K 线（[NM] Reversal Candles）",
+   "first": "2026-11-27 18:00:00",
+   "entry": 0.039,
+   "hours_after_t0": 3,
+   "all_hits": [
+    "2026-11-27 18:00:00",
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.46128205128205124,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5708205128205128
+  },
+  {
+   "signal": "G1 Top G 的 Top",
+   "first": "2026-11-27 19:00:00",
+   "entry": 0.03839,
+   "hours_after_t0": 4,
+   "all_hits": [
+    "2026-11-27 19:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.48450117218025524,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5640328210471477
+  },
+  {
+   "signal": "G2 Top G 的 v",
+   "first": "2026-11-28 03:00:00",
+   "entry": 0.01637,
+   "hours_after_t0": 12,
+   "all_hits": [
+    "2026-11-28 03:00:00"
+   ],
+   "max_high_after": 0.01678,
+   "worst_pct": 0.02504581551618812,
+   "liquidated_1x": false,
+   "ret_to_now": -0.019715332926084427
+  },
+  {
+   "signal": "V1 RSI 看跌背离",
+   "first": "2026-11-27 19:00:00",
+   "entry": 0.03839,
+   "hours_after_t0": 4,
+   "all_hits": [
+    "2026-11-27 19:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.48450117218025524,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5640328210471477
+  }
+ ]
+}

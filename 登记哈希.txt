@@ -1,0 +1,4 @@
+e469bad97f058b449924eae37e902f97f93db219515946aa9c9465ff05a6f04a  事先登记_第二十七轮.md
+89acc3213d887ecce5f9ed6c09048f0b345ad5ee62a7b2e63f45ccd569afd93c  signals27.py
+c1cb38d9b90eefa882804e787e81373e972ca034541d9b2dd0916c6091242fa2  run27.py
+（公开仓库里的 run27.py、portal_case27.py 和研究时用的只差一行：第二十四轮代码所在的目录改成本仓库自己。第二十四轮的代码原样放在这里，SHA-256 见第 124 条的仓库。）
