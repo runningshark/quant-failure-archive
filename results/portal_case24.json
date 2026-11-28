@@ -1,0 +1,142 @@
+{
+ "t0": "2026-11-27 15:00:00",
+ "close_t0": 0.02736,
+ "close_24h_ago": 0.0125,
+ "last_bar": "2026-11-28 04:00:00",
+ "last_close": 0.01666,
+ "top": {
+  "time": "2026-11-28 02:00:00",
+  "high": 0.05699
+ },
+ "signals": [
+  {
+   "signal": "S0 触发就空",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "S1 RSI(14) 下穿 70",
+   "first": "2026-11-28 02:00:00",
+   "entry": 0.02111,
+   "hours_after_t0": 11,
+   "all_hits": [
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.02151,
+   "worst_pct": 0.018948365703458148,
+   "liquidated_1x": false,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": 0.20880056845097106
+  },
+  {
+   "signal": "S2 SuperTrend(10,3) 转空",
+   "first": "2026-11-28 02:00:00",
+   "entry": 0.02111,
+   "hours_after_t0": 11,
+   "all_hits": [
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.02151,
+   "worst_pct": 0.018948365703458148,
+   "liquidated_1x": false,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": 0.20880056845097106
+  },
+  {
+   "signal": "S3 AlgoAlpha 爆仓反转（看跌）",
+   "first": "2026-11-28 02:00:00",
+   "entry": 0.02111,
+   "hours_after_t0": 11,
+   "all_hits": [
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.02151,
+   "worst_pct": 0.018948365703458148,
+   "liquidated_1x": false,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": 0.20880056845097106
+  },
+  {
+   "signal": "S4 AlgoAlpha 空头爆仓尖峰",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00",
+    "2026-11-27 16:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "S5 %R 趋势衰竭",
+   "first": "2026-11-28 02:00:00",
+   "entry": 0.02111,
+   "hours_after_t0": 11,
+   "all_hits": [
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.02151,
+   "worst_pct": 0.018948365703458148,
+   "liquidated_1x": false,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": 0.20880056845097106
+  },
+  {
+   "signal": "S6 Boom Hunter 见顶点",
+   "first": "2026-11-28 00:00:00",
+   "entry": 0.03855,
+   "hours_after_t0": 9,
+   "all_hits": [
+    "2026-11-28 00:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.4783398184176393,
+   "liquidated_1x": false,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": 0.5658339818417639
+  },
+  {
+   "signal": "S7 Boom Hunter 下跌探测",
+   "first": null
+  },
+  {
+   "signal": "S8 Exhaustion Signal 看跌 9",
+   "first": "2026-11-27 16:00:00",
+   "entry": 0.03859,
+   "hours_after_t0": 1,
+   "all_hits": [
+    "2026-11-27 16:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.476807463073335,
+   "liquidated_1x": false,
+   "ret_24h": null,
+   "ret_72h": null,
+   "ret_to_now": 0.5662819383259912
+  },
+  {
+   "signal": "S9 Exhaustion Signal 看跌 14",
+   "first": null
+  }
+ ]
+}
