@@ -1,0 +1,59 @@
+{
+ "t0": "2026-11-27 15:00:00",
+ "top": {
+  "time": "2026-11-28 02:00:00",
+  "high": 0.05699
+ },
+ "last_close": 0.01666,
+ "signals": [
+  {
+   "signal": "S0 触发就空",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "W1 EWO + RSI 开空",
+   "first": "2026-11-28 02:00:00",
+   "entry": 0.02111,
+   "hours_after_t0": 11,
+   "all_hits": [
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.02151,
+   "worst_pct": 0.018948365703458148,
+   "liquidated_1x": false,
+   "ret_to_now": 0.20880056845097106
+  },
+  {
+   "signal": "C1 实体比 + RSI 卖出",
+   "first": null
+  },
+  {
+   "signal": "U1 dump K 线",
+   "first": "2026-11-27 18:00:00",
+   "entry": 0.039,
+   "hours_after_t0": 3,
+   "all_hits": [
+    "2026-11-27 18:00:00",
+    "2026-11-28 00:00:00",
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.46128205128205124,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5708205128205128
+  },
+  {
+   "signal": "Z1 协整 Sell",
+   "first": null
+  }
+ ]
+}
