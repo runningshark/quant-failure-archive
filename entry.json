@@ -1,0 +1,42 @@
+{
+ "study": "第十九轮事先登记：美联储净流动性、链上手续费、USDT 市占率、稳定币供给比率",
+ "threshold_t": 3.6,
+ "registered": 4,
+ "failed": 4,
+ "cumulative_registered": 108,
+ "data": "Federal Reserve Board H.4.1; Coin Metrics Community Data (CC BY-NC 4.0); Binance Vision (CC BY-NC-SA 4.0)",
+ "entries": [
+  {
+   "no": 110,
+   "id": "NL1",
+   "name": "美联储净流动性增加时持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（不显著，换个算法就变负）",
+   "report": "reports/110_NL1_fed_net_liquidity_timing.md"
+  },
+  {
+   "no": 111,
+   "id": "FE",
+   "name": "链上手续费创一年新高就做空（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（做空亏钱，笔数太少）",
+   "report": "reports/111_FE_fee_spike_short.md"
+  },
+  {
+   "no": 112,
+   "id": "UD1",
+   "name": "USDT 市占率低于 50 天平均时持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（其实是 BTC 的均线，验证段变弱）",
+   "report": "reports/112_UD1_usdt_dominance_timing.md"
+  },
+  {
+   "no": 113,
+   "id": "SSR1",
+   "name": "稳定币供给比率低于 200 天平均时持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（低的时候买反而跑输）",
+   "report": "reports/113_SSR1_stablecoin_supply_ratio_timing.md"
+  }
+ ]
+}
