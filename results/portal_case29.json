@@ -1,0 +1,78 @@
+{
+ "t0": "2026-11-27 15:00:00",
+ "top": {
+  "time": "2026-11-28 02:00:00",
+  "high": 0.05699
+ },
+ "last_close": 0.01666,
+ "signals": [
+  {
+   "signal": "S0 触发就空",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "V1 ENVELOPE RSI Sell",
+   "first": null
+  },
+  {
+   "signal": "P1 SAR + EMA200 + MACD Sell",
+   "first": null
+  },
+  {
+   "signal": "M1 均线死叉（InvestYourAsset）",
+   "first": null
+  },
+  {
+   "signal": "D1 RSI & CCI SELL（DiGet）",
+   "first": null
+  },
+  {
+   "signal": "B1 BigBeluga SAR 转空",
+   "first": "2026-11-28 02:00:00",
+   "entry": 0.02111,
+   "hours_after_t0": 11,
+   "all_hits": [
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.02151,
+   "worst_pct": 0.018948365703458148,
+   "liquidated_1x": false,
+   "ret_to_now": 0.20880056845097106
+  },
+  {
+   "signal": "L1 LOKEN Bearish",
+   "first": "2026-11-28 02:00:00",
+   "entry": 0.02111,
+   "hours_after_t0": 11,
+   "all_hits": [
+    "2026-11-28 02:00:00"
+   ],
+   "max_high_after": 0.02151,
+   "worst_pct": 0.018948365703458148,
+   "liquidated_1x": false,
+   "ret_to_now": 0.20880056845097106
+  },
+  {
+   "signal": "L2 LOKEN Sell",
+   "first": "2026-11-27 17:00:00",
+   "entry": 0.03902,
+   "hours_after_t0": 2,
+   "all_hits": [
+    "2026-11-27 17:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.46053305996924654,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5710394669400307
+  }
+ ]
+}
