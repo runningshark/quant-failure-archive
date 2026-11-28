@@ -4,7 +4,7 @@
 
 ## 测了什么
 
-- 前四批用的是 pump、divergence、reversal、overbought、volume spike、top 这 6 个搜索词。这一批换成更直接对着"出货、做空"的 6 个：dump、short、sell signal、exhaustion、climax、parabolic。
+- 第二到第四批（第 126–128 条）用的是 pump、divergence、reversal、overbought、volume spike、top 这 6 个搜索词，第一批（第 124 条）用的是 pump dump、liquidation、exhaustion、altcoin、short squeeze。这一批换成更直接对着"出货、做空"的 6 个：dump、short、sell signal、exhaustion、climax、parabolic。
 - 脚本：每个词搜索结果的第一页，收藏 ≥ 2,000，共 12 个。其中开源、有明确看跌信号、只用 K 线能复算、之前没测过的 6 个：
   - ENVELOPE RSI - Buy Sell Signals；
   - Parabolic SAR + EMA 200 + MACD Signals；
@@ -26,6 +26,8 @@ t 最高的一条是"LOKEN Bearish，持有 24 小时"：
 这是五批里最好的一批：16 条规则里 75% 的平均为正。但最好的一条离门槛还差得远。
 
 PORTALUSDT 2026-11-27 那次（样板，不计入检验）：只有 LOKEN Sell 在 0.039"抓到了顶"，中途要扛 46% 的浮亏。
+
+**更正。** 事先登记里说"前四批用的是同一组 6 个搜索词"，这不对，第一批用的是另一组 5 个词（见上）。exhaustion 两批都用了，所以这一批收藏 ≥ 2,000 的脚本里有两个是第一批测过的，按"之前没测过"这条排除了。选法和结论都不受影响。事先登记文件保持原样，没有改。
 
 | # | 结论 | 档案 |
 |---|---|---|
