@@ -1,0 +1,4 @@
+6ed161650f468750b830ba607b2ba1dfd12f940903366e5aec4ef6bc260e4c8a  事先登记_第二十六轮.md
+13891468f690ed8a3341d59a00528aa05329241cf1fa8ebb484728ce18a5fb63  signals26.py
+ee0b12ed9980f9572c53e25fabe430743b68d9f58f44b7d138e865338f0b0288  run26.py
+（公开仓库里的 run26.py、portal_case26.py 和研究时用的只差一行：第二十四轮代码所在的目录改成本仓库自己。第二十四轮的 events24.py、run24.py、signals24.py、dl_stage1.py、dl_stage2.py 原样放在这里，SHA-256 见第 124 条的仓库。）
