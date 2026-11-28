@@ -1,0 +1,6 @@
+data/raw/
+data/raw_daily/
+data/fng_daily.csv
+__pycache__/
+*.pyc
+_cut.pkl
