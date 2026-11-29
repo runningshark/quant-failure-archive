@@ -171,6 +171,22 @@
 | 160 | 1 小时 · Lorentzian 近邻分类 | **确认失败**（和随手进场一样） | 每笔净 R **−0.106**，t −13.88；和随手进场比 0.000R（t 0.04）；每笔成本 0.112R | [tv_ict_harmonic_ml_failureprove · M1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/160_M1_lorentzian_knn.md) |
 | 161 | 1 小时 · K 均值自适应 SuperTrend | **确认失败**（好一点但不显著） | 每笔净 R **−0.109**，t −7.66；和随手进场比 +0.016R（t 1.19）；每笔成本 0.122R | [tv_ict_harmonic_ml_failureprove · M2](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/161_M2_kmeans_supertrend.md) |
 | 162 | 1 小时 · 江恩 1×1 角度线回踩 | **确认失败**（和随手进场一样） | 每笔净 R **−0.139**，t −6.87；和随手进场比 −0.014R（t −0.72）；每笔成本 0.125R | [tv_ict_harmonic_ml_failureprove · N1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/162_N1_gann_1x1.md) |
+| 163 | 山寨币暴涨后做空 · 锚定 VWAP、CVD 背离、一分钟 Footprint 近似 | **确认失败**（最好的一条和运气分不出来） | 18 条规则，最好的每次 **+1.14%**，t 1.84；Reality Check p 0.291；训练段选出的规则 2026 年 t 1.26 | [avwap_cvd_oi_pump_fade_failureprove](https://github.com/runningshark/avwap_cvd_oi_pump_fade_failureprove/blob/master/reports/163_avwap_cvd_footprint_pump_fade.md) |
+| 164 | 山寨币暴涨后做空 · 持仓量四象限 | **确认失败**（最好的一条和运气分不出来） | 12 条规则，最好的每次 **+3.40%**，t 1.23；Reality Check p 0.474；训练段选出的规则 2026 年 t 0.29 | [avwap_cvd_oi_pump_fade_failureprove](https://github.com/runningshark/avwap_cvd_oi_pump_fade_failureprove/blob/master/reports/164_oi_quadrants_pump_fade.md) |
+| 165 | 1 小时 · 摆动点锚定 VWAP 收复 / 跌破 | **确认失败**（好一点但不显著） | 每笔净 R **−0.108**，t −8.29；和随手进场比 +0.027R（t 2.25）；每笔成本 0.135R | [h1_avwap_cvd_ehlers_failureprove · X1](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/165_X1_swing_anchored_vwap.md) |
+| 166 | 1 小时 · CVD 背离（摆动点） | **确认失败**（好一点但不显著） | 每笔净 R **−0.109**，t −5.42；和随手进场比 +0.023R（t 1.21）；每笔成本 0.120R | [h1_avwap_cvd_ehlers_failureprove · X2](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/166_X2_cvd_divergence.md) |
+| 167 | 1 小时 · 高成交量节点回踩 | **确认失败**（比随手进场还差） | 每笔净 R **−0.188**，t −9.47；和随手进场比 −0.078R（t −4.08）；每笔成本 0.116R | [h1_avwap_cvd_ehlers_failureprove · X3](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/167_X3_high_volume_node_retest.md) |
+| 168 | 1 小时 · 旗形突破 | **确认失败**（和随手进场一样） | 每笔净 R **−0.114**，t −3.00；和随手进场比 −0.053R（t −1.42）；每笔成本 0.071R | [h1_avwap_cvd_ehlers_failureprove · X4](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/168_X4_flag_breakout.md) |
+| 169 | 1 小时 · 楔形突破 | **确认失败**（好一点但不显著） | 每笔净 R **−0.085**，t −4.08；和随手进场比 +0.031R（t 1.52）；每笔成本 0.118R | [h1_avwap_cvd_ehlers_failureprove · X5](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/169_X5_wedge_breakout.md) |
+| 170 | 1 小时 · Nadaraya-Watson 包络回归（不重绘） | **确认失败**（扣成本后亏） | 每笔净 R **−0.190**，t −9.70；和随手进场比 −0.081R（t −4.34）；每笔成本 0.105R | [h1_avwap_cvd_ehlers_failureprove · X6](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/170_X6_nadaraya_watson_envelope.md) |
+| 171 | 1 小时 · 线性回归通道回归 | **确认失败**（扣成本后亏） | 每笔净 R **−0.171**，t −9.70；和随手进场比 −0.071R（t −4.01）；每笔成本 0.110R | [h1_avwap_cvd_ehlers_failureprove · X7](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/171_X7_regression_channel.md) |
+| 172 | 1 小时 · NR7 突破 | **确认失败**（和随手进场一样） | 每笔净 R **−0.193**，t −17.78；和随手进场比 −0.004R（t −0.50）；每笔成本 0.186R | [h1_avwap_cvd_ehlers_failureprove · X8](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/172_X8_nr7_breakout.md) |
+| 173 | 1 小时 · 内包线突破 | **确认失败**（和随手进场一样） | 每笔净 R **−0.110**，t −9.17；和随手进场比 +0.001R（t 0.13）；每笔成本 0.118R | [h1_avwap_cvd_ehlers_failureprove · X9](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/173_X9_inside_bar_breakout.md) |
+| 174 | 1 小时 · Ehlers MAMA / FAMA 交叉 | **确认失败**（比随手进场好，但付不起成本） | 每笔净 R **−0.062**，t −3.77；和随手进场比 +0.057R（t 3.68）；每笔成本 0.118R | [h1_avwap_cvd_ehlers_failureprove · X10](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/174_X10_ehlers_mama_fama.md) |
+| 175 | 1 小时 · Ehlers Even Better Sinewave | **确认失败**（比随手进场好，但付不起成本） | 每笔净 R **−0.068**，t −4.87；和随手进场比 +0.048R（t 3.71）；每笔成本 0.115R | [h1_avwap_cvd_ehlers_failureprove · X11](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/175_X11_ehlers_even_better_sinewave.md) |
+| 176 | 1 小时 · Ehlers Roofing 滤波器拐头 | **确认失败**（和随手进场一样） | 每笔净 R **−0.112**，t −9.15；和随手进场比 −0.006R（t −0.50）；每笔成本 0.111R | [h1_avwap_cvd_ehlers_failureprove · X12](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/176_X12_ehlers_roofing_filter.md) |
+| 177 | 1 小时 · 等高、等低被扫后反着做 | **确认失败**（和随手进场一样） | 每笔净 R **−0.240**，t −6.98；和随手进场比 +0.005R（t 0.16）；每笔成本 0.245R | [h1_avwap_cvd_ehlers_failureprove · X13](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/177_X13_equal_highs_lows_sweep.md) |
+| 178 | 1 小时 · 折价区顺势做多、溢价区顺势做空 | **确认失败**（扣成本后亏） | 每笔净 R **−0.171**，t −8.09；和随手进场比 −0.049R（t −2.34）；每笔成本 0.126R | [h1_avwap_cvd_ehlers_failureprove · X14](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/178_X14_premium_discount.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2685,6 +2701,52 @@ S1（SMT 背离）在自检时发现程序里的一个窗口写成了 50 根（�
 ```bash
 git clone https://github.com/runningshark/tv_ict_harmonic_ml_failureprove
 cd tv_ict_harmonic_ml_failureprove
+py verify.py
+```
+
+### 163–164 · 第四十七、四十八轮事先登记的研究：山寨币暴涨之后做空，锚定 VWAP、CVD、Footprint 近似、持仓量四象限（共用一个仓库）
+
+事先登记：[事先登记_第四十七到四十九轮.md](https://github.com/runningshark/avwap_cvd_oi_pump_fade_failureprove/blob/master/事先登记_第四十七到四十九轮.md)。数据：币安 Vision（https://data.binance.vision，CC BY-NC-SA 4.0）。事件、交易规则和第 124 条相同（268 次“24 小时翻倍”，信号出现时开空，持有 24 或 72 小时，1 倍爆仓照算）。
+
+- **163 · 锚定 VWAP、CVD 背离、一分钟 Footprint 近似：最好的一条和运气分不出来。**
+  - 8 个信号 × 2 个持有期加对照，18 条。t 最高的是“F2 买方失衡却收阴（Footprint 近似） · 持有 72 小时”：每次 +1.14%，t 1.84；Reality Check p 0.291（门槛 0.000153）。
+  - 训练段（2025 年及以前）选出的“A1 跌破从暴涨起点锚定的 VWAP · 持有 24 小时”，2026 年每次 +3.36%，t 1.26。
+  - 等信号再空都比一涨就空好，但“一涨就空”本身每次亏 5.6%，比它好不等于赚钱。
+  - Footprint 那两条用的是一分钟 K 线里的主动买卖量，不是逐笔成交，只是近似。
+- **164 · 持仓量四象限：只有“价跌仓降”为正，也不显著。**
+  - 5 个信号 × 2 个持有期加对照，12 条，235 个有持仓量数据的事件。t 最高的是“Q4 价跌仓降（4 小时） · 持有 72 小时”：每次 +3.40%，t 1.23；Reality Check p 0.474。
+  - “价涨仓降”时做空每次 −2.02%（持有 24 小时）。
+
+```bash
+git clone https://github.com/runningshark/avwap_cvd_oi_pump_fade_failureprove
+cd avwap_cvd_oi_pump_fade_failureprove
+py verify.py
+```
+
+### 165–178 · 第四十九轮事先登记的研究：1 小时图上的 14 条进场规则（共用一个仓库）
+
+事先登记：[事先登记_第四十七到四十九轮.md](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/事先登记_第四十七到四十九轮.md)。数据：币安 Vision（https://data.binance.vision，CC BY-NC-SA 4.0）U 本位永续合约的 1 小时 K 线和主动买入成交额，48 个合约，2020-04 到 2026-10。
+
+每个方向在 TradingView 上有很多写法不同的脚本，这里按常见教法各写一条明确的规则，不是某一个脚本的移植。信号收盘后下一根开盘进场，和同方向、同止损的随手进场比。14 条扣成本后全部亏。顺势的信号（MAMA / FAMA、Even Better Sinewave、站上锚定 VWAP）不扣成本时比随手进场好 0.03–0.06R，逆势回归的（Nadaraya-Watson 包络、回归通道、高成交量节点）差 0.07–0.09R，每笔成本 0.07–0.25R，哪一边都付不起。
+
+- **165 · 摆动点锚定 VWAP 收复 / 跌破**：21,716 笔，胜率 35%，每笔净 R −0.108（t −8.29）；不扣成本 +0.027；和随手进场比 +0.027R（t 2.25）；训练段 −0.102，验证段 −0.117。
+- **166 · CVD 背离（摆动点）**：7,928 笔，胜率 37%，每笔净 R −0.109（t −5.42）；不扣成本 +0.009；和随手进场比 +0.023R（t 1.21）；训练段 −0.066，验证段 −0.166。
+- **167 · 高成交量节点回踩**：7,138 笔，胜率 33%，每笔净 R −0.188（t −9.47）；不扣成本 −0.074；和随手进场比 −0.078R（t −4.08）；训练段 −0.191，验证段 −0.185。
+- **168 · 旗形突破**：2,289 笔，胜率 35%，每笔净 R −0.114（t −3.00）；不扣成本 −0.040；和随手进场比 −0.053R（t −1.42）；训练段 −0.115，验证段 −0.112。
+- **169 · 楔形突破**：6,865 笔，胜率 37%，每笔净 R −0.085（t −4.08）；不扣成本 +0.032；和随手进场比 +0.031R（t 1.52）；训练段 −0.057，验证段 −0.121。
+- **170 · Nadaraya-Watson 包络回归（不重绘）**：10,772 笔，胜率 35%，每笔净 R −0.190（t −9.70）；不扣成本 −0.088；和随手进场比 −0.081R（t −4.34）；训练段 −0.190，验证段 −0.190。
+- **171 · 线性回归通道回归**：15,279 笔，胜率 33%，每笔净 R −0.171（t −9.70）；不扣成本 −0.064；和随手进场比 −0.071R（t −4.01）；训练段 −0.165，验证段 −0.180。
+- **172 · NR7 突破**：39,138 笔，胜率 33%，每笔净 R −0.193（t −17.78）；不扣成本 −0.006；和随手进场比 −0.004R（t −0.50）；训练段 −0.188，验证段 −0.199。
+- **173 · 内包线突破**：24,963 笔，胜率 35%，每笔净 R −0.110（t −9.17）；不扣成本 +0.009；和随手进场比 +0.001R（t 0.13）；训练段 −0.112，验证段 −0.107。
+- **174 · Ehlers MAMA / FAMA 交叉**：17,628 笔，胜率 36%，每笔净 R −0.062（t −3.77）；不扣成本 +0.055；和随手进场比 +0.057R（t 3.68）；训练段 −0.053，验证段 −0.075。
+- **175 · Ehlers Even Better Sinewave**：24,275 笔，胜率 36%，每笔净 R −0.068（t −4.87）；不扣成本 +0.048；和随手进场比 +0.048R（t 3.71）；训练段 −0.051，验证段 −0.089。
+- **176 · Ehlers Roofing 滤波器拐头**：32,499 笔，胜率 35%，每笔净 R −0.112（t −9.15）；不扣成本 −0.002；和随手进场比 −0.006R（t −0.50）；训练段 −0.118，验证段 −0.105。
+- **177 · 等高、等低被扫后反着做**：2,061 笔，胜率 34%，每笔净 R −0.240（t −6.98）；不扣成本 +0.005；和随手进场比 +0.005R（t 0.16）；训练段 −0.179，验证段 −0.316。
+- **178 · 折价区顺势做多、溢价区顺势做空**：6,598 笔，胜率 39%，每笔净 R −0.171（t −8.09）；不扣成本 −0.045；和随手进场比 −0.049R（t −2.34）；训练段 −0.202，验证段 −0.132。
+
+```bash
+git clone https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove
+cd h1_avwap_cvd_ehlers_failureprove
 py verify.py
 ```
 
