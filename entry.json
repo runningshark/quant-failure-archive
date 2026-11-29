@@ -1,0 +1,218 @@
+{
+ "study": "第五十六到五十九轮事先登记：TradingView 上剩下的 10 个方向（只做 BTC、ETH）",
+ "threshold_t": 3.75,
+ "registered": 30,
+ "failed": 26,
+ "watch_not_published": 4,
+ "cumulative_registered": 230,
+ "entries": [
+  {
+   "no": 201,
+   "id": "CB1",
+   "name": "Coinbase 溢价 7 天平均为正就持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有可靠的择时能力）",
+   "report": "reports/201_CB1_coinbase_premium_7d_positive.md"
+  },
+  {
+   "no": 204,
+   "id": "W1",
+   "name": "牛市支撑带（周线，20 周均线和 21 周指数均线）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有可靠的择时能力）",
+   "report": "reports/204_W1_weekly_bull_market_support_band.md"
+  },
+  {
+   "no": 205,
+   "id": "W2",
+   "name": "周线 RSI(14) 在 50 上方就持有",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有可靠的择时能力）",
+   "report": "reports/205_W2_weekly_rsi_above_50.md"
+  },
+  {
+   "no": 208,
+   "id": "V2",
+   "name": "幂律通道（逐日重新回归，历史排名 20% 买、80% 卖）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有可靠的择时能力）",
+   "report": "reports/208_V2_power_law_corridor_rank.md"
+  },
+  {
+   "no": 209,
+   "id": "V3",
+   "name": "200 周均线热力图（均线 30 天涨幅的历史排名 20% 买、80% 卖）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有可靠的择时能力）",
+   "report": "reports/209_V3_200w_ma_heatmap_rank.md"
+  },
+  {
+   "no": 213,
+   "id": "T1",
+   "name": "TD 结构 9 反着做（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/213_T1_td_setup_9.md"
+  },
+  {
+   "no": 214,
+   "id": "T2",
+   "name": "TD 计数 13 反着做（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/214_T2_td_countdown_13.md"
+  },
+  {
+   "no": 215,
+   "id": "P1",
+   "name": "Camarilla H3 / L3 反着做（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（不扣成本比随手进场好一点，但不够付成本）",
+   "report": "reports/215_P1_camarilla_h3_l3_fade.md"
+  },
+  {
+   "no": 216,
+   "id": "P2",
+   "name": "Camarilla H4 / L4 突破（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（不扣成本比随手进场好一点，但不够付成本）",
+   "report": "reports/216_P2_camarilla_h4_l4_breakout.md"
+  },
+  {
+   "no": 217,
+   "id": "P3",
+   "name": "中枢区间 CPR 回踩（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/217_P3_cpr_retest.md"
+  },
+  {
+   "no": 218,
+   "id": "K1",
+   "name": "周一区间突破（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/218_K1_monday_range_breakout.md"
+  },
+  {
+   "no": 219,
+   "id": "K2",
+   "name": "周开盘价回踩（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/219_K2_weekly_open_retest.md"
+  },
+  {
+   "no": 220,
+   "id": "K3",
+   "name": "月开盘价回踩（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/220_K3_monthly_open_retest.md"
+  },
+  {
+   "no": 221,
+   "id": "D1",
+   "name": "RSI 隐藏背离（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/221_D1_rsi_hidden_divergence.md"
+  },
+  {
+   "no": 222,
+   "id": "D2",
+   "name": "OBV 背离（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/222_D2_obv_divergence.md"
+  },
+  {
+   "no": 223,
+   "id": "D3",
+   "name": "随机指标背离（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/223_D3_stochastic_divergence.md"
+  },
+  {
+   "no": 224,
+   "id": "C1",
+   "name": "十字星反转（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/224_C1_doji_reversal.md"
+  },
+  {
+   "no": 225,
+   "id": "C2",
+   "name": "晨星 / 暮星（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/225_C2_morning_evening_star.md"
+  },
+  {
+   "no": 226,
+   "id": "C3",
+   "name": "红三兵 / 三只乌鸦（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/226_C3_three_soldiers_crows.md"
+  },
+  {
+   "no": 227,
+   "id": "S1",
+   "name": "Hurst 指数过滤的 20 根突破（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/227_S1_hurst_filtered_breakout.md"
+  },
+  {
+   "no": 228,
+   "id": "S2",
+   "name": "卡尔曼滤波速度变号（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/228_S2_kalman_velocity_flip.md"
+  },
+  {
+   "no": 229,
+   "id": "S3",
+   "name": "Z 分数回归（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/229_S3_zscore_reversion.md"
+  },
+  {
+   "no": 230,
+   "id": "G1",
+   "name": "杯柄（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/230_G1_cup_and_handle.md"
+  },
+  {
+   "no": 231,
+   "id": "G2",
+   "name": "达瓦斯箱体（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/231_G2_darvas_box.md"
+  },
+  {
+   "no": 232,
+   "id": "G3",
+   "name": "沃尔夫波浪（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/232_G3_wolfe_wave.md"
+  },
+  {
+   "no": 233,
+   "id": "G4",
+   "name": "安德鲁音叉回中线（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/233_G4_andrews_pitchfork_median.md"
+  }
+ ]
+}
