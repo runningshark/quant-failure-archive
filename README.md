@@ -187,6 +187,26 @@
 | 176 | 1 小时 · Ehlers Roofing 滤波器拐头 | **确认失败**（和随手进场一样） | 每笔净 R **−0.112**，t −9.15；和随手进场比 −0.006R（t −0.50）；每笔成本 0.111R | [h1_avwap_cvd_ehlers_failureprove · X12](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/176_X12_ehlers_roofing_filter.md) |
 | 177 | 1 小时 · 等高、等低被扫后反着做 | **确认失败**（和随手进场一样） | 每笔净 R **−0.240**，t −6.98；和随手进场比 +0.005R（t 0.16）；每笔成本 0.245R | [h1_avwap_cvd_ehlers_failureprove · X13](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/177_X13_equal_highs_lows_sweep.md) |
 | 178 | 1 小时 · 折价区顺势做多、溢价区顺势做空 | **确认失败**（扣成本后亏） | 每笔净 R **−0.171**，t −8.09；和随手进场比 −0.049R（t −2.34）；每笔成本 0.126R | [h1_avwap_cvd_ehlers_failureprove · X14](https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove/blob/master/reports/178_X14_premium_discount.md) |
+| 179 | 1 小时 · MAMA / FAMA 交叉，止损 3 个 ATR、最长拿 168 根（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.063R（t = −1.60）；和随手进场比 +0.005R（t = 0.13），不显著 | [btc_eth_six_directions_failureprove · L1](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/179_L1_mama_wide_stop.md) |
+| 180 | 1 小时 · Even Better Sinewave，止损 3 个 ATR、最长拿 168 根（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.029R（t = −0.81）；和随手进场比 +0.042R（t = 1.14），不显著 | [btc_eth_six_directions_failureprove · L2](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/180_L2_ebsw_wide_stop.md) |
+| 181 | 1 小时 · MAMA / FAMA 交叉，在信号收盘价挂限价单（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.077R（t = −3.00）；和随手进场比 +0.030R（t = 1.17），不显著 | [btc_eth_six_directions_failureprove · L3](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/181_L3_mama_limit_entry.md) |
+| 182 | 1 小时 · Even Better Sinewave，在信号收盘价挂限价单（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.057R（t = −2.49）；和随手进场比 +0.030R（t = 1.35），不显著 | [btc_eth_six_directions_failureprove · L4](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/182_L4_ebsw_limit_entry.md) |
+| 183 | 事件 · 到期后做多 72 小时（周五 08:00 进，周一 08:00 出） | **确认失败**（和对照日没有可靠的分别） | 78 次，每次净 +0.85%（t = 1.58）；比对照日多 +0.71%（t = 1.12） | [btc_eth_six_directions_failureprove · E1](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/183_E1_long_after_monthly_expiry.md) |
+| 184 | 事件 · 到期前 48 小时做空（周三 08:00 进，周五 08:00 出） | **确认失败**（和对照日没有可靠的分别） | 79 次，每次净 +0.24%（t = 0.49）；比对照日多 +0.73%（t = 1.24） | [btc_eth_six_directions_failureprove · E2](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/184_E2_short_before_monthly_expiry.md) |
+| 185 | 事件 · CPI 公布后顺着头 30 分钟的方向拿到第二天 | **确认失败**（和对照日没有可靠的分别） | 78 次，每次净 +0.09%（t = 0.25）；比对照日多 +0.20%（t = 0.54） | [btc_eth_six_directions_failureprove · M1](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/185_M1_cpi_first_30min_momentum.md) |
+| 186 | 事件 · 非农公布后顺着头 30 分钟的方向拿到第二天 | **确认失败**（和对照日没有可靠的分别） | 78 次，每次净 −0.27%（t = −0.70）；比对照日多 −0.17%（t = −0.42） | [btc_eth_six_directions_failureprove · M2](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/186_M2_nfp_first_30min_momentum.md) |
+| 187 | 事件 · CPI 公布前 24 小时做多 | **确认失败**（和对照日没有可靠的分别） | 78 次，每次净 +0.25%（t = 0.80）；比对照日多 +0.29%（t = 0.86） | [btc_eth_six_directions_failureprove · M3](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/187_M3_long_before_cpi.md) |
+| 188 | 事件 · 非农公布前 24 小时做多 | **确认失败**（和对照日没有可靠的分别） | 78 次，每次净 −0.56%（t = −1.45）；比对照日多 −0.52%（t = −1.28） | [btc_eth_six_directions_failureprove · M4](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/188_M4_long_before_nfp.md) |
+| 189 | 择时 · 纳指上一个交易日收涨，就持有 BTC 一天 | **确认失败**（比一直持有还差） | 择时超额每年 −25.9%（t = −2.30），平移检验 p = 0.879 | [btc_eth_six_directions_failureprove · N1](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/189_N1_nasdaq_up_day_hold_btc.md) |
+| 190 | 择时 · 纳指在 50 日均线上方就持有 BTC | **确认失败**（没有择时能力） | 择时超额每年 +12.1%（t = 1.08），平移检验 p = 0.102 | [btc_eth_six_directions_failureprove · N2](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/190_N2_nasdaq_above_ma50_hold_btc.md) |
+| 191 | 择时 · 黄金 90 天前的 90 天涨幅为正就持有 BTC（黄金领先 3 个月） | **确认失败**（没有择时能力） | 择时超额每年 +13.4%（t = 1.13），平移检验 p = 0.112 | [btc_eth_six_directions_failureprove · G1](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/191_G1_gold_leads_btc_90d.md) |
+| 193 | 套利 · ETH 币本位季度合约期现套利，每个季度都做 | **确认失败**（超额不显著，成本翻倍就没了） | 25 个季度，每年比国债多 +2.84%，t = 1.98；成本翻倍后 t = 0.84 | [btc_eth_six_directions_failureprove · C4](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/193_C4_eth_coin_margined_carry.md) |
+| 195 | 期权 · BTC 每周卖 5% 虚值看涨（备兑的那条腿） | **确认失败**（超额不显著） | 对标的涨跌回归后的超额每年 +8.4%（t = 1.36）；最差的一周 −24.9% | [btc_eth_six_directions_failureprove · O1](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/195_O1_btc_short_otm_call.md) |
+| 196 | 期权 · ETH 每周卖 5% 虚值看涨（备兑的那条腿） | **确认失败**（超额不显著） | 对标的涨跌回归后的超额每年 −3.1%（t = −0.39）；最差的一周 −56.3% | [btc_eth_six_directions_failureprove · O2](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/196_O2_eth_short_otm_call.md) |
+| 197 | 期权 · BTC 每周卖 5% 虚值看跌 | **确认失败**（超额不显著） | 对标的涨跌回归后的超额每年 −2.0%（t = −0.27）；最差的一周 −37.5% | [btc_eth_six_directions_failureprove · O3](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/197_O3_btc_short_otm_put.md) |
+| 198 | 期权 · ETH 每周卖 5% 虚值看跌 | **确认失败**（超额不显著） | 对标的涨跌回归后的超额每年 −14.8%（t = −1.49）；最差的一周 −42.8% | [btc_eth_six_directions_failureprove · O4](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/198_O4_eth_short_otm_put.md) |
+| 199 | 期权 · BTC 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨） | **确认失败**（超额显著为负） | 对标的涨跌回归后的超额每年 −17.4%（t = −2.94）；最差的一周 −38.8% | [btc_eth_six_directions_failureprove · O5](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/199_O5_btc_risk_reversal.md) |
+| 200 | 期权 · ETH 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨） | **确认失败**（超额显著为负） | 对标的涨跌回归后的超额每年 −24.4%（t = −2.86）；最差的一周 −44.6% | [btc_eth_six_directions_failureprove · O6](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/200_O6_eth_risk_reversal.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2747,6 +2767,37 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove
 cd h1_avwap_cvd_ehlers_failureprove
+py verify.py
+```
+
+### 179–191、193、195–200 · 第五十到五十五轮事先登记的研究：只做 BTC、ETH 的六个方向（共用一个仓库）
+
+事先登记：[事先登记_第五十到五十五轮.md](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/事先登记_第五十到五十五轮.md)。数据：币安 Vision（CC BY-NC-SA 4.0）、FRED、ALFRED、Deribit。登记了 22 个检验，20 个失败；另外两条（BTC 币本位季度合约的期现套利，第 192、194 个检验）结果是“待观察”，不公开，所以编号里没有 192 和 194。
+
+- **179 · MAMA / FAMA 交叉，止损 3 个 ATR、最长拿 168 根（BTC、ETH）**：扣成本后每笔亏 0.063R（t = −1.60）；和随手进场比 +0.005R（t = 0.13），不显著。
+- **180 · Even Better Sinewave，止损 3 个 ATR、最长拿 168 根（BTC、ETH）**：扣成本后每笔亏 0.029R（t = −0.81）；和随手进场比 +0.042R（t = 1.14），不显著。
+- **181 · MAMA / FAMA 交叉，在信号收盘价挂限价单（BTC、ETH）**：扣成本后每笔亏 0.077R（t = −3.00）；和随手进场比 +0.030R（t = 1.17），不显著。
+- **182 · Even Better Sinewave，在信号收盘价挂限价单（BTC、ETH）**：扣成本后每笔亏 0.057R（t = −2.49）；和随手进场比 +0.030R（t = 1.35），不显著。
+- **183 · 到期后做多 72 小时（周五 08:00 进，周一 08:00 出）**：78 次，每次净 +0.85%（t = 1.58）；比对照日多 +0.71%（t = 1.12）。
+- **184 · 到期前 48 小时做空（周三 08:00 进，周五 08:00 出）**：79 次，每次净 +0.24%（t = 0.49）；比对照日多 +0.73%（t = 1.24）。
+- **185 · CPI 公布后顺着头 30 分钟的方向拿到第二天**：78 次，每次净 +0.09%（t = 0.25）；比对照日多 +0.20%（t = 0.54）。
+- **186 · 非农公布后顺着头 30 分钟的方向拿到第二天**：78 次，每次净 −0.27%（t = −0.70）；比对照日多 −0.17%（t = −0.42）。
+- **187 · CPI 公布前 24 小时做多**：78 次，每次净 +0.25%（t = 0.80）；比对照日多 +0.29%（t = 0.86）。
+- **188 · 非农公布前 24 小时做多**：78 次，每次净 −0.56%（t = −1.45）；比对照日多 −0.52%（t = −1.28）。
+- **189 · 纳指上一个交易日收涨，就持有 BTC 一天**：择时超额每年 −25.9%（t = −2.30），平移检验 p = 0.879。
+- **190 · 纳指在 50 日均线上方就持有 BTC**：择时超额每年 +12.1%（t = 1.08），平移检验 p = 0.102。
+- **191 · 黄金 90 天前的 90 天涨幅为正就持有 BTC（黄金领先 3 个月）**：择时超额每年 +13.4%（t = 1.13），平移检验 p = 0.112。
+- **193 · ETH 币本位季度合约期现套利，每个季度都做**：25 个季度，每年比国债多 +2.84%，t = 1.98；成本翻倍后 t = 0.84。
+- **195 · BTC 每周卖 5% 虚值看涨（备兑的那条腿）**：对标的涨跌回归后的超额每年 +8.4%（t = 1.36）；最差的一周 −24.9%。
+- **196 · ETH 每周卖 5% 虚值看涨（备兑的那条腿）**：对标的涨跌回归后的超额每年 −3.1%（t = −0.39）；最差的一周 −56.3%。
+- **197 · BTC 每周卖 5% 虚值看跌**：对标的涨跌回归后的超额每年 −2.0%（t = −0.27）；最差的一周 −37.5%。
+- **198 · ETH 每周卖 5% 虚值看跌**：对标的涨跌回归后的超额每年 −14.8%（t = −1.49）；最差的一周 −42.8%。
+- **199 · BTC 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨）**：对标的涨跌回归后的超额每年 −17.4%（t = −2.94）；最差的一周 −38.8%。
+- **200 · ETH 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨）**：对标的涨跌回归后的超额每年 −24.4%（t = −2.86）；最差的一周 −44.6%。
+
+```bash
+git clone https://github.com/runningshark/btc_eth_six_directions_failureprove
+cd btc_eth_six_directions_failureprove
 py verify.py
 ```
 
