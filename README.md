@@ -2,7 +2,7 @@
 
 做过、跑过、最后没赚到钱的策略，在这里留一份可复现的档案。
 
-不写"经验总结"，只写能重跑的数字：原始声称是什么、用什么数据复核、扣完成本和样本外之后还剩多少。每一条都是**独立仓库**，代码、数据、验证脚本齐全，clone 下来就能自己跑一遍看我有没有骗人。（14–24、25–29、31–34、35–37、38–40、41–45、46–48、49–53、54–59、60–65、66–71、72–77、78–83、84–95、96–98、99–103、104–109、110–113、114–117、118–119、120–121、132–133 各来自一次事先登记的研究，每次研究共用一个仓库。）
+不写"经验总结"，只写能重跑的数字：原始声称是什么、用什么数据复核、扣完成本和样本外之后还剩多少。每一条都是**独立仓库**，代码、数据、验证脚本齐全，clone 下来就能自己跑一遍看我有没有骗人。（14–24、25–29、31–34、35–37、38–40、41–45、46–48、49–53、54–59、60–65、66–71、72–77、78–83、84–95、96–98、99–103、104–109、110–113、114–117、118–119、120–121、132–133、134–136、137–138、139–141、142–143 各来自一次事先登记的研究，每次研究共用一个仓库。）
 
 ---
 
@@ -142,6 +142,17 @@
 | 131 | 1 小时 · 山寨币暴涨之后：见顶信号出现后再拉高 20% 才做空（65 个信号 × 4 种出场，268 次暴涨） | **确认失败**（训练段选出的组合 2026 年是亏的） | 最大 t 4.63，校正后 p **0.001**（门槛 0.000194）；训练段选出的组合 2026 年每次 **−1.3%**；等拉高再空，24 小时 1 倍爆仓率 **9.1%**（信号一出就空 5.6%） | [signal_pump20_short_failureprove](https://github.com/runningshark/signal_pump20_short_failureprove/blob/master/reports/131_signal_pump20_short.md) |
 | 132 | 1 小时 · 山寨币 24 小时腰斩之后接多（6 条，203 次暴跌） | **确认失败**（平均数靠几笔极端反弹，和运气分不出来） | 最大 t 2.26，校正后 p **0.052**；触发就买 24 小时平均 +17%，但中位数只有 +1.6%，最好的 5 笔占全部收益的 53%；2026 年每次 +3.7%（t 0.69） | [alt_crash_bounce_pump_chase_failureprove · A](https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove/blob/master/reports/132_alt_crash_bounce.md) |
 | 133 | 1 小时 · 山寨币 24 小时涨五成时追多（5 条，1,215 次） | **确认失败**（5 条全负） | 追进去拿 6 小时每次 **−1.7%**（t -3.87），24 小时 −1.9%，赚钱的只占 31%；之后真的翻倍的只有 17%；15% 止损没有改善 | [alt_crash_bounce_pump_chase_failureprove · B](https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove/blob/master/reports/133_alt_pump_chase.md) |
+| 134 | 1 小时 · 周末做多（BTC） | **确认失败**（周末没有多涨） | 每笔净 **−0.12%**，年化 −6.3%，t -0.78；训练段 t -0.66，验证段 t -0.41；成本翻倍后 t -2.07；零成本也只有 t 0.52；周末两天平均 +0.13%，周一到周五五天 +0.85% | [h1_intraday_sessions_failureprove · D1](https://github.com/runningshark/h1_intraday_sessions_failureprove/blob/master/reports/134_D1_weekend_long.md) |
+| 135 | 1 小时 · 时段动量：亚洲时段定方向，美国时段顺着做（BTC） | **确认失败**（方向猜对的只有一半） | 每笔净 **−0.19%**，t -4.66；方向猜对的占 49.9%；零成本年化 +3.6%（t 0.24），反过来做也是 0 | [h1_intraday_sessions_failureprove · D2](https://github.com/runningshark/h1_intraday_sessions_failureprove/blob/master/reports/135_D2_session_momentum.md) |
+| 136 | 1 小时 · 开盘区间突破（BTC） | **确认失败**（不扣成本有一点，付不起成本） | 每笔净 **−0.11%**，t -2.11；不扣成本每笔 +0.10%（t 1.89），成本是它的两倍；2021 年以后每年都亏 | [h1_intraday_sessions_failureprove · D3](https://github.com/runningshark/h1_intraday_sessions_failureprove/blob/master/reports/136_D3_opening_range_breakout.md) |
+| 137 | 1 小时 · 多头爆仓瀑布之后做多（BTC，真实强平记录） | **确认失败**（和随手进场一样） | 74 次，每次净 **−0.01%**（t -0.04），和随手进场差 −0.03%；验证段 −0.51%；只有 16 个月数据 | [liquidation_cascade_failureprove · L1](https://github.com/runningshark/liquidation_cascade_failureprove/blob/master/reports/137_L1_long_after_long_liquidations.md) |
+| 138 | 1 小时 · 空头爆仓瀑布之后做空（BTC，真实强平记录） | **确认失败**（做空是亏的） | 76 次，每次净 **−0.37%**（t -1.40）；空头爆完以后价格平均还在涨；只有 16 个月数据 | [liquidation_cascade_failureprove · L2](https://github.com/runningshark/liquidation_cascade_failureprove/blob/master/reports/138_L2_short_after_short_liquidations.md) |
+| 139 | 择时 · 交易所流入激增就离场（BTC） | **确认失败**（激增之后反而涨得多） | 择时超额 −3.0%，t -0.30；训练段 t -0.73，验证段 t 0.75；平移检验 p 0.55；流入激增后 7 天 BTC 平均 **+3.0%**，平时 +1.9%；1 块钱变成 451，一直持有 16,253 | [onchain_flows_holders_failureprove · N1](https://github.com/runningshark/onchain_flows_holders_failureprove/blob/master/reports/139_N1_exchange_inflow_spike.md) |
+| 140 | 择时 · 交易所流出激增就进场（BTC） | **确认失败**（不显著） | 择时超额 +3.7%，t 0.37；训练段 t 0.30，验证段 t 0.20；平移检验 p 0.26；流出激增后 7 天平均 +4.6%（平时 +1.9%），但只有 16% 的时间在场 | [onchain_flows_holders_failureprove · N2](https://github.com/runningshark/onchain_flows_holders_failureprove/blob/master/reports/140_N2_exchange_outflow_spike.md) |
+| 141 | 择时 · 持币地址数增长就持有（BTC） | **确认失败**（没有择时能力） | 择时超额 −4.5%，t -0.72；训练段 t -0.12，验证段 t -0.98；平移检验 p 0.67；89% 的时间地址数都在增长，离场的那些时候反而错过上涨 | [onchain_flows_holders_failureprove · N3](https://github.com/runningshark/onchain_flows_holders_failureprove/blob/master/reports/141_N3_holder_address_growth.md) |
+| 142 | 择时 · 维基百科“Bitcoin”浏览量回升就持有 | **确认失败**（没有信号） | 择时超额 −1.5%，t -0.14；训练段 t -0.28，验证段 t 0.08；平移检验 p 0.47；1 块钱变成 13，一直持有 324 | [wikipedia_attention_failureprove · W1](https://github.com/runningshark/wikipedia_attention_failureprove/blob/master/reports/142_W1_attention_rising.md) |
+| 143 | 择时 · 维基百科“Bitcoin”浏览量暴增就离场 | **确认失败**（离场多半卖早了） | 择时超额 −6.2%，t -1.15；训练段 t -0.97，验证段 t -0.63；平移检验 p 0.93；11 次离场里 8 次期间 BTC 是涨的，2017 年两次分别错过 +43%、+57% | [wikipedia_attention_failureprove · W2](https://github.com/runningshark/wikipedia_attention_failureprove/blob/master/reports/143_W2_attention_spike_exit.md) |
+| 144 | 周度 · 规模因子：多小市值、空大市值 | **确认失败**（没有小市值溢价，2024 年起是反的） | 年化 **−13.0%**，t -0.72；训练段 +1.8%，验证段 −34.5%（t -1.50）；回撤 −78%；只有 56 个老币 | [size_factor_failureprove · Z1](https://github.com/runningshark/size_factor_failureprove/blob/master/reports/144_Z1_size_factor.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2504,6 +2515,125 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove
 cd alt_crash_bounce_pump_chase_failureprove
+py verify.py
+```
+
+### 134–136 · 第三十七轮事先登记的研究：日内时段：周末做多、时段动量、开盘区间突破
+
+事先登记：[事先登记_第三十七轮.md](https://github.com/runningshark/h1_intraday_sessions_failureprove/blob/master/事先登记_第三十七轮.md)。数据：币安 BTCUSDT、ETHUSDT 永续合约的 1 小时 K 线和资金费率，来自币安合约的官方公开接口（和第 38–40 条用的是同一份文件），按 CC BY-NC-SA 4.0 共享，署名 Binance。
+
+- **134 · 1 小时 · 周末做多（BTC）：周末没有多涨。**
+  - 每周六 00:00（UTC）做多 BTCUSDT 永续，周一 00:00 平仓。
+  - 357 个周末，每笔净 −0.12%（不扣成本 +0.13%），赚钱的占 49%。
+  - 年化 −6.3%，t -0.78；训练段 t -0.66，验证段 t -0.41；成本翻倍后 t -2.07。
+  - 不扣成本也不显著：年化 +4.2%，t 0.52。
+  - 周末两天合计平均涨 +0.13%，周一到周五五天合计 +0.85%：按天算，周末并不比平时涨得多。
+- **135 · 1 小时 · 时段动量：亚洲时段定方向，美国时段顺着做（BTC）：方向猜对的只有一半。**
+  - 每天看 00:00–08:00（UTC）的涨跌：涨了就在 13:00 做多，跌了就做空，21:00 平仓。
+  - 2496 笔，每笔净 −0.19%（不扣成本 +0.011%）。
+  - 美国时段的方向和亚洲时段一样的只占 49.9%，和抛硬币一样。
+  - 年化 −69.4%，t -4.66；训练段 t -3.88，验证段 t -2.60；成本翻倍后 t -9.56。
+  - 不扣成本年化 +3.6%（t 0.24）；反过来做（反转）不扣成本 −3.6%（t -0.24）。两个方向都没有东西。
+- **136 · 1 小时 · 开盘区间突破（BTC）：不扣成本有一点，付不起成本。**
+  - 每天 00:00–04:00（UTC）四根小时线的最高、最低价是区间。之后第一根收盘在区间上方的小时线做多、在下方的做空，每天最多一笔，24:00 平仓。
+  - 2372 笔（95% 的日子有突破），每笔净 −0.11%，赚钱的占 43%。
+  - 年化 −36.6%，t -2.11；训练段 t -0.93，验证段 t -2.52；成本翻倍后 t -6.10。
+  - 不扣成本每笔 +0.10%，年化 +32.8%，t 1.89：有一点顺势的迹象，但不显著，而且一进一出的成本 0.20% 是它的两倍。
+  - 向上突破做多每笔净 −0.01%，向下突破做空每笔净 −0.21%。
+
+```bash
+git clone https://github.com/runningshark/h1_intraday_sessions_failureprove
+cd h1_intraday_sessions_failureprove
+py verify.py
+```
+
+### 137–138 · 第三十九轮事先登记的研究：真实的爆仓数据：爆仓瀑布之后反着做
+
+事先登记：[事先登记_第三十九轮.md](https://github.com/runningshark/liquidation_cascade_failureprove/blob/master/事先登记_第三十九轮.md)。数据：币安 Vision（https://data.binance.vision，CC BY-NC-SA 4.0）：币本位永续 BTCUSD_PERP、ETHUSD_PERP 的强平快照（liquidationSnapshot，2023-06-25 到 2024-10-14，Vision 上只有这一段）和 1 小时 K 线。
+
+- **137 · 1 小时 · 多头爆仓瀑布之后做多（BTC，真实强平记录）：和随手进场一样。**
+  - 数据是币安 Vision 上币本位永续 BTCUSD_PERP 的强平快照，只有 2023-06-25 到 2024-10-14。
+  - 74 次瀑布，每次净 −0.01%（中位数 −0.29%），赚钱的占 47%，t -0.04。
+  - 训练段每次 +0.35%，验证段 −0.51%。
+  - 同一段时间随手做多 24 小时平均 +0.01%，差 −0.03%（t -0.08）：爆仓瀑布没有带来额外的反弹。
+  - 持有 4 小时 −0.16%，72 小时 −0.60%。门槛换成 99.5%、98% 也不显著（t 0.51、-0.03）。
+- **138 · 1 小时 · 空头爆仓瀑布之后做空（BTC，真实强平记录）：做空是亏的。**
+  - 数据同第 137 条。
+  - 76 次瀑布，每次净 −0.37%（不扣成本 −0.17%），赚钱的占 47%，t -1.40。
+  - 训练段每次 −0.55%，验证段 −0.13%，两段都是负的。
+  - 同一段时间随手做空 24 小时平均 −0.41%（这段时间 BTC 在涨），差 +0.05%（t 0.18）。
+  - 持有 72 小时更差：−1.30%。
+
+```bash
+git clone https://github.com/runningshark/liquidation_cascade_failureprove
+cd liquidation_cascade_failureprove
+py verify.py
+```
+
+### 139–141 · 第四十轮事先登记的研究：更多链上指标：交易所流入流出激增、持币地址数
+
+事先登记：[事先登记_第四十轮.md](https://github.com/runningshark/onchain_flows_holders_failureprove/blob/master/事先登记_第四十轮.md)。数据：Coin Metrics 社区数据（https://github.com/coinmetrics/data，CC BY-NC 4.0）BTC 日数据里的 4 列：PriceUSD、FlowInExNtv、FlowOutExNtv、AdrBalCnt，到 2026-05-23。
+
+- **139 · 择时 · 交易所流入激增就离场（BTC）：激增之后反而涨得多。**
+  - 某天转入交易所的 BTC ≥ 之前 30 天平均的 2 倍，之后 7 天空仓，其余时间满仓。
+  - 择时超额 −3.0%，t -0.30；训练段 t -0.73，验证段 t 0.75；平移检验 p 0.55。
+  - 14 年里激增了 170 天。激增之后 7 天 BTC 平均 +3.0%，平时 7 天平均 +1.9%：和“巨鲸转入交易所是要卖”的说法相反，差别不显著。
+  - 1 块钱变成 451，一直持有是 16,253；换仓 193 次。
+  - 变体的 t：1.5 倍 / 7 天 -1.32、3.0 倍 / 7 天 0.08、2.0 倍 / 3 天 0.38、2.0 倍 / 14 天 -1.48。
+- **140 · 择时 · 交易所流出激增就进场（BTC）：不显著。**
+  - 某天转出交易所的 BTC ≥ 之前 30 天平均的 2 倍，之后 7 天满仓，其余时间空仓。
+  - 择时超额 +3.7%，t 0.37；训练段 t 0.30，验证段 t 0.20；平移检验 p 0.26。
+  - 激增了 155 天，之后 7 天 BTC 平均 +4.6%，平时 +1.9%。方向和说法一致，但波动太大，t 只有 0.37。
+  - 流入激增（第 139 条）之后也涨得比平时多（+3.0%）：两种激增多半只是“交易所那几天很忙”，分不出是买还是卖。
+  - 在场时间 16%，1 块钱变成 28，一直持有 16,253。
+- **141 · 择时 · 持币地址数增长就持有（BTC）：没有择时能力。**
+  - 余额大于 0 的地址数比 30 天前多就满仓，否则空仓。
+  - 择时超额 −4.5%，t -0.72；训练段 t -0.12，验证段 t -0.98；平移检验 p 0.67。
+  - 89% 的时间都在场，换仓 129 次；1 块钱变成 3,199，一直持有 16,253。
+  - 变体的 t：7 天前 -1.49、90 天前 0.92。
+
+```bash
+git clone https://github.com/runningshark/onchain_flows_holders_failureprove
+cd onchain_flows_holders_failureprove
+py verify.py
+```
+
+### 142–143 · 第四十一轮事先登记的研究：注意力：维基百科“Bitcoin”词条的浏览量
+
+事先登记：[事先登记_第四十一轮.md](https://github.com/runningshark/wikipedia_attention_failureprove/blob/master/事先登记_第四十一轮.md)。数据：浏览量来自维基媒体的 Pageviews 接口（https://wikimedia.org/api/rest_v1/，数据 CC0）：英文维基百科 Bitcoin、Ethereum、Cryptocurrency 三个词条每天的浏览量（agent = user，all-access），2015-07-01 到 2026-11-24。
+
+- **142 · 择时 · 维基百科“Bitcoin”浏览量回升就持有：没有信号。**
+  - 英文维基百科“Bitcoin”词条浏览量的 7 日均值 > 30 日均值就满仓，否则空仓。
+  - 择时超额 −1.5%，t -0.14；训练段 t -0.28，验证段 t 0.08；平移检验 p 0.47。
+  - 在场 42%，换仓 239 次（一年 20 多次）；1 块钱变成 13.4，一直持有 323.6。
+  - 变体的 t：换成 Cryptocurrency 词条 -0.23、14 日 / 60 日 0.43。
+- **143 · 择时 · 维基百科“Bitcoin”浏览量暴增就离场：离场多半卖早了。**
+  - 浏览量的 7 日均值 ≥ 90 日均值的 2 倍就空仓，回到 1.5 倍以下再满仓；其余时间满仓。
+  - 择时超额 −6.2%，t -1.15；训练段 t -0.97，验证段 t -0.63；平移检验 p 0.93。
+  - 十年多离场 11 次，其中 8 次离场期间 BTC 是涨的。
+  - 每次离场（离场日 → 回场日，期间 BTC 涨跌）：2015-12-10 → 2015-12-16 +9%；2016-05-02 → 2016-05-10 +1%；2017-05-15 → 2017-06-02 +43%；2017-11-29 → 2017-12-27 +57%；2020-12-21 → 2020-12-25 +8%；2021-01-03 → 2021-01-22 −1%；2021-02-14 → 2021-02-26 −5%；2021-09-27 → 2021-10-02 +12%；2024-11-12 → 2024-11-30 +10%；2024-12-06 → 2024-12-14 +1%；2026-02-06 → 2026-02-15 −3%。
+  - 浏览量暴增发生在行情最快的那一段中间，不在顶上：2017-11-29 离场、12-27 回场，正好错过冲顶的那一段，回场时又接在高位。
+
+```bash
+git clone https://github.com/runningshark/wikipedia_attention_failureprove
+cd wikipedia_attention_failureprove
+py verify.py
+```
+
+### 144 · 第四十二轮事先登记的研究：规模因子：小市值溢价
+
+事先登记：[事先登记_第四十二轮.md](https://github.com/runningshark/size_factor_failureprove/blob/master/事先登记_第四十二轮.md)。数据：市值来自 Coin Metrics 社区数据（https://github.com/coinmetrics/data，CC BY-NC 4.0）各币的 CapMrktCurUSD；价格是币安 Vision（https://data.binance.vision，CC BY-NC-SA 4.0）U 本位 USDT 永续合约的日线收盘价。
+
+- **144 · 周度 · 规模因子：多小市值、空大市值：没有小市值溢价，2024 年起是反的。**
+  - 每周一按前一天的市值排序，做多最小的三分之一、做空最大的三分之一，等权，持有一周。
+  - 年化 −13.0%，t -0.72；训练段 t 0.07，验证段 t -1.50；成本翻倍后 t -0.80。
+  - 不扣成本也是负的：年化 −11.4%，t -0.63。
+  - 多头腿（小市值）年化 +46.4%，空头腿（做空大市值）年化 −57.8%：这几年大币涨得更多。
+  - 分年度：2020 年 −42%、2021 年 +51%、2022 年 −0%、2023 年 −3%、2024 年 −54%、2025 年 −36%、2026 年 +7%。
+
+```bash
+git clone https://github.com/runningshark/size_factor_failureprove
+cd size_factor_failureprove
 py verify.py
 ```
 
