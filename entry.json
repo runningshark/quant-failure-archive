@@ -1,0 +1,106 @@
+{
+ "study": "第六十二到六十六轮事先登记：Footprint、指标组合、DCA 机器人、期权期限结构、跨交易所资金费差",
+ "threshold_t": 3.75,
+ "registered": 12,
+ "failed": 12,
+ "watch_not_published": 0,
+ "cumulative_registered": 247,
+ "entries": [
+  {
+   "no": 239,
+   "id": "F1",
+   "name": "Footprint 堆叠失衡顺着做（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/239_F1_footprint_stacked_imbalance.md"
+  },
+  {
+   "no": 240,
+   "id": "F2",
+   "name": "Footprint 吸收（主动卖出多却收涨）反着做（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/240_F2_footprint_absorption.md"
+  },
+  {
+   "no": 241,
+   "id": "M1",
+   "name": "Camarilla H4 / L4 突破 + 4 小时方向一致（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/241_M1_camarilla_h4_breakout_4h_bias.md"
+  },
+  {
+   "no": 242,
+   "id": "M2",
+   "name": "MAMA 交叉 + 4 小时方向 + 200 均线同侧（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/242_M2_mama_4h_bias_ema200.md"
+  },
+  {
+   "no": 243,
+   "id": "M3",
+   "name": "RSI + 布林带 + 放量（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/243_M3_rsi_bollinger_volume.md"
+  },
+  {
+   "no": 244,
+   "id": "M4",
+   "name": "均线 + MACD + ADX 三重确认（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/244_M4_ema_macd_adx_triple.md"
+  },
+  {
+   "no": 245,
+   "id": "B1",
+   "name": "BTC：定投加安全单的机器人（偏离 2% 加仓、份数翻倍、最多 5 次、止盈 1.5%）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有超额，回撤和一直持有一样深）",
+   "report": "reports/245_B1_dca_safety_order_bot_btc.md"
+  },
+  {
+   "no": 246,
+   "id": "B2",
+   "name": "ETH：定投加安全单的机器人（同上）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有超额，回撤和一直持有一样深）",
+   "report": "reports/246_B2_dca_safety_order_bot_eth.md"
+  },
+  {
+   "no": 247,
+   "id": "T1",
+   "name": "BTC：一周隐含波动率相对 DVOL 比平时低的周才卖一周的 5% 宽跨",
+   "verdict": "失败",
+   "conclusion": "确认失败（做的周不比不做的周好）",
+   "report": "reports/247_T1_weekly_strangle_term_structure_btc.md"
+  },
+  {
+   "no": 248,
+   "id": "T2",
+   "name": "ETH：一周隐含波动率相对 DVOL 比平时低的周才卖一周的 5% 宽跨",
+   "verdict": "失败",
+   "conclusion": "确认失败（做的周不比不做的周好）",
+   "report": "reports/248_T2_weekly_strangle_term_structure_eth.md"
+  },
+  {
+   "no": 249,
+   "id": "X1",
+   "name": "BTC：币安和 Deribit 永续的资金费差，哪边高空哪边",
+   "verdict": "失败",
+   "conclusion": "确认失败（2024 年以后是负的）",
+   "report": "reports/249_X1_funding_spread_binance_deribit_btc.md"
+  },
+  {
+   "no": 250,
+   "id": "X2",
+   "name": "ETH：币安和 Deribit 永续的资金费差，哪边高空哪边",
+   "verdict": "失败",
+   "conclusion": "确认失败（2024 年以后是负的）",
+   "report": "reports/250_X2_funding_spread_binance_deribit_eth.md"
+  }
+ ]
+}

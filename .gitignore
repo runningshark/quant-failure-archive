@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/m1_*.npz
+data/deribit*
+data/dvol_*.csv
+data/h1tb/
