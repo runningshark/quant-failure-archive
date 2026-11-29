@@ -2,7 +2,7 @@
 
 做过、跑过、最后没赚到钱的策略，在这里留一份可复现的档案。
 
-不写"经验总结"，只写能重跑的数字：原始声称是什么、用什么数据复核、扣完成本和样本外之后还剩多少。每一条都是**独立仓库**，代码、数据、验证脚本齐全，clone 下来就能自己跑一遍看我有没有骗人。（14–24、25–29、31–34、35–37、38–40、41–45、46–48、49–53、54–59、60–65、66–71、72–77、78–83、84–95、96–98、99–103、104–109、110–113、114–117、118–119、120–121 各来自一次事先登记的研究，每次研究共用一个仓库。）
+不写"经验总结"，只写能重跑的数字：原始声称是什么、用什么数据复核、扣完成本和样本外之后还剩多少。每一条都是**独立仓库**，代码、数据、验证脚本齐全，clone 下来就能自己跑一遍看我有没有骗人。（14–24、25–29、31–34、35–37、38–40、41–45、46–48、49–53、54–59、60–65、66–71、72–77、78–83、84–95、96–98、99–103、104–109、110–113、114–117、118–119、120–121、132–133 各来自一次事先登记的研究，每次研究共用一个仓库。）
 
 ---
 
@@ -140,6 +140,8 @@
 | 129 | 1 小时 · 山寨币暴涨之后做空：TradingView 第五批热门脚本，换了一组搜索词（16 条，268 次暴涨） | **确认失败**（最好的一条和运气分不出来） | 最大 t 1.71，校正后 p **0.32**；五批里最好的一批（75% 的规则平均为正），但离门槛差得远 | [tv_batch5_pump_fade_failureprove](https://github.com/runningshark/tv_batch5_pump_fade_failureprove/blob/master/reports/129_tv_batch5.md) |
 | 130 | 1 小时 · 山寨币暴涨之后做空：TradingView 第六批热门脚本（10 条，268 次暴涨） | **确认失败**（最好的一条和运气分不出来） | 最大 t 1.70，校正后 p **0.20**；PORTAL 上"抓到顶"的 dump K 线，放到 268 次里 t 0.70 | [tv_batch6_pump_fade_failureprove](https://github.com/runningshark/tv_batch6_pump_fade_failureprove/blob/master/reports/130_tv_batch6.md) |
 | 131 | 1 小时 · 山寨币暴涨之后：见顶信号出现后再拉高 20% 才做空（65 个信号 × 4 种出场，268 次暴涨） | **确认失败**（训练段选出的组合 2026 年是亏的） | 最大 t 4.63，校正后 p **0.001**（门槛 0.000194）；训练段选出的组合 2026 年每次 **−1.3%**；等拉高再空，24 小时 1 倍爆仓率 **9.1%**（信号一出就空 5.6%） | [signal_pump20_short_failureprove](https://github.com/runningshark/signal_pump20_short_failureprove/blob/master/reports/131_signal_pump20_short.md) |
+| 132 | 1 小时 · 山寨币 24 小时腰斩之后接多（6 条，203 次暴跌） | **确认失败**（平均数靠几笔极端反弹，和运气分不出来） | 最大 t 2.26，校正后 p **0.052**；触发就买 24 小时平均 +17%，但中位数只有 +1.6%，最好的 5 笔占全部收益的 53%；2026 年每次 +3.7%（t 0.69） | [alt_crash_bounce_pump_chase_failureprove · A](https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove/blob/master/reports/132_alt_crash_bounce.md) |
+| 133 | 1 小时 · 山寨币 24 小时涨五成时追多（5 条，1,215 次） | **确认失败**（5 条全负） | 追进去拿 6 小时每次 **−1.7%**（t -3.87），24 小时 −1.9%，赚钱的只占 31%；之后真的翻倍的只有 17%；15% 止损没有改善 | [alt_crash_bounce_pump_chase_failureprove · B](https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove/blob/master/reports/133_alt_pump_chase.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2471,6 +2473,37 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/signal_pump20_short_failureprove
 cd signal_pump20_short_failureprove
+py verify.py
+```
+
+### 132–133 · 第三十六轮事先登记的研究：山寨币腰斩后接多、涨五成时追多
+
+**测了什么。**
+
+- 这是第 124 条（山寨币 24 小时翻倍之后做空）的镜像，数据是币安 U 本位 USDT 永续合约（含已下架的）2020 年到 2026-10-24 的 1 小时 K 线和资金费。
+- 132（A 组）：1 小时收盘价跌到 24 小时前的一半以下，之后接多。203 次事件；三种入场（触发就买、第一根阳线、RSI 回到 30 以上）各持有 24 或 72 小时，6 条规则。
+- 133（B 组）：1 小时收盘价涨到 24 小时前的 1.5 倍以上，追多。1,215 次事件；持有 6、24、72 小时，另有两条带 15% 止损，5 条规则。
+- 只做多，1 倍，买卖各 0.10% 成本，计入资金费。
+- 事先登记：[事先登记_第三十六轮.md](https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove/blob/master/事先登记_第三十六轮.md)。（档案：[132](https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove/blob/master/reports/132_alt_crash_bounce.md)、[133](https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove/blob/master/reports/133_alt_pump_chase.md)）
+
+**结果。**
+
+- 累计 131 个事先登记的检验，Reality Check 的门槛是 p < 0.00019。
+- **132 · 腰斩后接多：平均数很大，但靠的是几笔极端反弹。**
+  - t 最高的一条 t = 2.26，p = 0.052，连 0.05 也没到；
+  - 触发就买、持有 24 小时每次平均 +17%，每笔中位数只有 +1.6%，赚钱的占 51%；
+  - 最好的 5 笔占了全部收益的 53%，最大的一笔 24 小时涨了十倍多；去掉最好的 10 笔，平均 +5.8%；
+  - 训练段选出的规则在 2026 年每次 +3.7%，t 0.69；
+  - 买入后 24 小时内，价格的中位数还要再跌 18%；
+  - LUNA、ANC 两次因为很快下架、数据中断，按登记的规则没有算进去，它们之后是 −100%、−93%。
+- **133 · 涨五成追多：5 条全是负的。**
+  - 触发就追：拿 6 小时每次 −1.7%（t -3.87），拿 24 小时 −1.9%（t -2.13），每笔中位数 −8.9%；
+  - 涨到 1.5 倍以后 72 小时内真的继续翻倍的只有 17%；去掉这些，剩下的拿 24 小时平均 −8.8%；
+  - 15% 止损没有改善。
+
+```bash
+git clone https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove
+cd alt_crash_bounce_pump_chase_failureprove
 py verify.py
 ```
 
