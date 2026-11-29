@@ -153,6 +153,24 @@
 | 142 | 择时 · 维基百科“Bitcoin”浏览量回升就持有 | **确认失败**（没有信号） | 择时超额 −1.5%，t -0.14；训练段 t -0.28，验证段 t 0.08；平移检验 p 0.47；1 块钱变成 13，一直持有 324 | [wikipedia_attention_failureprove · W1](https://github.com/runningshark/wikipedia_attention_failureprove/blob/master/reports/142_W1_attention_rising.md) |
 | 143 | 择时 · 维基百科“Bitcoin”浏览量暴增就离场 | **确认失败**（离场多半卖早了） | 择时超额 −6.2%，t -1.15；训练段 t -0.97，验证段 t -0.63；平移检验 p 0.93；11 次离场里 8 次期间 BTC 是涨的，2017 年两次分别错过 +43%、+57% | [wikipedia_attention_failureprove · W2](https://github.com/runningshark/wikipedia_attention_failureprove/blob/master/reports/143_W2_attention_spike_exit.md) |
 | 144 | 周度 · 规模因子：多小市值、空大市值 | **确认失败**（没有小市值溢价，2024 年起是反的） | 年化 **−13.0%**，t -0.72；训练段 +1.8%，验证段 −34.5%（t -1.50）；回撤 −78%；只有 56 个老币 | [size_factor_failureprove · Z1](https://github.com/runningshark/size_factor_failureprove/blob/master/reports/144_Z1_size_factor.md) |
+| 145 | 1 小时 · AMD / Power of Three（亚洲时段区间被扫以后反着做） | **确认失败**（比随手进场还差一点） | 每笔净 R **−0.256**，t −15.17；和随手进场比 −0.030R（t −1.96）；每笔成本 0.225R | [tv_ict_harmonic_ml_failureprove · I1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/145_I1_amd_power_of_three.md) |
+| 146 | 1 小时 · 前一天高低点突破 | **确认失败**（和随手进场一样） | 每笔净 R **−0.139**，t −8.09；和随手进场比 +0.009R（t 0.53）；每笔成本 0.145R | [tv_ict_harmonic_ml_failureprove · I2](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/146_I2_prev_day_high_low_breakout.md) |
+| 147 | 1 小时 · Killzone（伦敦、纽约开盘时段突破） | **确认失败**（和随手进场一样） | 每笔净 R **−0.161**，t −9.62；和随手进场比 +0.015R（t 0.96）；每笔成本 0.176R | [tv_ict_harmonic_ml_failureprove · I3](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/147_I3_killzone_breakout.md) |
+| 148 | 1 小时 · 结构突破 BOS（顺势） | **确认失败**（和随手进场一样） | 每笔净 R **−0.086**，t −3.80；和随手进场比 −0.008R（t −0.36）；每笔成本 0.083R | [tv_ict_harmonic_ml_failureprove · I4](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/148_I4_bos.md) |
+| 149 | 1 小时 · 结构转变 CHoCH（反转） | **确认失败**（好一点但不显著） | 每笔净 R **−0.052**，t −3.07；和随手进场比 +0.026R（t 1.54）；每笔成本 0.085R | [tv_ict_harmonic_ml_failureprove · I5](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/149_I5_choch.md) |
+| 150 | 1 小时 · OTE 最佳入场区（回撤 0.62–0.79） | **确认失败**（扣成本后亏） | 每笔净 R **−0.157**，t −11.75；和随手进场比 −0.046R（t −3.60）；每笔成本 0.118R | [tv_ict_harmonic_ml_failureprove · I6](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/150_I6_ote.md) |
+| 151 | 1 小时 · SMT 背离（BTC 和 ETH） | **确认失败**（和随手进场一样） | 每笔净 R **−0.182**，t −3.85；和随手进场比 +0.021R（t 0.45）；每笔成本 0.198R | [tv_ict_harmonic_ml_failureprove · S1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/151_S1_smt_divergence_btc_eth.md) |
+| 152 | 1 小时 · 成交量分布：POC 回踩 | **确认失败**（比随手进场还差一点） | 每笔净 R **−0.159**，t −9.24；和随手进场比 −0.031R（t −1.95）；每笔成本 0.138R | [tv_ict_harmonic_ml_failureprove · V1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/152_V1_poc_retest.md) |
+| 153 | 1 小时 · 成交量分布：收回价值区 | **确认失败**（扣成本后亏） | 每笔净 R **−0.218**，t −12.27；和随手进场比 −0.015R（t −0.89）；每笔成本 0.193R | [tv_ict_harmonic_ml_failureprove · V2](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/153_V2_value_area_reentry.md) |
+| 154 | 1 小时 · 谐波形态（Gartley、蝙蝠、蝴蝶） | **确认失败**（和随手进场一样） | 每笔净 R **−0.072**，t −1.30；和随手进场比 +0.055R（t 0.97）；每笔成本 0.138R | [tv_ict_harmonic_ml_failureprove · H1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/154_H1_harmonic_patterns.md) |
+| 155 | 1 小时 · 自动趋势线突破 | **确认失败**（和随手进场一样） | 每笔净 R **−0.123**，t −7.40；和随手进场比 +0.007R（t 0.44）；每笔成本 0.134R | [tv_ict_harmonic_ml_failureprove · T1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/155_T1_auto_trendline_break.md) |
+| 156 | 1 小时 · 威科夫弹簧、上冲回落 | **确认失败**（和随手进场一样） | 每笔净 R **−0.203**，t −10.47；和随手进场比 −0.020R（t −1.09）；每笔成本 0.182R | [tv_ict_harmonic_ml_failureprove · W1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/156_W1_wyckoff_spring_upthrust.md) |
+| 157 | 1 小时 · 艾略特波浪（买第 5 浪） | **确认失败**（和随手进场一样） | 每笔净 R **−0.146**，t −3.74；和随手进场比 −0.016R（t −0.43）；每笔成本 0.139R | [tv_ict_harmonic_ml_failureprove · E1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/157_E1_elliott_wave5.md) |
+| 158 | 1 小时 · 砖形图转向 | **确认失败**（好一点但不显著） | 每笔净 R **−0.050**，t −2.79；和随手进场比 +0.021R（t 1.18）；每笔成本 0.072R | [tv_ict_harmonic_ml_failureprove · R1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/158_R1_renko_reversal.md) |
+| 159 | 1 小时 · 三线反转图转向 | **确认失败**（和随手进场一样） | 每笔净 R **−0.105**，t −7.33；和随手进场比 −0.003R（t −0.21）；每笔成本 0.108R | [tv_ict_harmonic_ml_failureprove · R2](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/159_R2_three_line_break.md) |
+| 160 | 1 小时 · Lorentzian 近邻分类 | **确认失败**（和随手进场一样） | 每笔净 R **−0.106**，t −13.88；和随手进场比 0.000R（t 0.04）；每笔成本 0.112R | [tv_ict_harmonic_ml_failureprove · M1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/160_M1_lorentzian_knn.md) |
+| 161 | 1 小时 · K 均值自适应 SuperTrend | **确认失败**（好一点但不显著） | 每笔净 R **−0.109**，t −7.66；和随手进场比 +0.016R（t 1.19）；每笔成本 0.122R | [tv_ict_harmonic_ml_failureprove · M2](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/161_M2_kmeans_supertrend.md) |
+| 162 | 1 小时 · 江恩 1×1 角度线回踩 | **确认失败**（和随手进场一样） | 每笔净 R **−0.139**，t −6.87；和随手进场比 −0.014R（t −0.72）；每笔成本 0.125R | [tv_ict_harmonic_ml_failureprove · N1](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/reports/162_N1_gann_1x1.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2634,6 +2652,39 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/size_factor_failureprove
 cd size_factor_failureprove
+py verify.py
+```
+
+### 145–162 · 第四十三到四十六轮事先登记的研究：TradingView 上流行、之前没测过的 14 个方向（共用一个仓库）
+
+事先登记：[事先登记_第四十三到四十六轮.md](https://github.com/runningshark/tv_ict_harmonic_ml_failureprove/blob/master/事先登记_第四十三到四十六轮.md)。数据：币安 Vision（https://data.binance.vision，CC BY-NC-SA 4.0）U 本位永续合约的 1 小时 K 线，48 个合约，2020-04 到 2026-10。
+
+这些方向每一个在 TradingView 上都有很多写法不同的脚本；这里按最常见的教法各写一条明确的规则，不是某一个脚本的移植，结论只对写下的规则成立。每条都是信号收盘后下一根开盘进场，止损按规则、止盈 2R（OTE、收回价值区用规则自己的止盈），和同方向、同止损的随手进场比。18 条扣成本后全部亏，训练段、验证段都亏。
+
+- **145 · AMD / Power of Three（亚洲时段区间被扫以后反着做）**：14,921 笔，胜率 33%，每笔净 R −0.256（t −15.17）；不扣成本 −0.032；和随手进场比 −0.030R（t −1.96）；训练段 −0.236，验证段 −0.282。
+- **146 · 前一天高低点突破**：14,322 笔，胜率 34%，每笔净 R −0.139（t −8.09）；不扣成本 +0.008；和随手进场比 +0.009R（t 0.53）；训练段 −0.153，验证段 −0.122。
+- **147 · Killzone（伦敦、纽约开盘时段突破）**：18,836 笔，胜率 35%，每笔净 R −0.161（t −9.62）；不扣成本 +0.016；和随手进场比 +0.015R（t 0.96）；训练段 −0.155，验证段 −0.169。
+- **148 · 结构突破 BOS（顺势）**：6,814 笔，胜率 36%，每笔净 R −0.086（t −3.80）；不扣成本 −0.001；和随手进场比 −0.008R（t −0.36）；训练段 −0.092，验证段 −0.078。
+- **149 · 结构转变 CHoCH（反转）**：8,246 笔，胜率 38%，每笔净 R −0.052（t −3.07）；不扣成本 +0.032；和随手进场比 +0.026R（t 1.54）；训练段 −0.047，验证段 −0.058。
+- **150 · OTE 最佳入场区（回撤 0.62–0.79）**：13,304 笔，胜率 42%，每笔净 R −0.157（t −11.75）；不扣成本 −0.039；和随手进场比 −0.046R（t −3.60）；训练段 −0.160，验证段 −0.154。
+- **151 · SMT 背离（BTC 和 ETH）**：1,037 笔，胜率 35%，每笔净 R −0.182（t −3.85）；不扣成本 +0.011；和随手进场比 +0.021R（t 0.45）；训练段 −0.170，验证段 −0.198。
+- **152 · 成交量分布：POC 回踩**：8,124 笔，胜率 34%，每笔净 R −0.159（t −9.24）；不扣成本 −0.019；和随手进场比 −0.031R（t −1.95）；训练段 −0.139，验证段 −0.185。
+- **153 · 成交量分布：收回价值区**：15,422 笔，胜率 35%，每笔净 R −0.218（t −12.27）；不扣成本 −0.026；和随手进场比 −0.015R（t −0.89）；训练段 −0.208，验证段 −0.231。
+- **154 · 谐波形态（Gartley、蝙蝠、蝴蝶）**：669 笔，胜率 38%，每笔净 R −0.072（t −1.30）；不扣成本 +0.066；和随手进场比 +0.055R（t 0.97）；训练段 −0.022，验证段 −0.142。
+- **155 · 自动趋势线突破**：10,575 笔，胜率 36%，每笔净 R −0.123（t −7.40）；不扣成本 +0.010；和随手进场比 +0.007R（t 0.44）；训练段 −0.089，验证段 −0.169。
+- **156 · 威科夫弹簧、上冲回落**：11,770 笔，胜率 33%，每笔净 R −0.203（t −10.47）；不扣成本 −0.023；和随手进场比 −0.020R（t −1.09）；训练段 −0.190，验证段 −0.221。
+- **157 · 艾略特波浪（买第 5 浪）**：2,067 笔，胜率 34%，每笔净 R −0.146（t −3.74）；不扣成本 −0.003；和随手进场比 −0.016R（t −0.43）；训练段 −0.216，验证段 −0.055。
+- **158 · 砖形图转向**：9,859 笔，胜率 39%，每笔净 R −0.050（t −2.79）；不扣成本 +0.021；和随手进场比 +0.021R（t 1.18）；训练段 −0.021，验证段 −0.085。
+- **159 · 三线反转图转向**：12,418 笔，胜率 37%，每笔净 R −0.105（t −7.33）；不扣成本 +0.002；和随手进场比 −0.003R（t −0.21）；训练段 −0.071，验证段 −0.141。
+- **160 · Lorentzian 近邻分类**：40,106 笔，胜率 35%，每笔净 R −0.106（t −13.88）；不扣成本 +0.006；和随手进场比 0.000R（t 0.04）；训练段 −0.101，验证段 −0.113。
+- **161 · K 均值自适应 SuperTrend**：18,560 笔，胜率 36%，每笔净 R −0.109（t −7.66）；不扣成本 +0.013；和随手进场比 +0.016R（t 1.19）；训练段 −0.117，验证段 −0.099。
+- **162 · 江恩 1×1 角度线回踩**：7,507 笔，胜率 34%，每笔净 R −0.139（t −6.87）；不扣成本 −0.013；和随手进场比 −0.014R（t −0.72）；训练段 −0.118，验证段 −0.166。
+
+S1（SMT 背离）在自检时发现程序里的一个窗口写成了 50 根（登记是 48 根），改正后重跑，前后都是失败，两组数字都在仓库的 FAILURE_REPORT.md 里。
+
+```bash
+git clone https://github.com/runningshark/tv_ict_harmonic_ml_failureprove
+cd tv_ict_harmonic_ml_failureprove
 py verify.py
 ```
 
