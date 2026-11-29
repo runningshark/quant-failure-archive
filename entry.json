@@ -1,0 +1,170 @@
+{
+ "study": "第五十到五十五轮事先登记：只做 BTC、ETH 的六个方向",
+ "threshold_t": 3.7,
+ "registered": 22,
+ "failed": 20,
+ "watch_not_published": 2,
+ "cumulative_registered": 200,
+ "entries": [
+  {
+   "no": 179,
+   "id": "L1",
+   "name": "MAMA / FAMA 交叉，止损 3 个 ATR、最长拿 168 根（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/179_L1_mama_wide_stop.md"
+  },
+  {
+   "no": 180,
+   "id": "L2",
+   "name": "Even Better Sinewave，止损 3 个 ATR、最长拿 168 根（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/180_L2_ebsw_wide_stop.md"
+  },
+  {
+   "no": 181,
+   "id": "L3",
+   "name": "MAMA / FAMA 交叉，在信号收盘价挂限价单（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/181_L3_mama_limit_entry.md"
+  },
+  {
+   "no": 182,
+   "id": "L4",
+   "name": "Even Better Sinewave，在信号收盘价挂限价单（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手进场没有可靠的分别）",
+   "report": "reports/182_L4_ebsw_limit_entry.md"
+  },
+  {
+   "no": 183,
+   "id": "E1",
+   "name": "到期后做多 72 小时（周五 08:00 进，周一 08:00 出）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和对照日没有可靠的分别）",
+   "report": "reports/183_E1_long_after_monthly_expiry.md"
+  },
+  {
+   "no": 184,
+   "id": "E2",
+   "name": "到期前 48 小时做空（周三 08:00 进，周五 08:00 出）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和对照日没有可靠的分别）",
+   "report": "reports/184_E2_short_before_monthly_expiry.md"
+  },
+  {
+   "no": 185,
+   "id": "M1",
+   "name": "CPI 公布后顺着头 30 分钟的方向拿到第二天",
+   "verdict": "失败",
+   "conclusion": "确认失败（和对照日没有可靠的分别）",
+   "report": "reports/185_M1_cpi_first_30min_momentum.md"
+  },
+  {
+   "no": 186,
+   "id": "M2",
+   "name": "非农公布后顺着头 30 分钟的方向拿到第二天",
+   "verdict": "失败",
+   "conclusion": "确认失败（和对照日没有可靠的分别）",
+   "report": "reports/186_M2_nfp_first_30min_momentum.md"
+  },
+  {
+   "no": 187,
+   "id": "M3",
+   "name": "CPI 公布前 24 小时做多",
+   "verdict": "失败",
+   "conclusion": "确认失败（和对照日没有可靠的分别）",
+   "report": "reports/187_M3_long_before_cpi.md"
+  },
+  {
+   "no": 188,
+   "id": "M4",
+   "name": "非农公布前 24 小时做多",
+   "verdict": "失败",
+   "conclusion": "确认失败（和对照日没有可靠的分别）",
+   "report": "reports/188_M4_long_before_nfp.md"
+  },
+  {
+   "no": 189,
+   "id": "N1",
+   "name": "纳指上一个交易日收涨，就持有 BTC 一天",
+   "verdict": "失败",
+   "conclusion": "确认失败（比一直持有还差）",
+   "report": "reports/189_N1_nasdaq_up_day_hold_btc.md"
+  },
+  {
+   "no": 190,
+   "id": "N2",
+   "name": "纳指在 50 日均线上方就持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有择时能力）",
+   "report": "reports/190_N2_nasdaq_above_ma50_hold_btc.md"
+  },
+  {
+   "no": 191,
+   "id": "G1",
+   "name": "黄金 90 天前的 90 天涨幅为正就持有 BTC（黄金领先 3 个月）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有择时能力）",
+   "report": "reports/191_G1_gold_leads_btc_90d.md"
+  },
+  {
+   "no": 193,
+   "id": "C4",
+   "name": "ETH 币本位季度合约期现套利，每个季度都做",
+   "verdict": "失败",
+   "conclusion": "确认失败（超额不显著，成本翻倍就没了）",
+   "report": "reports/193_C4_eth_coin_margined_carry.md"
+  },
+  {
+   "no": 195,
+   "id": "O1",
+   "name": "BTC 每周卖 5% 虚值看涨（备兑的那条腿）",
+   "verdict": "失败",
+   "conclusion": "确认失败（超额不显著）",
+   "report": "reports/195_O1_btc_short_otm_call.md"
+  },
+  {
+   "no": 196,
+   "id": "O2",
+   "name": "ETH 每周卖 5% 虚值看涨（备兑的那条腿）",
+   "verdict": "失败",
+   "conclusion": "确认失败（超额不显著）",
+   "report": "reports/196_O2_eth_short_otm_call.md"
+  },
+  {
+   "no": 197,
+   "id": "O3",
+   "name": "BTC 每周卖 5% 虚值看跌",
+   "verdict": "失败",
+   "conclusion": "确认失败（超额不显著）",
+   "report": "reports/197_O3_btc_short_otm_put.md"
+  },
+  {
+   "no": 198,
+   "id": "O4",
+   "name": "ETH 每周卖 5% 虚值看跌",
+   "verdict": "失败",
+   "conclusion": "确认失败（超额不显著）",
+   "report": "reports/198_O4_eth_short_otm_put.md"
+  },
+  {
+   "no": 199,
+   "id": "O5",
+   "name": "BTC 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨）",
+   "verdict": "失败",
+   "conclusion": "确认失败（超额显著为负）",
+   "report": "reports/199_O5_btc_risk_reversal.md"
+  },
+  {
+   "no": 200,
+   "id": "O6",
+   "name": "ETH 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨）",
+   "verdict": "失败",
+   "conclusion": "确认失败（超额显著为负）",
+   "report": "reports/200_O6_eth_risk_reversal.md"
+  }
+ ]
+}

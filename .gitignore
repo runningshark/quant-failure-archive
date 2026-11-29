@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/deribit/
+data/NASDAQCOM.csv
+data/h1tb/
+_cut.pkl
