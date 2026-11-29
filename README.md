@@ -28,3 +28,7 @@ py dl_stage1.py && py dl_stage2.py && py dl_metrics25.py data/events24.csv && py
 ```
 
 这些都是回测统计，不构成任何投资建议。
+
+## 更正（2026-11-29）
+
+事先登记第 17 行和第 163 条的档案里说 Footprint IQ Pro 这类脚本是闭源的，这是错的：Footprint IQ Pro [TradingIQ] 是开源、免费的。登记文件已经记了哈希，不改；更正写在[第 163 条的档案](reports/163_avwap_cvd_footprint_pump_fade.md)里。按它公开的说明重写的版本见合集第 239、240 条。
