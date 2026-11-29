@@ -237,6 +237,18 @@
 | 235 | 1 小时 · Camarilla H4 / L4 突破后在 H4 / L4 挂限价单等回踩（BTC、ETH） | **确认失败**（不扣成本比随手挂单好一点，刚够付成本） | 扣成本后每笔 +0.005R（t = 0.13）；和随手挂单比 +0.124R（t = 3.18） | [camarilla_limit_coinbase_hourly_failureprove · Q2](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/reports/235_Q2_camarilla_h4_l4_limit_retest.md) |
 | 236 | 日线择时 · BTC：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做） | **确认失败**（晚一小时照做以后不显著，训练段是负的） | 择时超额每年 +13.6%（t = 1.26），训练段 −1.8%、验证段 +27.2%，平移检验 p = 0.023 | [camarilla_limit_coinbase_hourly_failureprove · R1](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/reports/236_R1_coinbase_premium_btc_23h_snapshot.md) |
 | 238 | 日线择时 · ETH：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做） | **确认失败**（晚一小时照做以后不显著，训练段是负的） | 择时超额每年 +18.0%（t = 1.22），训练段 −18.7%、验证段 +49.4%，平移检验 p = 0.025 | [camarilla_limit_coinbase_hourly_failureprove · R3](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/reports/238_R3_coinbase_premium_eth_23h_snapshot.md) |
+| 239 | 1 小时 · Footprint 堆叠失衡顺着做（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔 −0.125R（t = −4.22）；和随手进场比 −0.020R（t = −0.66） | [footprint_combo_dca_termstructure_funding_failureprove · F1](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/239_F1_footprint_stacked_imbalance.md) |
+| 240 | 1 小时 · Footprint 吸收（主动卖出多却收涨）反着做（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔 −0.219R（t = −4.83）；和随手进场比 −0.036R（t = −0.87） | [footprint_combo_dca_termstructure_funding_failureprove · F2](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/240_F2_footprint_absorption.md) |
+| 241 | 1 小时 · Camarilla H4 / L4 突破 + 4 小时方向一致（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔 −0.060R（t = −1.41）；和随手进场比 +0.070R（t = 1.64） | [footprint_combo_dca_termstructure_funding_failureprove · M1](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/241_M1_camarilla_h4_breakout_4h_bias.md) |
+| 242 | 1 小时 · MAMA 交叉 + 4 小时方向 + 200 均线同侧（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔 −0.163R（t = −4.15）；和随手进场比 −0.035R（t = −0.94） | [footprint_combo_dca_termstructure_funding_failureprove · M2](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/242_M2_mama_4h_bias_ema200.md) |
+| 243 | 1 小时 · RSI + 布林带 + 放量（BTC、ETH） | **确认失败**（比随手进场还差） | 扣成本后每笔 −0.271R（t = −8.96）；和随手进场比 −0.119R（t = −4.13） | [footprint_combo_dca_termstructure_funding_failureprove · M3](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/243_M3_rsi_bollinger_volume.md) |
+| 244 | 1 小时 · 均线 + MACD + ADX 三重确认（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔 −0.137R（t = −2.91）；和随手进场比 +0.021R（t = 0.46） | [footprint_combo_dca_termstructure_funding_failureprove · M4](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/244_M4_ema_macd_adx_triple.md) |
+| 245 | 机器人 · BTC：定投加安全单的机器人（偏离 2% 加仓、份数翻倍、最多 5 次、止盈 1.5%） | **确认失败**（没有超额，回撤和一直持有一样深） | 按本金年化 +14.7%、最大回撤 −74%；对标的回归后的超额 −4.4%（t = −0.51） | [footprint_combo_dca_termstructure_funding_failureprove · B1](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/245_B1_dca_safety_order_bot_btc.md) |
+| 246 | 机器人 · ETH：定投加安全单的机器人（同上） | **确认失败**（没有超额，回撤和一直持有一样深） | 按本金年化 +22.6%、最大回撤 −73%；对标的回归后的超额 −5.1%（t = −0.50） | [footprint_combo_dca_termstructure_funding_failureprove · B2](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/246_B2_dca_safety_order_bot_eth.md) |
+| 247 | 期权 · BTC：一周隐含波动率相对 DVOL 比平时低的周才卖一周的 5% 宽跨 | **确认失败**（做的周不比不做的周好） | 年化 +2.0%（t = 0.27）；做的周每周 +0.08%，不做的周 +0.11% | [footprint_combo_dca_termstructure_funding_failureprove · T1](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/247_T1_weekly_strangle_term_structure_btc.md) |
+| 248 | 期权 · ETH：一周隐含波动率相对 DVOL 比平时低的周才卖一周的 5% 宽跨 | **确认失败**（做的周不比不做的周好） | 年化 −16.0%（t = −1.49）；做的周每周 −0.62%，不做的周 +0.56% | [footprint_combo_dca_termstructure_funding_failureprove · T2](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/248_T2_weekly_strangle_term_structure_eth.md) |
+| 249 | 资金费 · BTC：币安和 Deribit 永续的资金费差，哪边高空哪边 | **确认失败**（2024 年以后是负的） | 年化 +0.99%（t = 1.20）；训练段 +3.27%，验证段 −2.02%（t = −2.39） | [footprint_combo_dca_termstructure_funding_failureprove · X1](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/249_X1_funding_spread_binance_deribit_btc.md) |
+| 250 | 资金费 · ETH：币安和 Deribit 永续的资金费差，哪边高空哪边 | **确认失败**（2024 年以后是负的） | 年化 +4.32%（t = 4.70）；训练段 +8.01%，验证段 −0.58%（t = −0.66） | [footprint_combo_dca_termstructure_funding_failureprove · X2](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/250_X2_funding_spread_binance_deribit_eth.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2880,6 +2892,29 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove
 cd camarilla_limit_coinbase_hourly_failureprove
+py verify.py
+```
+
+### 239–250 · 第六十二到六十六轮事先登记的研究：Footprint、指标组合、DCA 机器人、期权期限结构、跨交易所资金费差（共用一个仓库）
+
+事先登记：[事先登记_第六十二到六十六轮.md](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/事先登记_第六十二到六十六轮.md)。数据：币安 Vision（CC BY-NC-SA 4.0）、Deribit 公开接口（只放派生表）。登记了 12 个检验，全部失败。
+
+- **239 · Footprint 堆叠失衡顺着做（BTC、ETH）**：扣成本后每笔 −0.125R（t = −4.22）；和随手进场比 −0.020R（t = −0.66）。
+- **240 · Footprint 吸收（主动卖出多却收涨）反着做（BTC、ETH）**：扣成本后每笔 −0.219R（t = −4.83）；和随手进场比 −0.036R（t = −0.87）。
+- **241 · Camarilla H4 / L4 突破 + 4 小时方向一致（BTC、ETH）**：扣成本后每笔 −0.060R（t = −1.41）；和随手进场比 +0.070R（t = 1.64）。
+- **242 · MAMA 交叉 + 4 小时方向 + 200 均线同侧（BTC、ETH）**：扣成本后每笔 −0.163R（t = −4.15）；和随手进场比 −0.035R（t = −0.94）。
+- **243 · RSI + 布林带 + 放量（BTC、ETH）**：扣成本后每笔 −0.271R（t = −8.96）；和随手进场比 −0.119R（t = −4.13）。
+- **244 · 均线 + MACD + ADX 三重确认（BTC、ETH）**：扣成本后每笔 −0.137R（t = −2.91）；和随手进场比 +0.021R（t = 0.46）。
+- **245 · BTC：定投加安全单的机器人（偏离 2% 加仓、份数翻倍、最多 5 次、止盈 1.5%）**：按本金年化 +14.7%、最大回撤 −74%；对标的回归后的超额 −4.4%（t = −0.51）。
+- **246 · ETH：定投加安全单的机器人（同上）**：按本金年化 +22.6%、最大回撤 −73%；对标的回归后的超额 −5.1%（t = −0.50）。
+- **247 · BTC：一周隐含波动率相对 DVOL 比平时低的周才卖一周的 5% 宽跨**：年化 +2.0%（t = 0.27）；做的周每周 +0.08%，不做的周 +0.11%。
+- **248 · ETH：一周隐含波动率相对 DVOL 比平时低的周才卖一周的 5% 宽跨**：年化 −16.0%（t = −1.49）；做的周每周 −0.62%，不做的周 +0.56%。
+- **249 · BTC：币安和 Deribit 永续的资金费差，哪边高空哪边**：年化 +0.99%（t = 1.20）；训练段 +3.27%，验证段 −2.02%（t = −2.39）。
+- **250 · ETH：币安和 Deribit 永续的资金费差，哪边高空哪边**：年化 +4.32%（t = 4.70）；训练段 +8.01%，验证段 −0.58%（t = −0.66）。
+
+```bash
+git clone https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove
+cd footprint_combo_dca_termstructure_funding_failureprove
 py verify.py
 ```
 
