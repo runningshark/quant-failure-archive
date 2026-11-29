@@ -1,0 +1,154 @@
+{
+ "study": "第四十三到四十六轮事先登记：TradingView 上流行、之前没测过的 14 个方向",
+ "threshold_t": 3.7,
+ "registered": 18,
+ "failed": 18,
+ "cumulative_registered": 162,
+ "data": "Binance Vision (data.binance.vision), CC BY-NC-SA 4.0",
+ "entries": [
+  {
+   "no": 145,
+   "id": "I1",
+   "name": "AMD / Power of Three（亚洲时段区间被扫以后反着做）",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差一点）",
+   "report": "reports/145_I1_amd_power_of_three.md"
+  },
+  {
+   "no": 146,
+   "id": "I2",
+   "name": "前一天高低点突破",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/146_I2_prev_day_high_low_breakout.md"
+  },
+  {
+   "no": 147,
+   "id": "I3",
+   "name": "Killzone（伦敦、纽约开盘时段突破）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/147_I3_killzone_breakout.md"
+  },
+  {
+   "no": 148,
+   "id": "I4",
+   "name": "结构突破 BOS（顺势）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/148_I4_bos.md"
+  },
+  {
+   "no": 149,
+   "id": "I5",
+   "name": "结构转变 CHoCH（反转）",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著）",
+   "report": "reports/149_I5_choch.md"
+  },
+  {
+   "no": 150,
+   "id": "I6",
+   "name": "OTE 最佳入场区（回撤 0.62–0.79）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏）",
+   "report": "reports/150_I6_ote.md"
+  },
+  {
+   "no": 151,
+   "id": "S1",
+   "name": "SMT 背离（BTC 和 ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/151_S1_smt_divergence_btc_eth.md"
+  },
+  {
+   "no": 152,
+   "id": "V1",
+   "name": "成交量分布：POC 回踩",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差一点）",
+   "report": "reports/152_V1_poc_retest.md"
+  },
+  {
+   "no": 153,
+   "id": "V2",
+   "name": "成交量分布：收回价值区",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏）",
+   "report": "reports/153_V2_value_area_reentry.md"
+  },
+  {
+   "no": 154,
+   "id": "H1",
+   "name": "谐波形态（Gartley、蝙蝠、蝴蝶）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/154_H1_harmonic_patterns.md"
+  },
+  {
+   "no": 155,
+   "id": "T1",
+   "name": "自动趋势线突破",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/155_T1_auto_trendline_break.md"
+  },
+  {
+   "no": 156,
+   "id": "W1",
+   "name": "威科夫弹簧、上冲回落",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/156_W1_wyckoff_spring_upthrust.md"
+  },
+  {
+   "no": 157,
+   "id": "E1",
+   "name": "艾略特波浪（买第 5 浪）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/157_E1_elliott_wave5.md"
+  },
+  {
+   "no": 158,
+   "id": "R1",
+   "name": "砖形图转向",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著）",
+   "report": "reports/158_R1_renko_reversal.md"
+  },
+  {
+   "no": 159,
+   "id": "R2",
+   "name": "三线反转图转向",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/159_R2_three_line_break.md"
+  },
+  {
+   "no": 160,
+   "id": "M1",
+   "name": "Lorentzian 近邻分类",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/160_M1_lorentzian_knn.md"
+  },
+  {
+   "no": 161,
+   "id": "M2",
+   "name": "K 均值自适应 SuperTrend",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著）",
+   "report": "reports/161_M2_kmeans_supertrend.md"
+  },
+  {
+   "no": 162,
+   "id": "N1",
+   "name": "江恩 1×1 角度线回踩",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/162_N1_gann_1x1.md"
+  }
+ ]
+}
