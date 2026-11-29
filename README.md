@@ -207,6 +207,32 @@
 | 198 | 期权 · ETH 每周卖 5% 虚值看跌 | **确认失败**（超额不显著） | 对标的涨跌回归后的超额每年 −14.8%（t = −1.49）；最差的一周 −42.8% | [btc_eth_six_directions_failureprove · O4](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/198_O4_eth_short_otm_put.md) |
 | 199 | 期权 · BTC 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨） | **确认失败**（超额显著为负） | 对标的涨跌回归后的超额每年 −17.4%（t = −2.94）；最差的一周 −38.8% | [btc_eth_six_directions_failureprove · O5](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/199_O5_btc_risk_reversal.md) |
 | 200 | 期权 · ETH 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨） | **确认失败**（超额显著为负） | 对标的涨跌回归后的超额每年 −24.4%（t = −2.86）；最差的一周 −44.6% | [btc_eth_six_directions_failureprove · O6](https://github.com/runningshark/btc_eth_six_directions_failureprove/blob/master/reports/200_O6_eth_risk_reversal.md) |
+| 201 | 日线择时 · Coinbase 溢价 7 天平均为正就持有 BTC | **确认失败**（没有可靠的择时能力） | 择时超额每年 +15.1%（t = 1.38），平移检验 p = 0.074 | [tv_weekly_valuation_h1_rules_failureprove · CB1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/201_CB1_coinbase_premium_7d_positive.md) |
+| 204 | 周线 · 牛市支撑带（周线，20 周均线和 21 周指数均线） | **确认失败**（没有可靠的择时能力） | 择时超额每年 +17.9%（t = 1.72），平移检验 p = 0.094，13 年里进出 42 次 | [tv_weekly_valuation_h1_rules_failureprove · W1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/204_W1_weekly_bull_market_support_band.md) |
+| 205 | 周线 · 周线 RSI(14) 在 50 上方就持有 | **确认失败**（没有可靠的择时能力） | 择时超额每年 +20.4%（t = 1.95），平移检验 p = 0.055，13 年里进出 43 次 | [tv_weekly_valuation_h1_rules_failureprove · W2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/205_W2_weekly_rsi_above_50.md) |
+| 208 | 估值带 · 幂律通道（逐日重新回归，历史排名 20% 买、80% 卖） | **确认失败**（没有可靠的择时能力） | 择时超额每年 +13.3%（t = 1.37），平移检验 p = 0.069，11 年里进出 2 次 | [tv_weekly_valuation_h1_rules_failureprove · V2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/208_V2_power_law_corridor_rank.md) |
+| 209 | 估值带 · 200 周均线热力图（均线 30 天涨幅的历史排名 20% 买、80% 卖） | **确认失败**（没有可靠的择时能力） | 择时超额每年 +10.1%（t = 0.97），平移检验 p = 0.311，11 年里进出 4 次 | [tv_weekly_valuation_h1_rules_failureprove · V3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/209_V3_200w_ma_heatmap_rank.md) |
+| 213 | 1 小时 · TD 结构 9 反着做（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.202R（t = −6.83）；和随手进场比 −0.046R（t = −1.59） | [tv_weekly_valuation_h1_rules_failureprove · T1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/213_T1_td_setup_9.md) |
+| 214 | 1 小时 · TD 计数 13 反着做（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.194R（t = −3.82）；和随手进场比 −0.029R（t = −0.59） | [tv_weekly_valuation_h1_rules_failureprove · T2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/214_T2_td_countdown_13.md) |
+| 215 | 1 小时 · Camarilla H3 / L3 反着做（BTC、ETH） | **确认失败**（不扣成本比随手进场好一点，但不够付成本） | 扣成本后每笔亏 0.070R（t = −2.35）；和随手进场比 +0.084R（t = 2.93） | [tv_weekly_valuation_h1_rules_failureprove · P1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/215_P1_camarilla_h3_l3_fade.md) |
+| 216 | 1 小时 · Camarilla H4 / L4 突破（BTC、ETH） | **确认失败**（不扣成本比随手进场好一点，但不够付成本） | 扣成本后每笔亏 0.050R（t = −1.52）；和随手进场比 +0.101R（t = 3.10） | [tv_weekly_valuation_h1_rules_failureprove · P2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/216_P2_camarilla_h4_l4_breakout.md) |
+| 217 | 1 小时 · 中枢区间 CPR 回踩（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.222R（t = −7.04）；和随手进场比 +0.024R（t = 0.86） | [tv_weekly_valuation_h1_rules_failureprove · P3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/217_P3_cpr_retest.md) |
+| 218 | 1 小时 · 周一区间突破（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.183R（t = −2.94）；和随手进场比 −0.006R（t = −0.09） | [tv_weekly_valuation_h1_rules_failureprove · K1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/218_K1_monday_range_breakout.md) |
+| 219 | 1 小时 · 周开盘价回踩（BTC、ETH） | **确认失败**（比随手进场还差） | 扣成本后每笔亏 0.435R（t = −11.26）；和随手进场比 −0.093R（t = −2.86） | [tv_weekly_valuation_h1_rules_failureprove · K2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/219_K2_weekly_open_retest.md) |
+| 220 | 1 小时 · 月开盘价回踩（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.390R（t = −7.18）；和随手进场比 −0.043R（t = −1.01） | [tv_weekly_valuation_h1_rules_failureprove · K3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/220_K3_monthly_open_retest.md) |
+| 221 | 1 小时 · RSI 隐藏背离（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.197R（t = −4.72）；和随手进场比 +0.011R（t = 0.28） | [tv_weekly_valuation_h1_rules_failureprove · D1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/221_D1_rsi_hidden_divergence.md) |
+| 222 | 1 小时 · OBV 背离（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.143R（t = −3.42）；和随手进场比 +0.037R（t = 0.91） | [tv_weekly_valuation_h1_rules_failureprove · D2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/222_D2_obv_divergence.md) |
+| 223 | 1 小时 · 随机指标背离（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.125R（t = −3.58）；和随手进场比 +0.028R（t = 0.79） | [tv_weekly_valuation_h1_rules_failureprove · D3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/223_D3_stochastic_divergence.md) |
+| 224 | 1 小时 · 十字星反转（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.152R（t = −2.91）；和随手进场比 +0.030R（t = 0.61） | [tv_weekly_valuation_h1_rules_failureprove · C1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/224_C1_doji_reversal.md) |
+| 225 | 1 小时 · 晨星 / 暮星（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.195R（t = −3.81）；和随手进场比 −0.047R（t = −0.93） | [tv_weekly_valuation_h1_rules_failureprove · C2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/225_C2_morning_evening_star.md) |
+| 226 | 1 小时 · 红三兵 / 三只乌鸦（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.007R（t = −0.08）；和随手进场比 +0.117R（t = 1.47） | [tv_weekly_valuation_h1_rules_failureprove · C3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/226_C3_three_soldiers_crows.md) |
+| 227 | 1 小时 · Hurst 指数过滤的 20 根突破（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.283R（t = −2.63）；和随手进场比 −0.155R（t = −1.51） | [tv_weekly_valuation_h1_rules_failureprove · S1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/227_S1_hurst_filtered_breakout.md) |
+| 228 | 1 小时 · 卡尔曼滤波速度变号（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.133R（t = −4.06）；和随手进场比 +0.034R（t = 1.12） | [tv_weekly_valuation_h1_rules_failureprove · S2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/228_S2_kalman_velocity_flip.md) |
+| 229 | 1 小时 · Z 分数回归（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.129R（t = −4.60）；和随手进场比 +0.025R（t = 0.91） | [tv_weekly_valuation_h1_rules_failureprove · S3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/229_S3_zscore_reversion.md) |
+| 230 | 1 小时 · 杯柄（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.125R（t = −1.27）；和随手进场比 +0.002R（t = 0.02） | [tv_weekly_valuation_h1_rules_failureprove · G1](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/230_G1_cup_and_handle.md) |
+| 231 | 1 小时 · 达瓦斯箱体（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.102R（t = −1.28）；和随手进场比 −0.052R（t = −0.66） | [tv_weekly_valuation_h1_rules_failureprove · G2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/231_G2_darvas_box.md) |
+| 232 | 1 小时 · 沃尔夫波浪（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.271R（t = −3.60）；和随手进场比 −0.125R（t = −1.67） | [tv_weekly_valuation_h1_rules_failureprove · G3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/232_G3_wolfe_wave.md) |
+| 233 | 1 小时 · 安德鲁音叉回中线（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.161R（t = −6.96）；和随手进场比 −0.036R（t = −1.51） | [tv_weekly_valuation_h1_rules_failureprove · G4](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/233_G4_andrews_pitchfork_median.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2798,6 +2824,43 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/btc_eth_six_directions_failureprove
 cd btc_eth_six_directions_failureprove
+py verify.py
+```
+
+### 201、204、205、208、209、213–233 · 第五十六到五十九轮事先登记的研究：TradingView 上剩下的 10 个方向，只做 BTC、ETH（共用一个仓库）
+
+事先登记：[事先登记_第五十六到五十九轮.md](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/事先登记_第五十六到五十九轮.md)。数据：币安 Vision（CC BY-NC-SA 4.0）、Coin Metrics 社区数据（CC BY-NC 4.0）、Coinbase 公开接口（不转发）。登记了 30 个检验，26 个失败；另外 4 条是“待观察”，不公开（编号 202、203、206、207；210–212 是空号）。
+
+- **201 · Coinbase 溢价 7 天平均为正就持有 BTC**：择时超额每年 +15.1%（t = 1.38），平移检验 p = 0.074。
+- **204 · 牛市支撑带（周线，20 周均线和 21 周指数均线）**：择时超额每年 +17.9%（t = 1.72），平移检验 p = 0.094，13 年里进出 42 次。
+- **205 · 周线 RSI(14) 在 50 上方就持有**：择时超额每年 +20.4%（t = 1.95），平移检验 p = 0.055，13 年里进出 43 次。
+- **208 · 幂律通道（逐日重新回归，历史排名 20% 买、80% 卖）**：择时超额每年 +13.3%（t = 1.37），平移检验 p = 0.069，11 年里进出 2 次。
+- **209 · 200 周均线热力图（均线 30 天涨幅的历史排名 20% 买、80% 卖）**：择时超额每年 +10.1%（t = 0.97），平移检验 p = 0.311，11 年里进出 4 次。
+- **213 · TD 结构 9 反着做（BTC、ETH）**：扣成本后每笔亏 0.202R（t = −6.83）；和随手进场比 −0.046R（t = −1.59）。
+- **214 · TD 计数 13 反着做（BTC、ETH）**：扣成本后每笔亏 0.194R（t = −3.82）；和随手进场比 −0.029R（t = −0.59）。
+- **215 · Camarilla H3 / L3 反着做（BTC、ETH）**：扣成本后每笔亏 0.070R（t = −2.35）；和随手进场比 +0.084R（t = 2.93）。
+- **216 · Camarilla H4 / L4 突破（BTC、ETH）**：扣成本后每笔亏 0.050R（t = −1.52）；和随手进场比 +0.101R（t = 3.10）。
+- **217 · 中枢区间 CPR 回踩（BTC、ETH）**：扣成本后每笔亏 0.222R（t = −7.04）；和随手进场比 +0.024R（t = 0.86）。
+- **218 · 周一区间突破（BTC、ETH）**：扣成本后每笔亏 0.183R（t = −2.94）；和随手进场比 −0.006R（t = −0.09）。
+- **219 · 周开盘价回踩（BTC、ETH）**：扣成本后每笔亏 0.435R（t = −11.26）；和随手进场比 −0.093R（t = −2.86）。
+- **220 · 月开盘价回踩（BTC、ETH）**：扣成本后每笔亏 0.390R（t = −7.18）；和随手进场比 −0.043R（t = −1.01）。
+- **221 · RSI 隐藏背离（BTC、ETH）**：扣成本后每笔亏 0.197R（t = −4.72）；和随手进场比 +0.011R（t = 0.28）。
+- **222 · OBV 背离（BTC、ETH）**：扣成本后每笔亏 0.143R（t = −3.42）；和随手进场比 +0.037R（t = 0.91）。
+- **223 · 随机指标背离（BTC、ETH）**：扣成本后每笔亏 0.125R（t = −3.58）；和随手进场比 +0.028R（t = 0.79）。
+- **224 · 十字星反转（BTC、ETH）**：扣成本后每笔亏 0.152R（t = −2.91）；和随手进场比 +0.030R（t = 0.61）。
+- **225 · 晨星 / 暮星（BTC、ETH）**：扣成本后每笔亏 0.195R（t = −3.81）；和随手进场比 −0.047R（t = −0.93）。
+- **226 · 红三兵 / 三只乌鸦（BTC、ETH）**：扣成本后每笔亏 0.007R（t = −0.08）；和随手进场比 +0.117R（t = 1.47）。
+- **227 · Hurst 指数过滤的 20 根突破（BTC、ETH）**：扣成本后每笔亏 0.283R（t = −2.63）；和随手进场比 −0.155R（t = −1.51）。
+- **228 · 卡尔曼滤波速度变号（BTC、ETH）**：扣成本后每笔亏 0.133R（t = −4.06）；和随手进场比 +0.034R（t = 1.12）。
+- **229 · Z 分数回归（BTC、ETH）**：扣成本后每笔亏 0.129R（t = −4.60）；和随手进场比 +0.025R（t = 0.91）。
+- **230 · 杯柄（BTC、ETH）**：扣成本后每笔亏 0.125R（t = −1.27）；和随手进场比 +0.002R（t = 0.02）。
+- **231 · 达瓦斯箱体（BTC、ETH）**：扣成本后每笔亏 0.102R（t = −1.28）；和随手进场比 −0.052R（t = −0.66）。
+- **232 · 沃尔夫波浪（BTC、ETH）**：扣成本后每笔亏 0.271R（t = −3.60）；和随手进场比 −0.125R（t = −1.67）。
+- **233 · 安德鲁音叉回中线（BTC、ETH）**：扣成本后每笔亏 0.161R（t = −6.96）；和随手进场比 −0.036R（t = −1.51）。
+
+```bash
+git clone https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove
+cd tv_weekly_valuation_h1_rules_failureprove
 py verify.py
 ```
 
