@@ -1,0 +1,122 @@
+{
+ "X1": {
+  "n": 32451,
+  "long": 16048,
+  "short": 16403,
+  "train": 18858,
+  "test": 13593,
+  "segments": 80
+ },
+ "X2": {
+  "n": 10519,
+  "long": 5799,
+  "short": 4720,
+  "train": 5906,
+  "test": 4613,
+  "segments": 80
+ },
+ "X3": {
+  "n": 8147,
+  "long": 4192,
+  "short": 3955,
+  "train": 4666,
+  "test": 3481,
+  "segments": 80
+ },
+ "X4": {
+  "n": 3683,
+  "long": 1958,
+  "short": 1725,
+  "train": 1994,
+  "test": 1689,
+  "segments": 80
+ },
+ "X5": {
+  "n": 11484,
+  "long": 5500,
+  "short": 5984,
+  "train": 6441,
+  "test": 5043,
+  "segments": 80
+ },
+ "X6": {
+  "n": 11786,
+  "long": 5812,
+  "short": 5974,
+  "train": 6954,
+  "test": 4832,
+  "segments": 80
+ },
+ "X7": {
+  "n": 21066,
+  "long": 10583,
+  "short": 10483,
+  "train": 11926,
+  "test": 9140,
+  "segments": 80
+ },
+ "X8": {
+  "n": 71928,
+  "long": 36022,
+  "short": 35906,
+  "train": 40534,
+  "test": 31394,
+  "segments": 80
+ },
+ "X9": {
+  "n": 60515,
+  "long": 30724,
+  "short": 29791,
+  "train": 35037,
+  "test": 25478,
+  "segments": 80
+ },
+ "X10": {
+  "n": 24985,
+  "long": 12494,
+  "short": 12491,
+  "train": 14377,
+  "test": 10608,
+  "segments": 80
+ },
+ "X11": {
+  "n": 43123,
+  "long": 21549,
+  "short": 21574,
+  "train": 24764,
+  "test": 18359,
+  "segments": 80
+ },
+ "X12": {
+  "n": 76173,
+  "long": 38071,
+  "short": 38102,
+  "train": 43431,
+  "test": 32742,
+  "segments": 80
+ },
+ "X13": {
+  "n": 2120,
+  "long": 1036,
+  "short": 1084,
+  "train": 1182,
+  "test": 938,
+  "segments": 80
+ },
+ "X14": {
+  "n": 8434,
+  "long": 3961,
+  "short": 4473,
+  "train": 4773,
+  "test": 3661,
+  "segments": 80
+ },
+ "X2_原始CVD（没有去漂移，改规则之前数的）": {
+  "n": 11659,
+  "long": 1720,
+  "short": 9939,
+  "train": 6782,
+  "test": 4877,
+  "segments": 80
+ }
+}
