@@ -233,6 +233,10 @@
 | 231 | 1 小时 · 达瓦斯箱体（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.102R（t = −1.28）；和随手进场比 −0.052R（t = −0.66） | [tv_weekly_valuation_h1_rules_failureprove · G2](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/231_G2_darvas_box.md) |
 | 232 | 1 小时 · 沃尔夫波浪（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.271R（t = −3.60）；和随手进场比 −0.125R（t = −1.67） | [tv_weekly_valuation_h1_rules_failureprove · G3](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/232_G3_wolfe_wave.md) |
 | 233 | 1 小时 · 安德鲁音叉回中线（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.161R（t = −6.96）；和随手进场比 −0.036R（t = −1.51） | [tv_weekly_valuation_h1_rules_failureprove · G4](https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove/blob/master/reports/233_G4_andrews_pitchfork_median.md) |
+| 234 | 1 小时 · Camarilla H3 / L3 挂限价单反着做（BTC、ETH） | **确认失败**（扣成本后亏，和随手挂单没有可靠的分别） | 扣成本后每笔 −0.087R（t = −4.41）；和随手挂单比 +0.032R（t = 1.68） | [camarilla_limit_coinbase_hourly_failureprove · Q1](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/reports/234_Q1_camarilla_h3_l3_limit_fade.md) |
+| 235 | 1 小时 · Camarilla H4 / L4 突破后在 H4 / L4 挂限价单等回踩（BTC、ETH） | **确认失败**（不扣成本比随手挂单好一点，刚够付成本） | 扣成本后每笔 +0.005R（t = 0.13）；和随手挂单比 +0.124R（t = 3.18） | [camarilla_limit_coinbase_hourly_failureprove · Q2](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/reports/235_Q2_camarilla_h4_l4_limit_retest.md) |
+| 236 | 日线择时 · BTC：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做） | **确认失败**（晚一小时照做以后不显著，训练段是负的） | 择时超额每年 +13.6%（t = 1.26），训练段 −1.8%、验证段 +27.2%，平移检验 p = 0.023 | [camarilla_limit_coinbase_hourly_failureprove · R1](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/reports/236_R1_coinbase_premium_btc_23h_snapshot.md) |
+| 238 | 日线择时 · ETH：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做） | **确认失败**（晚一小时照做以后不显著，训练段是负的） | 择时超额每年 +18.0%（t = 1.22），训练段 −18.7%、验证段 +49.4%，平移检验 p = 0.025 | [camarilla_limit_coinbase_hourly_failureprove · R3](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/reports/238_R3_coinbase_premium_eth_23h_snapshot.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2861,6 +2865,21 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove
 cd tv_weekly_valuation_h1_rules_failureprove
+py verify.py
+```
+
+### 234–236、238 · 第六十到六十一轮事先登记的研究：Camarilla 挂限价单、Coinbase 小时溢价（共用一个仓库）
+
+事先登记：[事先登记_第六十到六十一轮.md](https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove/blob/master/事先登记_第六十到六十一轮.md)。数据：币安 Vision（CC BY-NC-SA 4.0）、Coinbase 公开接口（不转发）。登记了 5 个检验，4 个失败；另外 1 条是“待观察”，不公开（编号 237）。
+
+- **234 · Camarilla H3 / L3 挂限价单反着做（BTC、ETH）**：扣成本后每笔 −0.087R（t = −4.41）；和随手挂单比 +0.032R（t = 1.68）。
+- **235 · Camarilla H4 / L4 突破后在 H4 / L4 挂限价单等回踩（BTC、ETH）**：扣成本后每笔 +0.005R（t = 0.13）；和随手挂单比 +0.124R（t = 3.18）。
+- **236 · BTC：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做）**：择时超额每年 +13.6%（t = 1.26），训练段 −1.8%、验证段 +27.2%，平移检验 p = 0.023。
+- **238 · ETH：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做）**：择时超额每年 +18.0%（t = 1.22），训练段 −18.7%、验证段 +49.4%，平移检验 p = 0.025。
+
+```bash
+git clone https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove
+cd camarilla_limit_coinbase_hourly_failureprove
 py verify.py
 ```
 
