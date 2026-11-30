@@ -254,6 +254,8 @@
 | 254 | 负费率 · EUL 型（之前 24 小时涨 ≥ 30% 后第一次极端负费率）：结算前 1 分钟开多，拿 24 小时（逼空说） | **确认失败**（平均为正但不显著，中位数是亏的） | 每笔净收益 +6.25%（t = 1.89），中位数 −3.90%，胜率 41% | [negative_funding_eul_type_failureprove · N4](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/254_N4_eul_type_long_24h.md) |
 | 255 | 负费率 · EUL 型：结算后开空，拿 24 小时（出货说） | **确认失败**（平均是亏的） | 每笔净收益 −5.47%（t = −1.65），中位数 +4.65%，胜率 61% | [negative_funding_eul_type_failureprove · N5](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/255_N5_eul_type_short_24h.md) |
 | 256 | 剥头皮 · Multi-Factor Scalping System v2.3（VPIN + OFI + CVD + RSI + 盘口） | **确认失败**（扣成本后亏，和随机进场没有分别） | 每笔净收益 −0.183%（t = −4.01），和同一天随机时刻进场比 +0.023%（t = 1.04） | [multifactor_scalping_v23_failureprove · S1](https://github.com/runningshark/multifactor_scalping_v23_failureprove/blob/master/reports/256_S1_multifactor_scalping_v23.md) |
+| 257 | 订单流 · CVD 方向和订单簿失衡一致就顺着做，拿 15 分钟 | **确认失败**（不扣成本就比随机进场差） | 每笔净收益 −0.127%（t = −22.06）；不扣成本 −0.017%；和随机时刻进场比 −0.014%（t = −2.70） | [cvd_obi_two_signals_failureprove · O1](https://github.com/runningshark/cvd_obi_two_signals_failureprove/blob/master/reports/257_O1_cvd_obi_agree_follow.md) |
+| 258 | 订单流 · CVD 背离、订单簿失衡同方向就反着做，拿 15 分钟 | **确认失败**（和随机进场没有分别） | 每笔净收益 −0.119%（t = −5.05）；不扣成本 −0.009%；和随机时刻进场比 −0.005%（t = −0.24） | [cvd_obi_two_signals_failureprove · O2](https://github.com/runningshark/cvd_obi_two_signals_failureprove/blob/master/reports/258_O2_cvd_divergence_obi.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2947,6 +2949,19 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/multifactor_scalping_v23_failureprove
 cd multifactor_scalping_v23_failureprove
+py verify.py
+```
+
+### 257–258 · 第六十九轮事先登记的研究：“只有 CVD 和订单簿失衡两个信号有用”
+
+事先登记：[事先登记_第六十九轮.md](https://github.com/runningshark/cvd_obi_two_signals_failureprove/blob/master/事先登记_第六十九轮.md)。数据：Bybit 公开的逐笔成交和盘口历史（不转发）。
+
+- **257 · CVD 方向和订单簿失衡一致就顺着做，拿 15 分钟**：每笔净收益 −0.127%（t = −22.06）；不扣成本 −0.017%；和随机时刻进场比 −0.014%（t = −2.70）。
+- **258 · CVD 背离、订单簿失衡同方向就反着做，拿 15 分钟**：每笔净收益 −0.119%（t = −5.05）；不扣成本 −0.009%；和随机时刻进场比 −0.005%（t = −0.24）。
+
+```bash
+git clone https://github.com/runningshark/cvd_obi_two_signals_failureprove
+cd cvd_obi_two_signals_failureprove
 py verify.py
 ```
 
