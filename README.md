@@ -281,6 +281,17 @@
 | 288 | 趋势 · 200 日均线：每天收盘高于 200 日均线就持有 BTC | **确认失败**（不显著，验证段很弱） | 择时超额 +16.2%/年（t = 1.63）；训练段 / 验证段 t 1.39 / 0.89；平移检验 p = 0.15 | [trend_session_dip_limit_failureprove · TS3](https://github.com/runningshark/trend_session_dip_limit_failureprove/blob/master/reports/288_TS3_btc_200d_sma.md) |
 | 289 | 时段 · 21–23 点（UTC）在开盘价挂买单、23 点市价出，41 个山寨币永续每天等权 | **确认失败**（付不起成本） | 每天组合净收益 −0.006%（t = −0.22）；不扣成本 +0.074%；比对照多 +0.069%（t = 2.61） | [trend_session_dip_limit_failureprove · AS1](https://github.com/runningshark/trend_session_dip_limit_failureprove/blob/master/reports/289_AS1_alts_21_23_maker.md) |
 | 290 | 挂单 · 0 点到 19 点开始的每个整点，在开盘价下方 0.20% 挂买单，2 小时后市价卖（43 个永续，每天等权） | **确认失败**（反弹是真的，但远小于成本） | 每天组合净收益 −0.053%（t = −8.00）；不扣成本 +0.027%；比对照多 +0.018%（t = 8.57） | [trend_session_dip_limit_failureprove · DL1](https://github.com/runningshark/trend_session_dip_limit_failureprove/blob/master/reports/290_DL1_dip_limit_2h_43_perps.md) |
+| 291 | 宏观 · VIX 低于它之前一年的中位数就持有 BTC | **确认失败**（验证段为负） | 择时超额 +20.2%/年（t = 1.72）；训练段 / 验证段 t 2.44 / −0.69；平移检验 p = 0.036 | [vix_funding_lowvol_nasdaq_failureprove · VX1](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/291_VX1_vix_below_median_btc.md) |
+| 293 | 宏观 · VIX 低于 3 个月 VIX（恐慌的期限结构正常）就持有 BTC | **确认失败**（没有择时超额） | 择时超额 +2.3%/年（t = 0.35）；训练段 / 验证段 t 0.01 / 0.47；平移检验 p = 0.252 | [vix_funding_lowvol_nasdaq_failureprove · VX3](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/293_VX3_vix_term_structure_btc.md) |
+| 294 | 资金费 · BTC 资金费 7 天年化到了之前一年的 80% 分位（多头拥挤）就卖 BTC，回到中位数以下再买 | **确认失败**（方向相反） | 择时超额 −13.8%/年（t = −1.22）；训练段 / 验证段 t −0.78 / −1.03；平移检验 p = 0.938 | [vix_funding_lowvol_nasdaq_failureprove · FD1](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/294_FD1_btc_funding_crowded_exit.md) |
+| 295 | 资金费 · BTC 资金费 7 天年化为正就持有 BTC | **确认失败**（显著为负） | 择时超额 −16.9%/年（t = −2.46）；训练段 / 验证段 t −1.74 / −2.21；平移检验 p = 0.987 | [vix_funding_lowvol_nasdaq_failureprove · FD2](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/295_FD2_btc_funding_positive_hold.md) |
+| 297 | 资金费 · ETH 资金费 7 天年化 ≤ 0（空头拥挤）就持有 ETH，否则空仓 | **确认失败**（验证段为负） | 择时超额 +11.9%/年（t = 1.32）；训练段 / 验证段 t 1.45 / −0.12；平移检验 p = 0.114 | [vix_funding_lowvol_nasdaq_failureprove · NF1](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/297_NF1_eth_negative_funding.md) |
+| 298 | 资金费 · 41 个山寨币各自资金费 7 天年化 ≤ 0 就持有这个币，等权组合 | **确认失败**（不显著） | 择时超额 +6.4%/年（t = 0.93）；训练段 / 验证段 t 0.66 / 0.52；平移检验 p = 0.293 | [vix_funding_lowvol_nasdaq_failureprove · NF2](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/298_NF2_alts_negative_funding.md) |
+| 299 | 因子 · 每周从市值前 50 的币里挑 30 天波动率最低的 10 个，等权只做多 | **确认失败**（没有超额） | 对币池的超额 +4.0%/年（t = 0.53）；训练段 / 验证段 t −0.29 / 1.06；比随机选 10 个多 +7.8%（t 1.00） | [vix_funding_lowvol_nasdaq_failureprove · LV1](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/299_LV1_crypto_low_volatility.md) |
+| 300 | 因子 · 每周挑 30 天最大单日涨幅最小的 10 个（反彩票），等权只做多 | **确认失败**（为负） | 对币池的超额 −5.7%/年（t = −0.73）；训练段 / 验证段 t −0.92 / −0.18；比随机选 10 个多 −1.9%（t −0.23） | [vix_funding_lowvol_nasdaq_failureprove · LV2](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/300_LV2_crypto_anti_lottery.md) |
+| 301 | 因子 · 每周挑 90 天对 BTC 的贝塔最低的 10 个，等权只做多 | **确认失败**（没有超额） | 对币池的超额 −0.1%/年（t = −0.02）；训练段 / 验证段 t −0.57 / 0.32；比随机选 10 个多 +3.7%（t 0.40） | [vix_funding_lowvol_nasdaq_failureprove · LV3](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/301_LV3_crypto_low_beta.md) |
+| 302 | 日历 · 月末效应：只持有每个月最后 1 个交易日和下个月头 3 个交易日的纳指，其余时间拿现金 | **确认失败**（付不起成本） | 择时超额 +1.2%/年（t = 1.06）；训练段 / 验证段 t 1.70 / 0.11；平移检验 p = 0.001 | [vix_funding_lowvol_nasdaq_failureprove · TM1](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/302_TM1_nasdaq_turn_of_month.md) |
+| 303 | 趋势 · Faber 10 个月均线：月末收盘高于 10 个月平均就持有纳指一个月 | **确认失败**（不显著） | 择时超额 +2.7%/年（t = 1.85）；训练段 / 验证段 t 0.80 / 1.67；平移检验 p = 0.040 | [vix_funding_lowvol_nasdaq_failureprove · TM2](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/303_TM2_nasdaq_faber_10m.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3056,6 +3067,28 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/trend_session_dip_limit_failureprove
 cd trend_session_dip_limit_failureprove
+py verify.py
+```
+
+### 291、293–295、297–303 · 第八十到八十四轮事先登记的研究：VIX、资金费、币的低波动因子、纳指日历和趋势
+
+事先登记在仓库的 `r80/` 到 `r84/` 里。编号 292、296、304 是待观察，不公开。
+
+- **291 · VIX 低于它之前一年的中位数就持有 BTC**：择时超额 +20.2%/年（t = 1.72）；训练段 / 验证段 t 2.44 / −0.69；平移检验 p = 0.036。
+- **293 · VIX 低于 3 个月 VIX（恐慌的期限结构正常）就持有 BTC**：择时超额 +2.3%/年（t = 0.35）；训练段 / 验证段 t 0.01 / 0.47；平移检验 p = 0.252。
+- **294 · BTC 资金费 7 天年化到了之前一年的 80% 分位（多头拥挤）就卖 BTC，回到中位数以下再买**：择时超额 −13.8%/年（t = −1.22）；训练段 / 验证段 t −0.78 / −1.03；平移检验 p = 0.938。
+- **295 · BTC 资金费 7 天年化为正就持有 BTC**：择时超额 −16.9%/年（t = −2.46）；训练段 / 验证段 t −1.74 / −2.21；平移检验 p = 0.987。
+- **297 · ETH 资金费 7 天年化 ≤ 0（空头拥挤）就持有 ETH，否则空仓**：择时超额 +11.9%/年（t = 1.32）；训练段 / 验证段 t 1.45 / −0.12；平移检验 p = 0.114。
+- **298 · 41 个山寨币各自资金费 7 天年化 ≤ 0 就持有这个币，等权组合**：择时超额 +6.4%/年（t = 0.93）；训练段 / 验证段 t 0.66 / 0.52；平移检验 p = 0.293。
+- **299 · 每周从市值前 50 的币里挑 30 天波动率最低的 10 个，等权只做多**：对币池的超额 +4.0%/年（t = 0.53）；训练段 / 验证段 t −0.29 / 1.06；比随机选 10 个多 +7.8%（t 1.00）。
+- **300 · 每周挑 30 天最大单日涨幅最小的 10 个（反彩票），等权只做多**：对币池的超额 −5.7%/年（t = −0.73）；训练段 / 验证段 t −0.92 / −0.18；比随机选 10 个多 −1.9%（t −0.23）。
+- **301 · 每周挑 90 天对 BTC 的贝塔最低的 10 个，等权只做多**：对币池的超额 −0.1%/年（t = −0.02）；训练段 / 验证段 t −0.57 / 0.32；比随机选 10 个多 +3.7%（t 0.40）。
+- **302 · 月末效应：只持有每个月最后 1 个交易日和下个月头 3 个交易日的纳指，其余时间拿现金**：择时超额 +1.2%/年（t = 1.06）；训练段 / 验证段 t 1.70 / 0.11；平移检验 p = 0.001。
+- **303 · Faber 10 个月均线：月末收盘高于 10 个月平均就持有纳指一个月**：择时超额 +2.7%/年（t = 1.85）；训练段 / 验证段 t 0.80 / 1.67；平移检验 p = 0.040。
+
+```bash
+git clone https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove
+cd vix_funding_lowvol_nasdaq_failureprove
 py verify.py
 ```
 
