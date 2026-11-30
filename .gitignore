@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+r80/data/VIX*.csv
+r80/data/VXV*.csv
+r84/data/*.csv
+r*/results/results8?.json
+r*/results/detail*_new.csv
