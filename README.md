@@ -274,6 +274,9 @@
 | 277 | 溢价 · 泡菜溢价（7 天平均）低于之前一年的中位数就持有 BTC（反着韩国散户） | **确认失败**（方向相反） | 择时超额 −8.4%/年（t = −0.72）；训练段 / 验证段 t −0.27 / −0.75；平移检验 p = 0.74 | [nasdaq_cot_kimchi_maker_failureprove · KP1_BTC](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/277_KP1_kimchi_premium_btc_contrarian.md) |
 | 278 | 溢价 · 泡菜溢价（7 天平均）到了之前一年的 90% 分位就卖 BTC，回到中位数以下再买 | **确认失败**（卖早了） | 择时超额 −11.2%/年（t = −1.06）；训练段 / 验证段 t −0.70 / −0.79；平移检验 p = 0.89 | [nasdaq_cot_kimchi_maker_failureprove · KP2_BTC](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/278_KP2_kimchi_premium_btc_froth_exit.md) |
 | 279 | 溢价 · 泡菜溢价（7 天平均）低于之前一年的中位数就持有 ETH | **确认失败**（方向相反） | 择时超额 −7.7%/年（t = −0.51）；训练段 / 验证段 t 0.19 / −0.65；平移检验 p = 0.71 | [nasdaq_cot_kimchi_maker_failureprove · KP1_ETH](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/279_KP1_ETH_kimchi_premium_eth_contrarian.md) |
+| 280 | 仓位 · Bitfinex 的 BTC 保证金多头仓位比 30 天前多，就持有 BTC（跟着“Bitfinex 鲸鱼”） | **确认失败**（方向相反） | 择时超额 −19.3%/年（t = −1.81）；训练段 / 验证段 t −1.43 / −1.11；平移检验 p = 0.94 | [bitfinex_margin_positions_failureprove · BF1](https://github.com/runningshark/bitfinex_margin_positions_failureprove/blob/master/reports/280_BF1_bitfinex_longs_follow.md) |
+| 281 | 仓位 · Bitfinex 多头占多空合计的比例高于之前一年的中位数，就持有 BTC | **确认失败**（没有择时超额） | 择时超额 −1.9%/年（t = −0.18）；训练段 / 验证段 t 0.03 / −0.41；平移检验 p = 0.47 | [bitfinex_margin_positions_failureprove · BF2](https://github.com/runningshark/bitfinex_margin_positions_failureprove/blob/master/reports/281_BF2_bitfinex_long_share.md) |
+| 282 | 仓位 · Bitfinex 的 BTC 保证金空头仓位创一年新高，之后做多 BTC 30 天（等轧空） | **确认失败**（只有 6 个事件，不比随手挑日子好） | 6 个事件，每笔净收益 +2.3%（t = 0.54）；随手挑日子 +6.7%，差 −4.2% | [bitfinex_margin_positions_failureprove · BF3](https://github.com/runningshark/bitfinex_margin_positions_failureprove/blob/master/reports/282_BF3_bitfinex_shorts_squeeze.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3020,6 +3023,20 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove
 cd nasdaq_cot_kimchi_maker_failureprove
+py verify.py
+```
+
+### 280–282 · 第七十四轮事先登记的研究：Bitfinex 的 BTC 保证金多空仓位
+
+事先登记：[事先登记_第七十四轮.md](https://github.com/runningshark/bitfinex_margin_positions_failureprove/blob/master/事先登记_第七十四轮.md)。Bitfinex 的数据不转发。
+
+- **280 · Bitfinex 的 BTC 保证金多头仓位比 30 天前多，就持有 BTC（跟着“Bitfinex 鲸鱼”）**：择时超额 −19.3%/年（t = −1.81）；训练段 / 验证段 t −1.43 / −1.11；平移检验 p = 0.94。
+- **281 · Bitfinex 多头占多空合计的比例高于之前一年的中位数，就持有 BTC**：择时超额 −1.9%/年（t = −0.18）；训练段 / 验证段 t 0.03 / −0.41；平移检验 p = 0.47。
+- **282 · Bitfinex 的 BTC 保证金空头仓位创一年新高，之后做多 BTC 30 天（等轧空）**：6 个事件，每笔净收益 +2.3%（t = 0.54）；随手挑日子 +6.7%，差 −4.2%。
+
+```bash
+git clone https://github.com/runningshark/bitfinex_margin_positions_failureprove
+cd bitfinex_margin_positions_failureprove
 py verify.py
 ```
 
