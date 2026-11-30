@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+r71/data/NASDAQCOM.csv
+r71/data/DTB3.csv
+r73/data/upbit_*.csv
+r73/data/DEXKOUS.csv
