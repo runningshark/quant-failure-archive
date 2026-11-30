@@ -256,6 +256,14 @@
 | 256 | 剥头皮 · Multi-Factor Scalping System v2.3（VPIN + OFI + CVD + RSI + 盘口） | **确认失败**（扣成本后亏，和随机进场没有分别） | 每笔净收益 −0.183%（t = −4.01），和同一天随机时刻进场比 +0.023%（t = 1.04） | [multifactor_scalping_v23_failureprove · S1](https://github.com/runningshark/multifactor_scalping_v23_failureprove/blob/master/reports/256_S1_multifactor_scalping_v23.md) |
 | 257 | 订单流 · CVD 方向和订单簿失衡一致就顺着做，拿 15 分钟 | **确认失败**（不扣成本就比随机进场差） | 每笔净收益 −0.127%（t = −22.06）；不扣成本 −0.017%；和随机时刻进场比 −0.014%（t = −2.70） | [cvd_obi_two_signals_failureprove · O1](https://github.com/runningshark/cvd_obi_two_signals_failureprove/blob/master/reports/257_O1_cvd_obi_agree_follow.md) |
 | 258 | 订单流 · CVD 背离、订单簿失衡同方向就反着做，拿 15 分钟 | **确认失败**（和随机进场没有分别） | 每笔净收益 −0.119%（t = −5.05）；不扣成本 −0.009%；和随机时刻进场比 −0.005%（t = −0.24） | [cvd_obi_two_signals_failureprove · O2](https://github.com/runningshark/cvd_obi_two_signals_failureprove/blob/master/reports/258_O2_cvd_divergence_obi.md) |
+| 259 | 日历 · 美国节假日前买入 BTC（节前一个交易日收盘买，节后一个交易日收盘卖） | **确认失败**（和随手挑日子没有分别） | 每笔净收益 +0.43%（t = 0.73），85 笔；不扣成本 +0.63%；比对照多 −0.11%（t = −0.18） | [holiday_session_macd_hmm_failureprove · HD1](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/259_HD1_us_preholiday_long.md) |
+| 260 | 日历 · 美国节假日前买入 BTC，只在进场那天收盘创 5 天新高时做 | **确认失败**（只有 20 笔，和随手挑日子没有分别） | 每笔净收益 +1.01%（t = 1.00），20 笔；不扣成本 +1.21%；比对照多 −0.19%（t = −0.20） | [holiday_session_macd_hmm_failureprove · HD2](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/260_HD2_us_preholiday_5d_high.md) |
+| 261 | 时段 · 21–23 点做多，只在周五做 | **确认失败**（周五不比别的日子好，付不起成本） | 每笔净收益 −0.109%（t = −2.65），422 笔；不扣成本 +0.091%；比对照多 +0.016%（t = 0.36） | [holiday_session_macd_hmm_failureprove · SE1](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/261_SE1_session_21_23_friday.md) |
+| 262 | 时段 · 21–23 点做多，只在上升日做（00:00 时价格在 50 日均线上方） | **确认失败**（上升日反而略差，付不起成本） | 每笔净收益 −0.136%（t = −6.48），1,594 笔；不扣成本 +0.064%；比对照多 −0.027%（t = −0.85） | [holiday_session_macd_hmm_failureprove · SE2](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/262_SE2_session_21_23_uptrend.md) |
+| 263 | 时段 · 21–23 点做多，只在高波动日做（30 天波动率高于它一年的中位数） | **确认失败**（高波动日确实厚一些，但仍付不起成本） | 每笔净收益 −0.083%（t = −3.10），1,320 笔；不扣成本 +0.117%；比对照多 +0.072%（t = 2.17） | [holiday_session_macd_hmm_failureprove · SE3](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/263_SE3_session_21_23_highvol.md) |
+| 266 | 指标 · 日线 MACD 向上时做 1 小时 MACD 金叉，第一根非阳线收盘出 | **确认失败**（每笔毛收益 0.04%，付不起成本） | 每笔净收益 −0.163%（t = −6.06），1,516 笔；不扣成本 +0.037%；比对照多 +0.035%（t = 1.28） | [holiday_session_macd_hmm_failureprove · MT1](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/266_MT1_macd_d1_h1_trailing.md) |
+| 267 | 状态切换 · 隐马尔可夫两状态模型，均值高的状态概率过半就持有 BTC | **确认失败**（没有择时超额） | 择时超额 −9.2%/年（t = −0.83）；训练段 / 验证段 t −0.98 / −0.07；平移检验 p = 0.68；换仓 670 次 | [holiday_session_macd_hmm_failureprove · HM1](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/267_HM1_hmm_high_mean_state.md) |
+| 268 | 状态切换 · 隐马尔可夫两状态模型，方差小的状态概率过半就持有 BTC | **确认失败**（没有择时超额） | 择时超额 −0.7%/年（t = −0.06）；训练段 / 验证段 t 0.40 / −0.96；平移检验 p = 0.32；换仓 670 次 | [holiday_session_macd_hmm_failureprove · HM2](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/268_HM2_hmm_low_var_state.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2962,6 +2970,25 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/cvd_obi_two_signals_failureprove
 cd cvd_obi_two_signals_failureprove
+py verify.py
+```
+
+### 259–263、266–268 · 第七十轮事先登记的研究：从 Quantpedia、QuantConnect 找来的四类说法
+
+事先登记：[事先登记_第七十轮.md](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/事先登记_第七十轮.md)。数据：Binance Vision（CC BY-NC-SA 4.0）、Coin Metrics 社区数据（CC BY-NC 4.0）。同一轮另有两条“待观察”（编号 264、265），不公开。
+
+- **259 · 美国节假日前买入 BTC（节前一个交易日收盘买，节后一个交易日收盘卖）**：每笔净收益 +0.43%（t = 0.73），85 笔；不扣成本 +0.63%；比对照多 −0.11%（t = −0.18）。
+- **260 · 美国节假日前买入 BTC，只在进场那天收盘创 5 天新高时做**：每笔净收益 +1.01%（t = 1.00），20 笔；不扣成本 +1.21%；比对照多 −0.19%（t = −0.20）。
+- **261 · 21–23 点做多，只在周五做**：每笔净收益 −0.109%（t = −2.65），422 笔；不扣成本 +0.091%；比对照多 +0.016%（t = 0.36）。
+- **262 · 21–23 点做多，只在上升日做（00:00 时价格在 50 日均线上方）**：每笔净收益 −0.136%（t = −6.48），1,594 笔；不扣成本 +0.064%；比对照多 −0.027%（t = −0.85）。
+- **263 · 21–23 点做多，只在高波动日做（30 天波动率高于它一年的中位数）**：每笔净收益 −0.083%（t = −3.10），1,320 笔；不扣成本 +0.117%；比对照多 +0.072%（t = 2.17）。
+- **266 · 日线 MACD 向上时做 1 小时 MACD 金叉，第一根非阳线收盘出**：每笔净收益 −0.163%（t = −6.06），1,516 笔；不扣成本 +0.037%；比对照多 +0.035%（t = 1.28）。
+- **267 · 隐马尔可夫两状态模型，均值高的状态概率过半就持有 BTC**：择时超额 −9.2%/年（t = −0.83）；训练段 / 验证段 t −0.98 / −0.07；平移检验 p = 0.68；换仓 670 次。
+- **268 · 隐马尔可夫两状态模型，方差小的状态概率过半就持有 BTC**：择时超额 −0.7%/年（t = −0.06）；训练段 / 验证段 t 0.40 / −0.96；平移检验 p = 0.32；换仓 670 次。
+
+```bash
+git clone https://github.com/runningshark/holiday_session_macd_hmm_failureprove
+cd holiday_session_macd_hmm_failureprove
 py verify.py
 ```
 
