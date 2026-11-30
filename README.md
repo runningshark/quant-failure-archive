@@ -253,6 +253,7 @@
 | 253 | 负费率 · 极端负费率（每段第一次）：结算后开空，拿 24 小时（出货说） | **确认失败**（平均是亏的） | 每笔净收益 −2.54%（t = −2.52），中位数 +1.48%，胜率 57% | [negative_funding_eul_type_failureprove · N3](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/253_N3_short_after_settlement_24h.md) |
 | 254 | 负费率 · EUL 型（之前 24 小时涨 ≥ 30% 后第一次极端负费率）：结算前 1 分钟开多，拿 24 小时（逼空说） | **确认失败**（平均为正但不显著，中位数是亏的） | 每笔净收益 +6.25%（t = 1.89），中位数 −3.90%，胜率 41% | [negative_funding_eul_type_failureprove · N4](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/254_N4_eul_type_long_24h.md) |
 | 255 | 负费率 · EUL 型：结算后开空，拿 24 小时（出货说） | **确认失败**（平均是亏的） | 每笔净收益 −5.47%（t = −1.65），中位数 +4.65%，胜率 61% | [negative_funding_eul_type_failureprove · N5](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/255_N5_eul_type_short_24h.md) |
+| 256 | 剥头皮 · Multi-Factor Scalping System v2.3（VPIN + OFI + CVD + RSI + 盘口） | **确认失败**（扣成本后亏，和随机进场没有分别） | 每笔净收益 −0.183%（t = −4.01），和同一天随机时刻进场比 +0.023%（t = 1.04） | [multifactor_scalping_v23_failureprove · S1](https://github.com/runningshark/multifactor_scalping_v23_failureprove/blob/master/reports/256_S1_multifactor_scalping_v23.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2934,6 +2935,18 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/negative_funding_eul_type_failureprove
 cd negative_funding_eul_type_failureprove
+py verify.py
+```
+
+### 256 · 第六十八轮事先登记的研究：网上流传的 Multi-Factor Scalping System v2.3
+
+事先登记：[事先登记_第六十八轮.md](https://github.com/runningshark/multifactor_scalping_v23_failureprove/blob/master/事先登记_第六十八轮.md)。数据：Bybit 公开的逐笔成交和盘口历史（不转发）。
+
+- **256 · Multi-Factor Scalping System v2.3**：每笔净收益 −0.183%（t = −4.01），和同一天随机时刻进场比 +0.023%（t = 1.04）。
+
+```bash
+git clone https://github.com/runningshark/multifactor_scalping_v23_failureprove
+cd multifactor_scalping_v23_failureprove
 py verify.py
 ```
 
