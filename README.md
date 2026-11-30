@@ -277,6 +277,10 @@
 | 280 | 仓位 · Bitfinex 的 BTC 保证金多头仓位比 30 天前多，就持有 BTC（跟着“Bitfinex 鲸鱼”） | **确认失败**（方向相反） | 择时超额 −19.3%/年（t = −1.81）；训练段 / 验证段 t −1.43 / −1.11；平移检验 p = 0.94 | [bitfinex_margin_positions_failureprove · BF1](https://github.com/runningshark/bitfinex_margin_positions_failureprove/blob/master/reports/280_BF1_bitfinex_longs_follow.md) |
 | 281 | 仓位 · Bitfinex 多头占多空合计的比例高于之前一年的中位数，就持有 BTC | **确认失败**（没有择时超额） | 择时超额 −1.9%/年（t = −0.18）；训练段 / 验证段 t 0.03 / −0.41；平移检验 p = 0.47 | [bitfinex_margin_positions_failureprove · BF2](https://github.com/runningshark/bitfinex_margin_positions_failureprove/blob/master/reports/281_BF2_bitfinex_long_share.md) |
 | 282 | 仓位 · Bitfinex 的 BTC 保证金空头仓位创一年新高，之后做多 BTC 30 天（等轧空） | **确认失败**（只有 6 个事件，不比随手挑日子好） | 6 个事件，每笔净收益 +2.3%（t = 0.54）；随手挑日子 +6.7%，差 −4.2% | [bitfinex_margin_positions_failureprove · BF3](https://github.com/runningshark/bitfinex_margin_positions_failureprove/blob/master/reports/282_BF3_bitfinex_shorts_squeeze.md) |
+| 286 | 趋势 · 12 个月动量：月末收盘比 12 个月前高就持有 BTC 一个月 | **确认失败**（没有择时超额） | 择时超额 +7.1%/年（t = 0.82）；训练段 / 验证段 t 0.11 / 1.24；平移检验 p = 0.34 | [trend_session_dip_limit_failureprove · TS1](https://github.com/runningshark/trend_session_dip_limit_failureprove/blob/master/reports/286_TS1_btc_12m_tsmom.md) |
+| 288 | 趋势 · 200 日均线：每天收盘高于 200 日均线就持有 BTC | **确认失败**（不显著，验证段很弱） | 择时超额 +16.2%/年（t = 1.63）；训练段 / 验证段 t 1.39 / 0.89；平移检验 p = 0.15 | [trend_session_dip_limit_failureprove · TS3](https://github.com/runningshark/trend_session_dip_limit_failureprove/blob/master/reports/288_TS3_btc_200d_sma.md) |
+| 289 | 时段 · 21–23 点（UTC）在开盘价挂买单、23 点市价出，41 个山寨币永续每天等权 | **确认失败**（付不起成本） | 每天组合净收益 −0.006%（t = −0.22）；不扣成本 +0.074%；比对照多 +0.069%（t = 2.61） | [trend_session_dip_limit_failureprove · AS1](https://github.com/runningshark/trend_session_dip_limit_failureprove/blob/master/reports/289_AS1_alts_21_23_maker.md) |
+| 290 | 挂单 · 0 点到 19 点开始的每个整点，在开盘价下方 0.20% 挂买单，2 小时后市价卖（43 个永续，每天等权） | **确认失败**（反弹是真的，但远小于成本） | 每天组合净收益 −0.053%（t = −8.00）；不扣成本 +0.027%；比对照多 +0.018%（t = 8.57） | [trend_session_dip_limit_failureprove · DL1](https://github.com/runningshark/trend_session_dip_limit_failureprove/blob/master/reports/290_DL1_dip_limit_2h_43_perps.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3037,6 +3041,21 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/bitfinex_margin_positions_failureprove
 cd bitfinex_margin_positions_failureprove
+py verify.py
+```
+
+### 286、288–290 · 第七十七到七十九轮事先登记的研究：经典趋势规则、山寨币 21–23 点挂单、跌一点就挂单接
+
+事先登记在仓库的 `r77/`、`r78/`、`r79/` 里。编号 287 是待观察，不公开。
+
+- **286 · 12 个月动量：月末收盘比 12 个月前高就持有 BTC 一个月**：择时超额 +7.1%/年（t = 0.82）；训练段 / 验证段 t 0.11 / 1.24；平移检验 p = 0.34。
+- **288 · 200 日均线：每天收盘高于 200 日均线就持有 BTC**：择时超额 +16.2%/年（t = 1.63）；训练段 / 验证段 t 1.39 / 0.89；平移检验 p = 0.15。
+- **289 · 21–23 点（UTC）在开盘价挂买单、23 点市价出，41 个山寨币永续每天等权**：每天组合净收益 −0.006%（t = −0.22）；不扣成本 +0.074%；比对照多 +0.069%（t = 2.61）。
+- **290 · 0 点到 19 点开始的每个整点，在开盘价下方 0.20% 挂买单，2 小时后市价卖（43 个永续，每天等权）**：每天组合净收益 −0.053%（t = −8.00）；不扣成本 +0.027%；比对照多 +0.018%（t = 8.57）。
+
+```bash
+git clone https://github.com/runningshark/trend_session_dip_limit_failureprove
+cd trend_session_dip_limit_failureprove
 py verify.py
 ```
 
