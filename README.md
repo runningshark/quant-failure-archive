@@ -249,6 +249,10 @@
 | 248 | 期权 · ETH：一周隐含波动率相对 DVOL 比平时低的周才卖一周的 5% 宽跨 | **确认失败**（做的周不比不做的周好） | 年化 −16.0%（t = −1.49）；做的周每周 −0.62%，不做的周 +0.56% | [footprint_combo_dca_termstructure_funding_failureprove · T2](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/248_T2_weekly_strangle_term_structure_eth.md) |
 | 249 | 资金费 · BTC：币安和 Deribit 永续的资金费差，哪边高空哪边 | **确认失败**（2024 年以后是负的） | 年化 +0.99%（t = 1.20）；训练段 +3.27%，验证段 −2.02%（t = −2.39） | [footprint_combo_dca_termstructure_funding_failureprove · X1](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/249_X1_funding_spread_binance_deribit_btc.md) |
 | 250 | 资金费 · ETH：币安和 Deribit 永续的资金费差，哪边高空哪边 | **确认失败**（2024 年以后是负的） | 年化 +4.32%（t = 4.70）；训练段 +8.01%，验证段 −0.58%（t = −0.66） | [footprint_combo_dca_termstructure_funding_failureprove · X2](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove/blob/master/reports/250_X2_funding_spread_binance_deribit_eth.md) |
+| 252 | 负费率 · 极端负费率：结算前 1 分钟开多收资金费，拿 4 小时 | **确认失败**（平均为正但不显著，中位数是亏的） | 每笔净收益 +0.11%（t = 0.47），中位数 −0.37%，胜率 46% | [negative_funding_eul_type_failureprove · N2](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/252_N2_long_before_settlement_4h.md) |
+| 253 | 负费率 · 极端负费率（每段第一次）：结算后开空，拿 24 小时（出货说） | **确认失败**（平均是亏的） | 每笔净收益 −2.54%（t = −2.52），中位数 +1.48%，胜率 57% | [negative_funding_eul_type_failureprove · N3](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/253_N3_short_after_settlement_24h.md) |
+| 254 | 负费率 · EUL 型（之前 24 小时涨 ≥ 30% 后第一次极端负费率）：结算前 1 分钟开多，拿 24 小时（逼空说） | **确认失败**（平均为正但不显著，中位数是亏的） | 每笔净收益 +6.25%（t = 1.89），中位数 −3.90%，胜率 41% | [negative_funding_eul_type_failureprove · N4](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/254_N4_eul_type_long_24h.md) |
+| 255 | 负费率 · EUL 型：结算后开空，拿 24 小时（出货说） | **确认失败**（平均是亏的） | 每笔净收益 −5.47%（t = −1.65），中位数 +4.65%，胜率 61% | [negative_funding_eul_type_failureprove · N5](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/reports/255_N5_eul_type_short_24h.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2915,6 +2919,21 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove
 cd footprint_combo_dca_termstructure_funding_failureprove
+py verify.py
+```
+
+### 252–255 · 第六十七轮事先登记的研究：极端负资金费率和 EUL 型（共用一个仓库）
+
+事先登记：[事先登记_第六十七轮.md](https://github.com/runningshark/negative_funding_eul_type_failureprove/blob/master/事先登记_第六十七轮.md)。数据：币安 Vision（CC BY-NC-SA 4.0）。登记了 5 个检验，4 个失败；另外 1 条是“待观察”，不公开（编号 251）。
+
+- **252 · 极端负费率：结算前 1 分钟开多收资金费，拿 4 小时**：每笔净收益 +0.11%（t = 0.47），中位数 −0.37%，胜率 46%。
+- **253 · 极端负费率（每段第一次）：结算后开空，拿 24 小时（出货说）**：每笔净收益 −2.54%（t = −2.52），中位数 +1.48%，胜率 57%。
+- **254 · EUL 型（之前 24 小时涨 ≥ 30% 后第一次极端负费率）：结算前 1 分钟开多，拿 24 小时（逼空说）**：每笔净收益 +6.25%（t = 1.89），中位数 −3.90%，胜率 41%。
+- **255 · EUL 型：结算后开空，拿 24 小时（出货说）**：每笔净收益 −5.47%（t = −1.65），中位数 +4.65%，胜率 61%。
+
+```bash
+git clone https://github.com/runningshark/negative_funding_eul_type_failureprove
+cd negative_funding_eul_type_failureprove
 py verify.py
 ```
 
