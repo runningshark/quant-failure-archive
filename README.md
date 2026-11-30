@@ -292,6 +292,29 @@
 | 301 | 因子 · 每周挑 90 天对 BTC 的贝塔最低的 10 个，等权只做多 | **确认失败**（没有超额） | 对币池的超额 −0.1%/年（t = −0.02）；训练段 / 验证段 t −0.57 / 0.32；比随机选 10 个多 +3.7%（t 0.40） | [vix_funding_lowvol_nasdaq_failureprove · LV3](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/301_LV3_crypto_low_beta.md) |
 | 302 | 日历 · 月末效应：只持有每个月最后 1 个交易日和下个月头 3 个交易日的纳指，其余时间拿现金 | **确认失败**（付不起成本） | 择时超额 +1.2%/年（t = 1.06）；训练段 / 验证段 t 1.70 / 0.11；平移检验 p = 0.001 | [vix_funding_lowvol_nasdaq_failureprove · TM1](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/302_TM1_nasdaq_turn_of_month.md) |
 | 303 | 趋势 · Faber 10 个月均线：月末收盘高于 10 个月平均就持有纳指一个月 | **确认失败**（不显著） | 择时超额 +2.7%/年（t = 1.85）；训练段 / 验证段 t 0.80 / 1.67；平移检验 p = 0.040 | [vix_funding_lowvol_nasdaq_failureprove · TM2](https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove/blob/master/reports/303_TM2_nasdaq_faber_10m.md) |
+| 308 | 因子 · 动量因子 UMD：做多过去 12 个月（跳过最近 1 个月）涨得最多的美股，做空涨得最少的 | **确认失败**（扣成本后不显著） | 扣成本后年化 +2.4%（t = 1.66）；训练段 / 验证段 t 0.94 / 1.40 | [arima_garch_calendar_vix_auction_failureprove · UMD](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/308_UMD_us_momentum_factor_net.md) |
+| 311 | 组合 · 论文原样：18 个币等权每天调仓做多，同样的币买入持有不调仓做空 70% | **确认失败**（论文样本期也没有复现） | 择时超额 +7.3%/年（t = 0.79）；训练段 / 验证段 t −0.56 / 1.63 | [arima_garch_calendar_vix_auction_failureprove · RB1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/311_RB1_crypto_rebalancing_premium_paper.md) |
+| 312 | 组合 · 市值前 50 的币等权每天调仓做多，同一批币月初等权买入、当月不调仓做空 100%，每月换一次币池 | **确认失败**（为零） | 择时超额 −0.8%/年（t = −0.49）；训练段 / 验证段 t −0.90 / 0.51 | [arima_garch_calendar_vix_auction_failureprove · RB2](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/312_RB2_crypto_rebalancing_top50_neutral.md) |
+| 313 | 组合 · 同 312，但多头每周调一次（少付成本） | **确认失败**（为负） | 择时超额 −1.2%/年（t = −0.89）；训练段 / 验证段 t −1.01 / −0.06 | [arima_garch_calendar_vix_auction_failureprove · RB3](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/313_RB3_crypto_rebalancing_weekly.md) |
+| 314 | 时间序列 · ARIMA 预测 BTC 明天涨就持有（每周按 AIC 在 p、q ≤ 2 里选阶数，最近 730 天） | **确认失败**（显著为负） | 择时超额 −28.2%/年（t = −2.57）；训练段 / 验证段 t −1.24 / −2.90；平移检验 p = 0.969 | [arima_garch_calendar_vix_auction_failureprove · AR1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/314_AR1_btc_arima_direction.md) |
+| 315 | 时间序列 · 同上，ETH | **确认失败**（为负） | 择时超额 −13.6%/年（t = −0.93）；训练段 / 验证段 t −0.33 / −1.20；平移检验 p = 0.538 | [arima_garch_calendar_vix_auction_failureprove · AR2](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/315_AR2_eth_arima_direction.md) |
+| 316 | 时间序列 · GARCH(1,1) 波动率目标：BTC 仓位 = min(1, 50% ÷ 预测年化波动) | **确认失败**（没有择时超额） | 择时超额 +2.2%/年（t = 0.54）；训练段 / 验证段 t 0.20 / 0.86；平移检验 p = 0.263 | [arima_garch_calendar_vix_auction_failureprove · GV1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/316_GV1_btc_garch_vol_target.md) |
+| 317 | 时间序列 · 同上，ETH | **确认失败**（没有择时超额） | 择时超额 +0.4%/年（t = 0.10）；训练段 / 验证段 t −0.19 / 1.20；平移检验 p = 0.441 | [arima_garch_calendar_vix_auction_failureprove · GV2](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/317_GV2_eth_garch_vol_target.md) |
+| 318 | 时间序列 · SARIMA(1,0,0)(1,0,0)7 预测 BTC 明天涨就持有（周内季节性） | **确认失败**（显著为负） | 择时超额 −25.9%/年（t = −2.99）；训练段 / 验证段 t −2.18 / −2.18；平移检验 p = 0.958 | [arima_garch_calendar_vix_auction_failureprove · SA1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/318_SA1_btc_sarima_weekly.md) |
+| 319 | 机器学习 · K 均值（20 天收益和波动，3 类）：BTC 所在的那一类历史上第二天平均为正就持有 | **确认失败**（等于一直持有） | 择时超额 +0.4%/年（t = 1.00）；训练段 / 验证段 t 1.00 / −1.00；平移检验 p = 1.000 | [arima_garch_calendar_vix_auction_failureprove · KM1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/319_KM1_btc_kmeans_regime.md) |
+| 320 | 日历 · 十二月效应：只在 12 月持有美国股市，其余时间拿国债 | **确认失败**（不显著） | 择时超额 +0.6%/年（t = 1.34）；训练段 / 验证段 t 1.20 / 0.65；平移检验 p = 0.078 | [arima_garch_calendar_vix_auction_failureprove · DEC](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/320_DEC_us_december_effect.md) |
+| 322 | 事件 · 议息前漂移：只在按计划的议息声明公布那天持有美国股市 | **确认失败**（发表以后为负） | 择时超额 +0.1%/年（t = 0.13）；训练段 / 验证段 t 1.37 / −1.44；平移检验 p = 0.002 | [arima_garch_calendar_vix_auction_failureprove · PF1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/322_PF1_us_pre_fomc_drift.md) |
+| 323 | 事件 · 期权到期周：只在每月第三个星期五所在的那一周持有 | **确认失败**（为负） | 择时超额 −2.4%/年（t = −2.48）；训练段 / 验证段 t −1.34 / −2.05；平移检验 p = 0.503 | [arima_garch_calendar_vix_auction_failureprove · OPX](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/323_OPX_us_options_expiration_week.md) |
+| 324 | 日历 · 发薪日：只持有每月 15 日（或之前最后一个交易日）和之后 2 个交易日 | **确认失败**（显著为负） | 择时超额 −2.3%/年（t = −3.72）；训练段 / 验证段 t −2.86 / −2.52；平移检验 p = 0.469 | [arima_garch_calendar_vix_auction_failureprove · PAY](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/324_PAY_us_payday_effect.md) |
+| 325 | 趋势 · 波动率突破：收盘高于 20 日均线 + 1 个标准差就买入，跌回 20 日均线以下就卖 | **确认失败**（验证段为负） | 择时超额 +2.7%/年（t = 3.21）；训练段 / 验证段 t 5.19 / −0.99；平移检验 p = 0.000 | [arima_garch_calendar_vix_auction_failureprove · VB1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/325_VB1_us_volatility_breakout.md) |
+| 327 | 组合 · 杠杆 ETF 损耗：同时做空 2 倍做多和 2 倍做空的合成 ETF 各 50%，每月调回 | **确认失败**（爆仓） | 扣成本后年化 −5.2%（t = −0.58）；训练段 / 验证段 t −0.60 / 0.92 | [arima_garch_calendar_vix_auction_failureprove · LETF](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/327_LETF_synthetic_leveraged_etf_decay.md) |
+| 330 | 波动率 · VIX 期货升水（每天的滚动收益 > 0.10 点）就做空前月 VIX 期货 | **确认失败**（不显著） | 择时超额 +4.3%/年（t = 0.47）；训练段 / 验证段 t 0.90 / −0.21；平移检验 p = 0.202 | [arima_garch_calendar_vix_auction_failureprove · VF1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/330_VF1_short_vix_futures_contango.md) |
+| 331 | 波动率 · VIX 期货贴水（滚动收益 < −0.10 点）就做多前月 VIX 期货 | **确认失败**（不显著） | 择时超额 +13.4%/年（t = 1.03）；训练段 / 验证段 t 1.05 / 0.40；平移检验 p = 0.030 | [arima_garch_calendar_vix_auction_failureprove · VF2](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/331_VF2_long_vix_futures_backwardation.md) |
+| 332 | 事件 · 10 年期国债拍卖日收盘买入 10 年期国债，持有 5 个交易日 | **确认失败**（为负） | 择时超额 −0.3%/年（t = −0.70）；训练段 / 验证段 t 0.76 / −1.27；平移检验 p = 0.210 | [arima_garch_calendar_vix_auction_failureprove · TA1](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/332_TA1_treasury_post_auction_long.md) |
+| 333 | 事件 · 一直持有 10 年期国债，只在 10 年期拍卖前 5 个交易日空仓 | **确认失败**（不显著） | 择时超额 +0.4%/年（t = 0.84）；训练段 / 验证段 t −0.80 / 1.80；平移检验 p = 0.024 | [arima_garch_calendar_vix_auction_failureprove · TA2](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/333_TA2_treasury_pre_auction_avoid.md) |
+| 336 | 事件 · PF1 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有 | **确认失败**（为负） | 择时超额 −0.5%/年（t = −1.20）；训练段 / 验证段 t 0.84 / −2.40；平移检验 p = 0.064 | [arima_garch_calendar_vix_auction_failureprove · PF1_F](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/336_PF1_F_us_pre_fomc_trend_filter.md) |
+| 337 | 事件 · OPX 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有 | **确认失败**（为负） | 择时超额 −0.5%/年（t = −0.82）；训练段 / 验证段 t −0.76 / −0.56；平移检验 p = 0.068 | [arima_garch_calendar_vix_auction_failureprove · OPX_F](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/337_OPX_F_us_opex_trend_filter.md) |
+| 338 | 日历 · PAY 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有 | **确认失败**（显著为负） | 择时超额 −1.2%/年（t = −2.84）；训练段 / 验证段 t −1.68 / −2.34；平移检验 p = 0.156 | [arima_garch_calendar_vix_auction_failureprove · PAY_F](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/338_PAY_F_us_payday_trend_filter.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3089,6 +3112,40 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove
 cd vix_funding_lowvol_nasdaq_failureprove
+py verify.py
+```
+
+### 308、311–320、322–325、327、330–333、336–338 · 第八十六到九十一轮事先登记的研究：时间序列模型、再平衡溢价、美股日历和事件、VIX 期货、国债拍卖
+
+事先登记在仓库的 `r86/` 到 `r91/` 里。第 309、310、321、326、334、335、339–341 条不公开，编号 328、329 没有用。
+
+- **308 · 动量因子 UMD：做多过去 12 个月（跳过最近 1 个月）涨得最多的美股，做空涨得最少的**：扣成本后年化 +2.4%（t = 1.66）；训练段 / 验证段 t 0.94 / 1.40。
+- **311 · 论文原样：18 个币等权每天调仓做多，同样的币买入持有不调仓做空 70%**：择时超额 +7.3%/年（t = 0.79）；训练段 / 验证段 t −0.56 / 1.63。
+- **312 · 市值前 50 的币等权每天调仓做多，同一批币月初等权买入、当月不调仓做空 100%，每月换一次币池**：择时超额 −0.8%/年（t = −0.49）；训练段 / 验证段 t −0.90 / 0.51。
+- **313 · 同 312，但多头每周调一次（少付成本）**：择时超额 −1.2%/年（t = −0.89）；训练段 / 验证段 t −1.01 / −0.06。
+- **314 · ARIMA 预测 BTC 明天涨就持有（每周按 AIC 在 p、q ≤ 2 里选阶数，最近 730 天）**：择时超额 −28.2%/年（t = −2.57）；训练段 / 验证段 t −1.24 / −2.90；平移检验 p = 0.969。
+- **315 · 同上，ETH**：择时超额 −13.6%/年（t = −0.93）；训练段 / 验证段 t −0.33 / −1.20；平移检验 p = 0.538。
+- **316 · GARCH(1,1) 波动率目标：BTC 仓位 = min(1, 50% ÷ 预测年化波动)**：择时超额 +2.2%/年（t = 0.54）；训练段 / 验证段 t 0.20 / 0.86；平移检验 p = 0.263。
+- **317 · 同上，ETH**：择时超额 +0.4%/年（t = 0.10）；训练段 / 验证段 t −0.19 / 1.20；平移检验 p = 0.441。
+- **318 · SARIMA(1,0,0)(1,0,0)7 预测 BTC 明天涨就持有（周内季节性）**：择时超额 −25.9%/年（t = −2.99）；训练段 / 验证段 t −2.18 / −2.18；平移检验 p = 0.958。
+- **319 · K 均值（20 天收益和波动，3 类）：BTC 所在的那一类历史上第二天平均为正就持有**：择时超额 +0.4%/年（t = 1.00）；训练段 / 验证段 t 1.00 / −1.00；平移检验 p = 1.000。
+- **320 · 十二月效应：只在 12 月持有美国股市，其余时间拿国债**：择时超额 +0.6%/年（t = 1.34）；训练段 / 验证段 t 1.20 / 0.65；平移检验 p = 0.078。
+- **322 · 议息前漂移：只在按计划的议息声明公布那天持有美国股市**：择时超额 +0.1%/年（t = 0.13）；训练段 / 验证段 t 1.37 / −1.44；平移检验 p = 0.002。
+- **323 · 期权到期周：只在每月第三个星期五所在的那一周持有**：择时超额 −2.4%/年（t = −2.48）；训练段 / 验证段 t −1.34 / −2.05；平移检验 p = 0.503。
+- **324 · 发薪日：只持有每月 15 日（或之前最后一个交易日）和之后 2 个交易日**：择时超额 −2.3%/年（t = −3.72）；训练段 / 验证段 t −2.86 / −2.52；平移检验 p = 0.469。
+- **325 · 波动率突破：收盘高于 20 日均线 + 1 个标准差就买入，跌回 20 日均线以下就卖**：择时超额 +2.7%/年（t = 3.21）；训练段 / 验证段 t 5.19 / −0.99；平移检验 p = 0.000。
+- **327 · 杠杆 ETF 损耗：同时做空 2 倍做多和 2 倍做空的合成 ETF 各 50%，每月调回**：扣成本后年化 −5.2%（t = −0.58）；训练段 / 验证段 t −0.60 / 0.92。
+- **330 · VIX 期货升水（每天的滚动收益 > 0.10 点）就做空前月 VIX 期货**：择时超额 +4.3%/年（t = 0.47）；训练段 / 验证段 t 0.90 / −0.21；平移检验 p = 0.202。
+- **331 · VIX 期货贴水（滚动收益 < −0.10 点）就做多前月 VIX 期货**：择时超额 +13.4%/年（t = 1.03）；训练段 / 验证段 t 1.05 / 0.40；平移检验 p = 0.030。
+- **332 · 10 年期国债拍卖日收盘买入 10 年期国债，持有 5 个交易日**：择时超额 −0.3%/年（t = −0.70）；训练段 / 验证段 t 0.76 / −1.27；平移检验 p = 0.210。
+- **333 · 一直持有 10 年期国债，只在 10 年期拍卖前 5 个交易日空仓**：择时超额 +0.4%/年（t = 0.84）；训练段 / 验证段 t −0.80 / 1.80；平移检验 p = 0.024。
+- **336 · PF1 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有**：择时超额 −0.5%/年（t = −1.20）；训练段 / 验证段 t 0.84 / −2.40；平移检验 p = 0.064。
+- **337 · OPX 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有**：择时超额 −0.5%/年（t = −0.82）；训练段 / 验证段 t −0.76 / −0.56；平移检验 p = 0.068。
+- **338 · PAY 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有**：择时超额 −1.2%/年（t = −2.84）；训练段 / 验证段 t −1.68 / −2.34；平移检验 p = 0.156。
+
+```bash
+git clone https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove
+cd arima_garch_calendar_vix_auction_failureprove
 py verify.py
 ```
 
