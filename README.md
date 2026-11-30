@@ -264,6 +264,16 @@
 | 266 | 指标 · 日线 MACD 向上时做 1 小时 MACD 金叉，第一根非阳线收盘出 | **确认失败**（每笔毛收益 0.04%，付不起成本） | 每笔净收益 −0.163%（t = −6.06），1,516 笔；不扣成本 +0.037%；比对照多 +0.035%（t = 1.28） | [holiday_session_macd_hmm_failureprove · MT1](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/266_MT1_macd_d1_h1_trailing.md) |
 | 267 | 状态切换 · 隐马尔可夫两状态模型，均值高的状态概率过半就持有 BTC | **确认失败**（没有择时超额） | 择时超额 −9.2%/年（t = −0.83）；训练段 / 验证段 t −0.98 / −0.07；平移检验 p = 0.68；换仓 670 次 | [holiday_session_macd_hmm_failureprove · HM1](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/267_HM1_hmm_high_mean_state.md) |
 | 268 | 状态切换 · 隐马尔可夫两状态模型，方差小的状态概率过半就持有 BTC | **确认失败**（没有择时超额） | 择时超额 −0.7%/年（t = −0.06）；训练段 / 验证段 t 0.40 / −0.96；平移检验 p = 0.32；换仓 670 次 | [holiday_session_macd_hmm_failureprove · HM2](https://github.com/runningshark/holiday_session_macd_hmm_failureprove/blob/master/reports/268_HM2_hmm_low_var_state.md) |
+| 270 | 跨资产 · BTC 跌破 30 天布林下轨（1 小时线，2 个标准差）就把纳指换成现金 | **确认失败**（没有择时超额） | 择时超额 −1.4%/年（t = −0.57）；训练段 / 验证段 t −1.89 / −0.26；平移检验 p = 0.51 | [nasdaq_cot_kimchi_maker_failureprove · NQ2](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/270_NQ2_btc_bollinger_exit_nasdaq.md) |
+| 271 | 时段 · BTC 永续 21–23 点做多，在 21 点开盘价挂买单进场，23 点市价出 | **确认失败**（挂单也付不起成本） | 每笔净收益 −0.016%（t = −0.94），2,404 笔；不扣成本 +0.064%；成本一进一出 0.08% | [nasdaq_cot_kimchi_maker_failureprove · MK1](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/271_MK1_btc_21_23_maker_entry.md) |
+| 272 | 时段 · ETH 永续 21–23 点做多，在 21 点开盘价挂买单进场，23 点市价出 | **确认失败**（挂单也付不起成本） | 每笔净收益 +0.002%（t = 0.09），2,410 笔；不扣成本 +0.082%；成本一进一出 0.08% | [nasdaq_cot_kimchi_maker_failureprove · MK2](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/272_MK2_eth_21_23_maker_entry.md) |
+| 273 | 机构仓位 · CME 比特币期货里资产管理人的净多占比高于之前 26 周的中位数，就持有 BTC | **确认失败**（没有择时超额） | 择时超额 +0.6%/年（t = 0.06）；训练段 / 验证段 t 1.10 / −1.11；平移检验 p = 0.43 | [nasdaq_cot_kimchi_maker_failureprove · CT1](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/273_CT1_cot_asset_mgr_net_long.md) |
+| 274 | 机构仓位 · CME 比特币期货里杠杆基金净空得比之前 26 周的中位数多，就持有 BTC | **确认失败**（不显著，验证段很弱） | 择时超额 +20.5%/年（t = 1.86）；训练段 / 验证段 t 1.82 / 0.55；平移检验 p = 0.06 | [nasdaq_cot_kimchi_maker_failureprove · CT2](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/274_CT2_cot_lev_funds_net_short.md) |
+| 275 | 机构仓位 · CME 比特币期货里散户（不用申报的小户）净多占比低于之前 26 周的中位数，就持有 BTC | **确认失败**（方向相反） | 择时超额 −11.5%/年（t = −1.08）；训练段 / 验证段 t −1.29 / −0.03；平移检验 p = 0.81 | [nasdaq_cot_kimchi_maker_failureprove · CT3](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/275_CT3_cot_small_traders_contrarian.md) |
+| 276 | 机构仓位 · CME 比特币期货里资产管理人的净多张数比 4 周前多，就持有 BTC | **确认失败**（方向相反） | 择时超额 −17.9%/年（t = −1.62）；训练段 / 验证段 t −1.08 / −1.34；平移检验 p = 0.89 | [nasdaq_cot_kimchi_maker_failureprove · CT4](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/276_CT4_cot_asset_mgr_4w_change.md) |
+| 277 | 溢价 · 泡菜溢价（7 天平均）低于之前一年的中位数就持有 BTC（反着韩国散户） | **确认失败**（方向相反） | 择时超额 −8.4%/年（t = −0.72）；训练段 / 验证段 t −0.27 / −0.75；平移检验 p = 0.74 | [nasdaq_cot_kimchi_maker_failureprove · KP1_BTC](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/277_KP1_kimchi_premium_btc_contrarian.md) |
+| 278 | 溢价 · 泡菜溢价（7 天平均）到了之前一年的 90% 分位就卖 BTC，回到中位数以下再买 | **确认失败**（卖早了） | 择时超额 −11.2%/年（t = −1.06）；训练段 / 验证段 t −0.70 / −0.79；平移检验 p = 0.89 | [nasdaq_cot_kimchi_maker_failureprove · KP2_BTC](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/278_KP2_kimchi_premium_btc_froth_exit.md) |
+| 279 | 溢价 · 泡菜溢价（7 天平均）低于之前一年的中位数就持有 ETH | **确认失败**（方向相反） | 择时超额 −7.7%/年（t = −0.51）；训练段 / 验证段 t 0.19 / −0.65；平移检验 p = 0.71 | [nasdaq_cot_kimchi_maker_failureprove · KP1_ETH](https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove/blob/master/reports/279_KP1_ETH_kimchi_premium_eth_contrarian.md) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -2989,6 +2999,27 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/holiday_session_macd_hmm_failureprove
 cd holiday_session_macd_hmm_failureprove
+py verify.py
+```
+
+### 270–279 · 第七十一到七十三轮事先登记的研究：BTC 信号做纳指、21–23 点挂单、CME 机构持仓、泡菜溢价
+
+事先登记在仓库的 `r71/`、`r72/`、`r73/` 里。数据：FRED、Binance Vision、Coin Metrics、CFTC、Upbit（Upbit 和 FRED 的不转发）。编号 269 是待观察，不公开。
+
+- **270 · BTC 跌破 30 天布林下轨（1 小时线，2 个标准差）就把纳指换成现金**：择时超额 −1.4%/年（t = −0.57）；训练段 / 验证段 t −1.89 / −0.26；平移检验 p = 0.51。
+- **271 · BTC 永续 21–23 点做多，在 21 点开盘价挂买单进场，23 点市价出**：每笔净收益 −0.016%（t = −0.94），2,404 笔；不扣成本 +0.064%；成本一进一出 0.08%。
+- **272 · ETH 永续 21–23 点做多，在 21 点开盘价挂买单进场，23 点市价出**：每笔净收益 +0.002%（t = 0.09），2,410 笔；不扣成本 +0.082%；成本一进一出 0.08%。
+- **273 · CME 比特币期货里资产管理人的净多占比高于之前 26 周的中位数，就持有 BTC**：择时超额 +0.6%/年（t = 0.06）；训练段 / 验证段 t 1.10 / −1.11；平移检验 p = 0.43。
+- **274 · CME 比特币期货里杠杆基金净空得比之前 26 周的中位数多，就持有 BTC**：择时超额 +20.5%/年（t = 1.86）；训练段 / 验证段 t 1.82 / 0.55；平移检验 p = 0.06。
+- **275 · CME 比特币期货里散户（不用申报的小户）净多占比低于之前 26 周的中位数，就持有 BTC**：择时超额 −11.5%/年（t = −1.08）；训练段 / 验证段 t −1.29 / −0.03；平移检验 p = 0.81。
+- **276 · CME 比特币期货里资产管理人的净多张数比 4 周前多，就持有 BTC**：择时超额 −17.9%/年（t = −1.62）；训练段 / 验证段 t −1.08 / −1.34；平移检验 p = 0.89。
+- **277 · 泡菜溢价（7 天平均）低于之前一年的中位数就持有 BTC（反着韩国散户）**：择时超额 −8.4%/年（t = −0.72）；训练段 / 验证段 t −0.27 / −0.75；平移检验 p = 0.74。
+- **278 · 泡菜溢价（7 天平均）到了之前一年的 90% 分位就卖 BTC，回到中位数以下再买**：择时超额 −11.2%/年（t = −1.06）；训练段 / 验证段 t −0.70 / −0.79；平移检验 p = 0.89。
+- **279 · 泡菜溢价（7 天平均）低于之前一年的中位数就持有 ETH**：择时超额 −7.7%/年（t = −0.51）；训练段 / 验证段 t 0.19 / −0.65；平移检验 p = 0.71。
+
+```bash
+git clone https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove
+cd nasdaq_cot_kimchi_maker_failureprove
 py verify.py
 ```
 
