@@ -340,6 +340,14 @@
 | 376 | 上币 · 新永续上线第 2 天到第 7 天做空 | **确认失败**（不显著） | 901 次，每次净 +1.7%（t = 1.60）；训练段 / 验证段 t 1.95 / 0.59 | [trend_listing_expiry_failureprove · r102](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r102/) |
 | 377 | 到期 · CME 比特币期货到期日伦敦 15:00–16:00 做空 BTC | **确认失败**（为负） | 82 次，每次净 −0.15%（t = −1.42） | [trend_listing_expiry_failureprove · r103](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r103/) |
 | 378 | 到期 · 币安季度合约交割日 07:00–08:00 UTC 做空 BTC | **确认失败**（为负） | 25 次，每次净 −0.10%（t = −0.64） | [trend_listing_expiry_failureprove · r103](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r103/) |
+| 379 | 爆仓 · Hyperliquid 上一个币 5 分钟内多头被强平 ≥ 25 万美元，之后在币安永续做多，持有 60 分钟 | **确认失败**（方向反了） | 456 次，每次净 −0.40%（t = −1.88），胜率 44% | [hl_liq_basis_featurepool_failureprove · r104](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r104/) |
+| 380 | 爆仓 · 空头被强平 ≥ 25 万美元之后做空，持有 60 分钟 | **确认失败**（方向反了） | 359 次，每次净 −0.40%（t = −2.13），胜率 39% | [hl_liq_basis_featurepool_failureprove · r104](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r104/) |
+| 381 | 基差 · BTC 期现套利：季度合约年化基差 ≥ 10% 买现货卖季度，< 3% 或临近到期平 | **确认失败**（不显著） | 相对无风险利率年化超额 +3.3%（t = 1.72）；前后两段 t 0.95 / 1.96 | [hl_liq_basis_featurepool_failureprove · r105](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r105/) |
+| 382 | 基差 · ETH 期现套利，同上 | **确认失败**（不显著） | 年化超额 +3.0%（t = 1.46）；前后两段 t 0.65 / 2.12 | [hl_liq_basis_featurepool_failureprove · r105](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r105/) |
+| 383 | 基差 · BTC 基差升到之前一年 90% 分位以上就做空 7 天 | **确认失败**（方向反了） | 13 次，每次净 −2.7%（t = −1.54） | [hl_liq_basis_featurepool_failureprove · r105](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r105/) |
+| 384 | 基差 · ETH，同上 | **确认失败**（方向反了） | 9 次，每次净 −3.3%（t = −1.24） | [hl_liq_basis_featurepool_failureprove · r105](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r105/) |
+| 385 | 模型 · 16 个 K 线和"聪明钱代理"特征，单变量 AUC + 去相关 + L1 逻辑回归，每季度滚动重训，概率前 10% 做多（10 个大币 1 小时线） | **确认失败**（显著为负） | 样本外 18,324 笔，每笔净 −0.21%（t = −9.12）；AUC 0.514 | [hl_liq_basis_featurepool_failureprove · r106](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r106/) |
+| 386 | 模型 · 同上，做空模型、做空 | **确认失败**（显著为负） | 14,271 笔，每笔净 −0.15%（t = −6.55）；AUC 0.515 | [hl_liq_basis_featurepool_failureprove · r106](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r106/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3220,6 +3228,25 @@ git clone https://github.com/runningshark/trend_listing_expiry_failureprove
 cd trend_listing_expiry_failureprove
 py verify.py              # 第 98、100 轮自带数据
 py verify.py --download   # 五轮全部重跑
+```
+
+### 379–386 · 第一百零四到一百零六轮事先登记的研究：Hyperliquid 大爆仓之后、币安季度合约基差、特征池概率模型
+
+第 104 轮用 metpie/hyperliquid-liquidation-events 整理的真实强平成交（2025-03-22 到 05-25，CC BY 4.0），价格用币安永续 1 分钟线；第 105 轮用币安 Vision 的现货和 U 本位季度合约日线（2021-01 到 2026-09）；第 106 轮照一个"特征池 + 训练概率"工具的流程自己实现，所有交易都是样本外预测。事先登记在仓库的 `r104/` 到 `r106/` 里。
+
+- **379 · Hyperliquid 上一个币 5 分钟内多头被强平 ≥ 25 万美元，之后在币安永续做多，持有 60 分钟**：456 次，每次净 −0.40%（t = −1.88），胜率 44%。
+- **380 · 空头被强平 ≥ 25 万美元之后做空，持有 60 分钟**：359 次，每次净 −0.40%（t = −2.13），胜率 39%。
+- **381 · BTC 期现套利：季度合约年化基差 ≥ 10% 买现货卖季度，< 3% 或临近到期平**：相对无风险利率年化超额 +3.3%（t = 1.72）；前后两段 t 0.95 / 1.96。
+- **382 · ETH 期现套利，同上**：年化超额 +3.0%（t = 1.46）；前后两段 t 0.65 / 2.12。
+- **383 · BTC 基差升到之前一年 90% 分位以上就做空 7 天**：13 次，每次净 −2.7%（t = −1.54）。
+- **384 · ETH，同上**：9 次，每次净 −3.3%（t = −1.24）。
+- **385 · 16 个 K 线和"聪明钱代理"特征，单变量 AUC + 去相关 + L1 逻辑回归，每季度滚动重训，概率前 10% 做多（10 个大币 1 小时线）**：样本外 18,324 笔，每笔净 −0.21%（t = −9.12）；AUC 0.514。
+- **386 · 同上，做空模型、做空**：14,271 笔，每笔净 −0.15%（t = −6.55）；AUC 0.515。
+
+```bash
+git clone https://github.com/runningshark/hl_liq_basis_featurepool_failureprove
+cd hl_liq_basis_featurepool_failureprove
+py verify.py
 ```
 
 ---
