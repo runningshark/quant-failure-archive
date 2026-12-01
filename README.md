@@ -315,6 +315,31 @@
 | 336 | 事件 · PF1 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有 | **确认失败**（为负） | 择时超额 −0.5%/年（t = −1.20）；训练段 / 验证段 t 0.84 / −2.40；平移检验 p = 0.064 | [arima_garch_calendar_vix_auction_failureprove · PF1_F](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/336_PF1_F_us_pre_fomc_trend_filter.md) |
 | 337 | 事件 · OPX 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有 | **确认失败**（为负） | 择时超额 −0.5%/年（t = −0.82）；训练段 / 验证段 t −0.76 / −0.56；平移检验 p = 0.068 | [arima_garch_calendar_vix_auction_failureprove · OPX_F](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/337_OPX_F_us_opex_trend_filter.md) |
 | 338 | 日历 · PAY 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有 | **确认失败**（显著为负） | 择时超额 −1.2%/年（t = −2.84）；训练段 / 验证段 t −1.68 / −2.34；平移检验 p = 0.156 | [arima_garch_calendar_vix_auction_failureprove · PAY_F](https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove/blob/master/reports/338_PAY_F_us_payday_trend_filter.md) |
+| 342 | 预测盘 · predict.fun BTC 5 分钟涨跌：公允价（币安价相对开盘价、开盘前 30 分钟波动率），只买 45–55¢，拿到结算 | **确认失败**（为负） | 1,903 笔，每笔净 −4.54%（t = −2.04） | [predictfun_btc5m_failureprove · r92](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r92/) |
+| 343 | 预测盘 · 同上 + 每 15 秒重算、没把握就卖掉（刮单） | **确认失败**（显著为负） | 1,903 笔，每笔净 −5.08%（t = −5.03） | [predictfun_btc5m_failureprove · r92](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r92/) |
+| 344 | 预测盘 · 逻辑回归（偏离、10/30/60 秒动量、主动买卖差、时点），逐日向前训练 + 刮单 | **确认失败**（显著为负） | 1,489 笔，每笔净 −5.65%（t = −4.90） | [predictfun_btc5m_failureprove · r92](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r92/) |
+| 345 | 预测盘 · 顺方向买 50–70¢ 的热门方 | **确认失败**（为负） | 2,525 笔，每笔净 −2.55%（t = −1.83） | [predictfun_btc5m_failureprove · r92](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r92/) |
+| 346 | 预测盘 · 低于公允价 2¢ 以上就买（扫单） | **确认失败**（为负） | 3,828 笔，每笔净 −3.04%（t = −2.16） | [predictfun_btc5m_failureprove · r92](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r92/) |
+| 347 | 预测盘 · 最后 30 秒按快照狙击 | **确认失败**（不显著） | 1,337 笔，每笔净 −0.60%（t = −0.31） | [predictfun_btc5m_failureprove · r92](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r92/) |
+| 348 | 预测盘 · 开盘前两边挂单做市，训练段 81 组参数里选最好的 | **确认失败**（验证段不显著） | 验证段 2,016 期，每期 +$0.064（t = 0.32） | [predictfun_btc5m_failureprove · r93](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r93/) |
+| 349 | 预测盘 · 开盘前两边挂单做市，照博客的价位（买 0.50、卖 0.52） | **确认失败**（为负） | 4,032 期，每期 −$0.412（t = −2.11） | [predictfun_btc5m_failureprove · r93](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r93/) |
+| 350 | 预测盘 · 按开盘前吃单的净方向只挂一边 | **确认失败**（为负） | 4,032 期，每期 −$0.149（t = −1.08） | [predictfun_btc5m_failureprove · r94](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r94/) |
+| 351 | 预测盘 · 按前 5 分钟 BTC 涨跌的反方向只挂一边 | **确认失败**（为负） | 4,032 期，每期 −$0.102（t = −0.58） | [predictfun_btc5m_failureprove · r94](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r94/) |
+| 352 | 预测盘 · 按开盘前吃单的净方向吃单 | **确认失败**（为负） | 1,883 笔，每笔净 −4.0%（t = −1.80） | [predictfun_btc5m_failureprove · r94](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r94/) |
+| 353 | 预测盘 · 按前 5 分钟反方向吃单 | **确认失败**（为负） | 2,186 笔，每笔净 −1.7%（t = −0.84） | [predictfun_btc5m_failureprove · r94](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r94/) |
+| 354 | 预测盘 · 最后 5 秒买比公允价便宜 10¢ 以上的一边，假设延迟 250 毫秒 | **确认失败**（乐观假设下也不显著） | 422 笔，每笔净 +23.1%（t = 1.73） | [predictfun_btc5m_failureprove · r95](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r95/) |
+| 355 | 预测盘 · 同上，延迟 1 秒 | **确认失败**（乐观假设下也不显著） | 458 笔，每笔净 +35.7%（t = 2.00） | [predictfun_btc5m_failureprove · r95](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r95/) |
+| 356 | 预测盘 · 结束前 35 到 6 秒进场，10¢ 止盈 / 止损 | **确认失败**（为负） | 1,181 笔，每笔净 −4.3%（t = −1.49） | [predictfun_btc5m_failureprove · r95](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r95/) |
+| 357 | 预测盘 · 到期后 250 毫秒起买币安判断的赢家 | **确认失败**（不显著） | 41 笔，每笔净 +1.4%（t = 0.28） | [predictfun_btc5m_failureprove · r96](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r96/) |
+| 358 | 预测盘 · 到期后 1 秒起买币安判断的赢家 | **确认失败**（为负） | 18 笔，每笔净 −6.4%（t = −0.77） | [predictfun_btc5m_failureprove · r96](https://github.com/runningshark/predictfun_btc5m_failureprove/tree/master/r96/) |
+| 366 | 趋势 · ETH 日线：200 日均线 + 20 日新高突破 + 2 倍 ATR 止损，资金费或持仓量过热时仓位减半 | **确认失败**（不显著） | 择时超额 +1.4%/年（t = 0.98）；训练段 / 验证段 t 0.91 / 0.55 | [trend_listing_expiry_failureprove · r98](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r98/) |
+| 368 | 趋势 · ETH 日线同上（不减半），进场再要求成交量大于之前 20 天平均 | **确认失败**（验证段弱） | 择时超额 +3.2%/年（t = 2.00）；训练段 / 验证段 t 1.77 / 0.83 | [trend_listing_expiry_failureprove · r98](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r98/) |
+| 371 | 趋势 · 同一套突破规则用在每天成交额第 11 到 40 名的币上 | **确认失败**（不显著） | 超额 +21%/年（t = 1.69）；训练段 / 验证段 t 0.63 / 1.69；最大回撤 −53% | [trend_listing_expiry_failureprove · r100](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r100/) |
+| 373 | 趋势 · 同一套突破规则用在 49 个美股行业组合上（1928 年起） | **确认失败**（验证段为负） | 超额 +2.6%/年（t = 2.79）；训练段 / 验证段 t 4.46 / −0.68 | [trend_listing_expiry_failureprove · r101](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r101/) |
+| 375 | 上币 · 币安现货上线 7 天后做空同名永续，持有 7 天 | **确认失败**（不显著） | 54 次，每次净 +5.6%（t = 1.08）；训练段 t −0.94 | [trend_listing_expiry_failureprove · r102](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r102/) |
+| 376 | 上币 · 新永续上线第 2 天到第 7 天做空 | **确认失败**（不显著） | 901 次，每次净 +1.7%（t = 1.60）；训练段 / 验证段 t 1.95 / 0.59 | [trend_listing_expiry_failureprove · r102](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r102/) |
+| 377 | 到期 · CME 比特币期货到期日伦敦 15:00–16:00 做空 BTC | **确认失败**（为负） | 82 次，每次净 −0.15%（t = −1.42） | [trend_listing_expiry_failureprove · r103](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r103/) |
+| 378 | 到期 · 币安季度合约交割日 07:00–08:00 UTC 做空 BTC | **确认失败**（为负） | 25 次，每次净 −0.10%（t = −0.64） | [trend_listing_expiry_failureprove · r103](https://github.com/runningshark/trend_listing_expiry_failureprove/tree/master/r103/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3147,6 +3172,54 @@ py verify.py
 git clone https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove
 cd arima_garch_calendar_vix_auction_failureprove
 py verify.py
+```
+
+### 342–358 · 第九十二到九十六轮事先登记的研究：predict.fun 的 BTC 5 分钟涨跌盘
+
+起因是 dev.to 上 abrownfox001 博客讲的几种做法：方向引擎、开盘前挂单做市、最后几秒靠速度、到期后还在成交的几秒。每一轮的事先登记、代码、结果在仓库的 `r92/` 到 `r96/` 里，门槛 t ≥ 3.8。原始成交数据要自己用 predict.fun 的 API key 下载，不随仓库转发；`r92/verify.py` 用仓库里的逐笔收益重算。
+
+- **342 · predict.fun BTC 5 分钟涨跌：公允价（币安价相对开盘价、开盘前 30 分钟波动率），只买 45–55¢，拿到结算**：1,903 笔，每笔净 −4.54%（t = −2.04）。
+- **343 · 同上 + 每 15 秒重算、没把握就卖掉（刮单）**：1,903 笔，每笔净 −5.08%（t = −5.03）。
+- **344 · 逻辑回归（偏离、10/30/60 秒动量、主动买卖差、时点），逐日向前训练 + 刮单**：1,489 笔，每笔净 −5.65%（t = −4.90）。
+- **345 · 顺方向买 50–70¢ 的热门方**：2,525 笔，每笔净 −2.55%（t = −1.83）。
+- **346 · 低于公允价 2¢ 以上就买（扫单）**：3,828 笔，每笔净 −3.04%（t = −2.16）。
+- **347 · 最后 30 秒按快照狙击**：1,337 笔，每笔净 −0.60%（t = −0.31）。
+- **348 · 开盘前两边挂单做市，训练段 81 组参数里选最好的**：验证段 2,016 期，每期 +$0.064（t = 0.32）。
+- **349 · 开盘前两边挂单做市，照博客的价位（买 0.50、卖 0.52）**：4,032 期，每期 −$0.412（t = −2.11）。
+- **350 · 按开盘前吃单的净方向只挂一边**：4,032 期，每期 −$0.149（t = −1.08）。
+- **351 · 按前 5 分钟 BTC 涨跌的反方向只挂一边**：4,032 期，每期 −$0.102（t = −0.58）。
+- **352 · 按开盘前吃单的净方向吃单**：1,883 笔，每笔净 −4.0%（t = −1.80）。
+- **353 · 按前 5 分钟反方向吃单**：2,186 笔，每笔净 −1.7%（t = −0.84）。
+- **354 · 最后 5 秒买比公允价便宜 10¢ 以上的一边，假设延迟 250 毫秒**：422 笔，每笔净 +23.1%（t = 1.73）。
+- **355 · 同上，延迟 1 秒**：458 笔，每笔净 +35.7%（t = 2.00）。
+- **356 · 结束前 35 到 6 秒进场，10¢ 止盈 / 止损**：1,181 笔，每笔净 −4.3%（t = −1.49）。
+- **357 · 到期后 250 毫秒起买币安判断的赢家**：41 笔，每笔净 +1.4%（t = 0.28）。
+- **358 · 到期后 1 秒起买币安判断的赢家**：18 笔，每笔净 −6.4%（t = −0.77）。
+
+```bash
+git clone https://github.com/runningshark/predictfun_btc5m_failureprove
+cd predictfun_btc5m_failureprove/r92
+py verify.py
+```
+
+### 366、368、371、373、375–378 · 第九十八到一百零三轮事先登记的研究：均线突破加 ATR 的组合、币安上币、期货到期窗口
+
+事先登记在仓库的 `r98/` 到 `r103/` 里（第九十九轮没有失败的条目）。第 363–365、367、369、370、372、374 条不公开。第 102、103 轮是"结构性原因"方向：上币后早期持有者能卖、到期结算那一小时的对冲。
+
+- **366 · ETH 日线：200 日均线 + 20 日新高突破 + 2 倍 ATR 止损，资金费或持仓量过热时仓位减半**：择时超额 +1.4%/年（t = 0.98）；训练段 / 验证段 t 0.91 / 0.55。
+- **368 · ETH 日线同上（不减半），进场再要求成交量大于之前 20 天平均**：择时超额 +3.2%/年（t = 2.00）；训练段 / 验证段 t 1.77 / 0.83。
+- **371 · 同一套突破规则用在每天成交额第 11 到 40 名的币上**：超额 +21%/年（t = 1.69）；训练段 / 验证段 t 0.63 / 1.69；最大回撤 −53%。
+- **373 · 同一套突破规则用在 49 个美股行业组合上（1928 年起）**：超额 +2.6%/年（t = 2.79）；训练段 / 验证段 t 4.46 / −0.68。
+- **375 · 币安现货上线 7 天后做空同名永续，持有 7 天**：54 次，每次净 +5.6%（t = 1.08）；训练段 t −0.94。
+- **376 · 新永续上线第 2 天到第 7 天做空**：901 次，每次净 +1.7%（t = 1.60）；训练段 / 验证段 t 1.95 / 0.59。
+- **377 · CME 比特币期货到期日伦敦 15:00–16:00 做空 BTC**：82 次，每次净 −0.15%（t = −1.42）。
+- **378 · 币安季度合约交割日 07:00–08:00 UTC 做空 BTC**：25 次，每次净 −0.10%（t = −0.64）。
+
+```bash
+git clone https://github.com/runningshark/trend_listing_expiry_failureprove
+cd trend_listing_expiry_failureprove
+py verify.py              # 第 98、100 轮自带数据
+py verify.py --download   # 五轮全部重跑
 ```
 
 ---
