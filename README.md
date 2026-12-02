@@ -348,6 +348,16 @@
 | 384 | 基差 · ETH，同上 | **确认失败**（方向反了） | 9 次，每次净 −3.3%（t = −1.24） | [hl_liq_basis_featurepool_failureprove · r105](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r105/) |
 | 385 | 模型 · 16 个 K 线和"聪明钱代理"特征，单变量 AUC + 去相关 + L1 逻辑回归，每季度滚动重训，概率前 10% 做多（10 个大币 1 小时线） | **确认失败**（显著为负） | 样本外 18,324 笔，每笔净 −0.21%（t = −9.12）；AUC 0.514 | [hl_liq_basis_featurepool_failureprove · r106](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r106/) |
 | 386 | 模型 · 同上，做空模型、做空 | **确认失败**（显著为负） | 14,271 笔，每笔净 −0.15%（t = −6.55）；AUC 0.515 | [hl_liq_basis_featurepool_failureprove · r106](https://github.com/runningshark/hl_liq_basis_featurepool_failureprove/tree/master/r106/) |
+| 387 | 美股波段 · 纳指100 成分股趋势回调：200 日线上、50 日线向上、回踩 20 日 EMA 收强阳，突破信号 K 线高点买，止损信号低点、目标 2R、最长 10 天 | **确认失败**（跑输 QQQ） | 6,922 笔，每笔净 +0.19%，减同期 QQQ −0.17%（t = −2.88） | [ndx_price_action_swing_failureprove · r107](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r107/) |
+| 388 | 美股波段 · 纳指100 成分股突破 55 日新高后回踩突破位收阳，次日开盘买 | **确认失败**（跑输 QQQ） | 8,449 笔，每笔净 +0.05%，超额 −0.08%（t = −1.89） | [ndx_price_action_swing_failureprove · r107](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r107/) |
+| 389 | 美股波段 · 纳指100 成分股上升趋势里的内包线，突破母线高点买 | **确认失败**（显著跑输 QQQ） | 8,509 笔，每笔净 +0.02%，超额 −0.33%（t = −6.62） | [ndx_price_action_swing_failureprove · r107](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r107/) |
+| 390 | 美股波段 · 387 的规则用在 QQQ、SPY 本身 | **确认失败**（跑输同期持有） | 207 笔，每笔净 +0.15%，超额 −0.26%（t = −5.14） | [ndx_price_action_swing_failureprove · r107](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r107/) |
+| 391 | 美股波段 · 387 + 大盘缓慢上涨（QQQ 在 200 日线上、50 日线向上、20 天波动低于一年中位数） | **确认失败**（跑输 QQQ） | 3,637 笔，超额 −0.24%（t = −3.64） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
+| 392 | 美股波段 · 388 + 大盘缓慢上涨 | **确认失败**（跑输 QQQ） | 4,973 笔，超额 −0.10%（t = −2.20） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
+| 393 | 美股波段 · 389 + 大盘缓慢上涨 | **确认失败**（显著跑输 QQQ） | 4,774 笔，超额 −0.37%（t = −5.82） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
+| 394 | 美股波段 · 391，止损放宽到 1.5 倍 ATR14 | **确认失败**（不显著） | 3,425 笔，每笔净 +0.23%，超额 −0.15%（t = −1.78） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
+| 395 | 美股波段 · 392，止损放宽到 1.5 倍 ATR14 | **确认失败**（和 QQQ 打平） | 4,572 笔，每笔净 +0.17%，超额 −0.03%（t = −0.48） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
+| 396 | 美股波段 · 393，止损放宽到 1.5 倍 ATR14 | **确认失败**（显著跑输 QQQ） | 4,534 笔，超额 −0.32%（t = −4.30） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3246,6 +3256,29 @@ py verify.py --download   # 五轮全部重跑
 ```bash
 git clone https://github.com/runningshark/hl_liq_basis_featurepool_failureprove
 cd hl_liq_basis_featurepool_failureprove
+py verify.py
+```
+
+### 387–396 · 第一百零七、一百零八轮事先登记的研究：纳指100 / QQQ 价格行为波段交易
+
+用户的思路：用技术分析和价格行为在纳指100 上做波段。三种最常见的做法（趋势回调、突破回踩、内包线），只做多、日线，2005–2026 年；第一百零八轮另加"大盘缓慢上涨"条件和放宽止损。主统计是每笔减同期 QQQ 的超额。数据是 Yahoo Finance 日线（不转发，给下载脚本），用的是现在的成分（幸存者偏差，偏乐观）。
+
+- **387 · 纳指100 成分股趋势回调：200 日线上、50 日线向上、回踩 20 日 EMA 收强阳，突破信号 K 线高点买，止损信号低点、目标 2R、最长 10 天**：6,922 笔，每笔净 +0.19%，减同期 QQQ −0.17%（t = −2.88）。
+- **388 · 纳指100 成分股突破 55 日新高后回踩突破位收阳，次日开盘买**：8,449 笔，每笔净 +0.05%，超额 −0.08%（t = −1.89）。
+- **389 · 纳指100 成分股上升趋势里的内包线，突破母线高点买**：8,509 笔，每笔净 +0.02%，超额 −0.33%（t = −6.62）。
+- **390 · 387 的规则用在 QQQ、SPY 本身**：207 笔，每笔净 +0.15%，超额 −0.26%（t = −5.14）。
+- **391 · 387 + 大盘缓慢上涨（QQQ 在 200 日线上、50 日线向上、20 天波动低于一年中位数）**：3,637 笔，超额 −0.24%（t = −3.64）。
+- **392 · 388 + 大盘缓慢上涨**：4,973 笔，超额 −0.10%（t = −2.20）。
+- **393 · 389 + 大盘缓慢上涨**：4,774 笔，超额 −0.37%（t = −5.82）。
+- **394 · 391，止损放宽到 1.5 倍 ATR14**：3,425 笔，每笔净 +0.23%，超额 −0.15%（t = −1.78）。
+- **395 · 392，止损放宽到 1.5 倍 ATR14**：4,572 笔，每笔净 +0.17%，超额 −0.03%（t = −0.48）。
+- **396 · 393，止损放宽到 1.5 倍 ATR14**：4,534 笔，超额 −0.32%（t = −4.30）。
+
+附带："缓慢上涨"的日子（43% 的交易日）QQQ 年化约 10%，其余日子约 21%。
+
+```bash
+git clone https://github.com/runningshark/ndx_price_action_swing_failureprove
+cd ndx_price_action_swing_failureprove
 py verify.py
 ```
 
