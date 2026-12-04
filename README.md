@@ -358,6 +358,9 @@
 | 394 | 美股波段 · 391，止损放宽到 1.5 倍 ATR14 | **确认失败**（不显著） | 3,425 笔，每笔净 +0.23%，超额 −0.15%（t = −1.78） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
 | 395 | 美股波段 · 392，止损放宽到 1.5 倍 ATR14 | **确认失败**（和 QQQ 打平） | 4,572 笔，每笔净 +0.17%，超额 −0.03%（t = −0.48） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
 | 396 | 美股波段 · 393，止损放宽到 1.5 倍 ATR14 | **确认失败**（显著跑输 QQQ） | 4,534 笔，超额 −0.32%（t = −4.30） | [ndx_price_action_swing_failureprove · r108](https://github.com/runningshark/ndx_price_action_swing_failureprove/tree/master/r108/) |
+| 397 | 订单流 · 现货带动的大波动顺着做（现货主动买卖净额 ≥ 合约的 1.5 倍、方向和这一小时涨跌相同），持有 24 小时，10 个大币 | **确认失败**（不显著） | 3,180 笔，每笔净 −0.05%（t = −0.26） | [spot_perp_flow_leader_failureprove · r109](https://github.com/runningshark/spot_perp_flow_leader_failureprove/tree/master/r109/) |
+| 398 | 订单流 · 合约带动的大波动反着做，持有 24 小时 | **确认失败**（为负） | 13,096 笔，每笔净 −0.17%（t = −2.38） | [spot_perp_flow_leader_failureprove · r109](https://github.com/runningshark/spot_perp_flow_leader_failureprove/tree/master/r109/) |
+| 399 | 订单流 · 现货和合约净额方向相反时跟现货，持有 24 小时 | **确认失败**（显著为负） | 12,600 笔，每笔净 −0.20%（t = −3.41） | [spot_perp_flow_leader_failureprove · r109](https://github.com/runningshark/spot_perp_flow_leader_failureprove/tree/master/r109/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3279,6 +3282,22 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/ndx_price_action_swing_failureprove
 cd ndx_price_action_swing_failureprove
+py verify.py
+```
+
+### 397–399 · 第一百零九轮事先登记的研究：现货带动还是合约带动
+
+起因是开源看盘终端 zadescoxp/order-flow-screener 的 Spot/Perp CVD 面板里的说法：现货带动的行情更真实，合约带动的更容易回吐。用币安现货和永续 1 小时线的主动买卖净额（美元）检验，2020-01 到 2026-10，在永续上交易，每边 0.10%。原工具是多家交易所加总、按 5 分钟算，这里只有币安、按 1 小时算。
+
+- **397 · 现货带动的大波动顺着做（现货主动买卖净额 ≥ 合约的 1.5 倍、方向和这一小时涨跌相同），持有 24 小时，10 个大币**：3,180 笔，每笔净 −0.05%（t = −0.26）。
+- **398 · 合约带动的大波动反着做，持有 24 小时**：13,096 笔，每笔净 −0.17%（t = −2.38）。
+- **399 · 现货和合约净额方向相反时跟现货，持有 24 小时**：12,600 笔，每笔净 −0.20%（t = −3.41）。
+
+对照：不分谁带动的全部大波动，顺着做 −0.11%（t −1.48），反着做 −0.29%（t −3.85）。
+
+```bash
+git clone https://github.com/runningshark/spot_perp_flow_leader_failureprove
+cd spot_perp_flow_leader_failureprove
 py verify.py
 ```
 
