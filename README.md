@@ -361,6 +361,8 @@
 | 397 | 订单流 · 现货带动的大波动顺着做（现货主动买卖净额 ≥ 合约的 1.5 倍、方向和这一小时涨跌相同），持有 24 小时，10 个大币 | **确认失败**（不显著） | 3,180 笔，每笔净 −0.05%（t = −0.26） | [spot_perp_flow_leader_failureprove · r109](https://github.com/runningshark/spot_perp_flow_leader_failureprove/tree/master/r109/) |
 | 398 | 订单流 · 合约带动的大波动反着做，持有 24 小时 | **确认失败**（为负） | 13,096 笔，每笔净 −0.17%（t = −2.38） | [spot_perp_flow_leader_failureprove · r109](https://github.com/runningshark/spot_perp_flow_leader_failureprove/tree/master/r109/) |
 | 399 | 订单流 · 现货和合约净额方向相反时跟现货，持有 24 小时 | **确认失败**（显著为负） | 12,600 笔，每笔净 −0.20%（t = −3.41） | [spot_perp_flow_leader_failureprove · r109](https://github.com/runningshark/spot_perp_flow_leader_failureprove/tree/master/r109/) |
+| 400 | 做空 · 每月按 7 天成交额选币安 USDT 永续前 20 名，全部 1 倍做空、等权、不调仓不止损，拿 12 个月（2020-05 到 2026-11，79 批重叠持有） | **确认失败**（为负） | 月均 −3.1%（t = −0.67）；79 批里 21 批途中净值跌破 −100%，最差一批期末 −630% | [short_top20_perps_hold_failureprove · r110](https://github.com/runningshark/short_top20_perps_hold_failureprove/tree/master/r110/) |
+| 401 | 做空 · 同上，不含 BTC、ETH | **确认失败**（为负） | 月均 −2.4%（t = −0.51） | [short_top20_perps_hold_failureprove · r110](https://github.com/runningshark/short_top20_perps_hold_failureprove/tree/master/r110/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3298,6 +3300,21 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/spot_perp_flow_leader_failureprove
 cd spot_perp_flow_leader_failureprove
+py verify.py
+```
+
+### 400–401 · 第一百一十轮事先登记的研究：成交额前 20 的永续全部做空、拿一年不动
+
+起因是别人给的一个做法：2025-12-02 选成交额前 20 的 USDT 永续各做空 5 USDT，拿到 2026-12-01。照原样复现：选出的 20 个币和对方名单相同，只算价格期末净值 136.87（本金 100），途中最低 83.24；算上资金费（−13.36，其中 PIPPIN 一条腿 −15.39）和手续费是 123.35，同期只做空 BTC 是 130.81。把同一规则放到 2020 年以来每个月：
+
+- **400 · 每月按 7 天成交额选币安 USDT 永续前 20 名，全部 1 倍做空、等权、不调仓不止损，拿 12 个月（2020-05 到 2026-11，79 批重叠持有）**：月均 −3.1%（t = −0.67）；79 批里 21 批途中净值跌破 −100%，最差一批期末 −630%。
+- **401 · 同上，不含 BTC、ETH**：月均 −2.4%（t = −0.51）。
+
+分年合计（本金的倍数）：2020 年 −0.68，2021 年 −2.92，2022 年 +1.18，2023 年 −0.73，2024 年 −0.30，2025 年 +0.70，2026 年 +0.34。对做空 BTC 回归后的截距不显著（t 0.94）。
+
+```bash
+git clone https://github.com/runningshark/short_top20_perps_hold_failureprove
+cd short_top20_perps_hold_failureprove
 py verify.py
 ```
 
