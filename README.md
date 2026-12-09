@@ -363,6 +363,8 @@
 | 399 | 订单流 · 现货和合约净额方向相反时跟现货，持有 24 小时 | **确认失败**（显著为负） | 12,600 笔，每笔净 −0.20%（t = −3.41） | [spot_perp_flow_leader_failureprove · r109](https://github.com/runningshark/spot_perp_flow_leader_failureprove/tree/master/r109/) |
 | 400 | 做空 · 每月按 7 天成交额选币安 USDT 永续前 20 名，全部 1 倍做空、等权、不调仓不止损，拿 12 个月（2020-05 到 2026-11，79 批重叠持有） | **确认失败**（为负） | 月均 −3.1%（t = −0.67）；79 批里 21 批途中净值跌破 −100%，最差一批期末 −630% | [short_top20_perps_hold_failureprove · r110](https://github.com/runningshark/short_top20_perps_hold_failureprove/tree/master/r110/) |
 | 401 | 做空 · 同上，不含 BTC、ETH | **确认失败**（为负） | 月均 −2.4%（t = −0.51） | [short_top20_perps_hold_failureprove · r110](https://github.com/runningshark/short_top20_perps_hold_failureprove/tree/master/r110/) |
+| 405 | 区间触碰 · MQL5 文章 19459《基于波动率的突破交易系统》：每天 UTC 10:00–12:00 记区间，之后第一次碰高点做空、碰低点做多（代码实际是反着做），止损 1.5、止盈 2 倍区间宽度，BTC 永续 1 分钟线 2020-01 到 2026-11 | **确认失败**（为负） | 3,031 笔，每笔净 −0.12%（t = −2.46） | [mql5_range_fade_failureprove · r113](https://github.com/runningshark/mql5_range_fade_failureprove/tree/master/r113/) |
+| 406 | 区间触碰 · 同上，ETH 永续 | **确认失败**（为负） | 3,002 笔，每笔净 −0.11%（t = −2.25） | [mql5_range_fade_failureprove · r113](https://github.com/runningshark/mql5_range_fade_failureprove/tree/master/r113/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3315,6 +3317,21 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/short_top20_perps_hold_failureprove
 cd short_top20_perps_hold_failureprove
+py verify.py
+```
+
+### 405–406 · 第一百一十三轮事先登记的研究：MQL5 文章里的“波动率突破”系统
+
+来源是 MQL5 文章 19459。标题叫突破，按代码读是另一回事：每天 10:00–12:00 记一个区间，之后价格第一次碰到区间高点时，只有已经高出 2 倍 ATR 才买，否则卖。第一次碰到高点时价格就在高点，所以 6,033 笔里顺势单是 0 笔，实际做的是碰高点做空、碰低点做多。止损止盈按文字说明用 1.5 和 2 倍区间宽度（代码里多除了一个 100）。文章没写品种，回测只有两个月的截图。放到币安 BTC、ETH 永续 1 分钟线上，2020-01 到 2026-11，区间按 UTC，周末不做，每边 0.07%，没做移动止损。
+
+- **405 · BTC**：3,031 笔，每笔净 −0.12%（t = −2.46），胜率 42.6%。
+- **406 · ETH**：3,002 笔，每笔净 −0.11%（t = −2.25），胜率 43.3%。
+
+对照：区间改成 UTC+2 是 −0.09% / −0.13%，UTC+3 是 −0.15% / −0.23%；正着做（碰高点买、碰低点卖）是 −0.20% / −0.23%。两个方向扣成本前都在 0 附近，扣掉来回 0.14% 的成本后都亏。
+
+```bash
+git clone https://github.com/runningshark/mql5_range_fade_failureprove
+cd mql5_range_fade_failureprove
 py verify.py
 ```
 
