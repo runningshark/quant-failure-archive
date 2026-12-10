@@ -1,0 +1,202 @@
+[
+ {
+  "id": "7591",
+  "plat": "mt4",
+  "title": "Wss_trader",
+  "status": "测",
+  "reason": "前一日轴点±20点穿越进场，止损在另一条线、止盈按昨日振幅，8–16点交易17点全平，移动止损20点",
+  "func": "X7591"
+ },
+ {
+  "id": "8484",
+  "plat": "mt4",
+  "title": "10棒之前60棒内高低点为支撑压力位。",
+  "status": "测",
+  "reason": "近3根回到50根高点附近+SMMA3拐头卖/（bug版）低点条件买，多单止盈50止损30移动30，空单字面上一开就平",
+  "func": "X8484"
+ },
+ {
+  "id": "8926",
+  "plat": "mt4",
+  "title": "ytg_Parabolic_exp",
+  "status": "测",
+  "reason": "每根H4开盘在SAR(0.009,0.2)挂限价单并跟随移动，止损止盈各50点，每笔成交独立持有",
+  "func": "X8926"
+ },
+ {
+  "id": "1053",
+  "plat": "mt5",
+  "title": "gpfTCPivotStop",
+  "status": "测",
+  "reason": "收盘穿越前一日轴点开仓，止损S3/R3止盈R3/S3；和已测mt4 8060同名但默认TgtProfit和轴点算法不同",
+  "func": "X1053"
+ },
+ {
+  "id": "19218",
+  "plat": "mt5",
+  "title": "Nova",
+  "status": "不测",
+  "reason": "每10秒比价格、止损止盈各1点的tick级剥头皮，止损后手数×1.6加倍",
+  "func": null
+ },
+ {
+  "id": "16877",
+  "plat": "mt5",
+  "title": "Simple FX",
+  "status": "测",
+  "reason": "EMA50/200(中价)两根同向定趋势、与上次开仓方向相反才开，反向趋势平，止损30止盈50；和mt4 7653同策略但默认参数不同",
+  "func": "X16877"
+ },
+ {
+  "id": "1075",
+  "plat": "mt5",
+  "title": "TrendCapture",
+  "status": "测",
+  "reason": "收盘在SAR上/下且ADX<20开仓，赚了同向亏了换向，止损180止盈50保本5；和mt4 8146同名但止损止盈对调",
+  "func": "X1075"
+ },
+ {
+  "id": "1106",
+  "plat": "mt5",
+  "title": "GO",
+  "status": "测",
+  "reason": "EMA174(收)与EMA174(开)之差的符号，一直在市反手",
+  "func": "X1106"
+ },
+ {
+  "id": "17741",
+  "plat": "mt5",
+  "title": "EMA",
+  "status": "测",
+  "reason": "EMA5/10(中价)交叉后等拉开2点+3点回撤开仓，虚拟止盈5止损20",
+  "func": "X17741"
+ },
+ {
+  "id": "19603",
+  "plat": "mt5",
+  "title": "DojiTrader",
+  "status": "测",
+  "reason": "前2–3根十字星被最近收盘突破则顺势开仓（8–17点），止损止盈各50，持空遇买反手；和mt4 7667参数逻辑不同",
+  "func": "X19603"
+ },
+ {
+  "id": "18023",
+  "plat": "mt5",
+  "title": "N Сandles",
+  "status": "不测",
+  "reason": "只开不平：没有任何止损止盈或平仓逻辑，仓位只会累积；同信号带出场的v2(18219)已测",
+  "func": null
+ },
+ {
+  "id": "49448",
+  "plat": "mt5",
+  "title": "简单的三内图案_EA",
+  "status": "测",
+  "reason": "三内升/三内降形态开仓，空仓即可再进，止损止盈各50点（第三根开盘条件放宽成≤）",
+  "func": "X49448"
+ },
+ {
+  "id": "1162",
+  "plat": "mt5",
+  "title": "Smatf",
+  "status": "测",
+  "reason": "M15/H1/H4三个周期5条SMA方向+AC打分，三周期一致开仓、反向平仓，止损止盈各55",
+  "func": "X1162"
+ },
+ {
+  "id": "17039",
+  "plat": "mt5",
+  "title": "10 点值",
+  "status": "不测",
+  "reason": "同时开一多一空对冲，一边平掉后再同向加一单，对冲锁仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "21050",
+  "plat": "mt5",
+  "title": "成交量交易员",
+  "status": "不测",
+  "reason": "只比较两根K线的逐笔成交量，数据里没有成交量",
+  "func": null
+ },
+ {
+  "id": "17239",
+  "plat": "mt5",
+  "title": "2MA_4Level",
+  "status": "测",
+  "reason": "SMMA50/130(中价)交叉或穿越慢线±25/±50点平行线开仓，止盈55止损260；和mt4 8783参数不同",
+  "func": "X17239"
+ },
+ {
+  "id": "1076",
+  "plat": "mt5",
+  "title": "Universal_Investor",
+  "status": "不测",
+  "reason": "和已测的mt4 8079 Universal_Investor同一逻辑同参数（EMA23/LWMA23）的MT5移植，重复",
+  "func": null
+ },
+ {
+  "id": "60413",
+  "plat": "mt5",
+  "title": "EXSR",
+  "status": "测",
+  "reason": "倒数第二根RSI极值+破布林带+反转K线逆势开仓，止损15止盈30（合成数据上字面0笔）",
+  "func": "X60413"
+ },
+ {
+  "id": "19378",
+  "plat": "mt5",
+  "title": "JS-Chaos",
+  "status": "测",
+  "reason": "AO+鳄鱼线定方向、在最近分形挂止损单，止损唇线止盈1.618倍，移动到SMMA21，唇线越过前开盘价平仓",
+  "func": "X19378"
+ },
+ {
+  "id": "22465",
+  "plat": "mt5",
+  "title": "每根柱线两笔",
+  "status": "不测",
+  "reason": "每根K线同时开多空两单、下根全平后手数×2，对冲加马丁",
+  "func": null
+ },
+ {
+  "id": "18219",
+  "plat": "mt5",
+  "title": "N Candles v2",
+  "status": "测",
+  "reason": "连续3根同色顺势开仓（每个信号都开），止损止盈各50，每根开盘10点移动止损",
+  "func": "X18219"
+ },
+ {
+  "id": "75586",
+  "plat": "mt5",
+  "title": "GoldLondonBreakout",
+  "status": "测",
+  "reason": "亚洲区间（日ATR过滤）外0.15ATR挂OCO突破单，止损1.2ATR止盈1.8R，11点撤单",
+  "func": "X75586"
+ },
+ {
+  "id": "54127",
+  "plat": "mt5",
+  "title": "MarketPredictor",
+  "status": "不测",
+  "reason": "预测价是当前价加随机数均值，永远达不到开仓门槛，等于随机且永不开仓",
+  "func": null
+ },
+ {
+  "id": "18576",
+  "plat": "mt5",
+  "title": "Intersection 2 iMA",
+  "status": "测",
+  "reason": "EMA4/18隔两根交叉（字面方向：下穿买、上穿卖），反向信号只平不开，可叠加，20点移动止损",
+  "func": "X18576"
+ },
+ {
+  "id": "48139",
+  "plat": "mt5",
+  "title": "Indices Testing",
+  "status": "测",
+  "reason": "每天服务器01:30买入、23:30平仓，只做多无止损",
+  "func": "X48139"
+ }
+]
