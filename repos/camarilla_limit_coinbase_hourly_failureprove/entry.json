@@ -1,0 +1,42 @@
+{
+ "study": "第六十到六十一轮事先登记：Camarilla 挂限价单、Coinbase 小时溢价",
+ "threshold_t": 3.75,
+ "registered": 5,
+ "failed": 4,
+ "watch_not_published": 1,
+ "cumulative_registered": 235,
+ "entries": [
+  {
+   "no": 234,
+   "id": "Q1",
+   "name": "Camarilla H3 / L3 挂限价单反着做（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏，和随手挂单没有可靠的分别）",
+   "report": "reports/234_Q1_camarilla_h3_l3_limit_fade.md"
+  },
+  {
+   "no": 235,
+   "id": "Q2",
+   "name": "Camarilla H4 / L4 突破后在 H4 / L4 挂限价单等回踩（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（不扣成本比随手挂单好一点，刚够付成本）",
+   "report": "reports/235_Q2_camarilla_h4_l4_limit_retest.md"
+  },
+  {
+   "no": 236,
+   "id": "R1",
+   "name": "BTC：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做）",
+   "verdict": "失败",
+   "conclusion": "确认失败（晚一小时照做以后不显著，训练段是负的）",
+   "report": "reports/236_R1_coinbase_premium_btc_23h_snapshot.md"
+  },
+  {
+   "no": 238,
+   "id": "R3",
+   "name": "ETH：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做）",
+   "verdict": "失败",
+   "conclusion": "确认失败（晚一小时照做以后不显著，训练段是负的）",
+   "report": "reports/238_R3_coinbase_premium_eth_23h_snapshot.md"
+  }
+ ]
+}
