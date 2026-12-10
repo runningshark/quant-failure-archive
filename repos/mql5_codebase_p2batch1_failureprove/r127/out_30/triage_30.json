@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8290",
+  "plat": "mt4",
+  "title": "BROTHER - 根据趋势高点彩虹桥的结果(By Rainbow On Trend High Extreme Results) - 5分钟人工系统EA",
+  "status": "不测",
+  "reason": "要 Laguerre 和 RainbowMMA_01~05 五个自定义指标，源码都不在文件里",
+  "func": null
+ },
+ {
+  "id": "8160",
+  "plat": "mt4",
+  "title": "Volatility Quality EA",
+  "status": "测",
+  "reason": "VQ 指标方向翻转箭头反手，止损60点，H1",
+  "func": "X8160"
+ },
+ {
+  "id": "9427",
+  "plat": "mt4",
+  "title": "根据自己的策略改成的ea",
+  "status": "不测",
+  "reason": "要 ###QQE_Alert_MTF_v3### 和 MT4-LevelStop-Reverse 两个自定义指标，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "7685",
+  "plat": "mt4",
+  "title": "FrBestExp02 1",
+  "status": "不测",
+  "reason": "默认 hedg=1：按账户浮盈亏开 10 倍手数的对冲单、锁仓后按总盈利平仓，去掉就不是原策略；另用 tick 成交量",
+  "func": null
+ },
+ {
+  "id": "8431",
+  "plat": "mt4",
+  "title": "e_RP_250",
+  "status": "不测",
+  "reason": "要 RPoint 自定义指标，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "8273",
+  "plat": "mt4",
+  "title": "Trix EA",
+  "status": "测",
+  "reason": "TRIX(13,8) 与信号线交叉箭头反手，止损50点，H1",
+  "func": "X8273"
+ },
+ {
+  "id": "1554",
+  "plat": "mt5",
+  "title": "两条均线差异",
+  "status": "测",
+  "reason": "SMA26加权价−EMA51中价 放大立方后滞回，状态翻转就反手，一直在场无止损",
+  "func": "X1554"
+ },
+ {
+  "id": "7114",
+  "plat": "mt4",
+  "title": "开源外汇",
+  "status": "不测",
+  "reason": "逻辑坏掉：指标只在 init 算一次，≠50 就 return、=50 又不做事，手数变量未赋值，永远不交易，原意无法确定",
+  "func": null
+ },
+ {
+  "id": "8510",
+  "plat": "mt4",
+  "title": "e-CA",
+  "status": "不测",
+  "reason": "要 i-CA 自定义指标，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "114",
+  "plat": "mt5",
+  "title": "Heiken Ashi 为基础的 EA",
+  "status": "测",
+  "reason": "连续3根HA阳线且HA开盘加速→开多，止损=4根前HA开，离止损≥30点才开，反向信号平",
+  "func": "X114"
+ },
+ {
+  "id": "7666",
+  "plat": "mt4",
+  "title": "Doji Arrows",
+  "status": "不测",
+  "reason": "下单写在扫描2000根历史的循环里，空仓时按最早满足的历史信号方向开单，相当于一直在场、方向与当前行情无关（作者自称未调试）",
+  "func": null
+ },
+ {
+  "id": "250",
+  "plat": "mt5",
+  "title": "MQL5向导 - 基于三条移动平均线的交易信号",
+  "status": "测",
+  "reason": "EMA5/12/24 排列，多头排列开多、空头排列平多反手，止损400止盈900点",
+  "func": "X250"
+ },
+ {
+  "id": "8323",
+  "plat": "mt4",
+  "title": "Ravi+AO",
+  "status": "测",
+  "reason": "AC 同向加速且 RAVI(12,72) 同向越过±0.3% 进场，止损止盈各50点",
+  "func": "X8323"
+ },
+ {
+  "id": "7682",
+  "plat": "mt4",
+  "title": "Flat Trend v1.0",
+  "status": "不测",
+  "reason": "要 FlatTrend V2 自定义指标（三个周期），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "305",
+  "plat": "mt5",
+  "title": "MQL5 向导 -  基于Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）和 Stochastic 的交易信号。",
+  "status": "测",
+  "reason": "向导：看涨/看跌吞没+Stoch(47,9,13)信号线，Direction≥40开、反向≥20平并反手，无止损止盈",
+  "func": "X305"
+ },
+ {
+  "id": "7670",
+  "plat": "mt4",
+  "title": "DT RSI EXP1",
+  "status": "测",
+  "reason": "M15 RSI(47) 顶底趋势线突破 + H4 RFTL 过滤，RSI>70/<30 平，止损26止盈76点；RFTL 用 smooth.rftl",
+  "func": "X7670"
+ },
+ {
+  "id": "316",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 + MFI",
+  "status": "不测",
+  "reason": "MFI（资金流量指数）要 tick 成交量，回测数据只有开高低收",
+  "func": null
+ },
+ {
+  "id": "8055",
+  "plat": "mt4",
+  "title": "FX-CHAOS",
+  "status": "不测",
+  "reason": "金字塔加仓到 5 单是核心，手数和移动止损按账户余额/净值，无止损",
+  "func": null
+ },
+ {
+  "id": "992",
+  "plat": "mt5",
+  "title": "EA_CCIT3",
+  "status": "测",
+  "reason": "CCIT3_Simple(285,60) 过零开仓，只空仓时开，止盈175点无止损不反手；指标按实盘每根推两次",
+  "func": "X992"
+ },
+ {
+  "id": "1805",
+  "plat": "mt5",
+  "title": "IREA",
+  "status": "测",
+  "reason": "刚收盘那根实体异常大（>1.618倍近3根均值、30~200点）且前根不是 → 逆向开仓，止损100止盈25点",
+  "func": "X1805"
+ },
+ {
+  "id": "15239",
+  "plat": "mt5",
+  "title": "Exp_SuperTrend",
+  "status": "测",
+  "reason": "Exp_SuperTrend(CCI50,ATR5) 买卖点开仓、趋势线反向平仓，止损100止盈200点",
+  "func": "X15239"
+ },
+ {
+  "id": "18440",
+  "plat": "mt5",
+  "title": "两个iMA的交叉",
+  "status": "测",
+  "reason": "SMMA5/8 交叉 + SMMA13 过滤，可多单，止损止盈50点，开仓即10点跟踪止损",
+  "func": "X18440"
+ },
+ {
+  "id": "313",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 + RSI",
+  "status": "测",
+  "reason": "向导：看涨/看跌孕线+RSI(37)，Direction≥40开、反向≥20平并反手，无止损止盈",
+  "func": "X313"
+ },
+ {
+  "id": "286",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 3 乌鸦/3 白兵 + CCI 的交易信号",
+  "status": "测",
+  "reason": "向导：三白兵/三乌鸦+CCI(37)，Direction≥40开、反向≥20平并反手，无止损止盈",
+  "func": "X286"
+ },
+ {
+  "id": "323",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 + MFI",
+  "status": "不测",
+  "reason": "MFI（资金流量指数）要 tick 成交量，回测数据只有开高低收",
+  "func": null
+ }
+]

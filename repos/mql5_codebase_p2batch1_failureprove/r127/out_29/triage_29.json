@@ -1,0 +1,202 @@
+[
+ {
+  "id": "7598",
+  "plat": "mt4",
+  "title": "Terminator_v2.0",
+  "status": "不测",
+  "reason": "DLM 网格马丁：同向每隔18点加仓、手数翻倍最多10单，加上 i_Trend 指标源码缺失、MFI 要成交量",
+  "func": null
+ },
+ {
+  "id": "324",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; RSI",
+  "status": "测",
+  "reason": "向导：早晨/黄昏之星+RSI(47)确认，RSI穿越30/70本身也达到开仓阈值40，信号反手，无止损止盈",
+  "func": "X324"
+ },
+ {
+  "id": "7225",
+  "plat": "mt4",
+  "title": "Prototype-IX. An Exemplary Multicurrency EA",
+  "status": "不测",
+  "reason": "多品种多周期（12个货币对×4周期挑最优TP/SL比），且要 NRTR_GATOR 指标源码缺失",
+  "func": null
+ },
+ {
+  "id": "913",
+  "plat": "mt5",
+  "title": "EA_MARSI",
+  "status": "测",
+  "reason": "两条 EMA_RSI_VA（RSI 自适应周期 EMA，310/40 与 200/50）交叉反手，慢线上穿快线卖，无止损止盈",
+  "func": "X913"
+ },
+ {
+  "id": "21452",
+  "plat": "mt5",
+  "title": "ZigZag EA",
+  "status": "不测",
+  "reason": "挂单跟着标准 ZigZag 最新三个点（含正在形成、会重画的点）逐 tick 改价，Examples\\ZigZag 源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "8297",
+  "plat": "mt4",
+  "title": "Natuseko Protrader 4H 策略",
+  "status": "测",
+  "reason": "H4 EMA13/21/55+RSI21+MACD(5,200)布林中线+PSAR 顺势进场，止损EMA55，RSI/PSAR条件下浮盈5点平",
+  "func": "X8297"
+ },
+ {
+  "id": "8250",
+  "plat": "mt4",
+  "title": "3MaCross EA",
+  "status": "测",
+  "reason": "EMA2/4/30 三均线交叉指标箭头反手，止损40点",
+  "func": "X8250"
+ },
+ {
+  "id": "16231",
+  "plat": "mt5",
+  "title": "Fibo 回撤交易",
+  "status": "不测",
+  "reason": "靠标准 ZigZag（源码不在文件）当前重画点逐 tick 画斐波那契；CheckTrend 返回 bool、卖单 case 永远不匹配，bug 太多原意无法确定",
+  "func": null
+ },
+ {
+  "id": "14277",
+  "plat": "mt4",
+  "title": "背离",
+  "status": "测",
+  "reason": "EMA2−EMA8000 与收盘价的背离（逐行照搬，含悬空else bug：实际只出看涨背离），止损极值下1点、止盈2倍风险",
+  "func": "X14277"
+ },
+ {
+  "id": "258",
+  "plat": "mt5",
+  "title": "MQL5向导 - 基于价格交叉移动平均线并由ADX确认的交易信号",
+  "status": "测",
+  "reason": "向导老式信号：EMA39 连续两根上升+收盘在上+ADX33>22+DI多头买，对称卖，反手，止损400止盈900点",
+  "func": "X258"
+ },
+ {
+  "id": "267",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于Alligator(鳄鱼)指标交叉线的交易信号",
+  "status": "测",
+  "reason": "向导老式信号：鳄鱼线（右移线的未来值，全来自已收盘K线）同向收敛开仓、嘴唇穿牙齿平仓，带 m_crossed 状态，无止损止盈",
+  "func": "X267"
+ },
+ {
+  "id": "9370",
+  "plat": "mt4",
+  "title": "小ea 供新人学习",
+  "status": "不测",
+  "reason": "要 D1 的 ###QQE_Alert_MTF_v2### 指标，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "8131",
+  "plat": "mt4",
+  "title": "1-2-3",
+  "status": "测",
+  "reason": "1-2-3 形态突破（实体谷-峰-谷，价格到点2附近5点内）+MACD金叉+凸包趋势长度比>4，逐分钟判断，移动止损30点",
+  "func": "X8131"
+ },
+ {
+  "id": "317",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 &#x2B; RSI",
+  "status": "测",
+  "reason": "向导：锤头/上吊线（上吊线括号写错照字面）+RSI(33)，RSI穿越也开仓，反手，无止损止盈",
+  "func": "X317"
+ },
+ {
+  "id": "7628",
+  "plat": "mt4",
+  "title": "MyFriend",
+  "status": "不测",
+  "reason": "要 \"DC\" 自定义指标（参数含义不明），源码不在文件里；且只认 EURUSD M30",
+  "func": null
+ },
+ {
+  "id": "1113",
+  "plat": "mt5",
+  "title": "Terminator_v2.0",
+  "status": "不测",
+  "reason": "Terminator MT5 版：同向逆势加仓、手数×2/×1.5 的马丁网格，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "320",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; MFI",
+  "status": "不测",
+  "reason": "确认指标 MFI 用 tick 成交量（VOLUME_TICK），我们的数据只有 OHLC 没有成交量",
+  "func": null
+ },
+ {
+  "id": "308",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市/ 熊市 吞噬形态的交易信号 &#x2B; RSI",
+  "status": "测",
+  "reason": "向导：看涨/看跌吞没+RSI(11)，RSI穿越也开仓，反手，无止损止盈",
+  "func": "X308"
+ },
+ {
+  "id": "18629",
+  "plat": "mt5",
+  "title": "DoubleZigZag",
+  "status": "不测",
+  "reason": "两条标准 ZigZag（13/5/3 与 104/40/24）的高低点缓冲区比对，Examples\\ZigZag 源码不在文件里，缓冲区1/2的语义无法确定",
+  "func": null
+ },
+ {
+  "id": "321",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; RSI",
+  "status": "测",
+  "reason": "向导：约会线+RSI(11)，RSI穿越也开仓，反手，无止损止盈",
+  "func": "X321"
+ },
+ {
+  "id": "1896",
+  "plat": "mt5",
+  "title": "基于 CExpert 的多空单边 EA",
+  "status": "不测",
+  "reason": "CExpert 子类只限制多/空方向，信号来自标准库 SignalMACD.mqh（不在文件里，含背离等多模型加权），默认 BOTH 就是 MT5 自带 MACD 示例",
+  "func": null
+ },
+ {
+  "id": "322",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; CCI",
+  "status": "测",
+  "reason": "向导：早晨/黄昏之星+CCI(25)，CCI穿越±80也开仓，反手，无止损止盈",
+  "func": "X322"
+ },
+ {
+  "id": "1031",
+  "plat": "mt5",
+  "title": "EA_AML",
+  "status": "测",
+  "reason": "AML 自适应均线落在上一根阳/阴线实体内则买/卖，反手，止损50止盈350点",
+  "func": "X1031"
+ },
+ {
+  "id": "298",
+  "plat": "mt5",
+  "title": "MQL5 向导 -  基于乌云盖顶/刺穿线和CCI的交易信号。",
+  "status": "测",
+  "reason": "向导：刺透/乌云盖顶（刺透定义照字面）+CCI(49)，CCI穿越也开仓，反手，无止损止盈",
+  "func": "X298"
+ },
+ {
+  "id": "300",
+  "plat": "mt5",
+  "title": "MQL5 向导 -  基于乌云盖顶(Dark Cloud Cover)/刺穿线(PiercingLine)和RSI的交易信号。",
+  "status": "测",
+  "reason": "向导：刺透/乌云盖顶+RSI(20)，RSI穿越也开仓，反手，无止损止盈",
+  "func": "X300"
+ }
+]

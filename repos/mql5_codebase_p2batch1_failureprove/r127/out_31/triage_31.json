@@ -1,0 +1,202 @@
+[
+ {
+  "id": "10090",
+  "plat": "mt4",
+  "title": "ZeroLagEA-AIP v0.0.4",
+  "status": "不测",
+  "reason": "要自定义指标 ZeroLag MACD（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "8515",
+  "plat": "mt4",
+  "title": "Starter",
+  "status": "不测",
+  "reason": "要自定义指标 Laguerre（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "268",
+  "plat": "mt5",
+  "title": "MQL5向导 - 基于反转 K 线形态的交易信号",
+  "status": "测",
+  "reason": "向导 SignalCandles：2–3 根组合锤子/流星线（组合振幅>50点）反手，止损2倍/止盈1倍组合振幅",
+  "func": "X268"
+ },
+ {
+  "id": "7904",
+  "plat": "mt4",
+  "title": "T3MA",
+  "status": "不测",
+  "reason": "要自定义指标 T3MA-ALARM（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "8326",
+  "plat": "mt4",
+  "title": "20_Pips",
+  "status": "测",
+  "reason": "典型价对SMA20+开盘回撤进场、止盈20点无止损，Price Channel(20)破位后止损移到前低外10点；马丁手数忽略",
+  "func": "X8326"
+ },
+ {
+  "id": "8550",
+  "plat": "mt4",
+  "title": "Pivots_Test",
+  "status": "不测",
+  "reason": "买入限价和卖出止损挂在同一枢轴价，一触发就多空同时成交锁仓，每根K线重复挂单，靠对冲",
+  "func": null
+ },
+ {
+  "id": "11777",
+  "plat": "mt5",
+  "title": "配对交易",
+  "status": "不测",
+  "reason": "两个品种按相关系数配对开单、等合计盈利平仓，多品种对冲",
+  "func": null
+ },
+ {
+  "id": "8053",
+  "plat": "mt4",
+  "title": "FX-CHAOS_SCALP",
+  "status": "不测",
+  "reason": "全局变量判断有bug导致每个tick都开新单、无止损只有13点止盈，信号用日线当前未收盘K线的分形ZigZag，逐tick逻辑无法按收盘K线确定原意",
+  "func": null
+ },
+ {
+  "id": "248",
+  "plat": "mt5",
+  "title": "MQL5向导 - 基于价格交叉移动平均线指标的交易信号",
+  "status": "测",
+  "reason": "向导 SignalMA：K线开盘在SMA12下、收盘在上且均线上升做多（对称做空），反手，无止损止盈",
+  "func": "X248"
+ },
+ {
+  "id": "264",
+  "plat": "mt5",
+  "title": "MQL5向导 - 基于两条移动平均线带日内时间过滤的交易信号",
+  "status": "测",
+  "reason": "向导 2EMA-ITF：EMA5/30交叉后在慢线±1.2ATR7挂限价单（4根失效、每根移动），止损5ATR止盈8ATR；做多那边止损止盈写反被拒，照字面只做空",
+  "func": "X264"
+ },
+ {
+  "id": "7694",
+  "plat": "mt4",
+  "title": "GoldWarrior02b MT4",
+  "status": "不测",
+  "reason": "要自定义指标 DayImpuls 和 ZigZag（源码不在），且靠30倍/60倍手数对冲加仓",
+  "func": null
+ },
+ {
+  "id": "14072",
+  "plat": "mt4",
+  "title": "凌驾 MaZi 之上",
+  "status": "不测",
+  "reason": "要 ZigZag 指标（iCustom，源码不在文件里），并用会重画的最新转折点画趋势线",
+  "func": null
+ },
+ {
+  "id": "1397",
+  "plat": "mt5",
+  "title": "突破柱趋势 EA",
+  "status": "不测",
+  "reason": "要自定义指标 BreakoutBarsTrend_v2（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "7678",
+  "plat": "mt4",
+  "title": "Exp_karacatica",
+  "status": "不测",
+  "reason": "要自定义指标 iKarakatica（源码不在），且靠内建优化器滚动选周期和方向",
+  "func": null
+ },
+ {
+  "id": "7604",
+  "plat": "mt4",
+  "title": "StrategyTester Ea",
+  "status": "不测",
+  "reason": "模板EA，要占位的自定义指标 yourindicator，源码不存在",
+  "func": null
+ },
+ {
+  "id": "297",
+  "plat": "mt5",
+  "title": "MQL5 向导 -  基于Dark Cloud Cover/Piercing Line 和 Stochastic 的交易信号。",
+  "status": "测",
+  "reason": "向导：刺穿线/乌云盖顶+Stoch(47,9,13)信号线，阈值40开20平，反手，无止损止盈",
+  "func": "X297"
+ },
+ {
+  "id": "7691",
+  "plat": "mt4",
+  "title": "GlamTrader",
+  "status": "不测",
+  "reason": "要自定义指标 Laguerre（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "19525",
+  "plat": "mt5",
+  "title": "3MACross EA",
+  "status": "不测",
+  "reason": "要自定义指标 MA Cross 3MACross Alert WarnSig 和 price_channel（iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "283",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 3 乌鸦/3 白兵 + Stochastic",
+  "status": "测",
+  "reason": "向导：三白兵/三乌鸦+Stoch(47,9,13)信号线，阈值40开20平，反手，无止损止盈",
+  "func": "X283"
+ },
+ {
+  "id": "1163",
+  "plat": "mt5",
+  "title": "VLT_TRADER",
+  "status": "测",
+  "reason": "iVLT 振幅收缩信号后在前一根高低点外10点挂双向止损单（OCO、不过期），止损止盈各55点",
+  "func": "X1163"
+ },
+ {
+  "id": "452",
+  "plat": "mt5",
+  "title": "共振猎手",
+  "status": "不测",
+  "reason": "多品种（EURUSD/EURJPY/USDJPY 等三角）共振交易",
+  "func": null
+ },
+ {
+  "id": "310",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 + Stochastic",
+  "status": "测",
+  "reason": "向导：牛/熊孕线+Stoch(47,9,13)信号线，阈值40开20平，反手，无止损止盈",
+  "func": "X310"
+ },
+ {
+  "id": "276",
+  "plat": "mt5",
+  "title": "图表同步",
+  "status": "不测",
+  "reason": "图表同步工具，不交易",
+  "func": null
+ },
+ {
+  "id": "306",
+  "plat": "mt5",
+  "title": "MQL5 向导 -  基于Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）和 CCI 的交易信号。",
+  "status": "测",
+  "reason": "向导：牛/熊吞没+CCI(49)，阈值40开20平，反手，无止损止盈；CCI价格源码未初始化按收盘价",
+  "func": "X306"
+ },
+ {
+  "id": "318",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 + Stochastic",
+  "status": "测",
+  "reason": "向导：牛/熊约会线+Stoch(3,36,25)信号线，阈值40开20平，反手，无止损止盈",
+  "func": "X318"
+ }
+]

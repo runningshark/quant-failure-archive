@@ -1,0 +1,308 @@
+[
+ {
+  "plat": "mt4",
+  "id": "7598",
+  "title": "Terminator_v2.0",
+  "downloads": 24774,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7598_Terminator_v2_0_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Terminator.使用指标 I_Trend和支撑/阻力点.mq4. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Terminator_v2.0&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "324",
+  "title": "MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; RSI",
+  "downloads": 18322,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/324_acandlepatterns.mqh",
+   "./mql5_src/src5/324_acms_es_rsi.mqh",
+   "./mql5_src/src5/324_expert_ams_es_rsi.mq5"
+  ],
+  "desc": "基于 早晨之星 / 黄昏之星形态的交易信号，由 Relative Strength Index (RSI - 相对强度指数) 指标确认。基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; RSI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "7225",
+  "title": "Prototype-IX. An Exemplary Multicurrency EA",
+  "downloads": 15056,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7225_ProtoType-IX.mq4"
+  ],
+  "desc": "展示如何使用一个只能交易在一个图表中打开12种货币对核4个时间周期的仓位. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Prototype-IX. An Exemplary Multicurrency EA&#x27; (&#x27;MetaQuotes&#x27;)EA, 2009.01.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "913",
+  "title": "EA_MARSI",
+  "downloads": 12810,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/913_ea_marsi_1-02.mq5",
+   "./mql5_src/src5/913_ema_rsi_va.mq5"
+  ],
+  "desc": "基于EMA_RSI_VA 指标的EA交易. - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA_MARSI&#x27; (&#x27;Im_hungry&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "21452",
+  "title": "ZigZag EA",
+  "downloads": 10968,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21452_ZigZag_EA.mq5"
+  ],
+  "desc": "基于之字折线 (ZigZag) 指标的智能交易系统。 使用突破买入 (Buy Stop) 和突破卖出 (Sell Stop) 挂单操作。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ZigZag EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt4",
+  "id": "8297",
+  "title": "Natuseko Protrader 4H 策略",
+  "downloads": 9886,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8297_NatusekoProtrader4HStrategy.mq4"
+  ],
+  "desc": "交易品种: 各种 时间帧: H4 使用的指标: EMA, SMA, MACD, RSI, 布林带, 抛物线 SARS - 在MQL5代码库免费下载MetaTrader 4的&#x27;Natuseko Protrader 4H 策略&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8250",
+  "title": "3MaCross EA",
+  "downloads": 9440,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8250_3MaCross_EA.mq4",
+   "./mql5_src/src4/8250_Price_Channel.mq4",
+   "./mql5_src/src4/8250__3_MA_Cross_w_Alert_v2.mq4"
+  ],
+  "desc": "该智能交易以指标  3MACross为基础。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;3MaCross EA&#x27; (&#x27;funyoo&#x27;)EA, 2008.07.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "16231",
+  "title": "Fibo 回撤交易",
+  "downloads": 8789,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16231_fibonacciretracement.mq5"
+  ],
+  "desc": "本EA交易根据标准之字转向指标绘制斐波那契水平线，并且根据从所有水平线的回撤进行交易。水平线是固定的，并且不能由用户自定义。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Fibo 回撤交易&#x27; (&#x27;oschenker&#x27;)EA, 2017.01.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "14277",
+  "title": "背离",
+  "downloads": 7736,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/14277_Common_GetSymbolInfo.mqh",
+   "./mql5_src/src4/14277_Common_MathUtils.mqh",
+   "./mql5_src/src4/14277_Common_Trade.mqh",
+   "./mql5_src/src4/14277_Divergence_CalculateSignal.mqh",
+   "./mql5_src/src4/14277_Divergence_CalculateTradeType.mqh",
+   "./mql5_src/src4/14277_Divergence_Expert.mq4"
+  ],
+  "desc": "基于背离检测实现的交易系统。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;背离&#x27; (&#x27;Scriptong&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "258",
+  "title": "MQL5向导 - 基于价格交叉移动平均线并由ADX确认的交易信号",
+  "downloads": 7519,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/258_ma_crossover_adx.mq5",
+   "./mql5_src/src5/258_signaladx-ma.mqh"
+  ],
+  "desc": "基于价格交叉移动平均线指标并由ADX确认的交易信号 被考虑. 基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5向导 - 基于价格交叉移动平均线并由ADX确认的交易信号&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "267",
+  "title": "MQL5 向导 - 基于Alligator(鳄鱼)指标交叉线的交易信号",
+  "downloads": 6756,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/267_expert_alligator.mq5",
+   "./mql5_src/src5/267_signalalligator.mqh"
+  ],
+  "desc": "讨论基于Alligator（鳄鱼）指标交叉线的交易信号。基于此策略的交易程序代码，可由 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于Alligator(鳄鱼)指标交叉线的交易信号&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "9370",
+  "title": "小ea 供新人学习",
+  "downloads": 6156,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/9370_13-5qqeaV4_1.mq4",
+   "./mql5_src/src4/9370_SlopeuDirectioneLine.mq4"
+  ],
+  "desc": "均线交易  新的平仓思路 - 在MQL5代码库免费下载MetaTrader 4的&#x27;小ea 供新人学习&#x27; (&#x27;keyila1&#x27;)EA, 2009.12.14"
+ },
+ {
+  "plat": "mt4",
+  "id": "8131",
+  "title": "1-2-3",
+  "downloads": 5825,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8131_1-2-3_forCodeBase_v01.mq4",
+   "./mql5_src/src4/8131_RelDownTrLen_forCodeBase_v01.mq4",
+   "./mql5_src/src4/8131_RelUpTrLen_forCodeBase_v01.mq4"
+  ],
+  "desc": "实现该 http://www.tradejuice.com/forex/forex-1-2-3-methode-mm.htm网页中描述的方法。作者并没有按照创建者的构想实行，所以不能够保证实行的正确性。 - "
+ },
+ {
+  "plat": "mt5",
+  "id": "317",
+  "title": "MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 &#x2B; RSI",
+  "downloads": 5248,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/317_acandlepatterns.mqh",
+   "./mql5_src/src5/317_ach_hm_rsi.mqh",
+   "./mql5_src/src5/317_expert_ah_hm_rsi.mq5"
+  ],
+  "desc": "基于 锤头 / 上吊线形态的交易信号，由 RSI （相对强度指数）指标确认．基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 &#x2B; RSI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "7628",
+  "title": "MyFriend",
+  "downloads": 5131,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7628_Myfriend_www_forex-instruments_info.mq4"
+  ],
+  "desc": "在论坛中讨论过多次的EA交易. - 在MQL5代码库免费下载MetaTrader 4的&#x27;MyFriend&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "1113",
+  "title": "Terminator_v2.0",
+  "downloads": 4780,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/1113_terminator_v2z0.mq5"
+  ],
+  "desc": "根据指标信号开初始仓位。(这里有六个变种)。若持仓亏损, 交易量减少 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Terminator_v2.0&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "320",
+  "title": "MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; MFI",
+  "downloads": 4448,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/320_acandlepatterns.mqh",
+   "./mql5_src/src5/320_acml_mfi.mqh",
+   "./mql5_src/src5/320_expert_aml_mfi.mq5"
+  ],
+  "desc": "基于 牛市约会线 / 熊市约会线形态的交易信号，由 MFI （市场促进指数）指标确认．基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; MFI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "308",
+  "title": "MQL5 向导 - 基于 牛市/ 熊市 吞噬形态的交易信号 &#x2B; RSI",
+  "downloads": 4199,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/308_acandlepatterns.mqh",
+   "./mql5_src/src5/308_acbe_be_rsi.mqh",
+   "./mql5_src/src5/308_expert_abe_be_rsi.mq5"
+  ],
+  "desc": "基于 &quot;牛市吞噬 / 熊市吞噬&quot; K 线形态的交易信号，由 Relative Strength Index (RSI - 相对强度指数) 指标确认。基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市/ 熊市 吞噬形态的交易信号 &#x2B; RSI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "18629",
+  "title": "DoubleZigZag",
+  "downloads": 4075,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/18629_DoubleZigZag.mq5"
+  ],
+  "desc": "用于分析的两个之字转向指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;DoubleZigZag&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "321",
+  "title": "MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; RSI",
+  "downloads": 3764,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/321_acandlepatterns.mqh",
+   "./mql5_src/src5/321_acml_rsi.mqh",
+   "./mql5_src/src5/321_expert_aml_rsi.mq5"
+  ],
+  "desc": "基于 牛市约会线 / 熊市约会线形态的交易信号，由 RSI （相对强度指数）指标确认．基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; RSI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "1896",
+  "title": "基于 CExpert 的多空单边 EA",
+  "downloads": 3585,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/1896_LongShortExpertMACD.mq5",
+   "./mql5_src/src5/1896_LongShortExpertModified.mqh"
+  ],
+  "desc": "这个 CExpert 子类只允许多/空订单的单边交易, 显示其与 MACD 示例的用法。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;基于 CExpert 的多空单边 EA&#x27; (&#x27;jlwarrior&#x27;)EA, 2016.12.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "322",
+  "title": "MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; CCI",
+  "downloads": 3386,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/322_acandlepatterns.mqh",
+   "./mql5_src/src5/322_acms_es_cci.mqh",
+   "./mql5_src/src5/322_expert_ams_es_cci.mq5"
+  ],
+  "desc": "基于 早晨之星 / 黄昏之星形态的交易信号，由 Commodity Channel Index (CCI - 商品通道指数) 指标确认。基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; CCI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "1031",
+  "title": "EA_AML",
+  "downloads": 3293,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/1031_aml.mq5",
+   "./mql5_src/src5/1031_ea_aml_1-01.mq5"
+  ],
+  "desc": "自动交易程序, 基于 AML 指标, 当柱线与指标线交汇时进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA_AML&#x27; (&#x27;Im_hungry&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "298",
+  "title": "MQL5 向导 -  基于乌云盖顶/刺穿线和CCI的交易信号。",
+  "downloads": 3193,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/298_acandlepatterns.mqh",
+   "./mql5_src/src5/298_acdc_pl_cci.mqh",
+   "./mql5_src/src5/298_expert_adc_pl_cci.mq5"
+  ],
+  "desc": "本节讨论基于蜡烛图模式 &quot;乌云盖顶(Dark Cloud Cover)/刺穿线(PiercingLine) &quot; 并由Commodity Channel Index (CCI) 指标确认的交易信号。基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 -  基于乌云盖顶/刺穿线和CCI的交易信号。&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "300",
+  "title": "MQL5 向导 -  基于乌云盖顶(Dark Cloud Cover)/刺穿线(PiercingLine)和RSI的交易信号。",
+  "downloads": 3000,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/300_acandlepatterns.mqh",
+   "./mql5_src/src5/300_acdc_pl_rsi.mqh",
+   "./mql5_src/src5/300_expert_adc_pl_rsi.mq5"
+  ],
+  "desc": "本节讨论基于 &quot;乌云盖顶(Dark Cloud Cover)/刺穿线(PiercingLine) &quot; K线图模式并由Relative Strength Index (RSI) 指标确认的交易信号。基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 -  基于乌云盖顶(Dark Cloud Cover)/刺穿线(PiercingLine)和RSI的交易信号。&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.22"
+ }
+]
