@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+data/bfx_pos_*.csv
