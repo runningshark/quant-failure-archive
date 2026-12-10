@@ -1,0 +1,1449 @@
+{
+ "mt5_16686_DayTrading": {
+  "n": 4913,
+  "net_pct": -0.7817,
+  "t": -2.71,
+  "gross_pct": -0.6417,
+  "t_gross": -2.22,
+  "vs_rand_pct": 0.0215,
+  "t_vs_rand": 0.11,
+  "net_2020_22": -1.5104,
+  "net_2023_26": -0.337,
+  "net_cost2_pct": -0.9217,
+  "win": 0.675,
+  "hold_h_med": 18.92,
+  "long_share": 0.377,
+  "exits": {
+   "0": 2003,
+   "1": 1781,
+   "2": 1129
+  },
+  "by_coin": {
+   "BNBUSDT": -0.6044,
+   "BTCUSDT": -0.4046,
+   "DOGEUSDT": -2.2964,
+   "ETHUSDT": -0.5411,
+   "SOLUSDT": -0.3903,
+   "XRPUSDT": -0.5784
+  },
+  "verdict": "失败",
+  "no": 732
+ },
+ "mt5_16787_OpenTicks": {
+  "n": 11380,
+  "net_pct": -0.0704,
+  "t": -1.41,
+  "gross_pct": 0.0696,
+  "t_gross": 1.39,
+  "vs_rand_pct": 0.0234,
+  "t_vs_rand": 0.4,
+  "net_2020_22": 0.0125,
+  "net_2023_26": -0.1275,
+  "net_cost2_pct": -0.2104,
+  "win": 0.518,
+  "hold_h_med": 12.4,
+  "long_share": 0.453,
+  "exits": {
+   "2": 5895,
+   "1": 5478,
+   "0": 7
+  },
+  "by_coin": {
+   "BNBUSDT": 0.0257,
+   "BTCUSDT": -0.0791,
+   "DOGEUSDT": -0.0874,
+   "ETHUSDT": 0.0173,
+   "SOLUSDT": -0.2967,
+   "XRPUSDT": -0.0188
+  },
+  "verdict": "失败",
+  "no": 750
+ },
+ "mt5_16855_ExpRSI": {
+  "n": 2869,
+  "net_pct": -0.2964,
+  "t": -1.32,
+  "gross_pct": -0.1564,
+  "t_gross": -0.7,
+  "vs_rand_pct": -0.069,
+  "t_vs_rand": -0.3,
+  "net_2020_22": -0.3912,
+  "net_2023_26": -0.2297,
+  "net_cost2_pct": -0.4364,
+  "win": 0.594,
+  "hold_h_med": 88.0,
+  "long_share": 0.479,
+  "exits": {
+   "0": 1793,
+   "1": 938,
+   "2": 138
+  },
+  "by_coin": {
+   "BNBUSDT": 0.0422,
+   "BTCUSDT": -0.1711,
+   "DOGEUSDT": -1.2501,
+   "ETHUSDT": 0.0754,
+   "SOLUSDT": -0.555,
+   "XRPUSDT": -0.0215
+  },
+  "verdict": "失败",
+  "no": 731
+ },
+ "mt5_16983_Stoch": {
+  "n": 10904,
+  "net_pct": -0.1036,
+  "t": -4.68,
+  "gross_pct": -0.0157,
+  "t_gross": -0.71,
+  "vs_rand_pct": -0.0208,
+  "t_vs_rand": -0.91,
+  "net_2020_22": -0.0846,
+  "net_2023_26": -0.1167,
+  "net_cost2_pct": -0.1914,
+  "win": 0.199,
+  "hold_h_med": 0.62,
+  "long_share": 0.51,
+  "exits": {
+   "1": 8615,
+   "0": 1827,
+   "2": 462
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1175,
+   "BTCUSDT": -0.1153,
+   "DOGEUSDT": -0.1309,
+   "ETHUSDT": -0.0105,
+   "SOLUSDT": -0.1497,
+   "XRPUSDT": -0.1066
+  },
+  "verdict": "失败",
+  "no": 752
+ },
+ "mt5_17009_escape": {
+  "n": 51368,
+  "net_pct": -0.0999,
+  "t": -7.37,
+  "gross_pct": 0.0401,
+  "t_gross": 2.95,
+  "vs_rand_pct": 0.0299,
+  "t_vs_rand": 2.34,
+  "net_2020_22": -0.1079,
+  "net_2023_26": -0.0944,
+  "net_cost2_pct": -0.2399,
+  "win": 0.19,
+  "hold_h_med": 0.55,
+  "long_share": 0.207,
+  "exits": {
+   "1": 41610,
+   "2": 9723,
+   "0": 35
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1028,
+   "BTCUSDT": -0.1252,
+   "DOGEUSDT": -0.0485,
+   "ETHUSDT": -0.1014,
+   "SOLUSDT": -0.1179,
+   "XRPUSDT": -0.0955
+  },
+  "verdict": "失败",
+  "no": 729
+ },
+ "mt5_17038_TRENDalexcudV2": {
+  "n": 24458,
+  "net_pct": -0.1849,
+  "t": -4.9,
+  "gross_pct": -0.0449,
+  "t_gross": -1.19,
+  "vs_rand_pct": 0.0876,
+  "t_vs_rand": 2.43,
+  "net_2020_22": -0.2395,
+  "net_2023_26": -0.1493,
+  "net_cost2_pct": -0.3249,
+  "win": 0.404,
+  "hold_h_med": 7.47,
+  "long_share": 0.0,
+  "exits": {
+   "1": 14575,
+   "2": 9879,
+   "0": 4
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1865,
+   "BTCUSDT": -0.1691,
+   "DOGEUSDT": -0.2041,
+   "ETHUSDT": -0.1853,
+   "SOLUSDT": -0.2379,
+   "XRPUSDT": -0.1277
+  },
+  "verdict": "失败",
+  "no": 760
+ },
+ "mt5_17115_MACDCCI": {
+  "n": 2633,
+  "net_pct": -0.8023,
+  "t": -2.25,
+  "gross_pct": -0.6623,
+  "t_gross": -1.86,
+  "vs_rand_pct": -0.1672,
+  "t_vs_rand": -0.48,
+  "net_2020_22": -1.1858,
+  "net_2023_26": -0.545,
+  "net_cost2_pct": -0.9423,
+  "win": 0.63,
+  "hold_h_med": 103.0,
+  "long_share": 0.5,
+  "exits": {
+   "0": 2633
+  },
+  "by_coin": {
+   "BNBUSDT": -1.5697,
+   "BTCUSDT": -0.5196,
+   "DOGEUSDT": -0.9102,
+   "ETHUSDT": -0.7308,
+   "SOLUSDT": -0.8103,
+   "XRPUSDT": -0.296
+  },
+  "verdict": "失败",
+  "no": 727
+ },
+ "mt5_17116_RideAlligator": {
+  "n": 24065,
+  "net_pct": -0.1249,
+  "t": -4.69,
+  "gross_pct": 0.0151,
+  "t_gross": 0.57,
+  "vs_rand_pct": 0.0055,
+  "t_vs_rand": 0.2,
+  "net_2020_22": -0.0994,
+  "net_2023_26": -0.1433,
+  "net_cost2_pct": -0.2649,
+  "win": 0.224,
+  "hold_h_med": 1.42,
+  "long_share": 0.502,
+  "exits": {
+   "1": 24064,
+   "0": 1
+  },
+  "by_coin": {
+   "BNBUSDT": -0.0885,
+   "BTCUSDT": -0.1405,
+   "DOGEUSDT": -0.0829,
+   "ETHUSDT": -0.1636,
+   "SOLUSDT": -0.1887,
+   "XRPUSDT": -0.0953
+  },
+  "verdict": "失败",
+  "no": 769
+ },
+ "mt5_17136_MacdPatternTraderAll": {
+  "n": 46377,
+  "net_pct": -0.1609,
+  "t": -7.68,
+  "gross_pct": -0.0209,
+  "t_gross": -1.0,
+  "vs_rand_pct": 0.0089,
+  "t_vs_rand": 0.41,
+  "net_2020_22": -0.1778,
+  "net_2023_26": -0.1493,
+  "net_cost2_pct": -0.3009,
+  "win": 0.781,
+  "hold_h_med": 4.0,
+  "long_share": 0.362,
+  "exits": {
+   "0": 33835,
+   "1": 9647,
+   "2": 2895
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1551,
+   "BTCUSDT": -0.1546,
+   "DOGEUSDT": -0.1673,
+   "ETHUSDT": -0.1549,
+   "SOLUSDT": -0.1434,
+   "XRPUSDT": -0.1881
+  },
+  "verdict": "失败",
+  "no": 761
+ },
+ "mt5_17274_SimpleTrade": {
+  "n": 175767,
+  "net_pct": -0.1427,
+  "t": -41.47,
+  "gross_pct": -0.0027,
+  "t_gross": -0.79,
+  "vs_rand_pct": -0.0028,
+  "t_vs_rand": -0.81,
+  "net_2020_22": -0.1477,
+  "net_2023_26": -0.1392,
+  "net_cost2_pct": -0.2827,
+  "win": 0.354,
+  "hold_h_med": 1.0,
+  "long_share": 0.506,
+  "exits": {
+   "0": 175754,
+   "1": 13
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1404,
+   "BTCUSDT": -0.1448,
+   "DOGEUSDT": -0.1516,
+   "ETHUSDT": -0.1377,
+   "SOLUSDT": -0.1405,
+   "XRPUSDT": -0.1417
+  },
+  "verdict": "失败",
+  "no": 757
+ },
+ "mt5_17348_BullVsMedved": {
+  "n": 302,
+  "net_pct": -0.8144,
+  "t": -1.83,
+  "gross_pct": -0.7478,
+  "t_gross": -1.68,
+  "vs_rand_pct": -1.3558,
+  "t_vs_rand": -2.54,
+  "net_2020_22": -0.9335,
+  "net_2023_26": -0.7537,
+  "net_cost2_pct": -0.8811,
+  "win": 0.47,
+  "hold_h_med": 33.99,
+  "long_share": 0.854,
+  "exits": {
+   "1": 159,
+   "2": 141,
+   "0": 2
+  },
+  "by_coin": {
+   "BNBUSDT": -1.1939,
+   "BTCUSDT": 0.0534,
+   "DOGEUSDT": -0.6482,
+   "ETHUSDT": -0.58,
+   "SOLUSDT": -0.7938,
+   "XRPUSDT": -1.634
+  },
+  "verdict": "失败",
+  "no": 733
+ },
+ "mt5_17423_TDSGlobal": {
+  "n": 940,
+  "net_pct": 0.0806,
+  "t": 0.72,
+  "gross_pct": 0.2206,
+  "t_gross": 1.98,
+  "vs_rand_pct": 0.4123,
+  "t_vs_rand": 3.31,
+  "net_2020_22": 0.3016,
+  "net_2023_26": -0.0933,
+  "net_cost2_pct": -0.0594,
+  "win": 0.485,
+  "hold_h_med": 4.06,
+  "long_share": 0.388,
+  "exits": {
+   "1": 937,
+   "0": 3
+  },
+  "by_coin": {
+   "BNBUSDT": 0.1311,
+   "BTCUSDT": -0.2058,
+   "DOGEUSDT": 0.2055,
+   "ETHUSDT": -0.1135,
+   "SOLUSDT": 0.3102,
+   "XRPUSDT": 0.7013
+  },
+  "verdict": "失败",
+  "no": 753
+ },
+ "mt5_17475_ESkochOpen": {
+  "n": 1796,
+  "net_pct": -0.0851,
+  "t": -0.27,
+  "gross_pct": 0.0549,
+  "t_gross": 0.17,
+  "vs_rand_pct": -0.2201,
+  "t_vs_rand": -0.56,
+  "net_2020_22": -0.0808,
+  "net_2023_26": -0.0882,
+  "net_cost2_pct": -0.2251,
+  "win": 0.447,
+  "hold_h_med": 339.97,
+  "long_share": 0.489,
+  "exits": {
+   "1": 765,
+   "0": 571,
+   "2": 460
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1888,
+   "BTCUSDT": 0.0664,
+   "DOGEUSDT": -0.8522,
+   "ETHUSDT": -0.0854,
+   "SOLUSDT": 0.1308,
+   "XRPUSDT": 0.3147
+  },
+  "verdict": "失败",
+  "no": 747
+ },
+ "mt5_17502_FuzzyLogic": {
+  "n": 13856,
+  "net_pct": 0.034,
+  "t": 0.46,
+  "gross_pct": 0.174,
+  "t_gross": 2.37,
+  "vs_rand_pct": -0.0959,
+  "t_vs_rand": -1.46,
+  "net_2020_22": 0.185,
+  "net_2023_26": -0.0689,
+  "net_cost2_pct": -0.106,
+  "win": 0.754,
+  "hold_h_med": 9.82,
+  "long_share": 1.0,
+  "exits": {
+   "2": 10440,
+   "1": 3386,
+   "0": 30
+  },
+  "by_coin": {
+   "BNBUSDT": 0.0501,
+   "BTCUSDT": -0.0322,
+   "DOGEUSDT": 0.1306,
+   "ETHUSDT": -0.0361,
+   "SOLUSDT": 0.1439,
+   "XRPUSDT": -0.0289
+  },
+  "verdict": "失败",
+  "no": 726
+ },
+ "mt5_17510_MA2CCI": {
+  "n": 1997,
+  "net_pct": 0.2289,
+  "t": 1.34,
+  "gross_pct": 0.3689,
+  "t_gross": 2.16,
+  "vs_rand_pct": 0.2373,
+  "t_vs_rand": 1.57,
+  "net_2020_22": 0.478,
+  "net_2023_26": 0.0627,
+  "net_cost2_pct": 0.0889,
+  "win": 0.212,
+  "hold_h_med": 8.6,
+  "long_share": 0.491,
+  "exits": {
+   "1": 1248,
+   "0": 749
+  },
+  "by_coin": {
+   "BNBUSDT": 0.4587,
+   "BTCUSDT": 0.1369,
+   "DOGEUSDT": 0.3353,
+   "ETHUSDT": 0.2608,
+   "SOLUSDT": 0.2598,
+   "XRPUSDT": -0.0629
+  },
+  "verdict": "失败",
+  "no": 749
+ },
+ "mt5_17544_Eugene": {
+  "n": 80945,
+  "net_pct": -0.1424,
+  "t": -14.53,
+  "gross_pct": -0.0024,
+  "t_gross": -0.24,
+  "vs_rand_pct": -0.0104,
+  "t_vs_rand": -1.05,
+  "net_2020_22": -0.1453,
+  "net_2023_26": -0.1403,
+  "net_cost2_pct": -0.2824,
+  "win": 0.32,
+  "hold_h_med": 3.0,
+  "long_share": 0.5,
+  "exits": {
+   "0": 80945
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1328,
+   "BTCUSDT": -0.1512,
+   "DOGEUSDT": -0.1572,
+   "ETHUSDT": -0.126,
+   "SOLUSDT": -0.1252,
+   "XRPUSDT": -0.1613
+  },
+  "verdict": "失败",
+  "no": 725
+ },
+ "mt5_17561_UmnickTrader": {
+  "n": 715,
+  "net_pct": -0.0734,
+  "t": -0.13,
+  "gross_pct": 0.0666,
+  "t_gross": 0.12,
+  "vs_rand_pct": -3.1725,
+  "t_vs_rand": -3.9,
+  "net_2020_22": -1.0062,
+  "net_2023_26": 0.5449,
+  "net_cost2_pct": -0.2134,
+  "win": 0.646,
+  "hold_h_med": 137.62,
+  "long_share": 0.52,
+  "exits": {
+   "2": 428,
+   "1": 190,
+   "0": 97
+  },
+  "by_coin": {
+   "BNBUSDT": 0.1943,
+   "BTCUSDT": 0.2276,
+   "DOGEUSDT": -1.1089,
+   "ETHUSDT": 1.0347,
+   "SOLUSDT": -0.0379,
+   "XRPUSDT": -1.1218
+  },
+  "verdict": "失败",
+  "no": 744
+ },
+ "mt5_18311_BB_Npositions": {
+  "n": 14716,
+  "net_pct": -0.1468,
+  "t": -4.6,
+  "gross_pct": -0.0068,
+  "t_gross": -0.21,
+  "vs_rand_pct": 0.0041,
+  "t_vs_rand": 0.13,
+  "net_2020_22": -0.1044,
+  "net_2023_26": -0.1765,
+  "net_cost2_pct": -0.2868,
+  "win": 0.678,
+  "hold_h_med": 3.34,
+  "long_share": 0.501,
+  "exits": {
+   "0": 9450,
+   "1": 4721,
+   "2": 545
+  },
+  "by_coin": {
+   "BNBUSDT": -0.2058,
+   "BTCUSDT": -0.153,
+   "DOGEUSDT": -0.1844,
+   "ETHUSDT": -0.1651,
+   "SOLUSDT": -0.0322,
+   "XRPUSDT": -0.1291
+  },
+  "verdict": "失败",
+  "no": 743
+ },
+ "mt5_18333_Pipso": {
+  "n": 4378,
+  "net_pct": -0.5238,
+  "t": -2.84,
+  "gross_pct": -0.3838,
+  "t_gross": -2.08,
+  "vs_rand_pct": -0.2266,
+  "t_vs_rand": -1.32,
+  "net_2020_22": -0.5924,
+  "net_2023_26": -0.4721,
+  "net_cost2_pct": -0.6638,
+  "win": 0.635,
+  "hold_h_med": 43.97,
+  "long_share": 0.47,
+  "exits": {
+   "0": 4099,
+   "1": 279
+  },
+  "by_coin": {
+   "BNBUSDT": -0.2687,
+   "BTCUSDT": -0.374,
+   "DOGEUSDT": -0.8819,
+   "ETHUSDT": -0.5256,
+   "SOLUSDT": -0.7253,
+   "XRPUSDT": -0.3938
+  },
+  "verdict": "失败",
+  "no": 758
+ },
+ "mt5_18455_VLT_TRADER": {
+  "n": 33985,
+  "net_pct": -0.1741,
+  "t": -21.98,
+  "gross_pct": -0.0341,
+  "t_gross": -4.3,
+  "vs_rand_pct": -0.0335,
+  "t_vs_rand": -4.07,
+  "net_2020_22": -0.1888,
+  "net_2023_26": -0.1635,
+  "net_cost2_pct": -0.3141,
+  "win": 0.48,
+  "hold_h_med": 0.85,
+  "long_share": 0.479,
+  "exits": {
+   "1": 17638,
+   "2": 16347
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1438,
+   "BTCUSDT": -0.1869,
+   "DOGEUSDT": -0.1891,
+   "ETHUSDT": -0.1853,
+   "SOLUSDT": -0.1683,
+   "XRPUSDT": -0.1718
+  },
+  "verdict": "失败",
+  "no": 737
+ },
+ "mt5_18841_Nevalyashka": {
+  "n": 7620,
+  "net_pct": -0.2627,
+  "t": -3.2,
+  "gross_pct": -0.1227,
+  "t_gross": -1.49,
+  "vs_rand_pct": -0.0495,
+  "t_vs_rand": -0.51,
+  "net_2020_22": -0.464,
+  "net_2023_26": -0.135,
+  "net_cost2_pct": -0.4027,
+  "win": 0.493,
+  "hold_h_med": 21.38,
+  "long_share": 0.5,
+  "exits": {
+   "1": 3844,
+   "2": 3732,
+   "0": 44
+  },
+  "by_coin": {
+   "BNBUSDT": -0.4134,
+   "BTCUSDT": -0.0452,
+   "DOGEUSDT": -0.1653,
+   "ETHUSDT": -0.1484,
+   "SOLUSDT": -0.3361,
+   "XRPUSDT": -0.4803
+  },
+  "verdict": "失败",
+  "no": 746
+ },
+ "mt5_18893_up3x1Investor": {
+  "n": 653,
+  "net_pct": 0.0457,
+  "t": 0.18,
+  "gross_pct": 0.1857,
+  "t_gross": 0.75,
+  "vs_rand_pct": 0.1185,
+  "t_vs_rand": 0.45,
+  "net_2020_22": 0.488,
+  "net_2023_26": -0.2322,
+  "net_cost2_pct": -0.0943,
+  "win": 0.738,
+  "hold_h_med": 7.72,
+  "long_share": 0.45,
+  "exits": {
+   "2": 481,
+   "1": 171,
+   "0": 1
+  },
+  "by_coin": {
+   "BNBUSDT": -0.0176,
+   "BTCUSDT": 0.1366,
+   "DOGEUSDT": -0.2304,
+   "ETHUSDT": 0.1388,
+   "SOLUSDT": 0.5097,
+   "XRPUSDT": -0.0443
+  },
+  "verdict": "失败",
+  "no": 770
+ },
+ "mt5_19095_Anubis": {
+  "n": 6535,
+  "net_pct": -0.6139,
+  "t": -2.98,
+  "gross_pct": -0.4739,
+  "t_gross": -2.3,
+  "vs_rand_pct": 0.2629,
+  "t_vs_rand": 1.43,
+  "net_2020_22": -0.9569,
+  "net_2023_26": -0.3807,
+  "net_cost2_pct": -0.7539,
+  "win": 0.554,
+  "hold_h_med": 55.28,
+  "long_share": 0.52,
+  "exits": {
+   "1": 2554,
+   "0": 2413,
+   "2": 1568
+  },
+  "by_coin": {
+   "BNBUSDT": -0.5457,
+   "BTCUSDT": -0.354,
+   "DOGEUSDT": -0.9047,
+   "ETHUSDT": -0.4646,
+   "SOLUSDT": -0.7713,
+   "XRPUSDT": -0.6578
+  },
+  "verdict": "失败",
+  "no": 734
+ },
+ "mt5_19467_Billy": {
+  "n": 4834,
+  "net_pct": 0.1066,
+  "t": 0.3,
+  "gross_pct": 0.2466,
+  "t_gross": 0.7,
+  "vs_rand_pct": -0.1844,
+  "t_vs_rand": -0.49,
+  "net_2020_22": 0.5297,
+  "net_2023_26": -0.1778,
+  "net_cost2_pct": -0.0334,
+  "win": 0.859,
+  "hold_h_med": 49.72,
+  "long_share": 1.0,
+  "exits": {
+   "2": 4140,
+   "0": 694
+  },
+  "by_coin": {
+   "BNBUSDT": 0.643,
+   "BTCUSDT": -0.2586,
+   "DOGEUSDT": -0.1608,
+   "ETHUSDT": 0.3668,
+   "SOLUSDT": -0.0155,
+   "XRPUSDT": 0.002
+  },
+  "verdict": "失败",
+  "no": 742
+ },
+ "mt5_19500_20PipsOppositeNHour": {
+  "n": 28764,
+  "net_pct": -0.1164,
+  "t": -3.75,
+  "gross_pct": 0.0236,
+  "t_gross": 0.76,
+  "vs_rand_pct": 0.0105,
+  "t_vs_rand": 0.34,
+  "net_2020_22": -0.0826,
+  "net_2023_26": -0.1401,
+  "net_cost2_pct": -0.2564,
+  "win": 0.574,
+  "hold_h_med": 9.78,
+  "long_share": 0.502,
+  "exits": {
+   "2": 14577,
+   "0": 14187
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1277,
+   "BTCUSDT": -0.1257,
+   "DOGEUSDT": -0.0839,
+   "ETHUSDT": -0.1612,
+   "SOLUSDT": -0.0535,
+   "XRPUSDT": -0.1393
+  },
+  "verdict": "失败",
+  "no": 748
+ },
+ "mt5_19906_DiffTFMA": {
+  "n": 8676,
+  "net_pct": 0.1197,
+  "t": 1.07,
+  "gross_pct": 0.2597,
+  "t_gross": 2.33,
+  "vs_rand_pct": 0.2094,
+  "t_vs_rand": 1.97,
+  "net_2020_22": 0.316,
+  "net_2023_26": -0.0143,
+  "net_cost2_pct": -0.0203,
+  "win": 0.363,
+  "hold_h_med": 32.0,
+  "long_share": 0.5,
+  "exits": {
+   "0": 8676
+  },
+  "by_coin": {
+   "BNBUSDT": 0.0306,
+   "BTCUSDT": -0.0172,
+   "DOGEUSDT": 0.4071,
+   "ETHUSDT": 0.0214,
+   "SOLUSDT": 0.2452,
+   "XRPUSDT": 0.0746
+  },
+  "verdict": "失败",
+  "no": 741
+ },
+ "mt5_19968_InvestSystem45": {
+  "n": 2442,
+  "net_pct": 0.4009,
+  "t": 1.39,
+  "gross_pct": 0.5409,
+  "t_gross": 1.88,
+  "vs_rand_pct": -0.0159,
+  "t_vs_rand": -0.04,
+  "net_2020_22": 0.7601,
+  "net_2023_26": 0.1108,
+  "net_cost2_pct": 0.2609,
+  "win": 0.832,
+  "hold_h_med": 37.58,
+  "long_share": 0.57,
+  "exits": {
+   "2": 2021,
+   "1": 245,
+   "0": 176
+  },
+  "by_coin": {
+   "BNBUSDT": 0.7132,
+   "BTCUSDT": 0.1871,
+   "DOGEUSDT": -0.2661,
+   "ETHUSDT": -0.4573,
+   "SOLUSDT": 0.8874,
+   "XRPUSDT": 1.1678
+  },
+  "verdict": "失败",
+  "no": 730
+ },
+ "mt5_19977_MACDSimpleReshetov": {
+  "n": 14053,
+  "net_pct": 0.066,
+  "t": 0.99,
+  "gross_pct": 0.206,
+  "t_gross": 3.09,
+  "vs_rand_pct": 0.2119,
+  "t_vs_rand": 3.32,
+  "net_2020_22": 0.2096,
+  "net_2023_26": -0.0333,
+  "net_cost2_pct": -0.074,
+  "win": 0.289,
+  "hold_h_med": 16.0,
+  "long_share": 0.5,
+  "exits": {
+   "0": 14053
+  },
+  "by_coin": {
+   "BNBUSDT": -0.0026,
+   "BTCUSDT": -0.0854,
+   "DOGEUSDT": 0.36,
+   "ETHUSDT": 0.0117,
+   "SOLUSDT": 0.0861,
+   "XRPUSDT": 0.0545
+  },
+  "verdict": "失败",
+  "no": 773
+ },
+ "mt5_20132_BHS": {
+  "n": 2096,
+  "net_pct": -0.4977,
+  "t": -4.31,
+  "gross_pct": -0.3577,
+  "t_gross": -3.1,
+  "vs_rand_pct": -0.3184,
+  "t_vs_rand": -2.5,
+  "net_2020_22": -0.7391,
+  "net_2023_26": -0.3522,
+  "net_cost2_pct": -0.6377,
+  "win": 0.474,
+  "hold_h_med": 2.78,
+  "long_share": 0.456,
+  "exits": {
+   "1": 2096
+  },
+  "by_coin": {
+   "BNBUSDT": -0.554,
+   "BTCUSDT": -0.2411,
+   "DOGEUSDT": -0.698,
+   "ETHUSDT": -0.1571,
+   "SOLUSDT": -0.6784,
+   "XRPUSDT": -0.7426
+  },
+  "verdict": "失败",
+  "no": 740
+ },
+ "mt5_20149_Hans123Trader": {
+  "n": 8297,
+  "net_pct": -0.0391,
+  "t": -0.57,
+  "gross_pct": 0.1009,
+  "t_gross": 1.48,
+  "vs_rand_pct": 0.0078,
+  "t_vs_rand": 0.1,
+  "net_2020_22": 0.0381,
+  "net_2023_26": -0.094,
+  "net_cost2_pct": -0.1791,
+  "win": 0.777,
+  "hold_h_med": 5.0,
+  "long_share": 0.548,
+  "exits": {
+   "1": 7982,
+   "2": 313,
+   "0": 2
+  },
+  "by_coin": {
+   "BNBUSDT": 0.0941,
+   "BTCUSDT": -0.2716,
+   "DOGEUSDT": -0.0437,
+   "ETHUSDT": -0.0314,
+   "SOLUSDT": -0.0356,
+   "XRPUSDT": 0.0622
+  },
+  "verdict": "失败",
+  "no": 772
+ },
+ "mt5_20194_TrendRDS": {
+  "n": 24883,
+  "net_pct": -0.0741,
+  "t": -1.27,
+  "gross_pct": 0.0659,
+  "t_gross": 1.13,
+  "vs_rand_pct": 0.0422,
+  "t_vs_rand": 0.69,
+  "net_2020_22": -0.0664,
+  "net_2023_26": -0.0794,
+  "net_cost2_pct": -0.2141,
+  "win": 0.358,
+  "hold_h_med": 15.12,
+  "long_share": 0.513,
+  "exits": {
+   "0": 10266,
+   "1": 10013,
+   "2": 4604
+  },
+  "by_coin": {
+   "BNBUSDT": -0.0778,
+   "BTCUSDT": -0.1123,
+   "DOGEUSDT": 0.0073,
+   "ETHUSDT": -0.0366,
+   "SOLUSDT": -0.1608,
+   "XRPUSDT": -0.0657
+  },
+  "verdict": "失败",
+  "no": 728
+ },
+ "mt5_20397_Hans123v2": {
+  "n": 8262,
+  "net_pct": -0.0472,
+  "t": -0.72,
+  "gross_pct": 0.0928,
+  "t_gross": 1.42,
+  "vs_rand_pct": 0.0349,
+  "t_vs_rand": 0.49,
+  "net_2020_22": 0.0001,
+  "net_2023_26": -0.0808,
+  "net_cost2_pct": -0.1872,
+  "win": 0.777,
+  "hold_h_med": 4.09,
+  "long_share": 0.547,
+  "exits": {
+   "1": 7981,
+   "2": 279,
+   "0": 2
+  },
+  "by_coin": {
+   "BNBUSDT": 0.0441,
+   "BTCUSDT": -0.242,
+   "DOGEUSDT": -0.0475,
+   "ETHUSDT": -0.0357,
+   "SOLUSDT": -0.0349,
+   "XRPUSDT": 0.0415
+  },
+  "verdict": "失败",
+  "no": 765
+ },
+ "mt5_20635_TwoBarsComparison": {
+  "n": 350128,
+  "net_pct": -0.1549,
+  "t": -35.33,
+  "gross_pct": -0.0149,
+  "t_gross": -3.41,
+  "vs_rand_pct": -0.0169,
+  "t_vs_rand": -3.84,
+  "net_2020_22": -0.1572,
+  "net_2023_26": -0.1534,
+  "net_cost2_pct": -0.2949,
+  "win": 0.377,
+  "hold_h_med": 1.48,
+  "long_share": 0.508,
+  "exits": {
+   "0": 237658,
+   "1": 112444,
+   "2": 26
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1482,
+   "BTCUSDT": -0.1459,
+   "DOGEUSDT": -0.17,
+   "ETHUSDT": -0.1513,
+   "SOLUSDT": -0.1544,
+   "XRPUSDT": -0.161
+  },
+  "verdict": "失败",
+  "no": 766
+ },
+ "mt5_20671_Spasm": {
+  "n": 4338,
+  "net_pct": -0.0485,
+  "t": -0.33,
+  "gross_pct": 0.0915,
+  "t_gross": 0.63,
+  "vs_rand_pct": -0.1563,
+  "t_vs_rand": -1.08,
+  "net_2020_22": 0.0695,
+  "net_2023_26": -0.1273,
+  "net_cost2_pct": -0.1885,
+  "win": 0.234,
+  "hold_h_med": 22.32,
+  "long_share": 0.5,
+  "exits": {
+   "1": 2877,
+   "0": 1461
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1748,
+   "BTCUSDT": -0.1038,
+   "DOGEUSDT": -0.239,
+   "ETHUSDT": 0.2861,
+   "SOLUSDT": -0.0412,
+   "XRPUSDT": -0.0429
+  },
+  "verdict": "失败",
+  "no": 756
+ },
+ "mt5_20679_Surefirething": {
+  "n": 242972,
+  "net_pct": -0.1056,
+  "t": -9.37,
+  "gross_pct": -0.0199,
+  "t_gross": -1.77,
+  "vs_rand_pct": -0.0241,
+  "t_vs_rand": -2.06,
+  "net_2020_22": -0.1038,
+  "net_2023_26": -0.1069,
+  "net_cost2_pct": -0.1913,
+  "win": 0.515,
+  "hold_h_med": 8.75,
+  "long_share": 0.512,
+  "exits": {
+   "0": 163656,
+   "1": 58432,
+   "2": 20884
+  },
+  "by_coin": {
+   "BNBUSDT": -0.101,
+   "BTCUSDT": -0.1144,
+   "DOGEUSDT": -0.1191,
+   "ETHUSDT": -0.1275,
+   "SOLUSDT": -0.087,
+   "XRPUSDT": -0.0842
+  },
+  "verdict": "失败",
+  "no": 762
+ },
+ "mt5_20815_NightFlatTrade": {
+  "n": 8626,
+  "net_pct": -0.1302,
+  "t": -4.29,
+  "gross_pct": 0.0098,
+  "t_gross": 0.32,
+  "vs_rand_pct": 0.0029,
+  "t_vs_rand": 0.09,
+  "net_2020_22": -0.0607,
+  "net_2023_26": -0.1866,
+  "net_cost2_pct": -0.2702,
+  "win": 0.318,
+  "hold_h_med": 2.6,
+  "long_share": 0.47,
+  "exits": {
+   "1": 8168,
+   "2": 451,
+   "0": 7
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1535,
+   "BTCUSDT": -0.1342,
+   "DOGEUSDT": -0.1855,
+   "ETHUSDT": -0.0591,
+   "SOLUSDT": -0.1651,
+   "XRPUSDT": -0.0908
+  },
+  "verdict": "失败",
+  "no": 755
+ },
+ "mt5_20847_ModifiedMA": {
+  "n": 27922,
+  "net_pct": -0.1083,
+  "t": -8.43,
+  "gross_pct": 0.0317,
+  "t_gross": 2.47,
+  "vs_rand_pct": 0.0374,
+  "t_vs_rand": 2.7,
+  "net_2020_22": -0.1093,
+  "net_2023_26": -0.1076,
+  "net_cost2_pct": -0.2483,
+  "win": 0.256,
+  "hold_h_med": 2.32,
+  "long_share": 0.497,
+  "exits": {
+   "1": 12441,
+   "0": 9263,
+   "2": 6218
+  },
+  "by_coin": {
+   "BNBUSDT": -0.0896,
+   "BTCUSDT": -0.1364,
+   "DOGEUSDT": -0.1316,
+   "ETHUSDT": -0.1048,
+   "SOLUSDT": -0.057,
+   "XRPUSDT": -0.1241
+  },
+  "verdict": "失败",
+  "no": 751
+ },
+ "mt5_21348_cloudxsTrade2": {
+  "n": 12399,
+  "net_pct": -0.1954,
+  "t": -6.19,
+  "gross_pct": -0.0554,
+  "t_gross": -1.75,
+  "vs_rand_pct": -0.0448,
+  "t_vs_rand": -1.15,
+  "net_2020_22": -0.2207,
+  "net_2023_26": -0.1779,
+  "net_cost2_pct": -0.3354,
+  "win": 0.821,
+  "hold_h_med": 4.72,
+  "long_share": 0.464,
+  "exits": {
+   "2": 10194,
+   "1": 2204,
+   "0": 1
+  },
+  "by_coin": {
+   "BNBUSDT": -0.2091,
+   "BTCUSDT": -0.1499,
+   "DOGEUSDT": -0.1842,
+   "ETHUSDT": -0.2073,
+   "SOLUSDT": -0.1154,
+   "XRPUSDT": -0.3029
+  },
+  "verdict": "失败",
+  "no": 763
+ },
+ "mt5_22021_Daydream": {
+  "n": 45926,
+  "net_pct": -0.2782,
+  "t": -1.56,
+  "gross_pct": -0.1382,
+  "t_gross": -0.77,
+  "vs_rand_pct": 0.1277,
+  "t_vs_rand": 0.83,
+  "net_2020_22": -0.309,
+  "net_2023_26": -0.2569,
+  "net_cost2_pct": -0.4182,
+  "win": 0.655,
+  "hold_h_med": 32.49,
+  "long_share": 0.456,
+  "exits": {
+   "0": 39653,
+   "2": 6273
+  },
+  "by_coin": {
+   "BNBUSDT": -0.0855,
+   "BTCUSDT": -0.1298,
+   "DOGEUSDT": -1.2749,
+   "ETHUSDT": -0.2227,
+   "SOLUSDT": 0.2679,
+   "XRPUSDT": -0.3749
+  },
+  "verdict": "失败",
+  "no": 745
+ },
+ "mt5_22098_Ketty": {
+  "n": 264,
+  "net_pct": -0.7193,
+  "t": -1.51,
+  "gross_pct": -0.5793,
+  "t_gross": -1.22,
+  "vs_rand_pct": -0.464,
+  "t_vs_rand": -0.99,
+  "net_2020_22": -1.4171,
+  "net_2023_26": -0.3583,
+  "net_cost2_pct": -0.8593,
+  "win": 0.261,
+  "hold_h_med": 16.43,
+  "long_share": 0.386,
+  "exits": {
+   "1": 195,
+   "2": 69
+  },
+  "by_coin": {
+   "BNBUSDT": -1.4374,
+   "BTCUSDT": -0.354,
+   "DOGEUSDT": 1.2665,
+   "ETHUSDT": -1.5679,
+   "SOLUSDT": -0.5656,
+   "XRPUSDT": -0.9305
+  },
+  "verdict": "失败",
+  "no": 754
+ },
+ "mt5_22142_RollbackSystem": {
+  "n": 2918,
+  "net_pct": -0.2678,
+  "t": -1.45,
+  "gross_pct": -0.1278,
+  "t_gross": -0.69,
+  "vs_rand_pct": -0.2475,
+  "t_vs_rand": -1.05,
+  "net_2020_22": -0.5868,
+  "net_2023_26": -0.0626,
+  "net_cost2_pct": -0.4078,
+  "win": 0.483,
+  "hold_h_med": 42.03,
+  "long_share": 0.395,
+  "exits": {
+   "1": 1497,
+   "2": 1393,
+   "0": 28
+  },
+  "by_coin": {
+   "BNBUSDT": -0.4957,
+   "BTCUSDT": -0.1364,
+   "DOGEUSDT": -0.0065,
+   "ETHUSDT": -0.2376,
+   "SOLUSDT": -0.4851,
+   "XRPUSDT": -0.178
+  },
+  "verdict": "失败",
+  "no": 736
+ },
+ "mt5_22384_BARS_Alligator": {
+  "n": 6722,
+  "net_pct": -0.2391,
+  "t": -3.15,
+  "gross_pct": -0.0991,
+  "t_gross": -1.31,
+  "vs_rand_pct": -0.0175,
+  "t_vs_rand": -0.24,
+  "net_2020_22": -0.1251,
+  "net_2023_26": -0.3214,
+  "net_cost2_pct": -0.3791,
+  "win": 0.893,
+  "hold_h_med": 4.8,
+  "long_share": 0.499,
+  "exits": {
+   "1": 6143,
+   "0": 579
+  },
+  "by_coin": {
+   "BNBUSDT": -0.2021,
+   "BTCUSDT": -0.205,
+   "DOGEUSDT": -0.2504,
+   "ETHUSDT": -0.2302,
+   "SOLUSDT": -0.3243,
+   "XRPUSDT": -0.2331
+  },
+  "verdict": "失败",
+  "no": 739
+ },
+ "mt5_23086_ExecuterAC": {
+  "n": 67445,
+  "net_pct": -0.158,
+  "t": -14.11,
+  "gross_pct": -0.018,
+  "t_gross": -1.61,
+  "vs_rand_pct": -0.0177,
+  "t_vs_rand": -1.56,
+  "net_2020_22": -0.1761,
+  "net_2023_26": -0.1454,
+  "net_cost2_pct": -0.298,
+  "win": 0.361,
+  "hold_h_med": 3.0,
+  "long_share": 0.498,
+  "exits": {
+   "0": 64291,
+   "2": 2572,
+   "1": 582
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1609,
+   "BTCUSDT": -0.1403,
+   "DOGEUSDT": -0.1783,
+   "ETHUSDT": -0.148,
+   "SOLUSDT": -0.1476,
+   "XRPUSDT": -0.1733
+  },
+  "verdict": "失败",
+  "no": 759
+ },
+ "mt5_23108_EFriday": {
+  "n": 16056,
+  "net_pct": -0.1864,
+  "t": -5.72,
+  "gross_pct": -0.0464,
+  "t_gross": -1.42,
+  "vs_rand_pct": -0.0621,
+  "t_vs_rand": -1.79,
+  "net_2020_22": -0.2328,
+  "net_2023_26": -0.1529,
+  "net_cost2_pct": -0.3264,
+  "win": 0.815,
+  "hold_h_med": 6.08,
+  "long_share": 0.502,
+  "exits": {
+   "1": 15999,
+   "2": 52,
+   "0": 5
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1827,
+   "BTCUSDT": -0.1791,
+   "DOGEUSDT": -0.2612,
+   "ETHUSDT": -0.1953,
+   "SOLUSDT": -0.0722,
+   "XRPUSDT": -0.2249
+  },
+  "verdict": "失败",
+  "no": 771
+ },
+ "mt5_23628_BackKick": {
+  "n": 2612,
+  "net_pct": 0.1016,
+  "t": 0.5,
+  "gross_pct": 0.2416,
+  "t_gross": 1.18,
+  "vs_rand_pct": -0.5426,
+  "t_vs_rand": -2.05,
+  "net_2020_22": 0.1904,
+  "net_2023_26": 0.0347,
+  "net_cost2_pct": -0.0384,
+  "win": 0.305,
+  "hold_h_med": 79.5,
+  "long_share": 0.5,
+  "exits": {
+   "1": 1779,
+   "2": 640,
+   "0": 193
+  },
+  "by_coin": {
+   "BNBUSDT": -0.3448,
+   "BTCUSDT": 0.0739,
+   "DOGEUSDT": 0.3091,
+   "ETHUSDT": 0.102,
+   "SOLUSDT": 0.9559,
+   "XRPUSDT": -0.3919
+  },
+  "verdict": "失败",
+  "no": 764
+ },
+ "mt5_2415_JKSynchro": {
+  "n": 81653,
+  "net_pct": -0.2673,
+  "t": -3.98,
+  "gross_pct": -0.1273,
+  "t_gross": -1.9,
+  "vs_rand_pct": -0.0522,
+  "t_vs_rand": -0.75,
+  "net_2020_22": -0.3162,
+  "net_2023_26": -0.234,
+  "net_cost2_pct": -0.4073,
+  "win": 0.701,
+  "hold_h_med": 17.3,
+  "long_share": 0.467,
+  "exits": {
+   "1": 81457,
+   "0": 162,
+   "2": 34
+  },
+  "by_coin": {
+   "BNBUSDT": -0.209,
+   "BTCUSDT": -0.2117,
+   "DOGEUSDT": -0.5001,
+   "ETHUSDT": -0.1041,
+   "SOLUSDT": -0.2811,
+   "XRPUSDT": -0.3259
+  },
+  "verdict": "失败",
+  "no": 767
+ },
+ "mt5_47664_SimplePendingTime": {
+  "n": 7838,
+  "net_pct": -0.1856,
+  "t": -8.21,
+  "gross_pct": -0.0456,
+  "t_gross": -2.01,
+  "vs_rand_pct": -0.0454,
+  "t_vs_rand": -1.99,
+  "net_2020_22": -0.2383,
+  "net_2023_26": -0.1558,
+  "net_cost2_pct": -0.3256,
+  "win": 0.324,
+  "hold_h_med": 0.43,
+  "long_share": 0.455,
+  "exits": {
+   "0": 7430,
+   "1": 408
+  },
+  "by_coin": {
+   "BNBUSDT": -0.1687,
+   "BTCUSDT": -0.1985,
+   "DOGEUSDT": -0.203,
+   "ETHUSDT": -0.2151,
+   "SOLUSDT": -0.1699,
+   "XRPUSDT": -0.1506
+  },
+  "verdict": "失败",
+  "no": 735
+ },
+ "mt5_73674_TurnaroundTuesday": {
+  "n": 2084,
+  "net_pct": -0.1742,
+  "t": -1.42,
+  "gross_pct": -0.0342,
+  "t_gross": -0.28,
+  "vs_rand_pct": -0.0631,
+  "t_vs_rand": -0.49,
+  "net_2020_22": -0.438,
+  "net_2023_26": 0.0089,
+  "net_cost2_pct": -0.3142,
+  "win": 0.45,
+  "hold_h_med": 22.0,
+  "long_share": 0.495,
+  "exits": {
+   "0": 1156,
+   "1": 790,
+   "2": 138
+  },
+  "by_coin": {
+   "BNBUSDT": -0.3298,
+   "BTCUSDT": 0.0093,
+   "DOGEUSDT": -0.3915,
+   "ETHUSDT": -0.0405,
+   "SOLUSDT": -0.0085,
+   "XRPUSDT": -0.2861
+  },
+  "verdict": "失败",
+  "no": 768
+ },
+ "mt5_75002_AegisQuantumLite": {
+  "n": 5525,
+  "net_pct": 0.1146,
+  "t": 0.77,
+  "gross_pct": 0.2546,
+  "t_gross": 1.71,
+  "vs_rand_pct": -0.0332,
+  "t_vs_rand": -0.25,
+  "net_2020_22": 0.4113,
+  "net_2023_26": -0.0702,
+  "net_cost2_pct": -0.0254,
+  "win": 0.527,
+  "hold_h_med": 30.88,
+  "long_share": 0.523,
+  "exits": {
+   "2": 2893,
+   "1": 2589,
+   "0": 43
+  },
+  "by_coin": {
+   "BNBUSDT": -0.0562,
+   "BTCUSDT": 0.1299,
+   "DOGEUSDT": 0.2732,
+   "ETHUSDT": 0.1578,
+   "SOLUSDT": 0.1426,
+   "XRPUSDT": 0.0646
+  },
+  "verdict": "失败",
+  "no": 738
+ }
+}

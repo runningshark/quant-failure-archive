@@ -1,0 +1,202 @@
+[
+ {
+  "id": "17022",
+  "plat": "mt5",
+  "title": "PROphet",
+  "status": "不测",
+  "reason": "和已测 mt4 8595 PROphet 重复：感知器公式、参数(x1..x4/y1..y4/slb/sls)、10–18 点开仓、18 点后平、移动止损都一样；MT5 移植唯一差别是 bug：持仓时不 return，每根新 K 线对每笔持仓再开一笔同向单（持仓数按指数增长），照字面就成了加仓策略，不测",
+  "func": null
+ },
+ {
+  "id": "16949",
+  "plat": "mt5",
+  "title": "CrossMA",
+  "status": "不测",
+  "reason": "和已测 mt4 7740 CrossMA 重复（MT5 移植，SMA4/SMA12 交叉、ATR6 止损、反向交叉平仓，默认参数一样）",
+  "func": null
+ },
+ {
+  "id": "17502",
+  "plat": "mt5",
+  "title": "模糊逻辑",
+  "status": "测",
+  "reason": "Gator/WPR/AC/DeMarker 模糊打分，<0.25 买 >0.75 卖，止损60止盈20；照字面几个 bug 使它永远只买",
+  "func": "X17502"
+ },
+ {
+  "id": "18575",
+  "plat": "mt5",
+  "title": "N Candles v3",
+  "status": "不测",
+  "reason": "和已测 mt5 18609 N Candles v4 重复：v4 只是加了净额账户的处理，锁仓账户下规则（连续3根同色、每方向最多2笔、止损止盈50、开盘移动10/4）和 v3 完全一样",
+  "func": null
+ },
+ {
+  "id": "62811",
+  "plat": "mt5",
+  "title": "Close All Orders",
+  "status": "不测",
+  "reason": "纯工具：图表按钮一键平所有仓位和挂单，没有交易逻辑",
+  "func": null
+ },
+ {
+  "id": "19936",
+  "plat": "mt5",
+  "title": "Ambush",
+  "status": "不测",
+  "reason": "tick 级剥头皮：现价上下 1 点挂止损单、每秒跟价移动，按账户浮盈/浮亏金额全平",
+  "func": null
+ },
+ {
+  "id": "26947",
+  "plat": "mt4",
+  "title": "VR Locker Lite - 基于正向锁的交易策略",
+  "status": "不测",
+  "reason": "正向锁仓+马丁：多空同时开，逆势每 200 点加倍手数加仓，按均价设止盈，网格/加倍策略",
+  "func": null
+ },
+ {
+  "id": "48137",
+  "plat": "mt5",
+  "title": "指数测试仪",
+  "status": "测",
+  "reason": "每个服务器日 01:30 买入、23:30 平，只做多，每天一笔",
+  "func": "X48137"
+ },
+ {
+  "id": "17288",
+  "plat": "mt5",
+  "title": "MA Reverse",
+  "status": "不测",
+  "reason": "按 tick 计数（连续 150 个 tick 在 SMA14 一侧就逆向开仓），tick 级逻辑无法换成 K 线",
+  "func": null
+ },
+ {
+  "id": "75002",
+  "plat": "mt5",
+  "title": "Aegis Quantum Lite",
+  "status": "测",
+  "reason": "已收盘 EMA9/21 方向 + RSI14 过滤（买>48 卖<52），新 K 线开盘空仓才开，止损止盈各50点（500÷10）",
+  "func": "X75002"
+ },
+ {
+  "id": "20132",
+  "plat": "mt5",
+  "title": "BHS 系统",
+  "status": "测",
+  "reason": "开盘价相对 AMA(15,2,30) 在上/下方 → 在上/下一个50点整数位挂止损单，1 小时过期，止损30，开盘移动10/1",
+  "func": "X20132"
+ },
+ {
+  "id": "21387",
+  "plat": "mt5",
+  "title": "Arttrader_v1_5",
+  "status": "不测",
+  "reason": "和已测 mt4 7654 Arttrader_v1_5 重复（MT5 移植，EMA11(开)斜率、K线形态、大跳空过滤、止损止盈和默认参数一样）",
+  "func": null
+ },
+ {
+  "id": "22021",
+  "plat": "mt5",
+  "title": "Daydream",
+  "status": "测",
+  "reason": "跌破/涨破前25根通道就逆向开仓（每根最多一笔、可叠加），虚拟止盈50点；和已测 mt4 7664 止盈与持仓规则不同",
+  "func": "X22021"
+ },
+ {
+  "id": "18886",
+  "plat": "mt5",
+  "title": "新随机数",
+  "status": "不测",
+  "reason": "默认按随机数决定买卖方向（随机方向开单一律不测）",
+  "func": null
+ },
+ {
+  "id": "18294",
+  "plat": "mt5",
+  "title": "cheduecoglioni",
+  "status": "测",
+  "reason": "一直在场，止损止盈各10点，平仓后立刻反向开下一笔（机械交替，不是随机）",
+  "func": "X18294"
+ },
+ {
+  "id": "71119",
+  "plat": "mt5",
+  "title": "ASQ FlowDesk One Click Execution Position Management Panel",
+  "status": "不测",
+  "reason": "纯交易面板（一键下单、分批止盈、移动止损、保本），没有开仓信号",
+  "func": null
+ },
+ {
+  "id": "17162",
+  "plat": "mt5",
+  "title": "WOC.0.1.2",
+  "status": "不测",
+  "reason": "tick 级：按秒计时统计连续上涨/下跌 tick 数开仓，无法换成 K 线",
+  "func": null
+ },
+ {
+  "id": "23086",
+  "plat": "mt5",
+  "title": "Executer AC",
+  "status": "测",
+  "reason": "AC 指标正负区间连续升降开仓，AC 反向平仓，止损止盈各50点",
+  "func": "X23086"
+ },
+ {
+  "id": "16782",
+  "plat": "mt5",
+  "title": "Exp_GStop",
+  "status": "不测",
+  "reason": "纯工具：所有持仓总盈亏超过设定金额就全平，没有开仓逻辑",
+  "func": null
+ },
+ {
+  "id": "21348",
+  "plat": "mt5",
+  "title": "云交易 2",
+  "status": "测",
+  "reason": "随机指标(5,3,3)超买超卖交叉或连续两个同向分形开仓，每天一笔，止损50、浮盈10点平",
+  "func": "X21348"
+ },
+ {
+  "id": "20635",
+  "plat": "mt5",
+  "title": "TwoBarsComparison",
+  "status": "测",
+  "reason": "开盘价比前两根开盘价高就开多并平空（反之开空），每根都开可叠加，止损40止盈140，保本10/5，移动10/10",
+  "func": "X20635"
+ },
+ {
+  "id": "17079",
+  "plat": "mt5",
+  "title": "Universum 3.0",
+  "status": "不测",
+  "reason": "和已测 mt4 7999 Universum 3.0 重复（MT5 移植，DeMarker(10)>0.5 买否则卖，止损止盈50，亏损加倍手数，默认参数一样）",
+  "func": null
+ },
+ {
+  "id": "77167",
+  "plat": "mt5",
+  "title": "PulseStrike Scalper - Statistical Burst Detection EA",
+  "status": "不测",
+  "reason": "秒级 tick 剥头皮：4 秒窗口价格变动的 z 分数突发检测",
+  "func": null
+ },
+ {
+  "id": "17236",
+  "plat": "mt5",
+  "title": "Altarius RSI 随机震荡",
+  "status": "不测",
+  "reason": "和已测 mt4 8311 AltariusRSIxampnSTOH 重复（MT5 移植，两个随机指标+RSI3，开平仓条件和默认参数一样）",
+  "func": null
+ },
+ {
+  "id": "17910",
+  "plat": "mt5",
+  "title": "Exp_CloseAllPositionsByTime",
+  "status": "不测",
+  "reason": "纯工具：到指定时间平掉所有仓位，没有开仓逻辑",
+  "func": null
+ }
+]

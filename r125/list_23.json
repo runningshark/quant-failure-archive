@@ -1,0 +1,255 @@
+[
+ {
+  "plat": "mt5",
+  "id": "17544",
+  "title": "Eugene",
+  "downloads": 1810,
+  "files": [
+   "src5/17544_Eugene.mq5"
+  ],
+  "desc": "分析第 0, 1, 2 和 3 根柱线的 OHLC。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Eugene&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "20461",
+  "title": "maximus_vX lite",
+  "downloads": 1780,
+  "files": [
+   "src5/20461_maximus_vX_lite.mq5"
+  ],
+  "desc": "利用等级进行交易的智能系统。 每种类型 (买入和卖出) 它可以最多有两笔持仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;maximus_vX lite&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "17115",
+  "title": "MACDCCI",
+  "downloads": 1760,
+  "files": [
+   "src5/17115_MACDCCI.mq5"
+  ],
+  "desc": "操作基于两个指标: iCCI (商品通道指数, CCI) 和 iMACD (移动均线聚合/离散, MACD)。OnTradeTransaction()。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACDCCI&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17009",
+  "title": "escape",
+  "downloads": 1755,
+  "files": [
+   "src5/17009_escape.mq5"
+  ],
+  "desc": "智能交易系统基于两条 M5 时间帧的 iMA 进行交易: iMA(5) 和 iMA(4)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;escape&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "16855",
+  "title": "Exp_RSI",
+  "downloads": 1738,
+  "files": [
+   "src5/16855_Exp_RSI.mq5",
+   "src5/16855_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 RSI 的最简单的 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_RSI&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "17348",
+  "title": "Bull vs Medved",
+  "downloads": 1725,
+  "files": [
+   "src5/17348_Bull_vs_Medved.mq5"
+  ],
+  "desc": "智能交易系统基于简单的蜡烛组合制订交易决策。它设计用于 H4 周期。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Bull vs Medved&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17277",
+  "title": "Lucky",
+  "downloads": 1718,
+  "files": [
+   "src5/17277_Lucky.mq5"
+  ],
+  "desc": "一个订单分时EA交易。它比较前一订单分时的价格与当前的价格。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Lucky&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "17282",
+  "title": "固定保证金资金",
+  "downloads": 1697,
+  "files": [
+   "src5/17282_Money_Fixed_Margin.mq5"
+  ],
+  "desc": "用于计算在固定保证金水平的条件下手数值的实例。也就是说，如果您指定 10%, 保证金为可用保证金10%的仓位就会建立。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;固定保证金资金&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "18455",
+  "title": "VLT_TRADER",
+  "downloads": 1666,
+  "files": [
+   "src5/18455_VLT_TRADER.mq5"
+  ],
+  "desc": "本交易系统是基于波动性压缩的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;VLT_TRADER&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "22384",
+  "title": "BARS Alligator",
+  "downloads": 1657,
+  "files": [
+   "src5/22384_BARS_Alligator.mq5"
+  ],
+  "desc": "这个EA交易是基于 iAlligator (鳄鱼) 指标的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BARS Alligator&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "16868",
+  "title": "Exp_Fishing",
+  "downloads": 1644,
+  "files": [
+   "src5/16868_Exp_Fishing.mq5",
+   "src5/16868_TradeAlgorithms.mqh"
+  ],
+  "desc": "本 EA 交易按照当前烛形的方向建立初始仓位，并且在利润点数达到输入参数中指定的固定点数阈值后会加仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Fishing&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "18311",
+  "title": "布林带的 N 个仓位",
+  "downloads": 1631,
+  "files": [
+   "src5/18311_Bollinger_Bands_N_positions.mq5"
+  ],
+  "desc": "信号是根据 iBands，即布林带指标生成的，当收到信号时，就关闭反向的仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;布林带的 N 个仓位&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "18841",
+  "title": "Nevalyashka",
+  "downloads": 1613,
+  "files": [
+   "src5/18841_Nevalyashka.mq5"
+  ],
+  "desc": "我们建立一个新的与之前方向相反的仓位，输入参数只包含止损，获利和最小手数。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Nevalyashka&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "19500",
+  "title": "20 Pips Opposite Last N Hour Trend",
+  "downloads": 1547,
+  "files": [
+   "src5/19500_20_Pips_Opposite_Last_N_Hour_Trend.mq5"
+  ],
+  "desc": "与 N 小时前的趋势方向逆势交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;20 Pips Opposite Last N Hour Trend&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "16787",
+  "title": "OpenTicks",
+  "downloads": 1540,
+  "files": [
+   "src5/16787_OpenTicks.mq5",
+   "src5/16787_PartialClosing.mqh"
+  ],
+  "desc": "非指标系统，基于前四个柱的分析。实现了部分平仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;OpenTicks&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "16983",
+  "title": "Stoch",
+  "downloads": 1533,
+  "files": [
+   "src5/16983_Stoch.mq5"
+  ],
+  "desc": "使用限价卖出和限价买入挂单进行交易。在 23:59 时移除所有订单并平仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Stoch&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "20671",
+  "title": "痉挛 (Spasm)",
+  "downloads": 1505,
+  "files": [
+   "src5/20671_Spasm.mq5"
+  ],
+  "desc": "一套基于检测行情波动性的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;痉挛 (Spasm)&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "21343",
+  "title": "Exp_GStop_Tm",
+  "downloads": 1490,
+  "files": [
+   "src5/21343_Exp_GStop_Tm.mq5"
+  ],
+  "desc": "一款负责平仓的智能交易系统，在这些情况下运行: 所有持仓的总盈利超过输入中指定的止盈级别，所有持仓的总亏损超过输入中指定的止损级别，或者所有持仓超出设置中指定的时间间隔而需要平仓 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_GStop_Tm&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "16759",
+  "title": "Exp_GStopLoss",
+  "downloads": 1487,
+  "files": [
+   "src5/16759_Exp_GStopLoss.mq5"
+  ],
+  "desc": "本EA交易在总亏损超过预先定义的限制时关闭所有仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_GStopLoss&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "74379",
+  "title": "SteepMA 陡峭均线趋势 EA",
+  "downloads": 1471,
+  "files": [
+   "src5/74379_SteepMA.mq5"
+  ],
+  "desc": "SteepMA V0.7 是一套以「均线陡峭度」为核心入场依据的趋势跟踪 EA，通过量化趋势强度筛选高确定性行情，配合逐级收紧的动态止损体系锁定利润，同时内置 SQLite 数据库实现交易全链路数据可追溯。(代码为了通过审核有所删减) - 在MQL5代码库免费下载MetaTrader 5的&#x27;SteepMA 陡峭均线趋势 EA&#x27; (&#x27;BigBoyka&#x27;)EA, 2026.06.26"
+ },
+ {
+  "plat": "mt5",
+  "id": "20668",
+  "title": "PLC (最后一根蜡烛的渗透)",
+  "downloads": 1438,
+  "files": [
+   "src5/20668_PLC.mq5"
+  ],
+  "desc": "在 5分钟的时间帧上放置 Buy Stop 和 Sell Stop 挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;PLC (最后一根蜡烛的渗透)&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "73674",
+  "title": "001 - Turnaround Tuesday",
+  "downloads": 1385,
+  "files": [
+   "src5/73674_001-Turnaround-Tuesday.mq5"
+  ],
+  "desc": "用于测试“周二反转”假说的专家顾问（EA）。&#xA;如果周一收盘呈看涨走势，则在周二开仓做空；如果周一收盘呈看跌走势，则开仓做多。该EA支持基于ATR的过滤器、基于ATR的止损和止盈水平，以及采用固定手数或风险百分比进行仓位管理。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;001 - Turnaround Tuesday&#x27; (&#x27;dj_ermoloff&#x27;)EA, 2026.07.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "18893",
+  "title": "up3x1 Investor",
+  "downloads": 1365,
+  "files": [
+   "src5/18893_up3x1_Investor.mq5"
+  ],
+  "desc": "烛形大小分析，交易系统的想法是: 烛形的参数在新闻发布后会受影响. - 在MQL5代码库免费下载MetaTrader 5的&#x27;up3x1 Investor&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "17112",
+  "title": "ExpHAWaves",
+  "downloads": 1344,
+  "files": [
+   "src5/17112_ExpHAWaves.mq5"
+  ],
+  "desc": "ExpHAWaves 是一个 MetaTrader 5 的 EA 交易，它是基于 Heiken Ashi 和 StepUpDown 指标的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ExpHAWaves&#x27; (&#x27;3rjfx&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "17044",
+  "title": "ExpPricePosition",
+  "downloads": 1322,
+  "files": [
+   "src5/17044_ExpPricePosition.mq5"
+  ],
+  "desc": "ExpPricePosition 是一个基于 PricePosition 和 StepUpDown 指标的 MetaTrader 5 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ExpPricePosition&#x27; (&#x27;3rjfx&#x27;)EA, 2017.04.21"
+ }
+]

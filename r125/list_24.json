@@ -1,0 +1,253 @@
+[
+ {
+  "plat": "mt5",
+  "id": "19177",
+  "title": "Locker",
+  "downloads": 1802,
+  "files": [
+   "src5/19177_Locker.mq5"
+  ],
+  "desc": "锁定仓位的EA交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Locker&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "20166",
+  "title": "Alexav SpeedUp M1",
+  "downloads": 1778,
+  "files": [
+   "src5/20166_Alexav_SpeedUp_M1.mq5"
+  ],
+  "desc": "同时打开两个相对的位置。 尾随停止。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Alexav SpeedUp M1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "18904",
+  "title": "反向交易",
+  "downloads": 1759,
+  "files": [
+   "src5/18904_Opposite_trade.mq5"
+  ],
+  "desc": "建立与之前关闭仓位相反方向的仓位，交易是在 OnTradeTransaction 函数中处理的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;反向交易&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "16760",
+  "title": "Exp_GTakeProfit",
+  "downloads": 1753,
+  "files": [
+   "src5/16760_Exp_GTakeProfit.mq5"
+  ],
+  "desc": "本EA交易在总利润超过预先定义的限制时关闭所有仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_GTakeProfit&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "16686",
+  "title": "DayTrading",
+  "downloads": 1736,
+  "files": [
+   "src5/16686_DayTrading.mq5"
+  ],
+  "desc": "扩展使用标准库并统一了从 iMACD, iStochastic, iSAR 和 iMomentum 指标中取得数据的代码。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;DayTrading&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "11637",
+  "title": "交易策略正面或反面 (Heads or Tails)",
+  "downloads": 1721,
+  "files": [
+   "src5/11637_VR_Heads_or_Tails.mq5"
+  ],
+  "desc": "经典版本的正面或反面交易策略与分析信号块代码。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;交易策略正面或反面 (Heads or Tails)&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.01.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "18739",
+  "title": "Multi Arbitration 1.000",
+  "downloads": 1710,
+  "files": [
+   "src5/18739_Multi_Arbitration_1_000.mq5"
+  ],
+  "desc": "以较低的价格买入证券(建立买入仓位), 以较高的价格卖出证券 (建立卖出仓位)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Multi Arbitration 1.000&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "22142",
+  "title": "Rollback 系统",
+  "downloads": 1686,
+  "files": [
+   "src5/22142_Rollback_system.mq5"
+  ],
+  "desc": "为前一天定义通道宽度。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Rollback 系统&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "20501",
+  "title": "价格脉动",
+  "downloads": 1665,
+  "files": [
+   "src5/20501_Price_Impulse.mq5"
+  ],
+  "desc": "EA 等待在 NNN 次逐笔报价内价格超过 XXX 点。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;价格脉动&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "23027",
+  "title": "Pendulum",
+  "downloads": 1655,
+  "files": [
+   "src5/23027_Pendulum.mq5"
+  ],
+  "desc": "Pendulum. 定期开启仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Pendulum&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "19467",
+  "title": "Billy 交易系统",
+  "downloads": 1641,
+  "files": [
+   "src5/19467_Billy_expert.mq5"
+  ],
+  "desc": "交易策略 &quot;三根柱线向下, Stochastic 向上&quot;。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Billy 交易系统&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "17561",
+  "title": "UmnickTrader",
+  "downloads": 1625,
+  "files": [
+   "src5/17561_UmnickTrader.mq5"
+  ],
+  "desc": "自适应 UmnickTrade 智能交易系统的 MQL5 实现。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;UmnickTrader&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "17475",
+  "title": "E-Skoch-Open",
+  "downloads": 1601,
+  "files": [
+   "src5/17475_E-Skoch-Open.mq5"
+  ],
+  "desc": "如果第一根柱线收盘价 &gt; 第三根柱线收盘价, 每根柱线开一笔空头仓位。如果第三根柱线收盘价 &gt; 第一根柱线收盘价, 每根柱线开一笔多头仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;E-Skoch-Open&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "19341",
+  "title": "Disaster",
+  "downloads": 1544,
+  "files": [
+   "src5/19341_Disaster.mq5"
+  ],
+  "desc": "配合 Buy Stop 和 Sell Stop 挂单一起工作。EA 使用非常大的等于 590 周期的 iMA (移动平均, MA) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Disaster&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "20847",
+  "title": "改编版移动平均线",
+  "downloads": 1539,
+  "files": [
+   "src5/20847_Modified_Moving_Averages.mq5"
+  ],
+  "desc": "略有改编自标准发行版的 EA: MQL5\\Experts\\Examples\\Moving Average\\Moving Average - 在MQL5代码库免费下载MetaTrader 5的&#x27;改编版移动平均线&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "22098",
+  "title": "Ketty",
+  "downloads": 1529,
+  "files": [
+   "src5/22098_Ketty.mq5"
+  ],
+  "desc": "利用 Buy stop 和 Sell stop 挂单进行操作。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Ketty&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "17274",
+  "title": "SimpleTrade",
+  "downloads": 1493,
+  "files": [
+   "src5/17274_SimpleTrade_.mq5"
+  ],
+  "desc": "比较第零柱和第三柱的开盘价。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SimpleTrade&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "17038",
+  "title": "TREND_alexcud v_2",
+  "downloads": 1490,
+  "files": [
+   "src5/17038_TREND_alexcud_v_2.mq5"
+  ],
+  "desc": "EA 使用 15 个 iMA 指标和两个 iAC 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TREND_alexcud v_2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "23628",
+  "title": "后踢",
+  "downloads": 1486,
+  "files": [
+   "src5/23628_Back_kick.mq5"
+  ],
+  "desc": "算法循环：当没有敞口头寸时，打开两个相反的头寸。等待两个仓位都关闭。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;后踢&#x27; (&#x27;barabashkakvn&#x27;)EA, 2025.04.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "20397",
+  "title": "Hans123_Trader v2",
+  "downloads": 1471,
+  "files": [
+   "src5/20397_Hans123_Trader_v2.mq5"
+  ],
+  "desc": "Buy Stop 和 Sell Stop 的挂单。 EA 在指定的时间段内进行交易。 确定指定范围内的最高和最低价格。 持仓尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Hans123_Trader v2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "75301",
+  "title": "Nikkei 225 Gap Continuation EA",
+  "downloads": 1411,
+  "files": [
+   "src5/75301_Nikkei225_Gap_Continuation_EA.mq5"
+  ],
+  "desc": "“日经225跳空延续”EA是一款MetaTrader 5专家顾问，专门交易现货交易时段开盘跳空后的看涨和看跌延续走势。它结合了开盘区间突破与VWAP确认机制，并具备基于风险的自动仓位管理、部分获利了结、盈亏平衡管理以及强制盘中平仓功能。 该EA同时支持净额结算账户和套期保值账户。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Nikkei 225 Gap Continuation EA&#x27; (&#x27;MauriyKiku&#x27;)EA, 2026.08.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17269",
+  "title": "AIS1",
+  "downloads": 1378,
+  "files": [
+   "src5/17269_AIS1.mq5"
+  ],
+  "desc": "本EA交易的工作是基于对开盘价，最高价和最低价的分析的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;AIS1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "23108",
+  "title": "E-Friday",
+  "downloads": 1357,
+  "files": [
+   "src5/23108_E-Friday.mq5"
+  ],
+  "desc": "看一下每日的第一个柱。仓位的跟踪。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;E-Friday&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "16811",
+  "title": "Exp_TimesDirection",
+  "downloads": 1340,
+  "files": [
+   "src5/16811_Exp_TimesDirection.mq5",
+   "src5/16811_TradeAlgorithms.mqh"
+  ],
+  "desc": "本 EA 交易根据时间在预先定义的时刻开启和关闭仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TimesDirection&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "19977",
+  "title": "MACDSimpleReshetov",
+  "downloads": 1316,
+  "files": [
+   "src5/19977_MACDSimpleReshetov.mq5"
+  ],
+  "desc": "交易 MACD 信号的智能交易系统。 为那些更喜欢交易差价合约和期货品种的人。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACDSimpleReshetov&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "17544",
+  "plat": "mt5",
+  "title": "Eugene",
+  "status": "测",
+  "reason": "Eugene MT5 移植（open/close 错写，和 7873 规则不同），形态信号反手，无止损止盈",
+  "func": "X17544"
+ },
+ {
+  "id": "20461",
+  "plat": "mt5",
+  "title": "maximus_vX lite",
+  "status": "不测",
+  "reason": "等级线用 MathFloor(价格) 取整到整数/0.01 算，依赖报价尺度；平仓靠账户净值涨 1%，逻辑含糊",
+  "func": null
+ },
+ {
+  "id": "17115",
+  "plat": "mt5",
+  "title": "MACDCCI",
+  "status": "测",
+  "reason": "CCI+MACD 状态机反手；MACD×86000 换成点数；马丁手数忽略",
+  "func": "X17115"
+ },
+ {
+  "id": "17009",
+  "plat": "mt5",
+  "title": "escape",
+  "status": "测",
+  "reason": "M5 收盘相对 SMA4/5(开盘) 开仓，固定止损止盈",
+  "func": "X17009"
+ },
+ {
+  "id": "16855",
+  "plat": "mt5",
+  "title": "Exp_RSI",
+  "status": "测",
+  "reason": "H4 RSI 穿 40/60 反手，止损止盈 100/200 点",
+  "func": "X16855"
+ },
+ {
+  "id": "17348",
+  "plat": "mt5",
+  "title": "Bull vs Medved",
+  "status": "测",
+  "reason": "H4 蜡烛形态挂限价单（和 8490 参数/写法不同）",
+  "func": "X17348"
+ },
+ {
+  "id": "17277",
+  "plat": "mt5",
+  "title": "Lucky",
+  "status": "不测",
+  "reason": "逐 tick 比较前后两笔报价的剥头皮，任何浮盈就平（tick 级）",
+  "func": null
+ },
+ {
+  "id": "17282",
+  "plat": "mt5",
+  "title": "固定保证金资金",
+  "status": "不测",
+  "reason": "固定保证金算手数的示例，每 980 个 tick 买一次，没有交易逻辑",
+  "func": null
+ },
+ {
+  "id": "18455",
+  "plat": "mt5",
+  "title": "VLT_TRADER",
+  "status": "测",
+  "reason": "波动收缩后挂突破止损单（和 8006 规则不同）",
+  "func": "X18455"
+ },
+ {
+  "id": "22384",
+  "plat": "mt5",
+  "title": "BARS Alligator",
+  "status": "测",
+  "reason": "Alligator 嘴唇穿下颚开仓、穿牙齿且不亏平仓",
+  "func": "X22384"
+ },
+ {
+  "id": "16868",
+  "plat": "mt5",
+  "title": "Exp_Fishing",
+  "status": "不测",
+  "reason": "按当前 K 线方向开仓后每涨 30 点加仓最多 10 次，加仓是策略核心",
+  "func": null
+ },
+ {
+  "id": "18311",
+  "plat": "mt5",
+  "title": "布林带的 N 个仓位",
+  "status": "测",
+  "reason": "布林带开盘价出轨开仓（照字面平同向旧单）",
+  "func": "X18311"
+ },
+ {
+  "id": "18841",
+  "plat": "mt5",
+  "title": "Nevalyashka",
+  "status": "测",
+  "reason": "每次平仓后反方向再开，止损止盈 50 点（和 14181/17774 不同）",
+  "func": "X18841"
+ },
+ {
+  "id": "19500",
+  "plat": "mt5",
+  "title": "20 Pips Opposite Last N Hour Trend",
+  "status": "测",
+  "reason": "照字面：23 小时涨跌顺势开仓，止盈 20 点、隔日平；马丁手数忽略",
+  "func": "X19500"
+ },
+ {
+  "id": "16787",
+  "plat": "mt5",
+  "title": "OpenTicks",
+  "status": "测",
+  "reason": "4 根最高/开盘逐根上升开仓（和 8578 规则不同），止损 30、半仓平 30",
+  "func": "X16787"
+ },
+ {
+  "id": "16983",
+  "plat": "mt5",
+  "title": "Stoch",
+  "status": "测",
+  "reason": "Camarilla H4/L4 日内限价单，止损 7 止盈 57（和 9562 参数不同）",
+  "func": "X16983"
+ },
+ {
+  "id": "20671",
+  "plat": "mt5",
+  "title": "痉挛 (Spasm)",
+  "status": "测",
+  "reason": "波动门槛的摆动反转（转向即反手）",
+  "func": "X20671"
+ },
+ {
+  "id": "21343",
+  "plat": "mt5",
+  "title": "Exp_GStop_Tm",
+  "status": "不测",
+  "reason": "纯平仓工具（总盈亏/持仓时间到了全平），不开仓",
+  "func": null
+ },
+ {
+  "id": "16759",
+  "plat": "mt5",
+  "title": "Exp_GStopLoss",
+  "status": "不测",
+  "reason": "纯平仓工具（总亏损超限全平），不开仓",
+  "func": null
+ },
+ {
+  "id": "74379",
+  "plat": "mt5",
+  "title": "SteepMA 陡峭均线趋势 EA",
+  "status": "不测",
+  "reason": "作者说明代码为通过审核有删减，出场的移动止损体系缺失；角度用原始价格差算，依赖报价尺度",
+  "func": null
+ },
+ {
+  "id": "20668",
+  "plat": "mt5",
+  "title": "PLC (最后一根蜡烛的渗透)",
+  "status": "不测",
+  "reason": "无止损的挂单累积（价格每走 43 点再挂一张），总盈利超过 7 美元全平，属网格/篮子平仓",
+  "func": null
+ },
+ {
+  "id": "73674",
+  "plat": "mt5",
+  "title": "001 - Turnaround Tuesday",
+  "status": "测",
+  "reason": "周一阴阳决定周二反向开仓，ATR 止损止盈，22 点平",
+  "func": "X73674"
+ },
+ {
+  "id": "18893",
+  "plat": "mt5",
+  "title": "up3x1 Investor",
+  "status": "测",
+  "reason": "大实体 K 线顺势开仓（和 8155 门槛/写法不同），止损 50 止盈 20、移动 30",
+  "func": "X18893"
+ },
+ {
+  "id": "17112",
+  "plat": "mt5",
+  "title": "ExpHAWaves",
+  "status": "不测",
+  "reason": "止损距离由账户余额/杠杆/合约规模/手数算出（不能换成点数），StepUpDown 信号写法含糊",
+  "func": null
+ },
+ {
+  "id": "17044",
+  "plat": "mt5",
+  "title": "ExpPricePosition",
+  "status": "不测",
+  "reason": "同 ExpHAWaves 框架：止损由账户杠杆等算出，StepUpDown 信号写法含糊",
+  "func": null
+ }
+]
