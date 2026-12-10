@@ -1,0 +1,34 @@
+{
+ "study": "第二十二轮事先登记：TradingView 社区热门脚本（14 种指标、36 条日线规则）",
+ "threshold_p": 0.00021551724137931037,
+ "registered": 2,
+ "failed": 2,
+ "cumulative_registered": 116,
+ "data": "Binance Vision (CC BY-NC-SA 4.0)",
+ "entries": [
+  {
+   "no": 120,
+   "id": "A",
+   "name": "TradingView 社区热门脚本（36 条，BTC）",
+   "verdict": "失败",
+   "conclusion": "确认失败（最好的一条和运气分不出来）",
+   "rules": 36,
+   "max_t": 2.590469978750915,
+   "rc_p": 0.073,
+   "data_end": "2026-10-31",
+   "report": "reports/120_A_btc_tradingview_scripts.md"
+  },
+  {
+   "no": 121,
+   "id": "B",
+   "name": "TradingView 社区热门脚本（36 条，每季度 10 个币）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有一条 t > 2）",
+   "rules": 36,
+   "max_t": 1.6384429426987996,
+   "rc_p": 0.3832,
+   "data_end": "2026-10-31",
+   "report": "reports/121_B_alt10_tradingview_scripts.md"
+  }
+ ]
+}
