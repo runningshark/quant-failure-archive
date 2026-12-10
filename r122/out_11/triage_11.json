@@ -1,0 +1,202 @@
+[
+ {
+  "id": "21661",
+  "plat": "mt5",
+  "title": "智能系统 Ichimoku",
+  "status": "测",
+  "reason": "Ichimoku 转换/基准线交叉或迟行线条件 + 价格在云上，最多 5 单，固定止损止盈加移动止损",
+  "func": "X21661"
+ },
+ {
+  "id": "7862",
+  "plat": "mt4",
+  "title": "1_Otkat Sys.",
+  "status": "测",
+  "reason": "服务器 00:00 按前 24 根涨跌和离高低点距离开仓，固定止损止盈，22:46 平",
+  "func": "X7862"
+ },
+ {
+  "id": "7631",
+  "plat": "mt4",
+  "title": "Multibreakout",
+  "status": "测",
+  "reason": "每 6 小时在上一根 H1 高低点外挂突破单，止损 20、止盈取第一档 5 点，窗口末平",
+  "func": "X7631"
+ },
+ {
+  "id": "28337",
+  "plat": "mt4",
+  "title": "影线反转开仓Demo",
+  "status": "测",
+  "reason": "长影线 K 线后在影线中点反向开仓，固定止损止盈",
+  "func": "X28337"
+ },
+ {
+  "id": "7664",
+  "plat": "mt4",
+  "title": "Daydream01",
+  "status": "测",
+  "reason": "跌破/涨破 25 根通道逆势开仓，从极值反弹 15 点隐藏止盈，无止损",
+  "func": "X7664"
+ },
+ {
+  "id": "7674",
+  "plat": "mt4",
+  "title": "Elder",
+  "status": "测",
+  "reason": "H1 MACD 拐头 + M15 Stoch + M5 突破前根高低（M1 换 M5），止损加移动止损",
+  "func": "X7674"
+ },
+ {
+  "id": "17439",
+  "plat": "mt5",
+  "title": "SilverTrend v3",
+  "status": "测",
+  "reason": "SilverTrend + J_TPO 同向开仓；源码 bug 使每根都开新单、只靠止盈，照字面",
+  "func": "X17439"
+ },
+ {
+  "id": "7615",
+  "plat": "mt4",
+  "title": "Semilong",
+  "status": "测",
+  "reason": "100 根内先涨后反向大跌就反向开仓，固定止损止盈",
+  "func": "X7615"
+ },
+ {
+  "id": "22659",
+  "plat": "mt5",
+  "title": "Tunnel gen4",
+  "status": "不测",
+  "reason": "一多一空同时开、价格走 50 点开两倍手数反向单再整体平仓，网格+马丁就是策略本身",
+  "func": null
+ },
+ {
+  "id": "7642",
+  "plat": "mt4",
+  "title": "L3_H3_Expert",
+  "status": "测",
+  "reason": "每个时段在前 24 根 H1 区间低点挂买、高点挂卖，止盈到枢轴点",
+  "func": "X7642"
+ },
+ {
+  "id": "7624",
+  "plat": "mt4",
+  "title": "NRTR_Revers",
+  "status": "测",
+  "reason": "NRTR 式止损反手，始终持仓",
+  "func": "X7624"
+ },
+ {
+  "id": "49713",
+  "plat": "mt5",
+  "title": "Breakout Strategy with Prop Firm Helper Functions",
+  "status": "测",
+  "reason": "唐奇安 20 突破挂止损单，止损跟随 20 根最低最高",
+  "func": "X49713"
+ },
+ {
+  "id": "22145",
+  "plat": "mt5",
+  "title": "Previous Candle Breakdown 3",
+  "status": "测",
+  "reason": "交易时段内突破上一根 H4 高低点 ±10 点、SMA10/30 过滤，每方向最多 10 单",
+  "func": "X22145"
+ },
+ {
+  "id": "7626",
+  "plat": "mt4",
+  "title": "Noah10pips2006",
+  "status": "测",
+  "reason": "前一天区间中点/通过线挂 OCO 止损单，16 点后锁 10 点利润，23:00 平",
+  "func": "X7626"
+ },
+ {
+  "id": "8105",
+  "plat": "mt4",
+  "title": "MA.S.R_Trading",
+  "status": "测",
+  "reason": "SMA5 拐点开仓，止损放在拐点时 10 根最高/最低并随新拐点改",
+  "func": "X8105"
+ },
+ {
+  "id": "17178",
+  "plat": "mt5",
+  "title": "10 点值 EURUSD",
+  "status": "测",
+  "reason": "日线：前一天高低点挂突破止损单，当天有效，固定止损止盈",
+  "func": "X17178"
+ },
+ {
+  "id": "18671",
+  "plat": "mt5",
+  "title": "Expert_RSI_Stochastic_MA",
+  "status": "测",
+  "reason": "SMA150 方向 + RSI3/Stoch 超买超卖回调开仓，亏损 30 点按 Stoch 平、盈利后移动止损",
+  "func": "X18671"
+ },
+ {
+  "id": "7597",
+  "plat": "mt4",
+  "title": "TTT",
+  "status": "测",
+  "reason": "08:00 用早盘区间 ± 半个平均日振幅做突破，按半个日振幅止盈止损，次日 08:00 平",
+  "func": "X7597"
+ },
+ {
+  "id": "8479",
+  "plat": "mt4",
+  "title": "Swetten",
+  "status": "不测",
+  "reason": "神经网络（外部 DLL + 训练好的网络文件），按规则不测",
+  "func": null
+ },
+ {
+  "id": "14992",
+  "plat": "mt5",
+  "title": "以布林带作为支撑和阻力线",
+  "status": "测",
+  "reason": "M15 布林带上下轨挂限价单逆势，回到中轨平",
+  "func": "X14992"
+ },
+ {
+  "id": "19102",
+  "plat": "mt5",
+  "title": "这是一个跨平台 МТ45 EA 交易。",
+  "status": "不测",
+  "reason": "没有入场信号，多空轮流开仓，亏损后手数翻倍，马丁就是策略本身",
+  "func": null
+ },
+ {
+  "id": "17773",
+  "plat": "mt5",
+  "title": "MACD",
+  "status": "测",
+  "reason": "MACD 深跌/深涨后回到零轴附近再拐头的趋势延续形态，固定止损止盈",
+  "func": "X17773"
+ },
+ {
+  "id": "18229",
+  "plat": "mt5",
+  "title": "HTH Trader",
+  "status": "不测",
+  "reason": "四个货币对同时开仓相互对冲、按组合点数平仓，多品种对冲",
+  "func": null
+ },
+ {
+  "id": "20636",
+  "plat": "mt5",
+  "title": "e_Breakeven_v4",
+  "status": "不测",
+  "reason": "纯工具：只把已有持仓移到保本再移动止损，不开仓",
+  "func": null
+ },
+ {
+  "id": "20626",
+  "plat": "mt5",
+  "title": "EA 移动平均。",
+  "status": "测",
+  "reason": "上一根穿越平移 EMA 开仓、穿越另一条 EMA 平仓，参考上次平仓价",
+  "func": "X20626"
+ }
+]

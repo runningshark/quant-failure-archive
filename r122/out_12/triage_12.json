@@ -1,0 +1,202 @@
+[
+ {
+  "id": "7856",
+  "plat": "mt4",
+  "title": "Graal-Crossmuvingi",
+  "status": "测",
+  "reason": "EMA13(收盘)穿 EMA34(开盘)+动量过滤，反向信号平仓，止盈 200 点无止损，可多单并存",
+  "func": "X7856"
+ },
+ {
+  "id": "23201",
+  "plat": "mt5",
+  "title": "日交易 PAMXA",
+  "status": "测",
+  "reason": "日线 AO 刚穿零当天配合 H1 Stoch 超买超卖进场，止损止盈 50 点、开盘移动止损，AO 反穿平仓",
+  "func": "X23201"
+ },
+ {
+  "id": "7823",
+  "plat": "mt4",
+  "title": "LBS V 1.0",
+  "status": "测",
+  "reason": "照字面：每天 09 点买入止损单（M15 高点+ATR3，不过期）+ 一张市价空单；卖出止损单因止盈方向错被拒（源码 bug，照字面）",
+  "func": "X7823"
+ },
+ {
+  "id": "8456",
+  "plat": "mt4",
+  "title": "open_close&stochastic_strategy",
+  "status": "测",
+  "reason": "新 K 线开盘的 Stoch(9,3,3) 方向 + 开盘相对上一根开盘/收盘的跳空方向，反向条件平仓，0.3% 浮亏平仓",
+  "func": "X8456"
+ },
+ {
+  "id": "7872",
+  "plat": "mt4",
+  "title": "Nextbar",
+  "status": "测",
+  "reason": "8 根收盘涨跌 ≥77 点顺势进场，上一根收盘浮盈/浮亏 ≥115 点或持满 10 根开盘平",
+  "func": "X7872"
+ },
+ {
+  "id": "7714",
+  "plat": "mt4",
+  "title": "Two PerBar",
+  "status": "不测",
+  "reason": "每根新 K 线同时开一多一空（对冲），有单没平就下一根手数翻倍（马丁），去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "7601",
+  "plat": "mt4",
+  "title": "Sweet_Spot_Extreme",
+  "status": "测",
+  "reason": "M15 EMA85/EMA70 同向 + M30 CCI(12) 超买超卖逆向进场，EMA85 拐头平仓、浮盈 10 点平",
+  "func": "X7601"
+ },
+ {
+  "id": "7710",
+  "plat": "mt4",
+  "title": "Breadandbutter2",
+  "status": "测",
+  "reason": "照字面永不开单（连写比较 bug），按注释原意修：LWMA5/10/15（开盘价）排列翻转进场，止损止盈 20 点",
+  "func": "X7710"
+ },
+ {
+  "id": "19503",
+  "plat": "mt5",
+  "title": "Larry Conners RSI 2",
+  "status": "测",
+  "reason": "RSI(2) 极值 + SMA200 方向进场、收盘过 SMA5 平仓，止损 30 止盈 60 点",
+  "func": "X19503"
+ },
+ {
+  "id": "7663",
+  "plat": "mt4",
+  "title": "Contrarian trade MA",
+  "status": "不测",
+  "reason": "和已测的 10247 Contrarian trade MA 同一份源码（只差空格和注释），重复",
+  "func": null
+ },
+ {
+  "id": "13859",
+  "plat": "mt4",
+  "title": "简单威廉姆斯",
+  "status": "测",
+  "reason": "鳄鱼线 + 分形突破（张口/未张口两套条件）逐分钟进场，止损按分形/齿线逐 tick 移动",
+  "func": "X13859"
+ },
+ {
+  "id": "8441",
+  "plat": "mt4",
+  "title": "图表上的 Open_close EA",
+  "status": "测",
+  "reason": "新 K 线开盘相对上一根开盘/收盘的位置决定买卖和平仓，0.3% 浮亏平仓（8456 去掉 Stoch 的版本）",
+  "func": "X8441"
+ },
+ {
+  "id": "1431",
+  "plat": "mt5",
+  "title": "MACDWaterlineCrossExpectator, MACD 指标体系的有效性",
+  "status": "测",
+  "reason": "MACD 信号线穿零轮流买卖，净额账户反向信号只平不反手，止损 30 止盈 60 点（M15）",
+  "func": "X1431"
+ },
+ {
+  "id": "7609",
+  "plat": "mt4",
+  "title": "SMC MaxMin at 1200",
+  "status": "测",
+  "reason": "每天 15 点在上一根 H1 高低点外挂双向止损单，17 点撤单，止损 30 止盈 500 点、移动止损 30",
+  "func": "X7609"
+ },
+ {
+  "id": "49272",
+  "plat": "mt5",
+  "title": "Simple Yet Effective Breakout Strategy",
+  "status": "测",
+  "reason": "20 根唐奇安通道突破挂止损单，通道中线做止损并跟随，多空两本账",
+  "func": "X49272"
+ },
+ {
+  "id": "11349",
+  "plat": "mt5",
+  "title": "YURAZ_CLOSEPRC_V3_1",
+  "status": "不测",
+  "reason": "按账户盈利百分比一键全平的面板工具，不开仓",
+  "func": null
+ },
+ {
+  "id": "7684",
+  "plat": "mt4",
+  "title": "TDSGlobal 4hr",
+  "status": "不测",
+  "reason": "挂单逻辑混乱：无持仓时每根再挂一张限价单且旧单不撤会累积、改单时止损放错一侧被拒、方向与注释相反，原意无法确定（另：和已测 9532 同源改版）",
+  "func": null
+ },
+ {
+  "id": "17263",
+  "plat": "mt5",
+  "title": "TrailingStop",
+  "status": "不测",
+  "reason": "移动止损工具，开局随手开一多一空只为演示，没有交易信号",
+  "func": null
+ },
+ {
+  "id": "19930",
+  "plat": "mt5",
+  "title": "TrailingTakeProfit",
+  "status": "不测",
+  "reason": "移动止盈工具，测试器里每根开一多一空只为演示，没有交易信号",
+  "func": null
+ },
+ {
+  "id": "281",
+  "plat": "mt5",
+  "title": "eKeyboardTrader",
+  "status": "不测",
+  "reason": "键盘手动下单面板，纯工具",
+  "func": null
+ },
+ {
+  "id": "18704",
+  "plat": "mt5",
+  "title": "EURUSD breakout",
+  "status": "测",
+  "reason": "周二到周五 02 点前 6 小时区间窄（≤72 点）时，11–14 点 M15 收在区间外就顺势进场，止损 12 止盈 15 点（MT5 改写版，参数与已测 7612 不同）",
+  "func": "X18704"
+ },
+ {
+  "id": "18089",
+  "plat": "mt5",
+  "title": "Exp_TrailingStop",
+  "status": "不测",
+  "reason": "纯移动止损工具，不开仓",
+  "func": null
+ },
+ {
+  "id": "1049",
+  "plat": "mt5",
+  "title": "TradeChannel",
+  "status": "测",
+  "reason": "20 根价格通道上下沿未变时按收盘相对 Pivot 进场、触沿平仓，止损在通道另一侧、移动止损 30 点（MT5 改写版，方向与已测 7756 相反）",
+  "func": "X1049"
+ },
+ {
+  "id": "21697",
+  "plat": "mt5",
+  "title": "XIT 三条移动平均交叉",
+  "status": "测",
+  "reason": "SMA4/14/60 排列 + MACD 同向，止损止盈 = 1 倍 H4 ATR，SMA4/14 反穿平仓",
+  "func": "X21697"
+ },
+ {
+  "id": "58250",
+  "plat": "mt4",
+  "title": "Adjustable Moving Average EA",
+  "status": "测",
+  "reason": "EMA3/EMA9 差距超过 3 点翻转方向就反手，永远在场",
+  "func": "X58250"
+ }
+]
