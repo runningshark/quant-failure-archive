@@ -1,0 +1,205 @@
+[
+ {
+  "plat": "mt5",
+  "id": "16968",
+  "title": "GO",
+  "downloads": 1305,
+  "files": [
+   "src5/16968_GO.mq5"
+  ],
+  "desc": "信号基于四条 iMA (MA) 指标, 分别采用 PRICE_OPEN, PRICE_HIGH, PRICE_LOW, PRICE_CLOSE 价格。仅在对冲帐户交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;GO&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17185",
+  "title": "JK BullP AutoTrader",
+  "downloads": 1275,
+  "files": [
+   "src5/17185_JK_BullP_AutoTrader.mq5"
+  ],
+  "desc": "本EA交易使用了 iBullsPower (Bulls Power) 指标. - 在MQL5代码库免费下载MetaTrader 5的&#x27;JK BullP AutoTrader&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "73884",
+  "title": "002 - Inside Bar",
+  "downloads": 1207,
+  "files": [
+   "src5/73884_002-Inside-Bar.mq5"
+  ],
+  "desc": "用于测试“内部K线”延续假说的专家顾问（EA）。该EA在检测到有效的“内部K线”形态后，会沿主K线方向下达挂单，并提供ATR和形态质量过滤器作为可选功能。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;002 - Inside Bar&#x27; (&#x27;dj_ermoloff&#x27;)EA, 2026.07.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "74815",
+  "title": "MA &#x2B; Envelope Breakouts",
+  "downloads": 1184,
+  "files": [
+   "src5/74815_FC_Env_Breakout.mq5"
+  ],
+  "desc": "基于包络通道或包络带的突破策略，将多种EA逻辑整合于一个EA之中 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MA &#x2B; Envelope Breakouts&#x27; (&#x27;amarfx&#x27;)EA, 2026.08.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "18827",
+  "title": "OzFx",
+  "downloads": 1167,
+  "files": [
+   "src5/18827_OzFx.mq5"
+  ],
+  "desc": "OzFx 系统，它使用了加速振荡指标和随机振荡指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;OzFx&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "16814",
+  "title": "DVD Level",
+  "downloads": 1137,
+  "files": [
+   "src5/16814_DVD_Level.mq5"
+  ],
+  "desc": "本EA交易在价格达到整数分的时候会进行交易，例如， 1.39, 1.40 或者 1.41。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;DVD Level&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt4",
+  "id": "25786",
+  "title": "GbpChf 4",
+  "downloads": 1123,
+  "files": [
+   "src4/25786_GbpChf_4.mq4"
+  ],
+  "desc": "貨幣對的顧問 Gbp/Chf。 時間表 - H1 。 算法 - 關於開啟吧。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;GbpChf 4&#x27; (&#x27;kalipso1979&#x27;)EA, 2019.06.10"
+ },
+ {
+  "plat": "mt4",
+  "id": "68251",
+  "title": "交易策略正面或反面 (Heads or Tails)",
+  "downloads": 1091,
+  "files": [
+   "src4/68251_VR_Heads_or_Tails.mq4"
+  ],
+  "desc": "经典版本的正面或反面交易策略与分析信号块代码。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;交易策略正面或反面 (Heads or Tails)&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.01.26"
+ },
+ {
+  "plat": "mt5",
+  "id": "16732",
+  "title": "Exp_3STO",
+  "downloads": 1052,
+  "files": [
+   "src5/16732_TradeAlgorithms.mqh",
+   "src5/16732_exp_3sto.mq5"
+  ],
+  "desc": "本交易系统是基于三个不同时段的随机震荡指标信号的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_3STO&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "17341",
+  "title": "up3x1_premium_v2M",
+  "downloads": 999,
+  "files": [
+   "src5/17341_up3x1_premium_v2M.mq5"
+  ],
+  "desc": "当前周期有两条 iMA, 还有一条在 PERIOD_D1。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;up3x1_premium_v2M&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "16733",
+  "title": "Exp_3RVI",
+  "downloads": 934,
+  "files": [
+   "src5/16733_exp_3rvi.mq5",
+   "src5/16733_tradealgorithms.mqh"
+  ],
+  "desc": "本交易系统基于来自三个不同时段的三个RVI震荡指标的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_3RVI&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "73638",
+  "title": "Long-Only Trend Breakout with Dynamic Risk Management",
+  "downloads": 875,
+  "files": [
+   "src5/73638_BreakoutEA.mq5"
+  ],
+  "desc": "Breakout 是一款简洁、自动化的 MetaTrader 5 专家顾问，旨在捕捉结构性牛市中的算法突破动能。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Long-Only Trend Breakout with Dynamic Risk Management&#x27; (&#x27;yashar.seyyedin&#x27;)EA, 2026.07.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "66167",
+  "title": "一个简单的交易面板(新)",
+  "downloads": 813,
+  "files": [
+   "src4/66167_O_C_Pan_2_0.mq4",
+   "src4/66167_O_C_Pan_2_1.mq4"
+  ],
+  "desc": "上次发了一个MT4的简单交易面板，收到了很多朋友的信息。针对很多朋友作为工具使用，现整理了一个最新的。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;一个简单的交易面板(新)&#x27; (&#x27;lyz6276&#x27;)EA, 2025.11.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "78380",
+  "title": "370 Percent from 2022 to 2026 at 10 Percent MaxDD. The GER40 EA That Waits for the Market to Coil",
+  "downloads": 774,
+  "files": [
+   "src5/78380_Ger40_eveningcoil.mq5"
+  ],
+  "desc": "GER40 Evening Coil 是一款针对 H1 周期德国 40 指数的免费、完全开源的 EA。该策略在晚盘时段，当出现近期窄幅波动的K线后——此时波动性平稳且成交量正常——进行买入，并在服务器时间 23:00 前平仓所有头寸。 该策略包含四个交易条件，仅做多，每次仅持有一笔仓位，且每笔交易均设置止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;370 Percent from 2022 to 2026 at 10 Percent MaxDD. The GER40 EA That Waits for the Market to Coil&#x27; (&#x27;"
+ },
+ {
+  "plat": "mt5",
+  "id": "77738",
+  "title": "RSI超买反转 - 欧元兑美元",
+  "downloads": 710,
+  "files": [
+   "src5/77738_RSI_Exhaustion_Reversal.mq5"
+  ],
+  "desc": "一款基于MetaTrader 5策略测试器的开源欧元/美元专家顾问，基于RSI耗尽信号、基于ATR的平仓策略以及经波动率调整的点差过滤机制。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RSI超买反转 - 欧元兑美元&#x27; (&#x27;isaaccarv100&#x27;)EA, 2026.10.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "77232",
+  "title": "GDS Renko Dual MA Demo EA",
+  "downloads": 688,
+  "files": [
+   "src5/77232_GDS_Renko_Dual_MA_Demo.mq5"
+  ],
+  "desc": "GDS Renko 双移动平均线演示EA是一款适用于MetaTrader 5的小型教学型专家顾问。它展示了一种将经典的固定尺寸Renko砖块与直接根据已完成的Renko收盘价计算得出的两条简单移动平均线相结合的简便方法。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;GDS Renko Dual MA Demo EA&#x27; (&#x27;gavaav&#x27;)EA, 2026.10.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "78688",
+  "title": "FxCraft 示例 EA——带挂单的区间突破策略",
+  "downloads": 621,
+  "files": [
+   "src5/78688_FxCraft_Example_RangeBreakout.mq5"
+  ],
+  "desc": "教育类专家顾问：基于日线区间突破策略，包含买入止损/卖出止损挂单、风险回报比、止盈设置及交易日设置。代码简洁清晰，附有注释，采用MQL5语言编写，并包含保证金和止损水平检查功能。 &#xA;仅限模拟账户和策略测试器使用。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;FxCraft 示例 EA——带挂单的区间突破策略&#x27; (&#x27;FxCraft&#x27;)EA, 2026.11.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "77653",
+  "title": "EMA Cross Demo EA with ATR Stops",
+  "downloads": 557,
+  "files": [
+   "src5/77653_EMA_Cross_Demo_EA.mq5"
+  ],
+  "desc": "一个小型演示专家顾问：基于快速/慢速EMA交叉的入场策略（仅基于已收盘K线进行评估，无重绘现象），基于ATR的止损和止盈，点差过滤器，以及适用于对冲账户和净额结算账户的仓位管理。包含用于一致性测试的Python参考实现。 这是一个可交付的示例，并非交易建议——随附的权益曲线来自合成数据，仅用于展示方法，而非反映交易优势。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EMA Cross Demo EA with ATR Stops&#x27; (&#x27;Usama797&#x27;)EA, 2026.10.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "77470",
+  "title": "RiskGuard Lite - Percent-Risk EMA/ATR EA",
+  "downloads": 492,
+  "files": [
+   "src5/77470_RiskGuardLite.mq5"
+  ],
+  "desc": "教育版MT5自动交易程序（EA）：基于闭市K线的EMA交叉入场策略，基于ATR的止损和止盈设置，通过OrderCalcProfit根据净值固定百分比计算手数，点差过滤器，魔术号码隔离以及服务器返回代码检查。这是一个用于构建风险可控EA的简洁模板。不作任何盈利承诺。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RiskGuard Lite - Percent-Risk EMA/ATR EA&#x27; (&#x27;fadlyaidil&#x27;)EA, 2026.10.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "78307",
+  "title": "Pending Panel MT5 — One-Click Pending Orders with OCO",
+  "downloads": 370,
+  "files": [
+   "src5/78307_PendingPanel.mq5"
+  ],
+  "desc": "A chart panel for MT5 that places Buy Limit, Sell Limit, Buy Stop and Sell Stop&#xD;&#xA;pending orders with one click. Volume, distance and optional SL/TP are set on the&#xD;&#xA;panel; OCO cancels the opposite order automatically. Includes bulk delete, a live&#xD;&#xA;order list and automatic hand"
+ }
+]

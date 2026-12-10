@@ -1,0 +1,162 @@
+[
+ {
+  "id": "16968",
+  "plat": "mt5",
+  "title": "GO",
+  "status": "测",
+  "reason": "SMA174(收)−SMA174(开) 符号定方向，同向每根加一笔最多5笔，变号全平反手，无止损止盈",
+  "func": "X16968"
+ },
+ {
+  "id": "17185",
+  "plat": "mt5",
+  "title": "JK BullP AutoTrader",
+  "status": "测",
+  "reason": "Bulls(13) 正且下降卖（可叠2笔）、负则买，止损100止盈350，MT5式移动100/40",
+  "func": "X17185"
+ },
+ {
+  "id": "73884",
+  "plat": "mt5",
+  "title": "002 - Inside Bar",
+  "status": "测",
+  "reason": "内包线形态，沿主K线方向挂止损单，止损0.62倍主振幅、止盈2.5倍风险，3根失效；源码没写周期按H1",
+  "func": "X73884"
+ },
+ {
+  "id": "74815",
+  "plat": "mt5",
+  "title": "MA + Envelope Breakouts",
+  "status": "不测",
+  "reason": "每根K线同向加一笔、按账户净值百分比整篮止盈止损（篮子+净值目标），去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "18827",
+  "plat": "mt5",
+  "title": "OzFx",
+  "status": "测",
+  "reason": "Stoch>50 且 AC 由负翻正买、对称卖，反向条件平；5笔分批按整单止损100止盈50",
+  "func": "X18827"
+ },
+ {
+  "id": "16814",
+  "plat": "mt5",
+  "title": "DVD Level",
+  "status": "不测",
+  "reason": "靠外汇报价整数关口（价格取两位小数）和M1逐分钟打分挂限价单，价格刻度无法对应加密货币",
+  "func": null
+ },
+ {
+  "id": "25786",
+  "plat": "mt4",
+  "title": "GbpChf 4",
+  "status": "不测",
+  "reason": "多品种：信号用 GBPUSD 和 USDCHF 两个品种的 MACD 比较",
+  "func": null
+ },
+ {
+  "id": "68251",
+  "plat": "mt4",
+  "title": "交易策略正面或反面 (Heads or Tails)",
+  "status": "不测",
+  "reason": "随机数决定买卖方向",
+  "func": null
+ },
+ {
+  "id": "16732",
+  "plat": "mt5",
+  "title": "Exp_3STO",
+  "status": "测",
+  "reason": "M30/M15 Stoch 定趋势、M5 Stoch 上穿进场，任一周期反向平仓，止损100止盈200",
+  "func": "X16732"
+ },
+ {
+  "id": "17341",
+  "plat": "mt5",
+  "title": "up3x1_premium_v2M",
+  "status": "不测",
+  "reason": "买入条件含 MA>价 或 MA<价 或 MA=价，恒为真，空仓就买，没有行情信号（按一直在场处理）",
+  "func": null
+ },
+ {
+  "id": "16733",
+  "plat": "mt5",
+  "title": "Exp_3RVI",
+  "status": "测",
+  "reason": "同 3STO 框架换成 RVI(13)：M30/M15 定趋势、M5 上穿进场",
+  "func": "X16733"
+ },
+ {
+  "id": "73638",
+  "plat": "mt5",
+  "title": "Long-Only Trend Breakout with Dynamic Risk Management",
+  "status": "测",
+  "reason": "只做多：收盘突破前一根最高买，止损前一根最低，止盈1倍风险；最小风险5000点按BTC报价理解",
+  "func": "X73638"
+ },
+ {
+  "id": "66167",
+  "plat": "mt4",
+  "title": "一个简单的交易面板(新)",
+  "status": "不测",
+  "reason": "手动交易面板，没有交易规则",
+  "func": null
+ },
+ {
+  "id": "78380",
+  "plat": "mt5",
+  "title": "370 Percent from 2022 to 2026 at 10 Percent MaxDD. The GER40 EA That Waits for the Market to Coil",
+  "status": "不测",
+  "reason": "四个条件中两个要 tick 成交量（z 分数和绝对值2125，按GER40经纪商校准），我们没有可比数据",
+  "func": null
+ },
+ {
+  "id": "77738",
+  "plat": "mt5",
+  "title": "RSI超买反转 - 欧元兑美元",
+  "status": "测",
+  "reason": "M5 服务器14–17点 RSI14 上穿65做空，止损止盈各4 ATR，96根超时平",
+  "func": "X77738"
+ },
+ {
+  "id": "77232",
+  "plat": "mt5",
+  "title": "GDS Renko Dual MA Demo EA",
+  "status": "不测",
+  "reason": "Renko 砖块是绝对价格6.0（品种没写，作者Golden Delta像黄金），换算到加密货币只能猜",
+  "func": null
+ },
+ {
+  "id": "78688",
+  "plat": "mt5",
+  "title": "FxCraft 示例 EA——带挂单的区间突破策略",
+  "status": "测",
+  "reason": "00–07点区间突破，07:00双向止损挂单，止损区间外2点，1倍风险止盈，20点撤单22点平仓",
+  "func": "X78688"
+ },
+ {
+  "id": "77653",
+  "plat": "mt5",
+  "title": "EMA Cross Demo EA with ATR Stops",
+  "status": "测",
+  "reason": "EMA12/26交叉反手，止损2 ATR止盈3 ATR",
+  "func": "X77653"
+ },
+ {
+  "id": "77470",
+  "plat": "mt5",
+  "title": "RiskGuard Lite - Percent-Risk EMA/ATR EA",
+  "status": "测",
+  "reason": "空仓时EMA20/50交叉开仓，止损2 ATR止盈3 ATR，不反手",
+  "func": "X77470"
+ },
+ {
+  "id": "78307",
+  "plat": "mt5",
+  "title": "Pending Panel MT5 — One-Click Pending Orders with OCO",
+  "status": "不测",
+  "reason": "一键挂单面板（手动输入距离），没有交易规则",
+  "func": null
+ }
+]

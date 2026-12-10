@@ -1,0 +1,162 @@
+[
+ {
+  "id": "17002",
+  "plat": "mt5",
+  "title": "大师观念 3",
+  "status": "测",
+  "reason": "和已测 mt4 8458 同一策略，但 MT5 版默认 TradeAtCloseBar=false（逐 tick 都可开/平，MT4 版只在每根前 5 分钟），规则不同，照测",
+  "func": "X17002"
+ },
+ {
+  "id": "48267",
+  "plat": "mt5",
+  "title": "可点击按钮示例（关闭所有位置）",
+  "status": "不测",
+  "reason": "给 EA 加一个「平掉所有持仓」按钮的示例，没有交易规则",
+  "func": null
+ },
+ {
+  "id": "16726",
+  "plat": "mt5",
+  "title": "MasterMind 2",
+  "status": "测",
+  "reason": "和已测 mt4 8215 同一策略，但 MT5 版默认参数不同（止损止盈 500、移动 50/100、保本 150，MT4 是止损 2000 无止盈无移动），且平仓逻辑有 bug，照测",
+  "func": "X16726"
+ },
+ {
+  "id": "21341",
+  "plat": "mt5",
+  "title": "Exp_GStopLoss_Tm",
+  "status": "不测",
+  "reason": "只负责按总亏损或时间平掉所有持仓的工具，不开仓",
+  "func": null
+ },
+ {
+  "id": "16867",
+  "plat": "mt5",
+  "title": "Exp_WPR",
+  "status": "测",
+  "reason": "H4 WPR14 穿越 −60/−40 开平仓，规则清楚",
+  "func": "X16867"
+ },
+ {
+  "id": "19931",
+  "plat": "mt5",
+  "title": "RndTrade",
+  "status": "不测",
+  "reason": "随机方向开单（MathRand），按规定不测",
+  "func": null
+ },
+ {
+  "id": "20629",
+  "plat": "mt5",
+  "title": "Exp_Sar_Tm_Plus",
+  "status": "测",
+  "reason": "H4 抛物线 SAR 翻转开仓、固定持有 240 分钟，规则清楚",
+  "func": "X20629"
+ },
+ {
+  "id": "16831",
+  "plat": "mt5",
+  "title": "Exp_ReOpenPositions",
+  "status": "不测",
+  "reason": "只在已有持仓浮盈超过阈值时加仓（金字塔加仓工具），本身没有开仓信号",
+  "func": null
+ },
+ {
+  "id": "75690",
+  "plat": "mt5",
+  "title": "Trade Manager Panel Simple Interactive Chart Trading Tool with Risk Management for MT5",
+  "status": "不测",
+  "reason": "手动交易面板（画线、按钮下单、风险算手数），没有交易规则",
+  "func": null
+ },
+ {
+  "id": "74208",
+  "plat": "mt5",
+  "title": "EA资金管理",
+  "status": "测",
+  "reason": "开盘价 Foster–Stuart 记录数趋势判断，6 组参数，止损止盈由价格极差算出，可以翻",
+  "func": "X74208"
+ },
+ {
+  "id": "77180",
+  "plat": "mt5",
+  "title": "EMA 跨周期短线交易策略 M15（XAUUSD，WIB时段过滤器）",
+  "status": "测",
+  "reason": "M15 EMA10/30 交叉加时段过滤，规则清楚（照字面数组下标方向相反，见规则）",
+  "func": "X77180"
+ },
+ {
+  "id": "76333",
+  "plat": "mt5",
+  "title": "AAPL cfd - ORB strategy",
+  "status": "测",
+  "reason": "开盘区间突破（ORB），挂止损单、R 倍数止盈、保本移动、时间平仓，规则清楚",
+  "func": "X76333"
+ },
+ {
+  "id": "77234",
+  "plat": "mt5",
+  "title": "GDS Renko ADX Demo EA",
+  "status": "不测",
+  "reason": "Renko 砖块大小 16.0 是绝对价格单位（逐 tick 用 BID 搭砖），源码和描述都没说给哪个品种，无法换算到各币，硬套就是瞎猜",
+  "func": null
+ },
+ {
+  "id": "76534",
+  "plat": "mt5",
+  "title": "Interactive On-Chart Risk Management and Execution Panel",
+  "status": "不测",
+  "reason": "手动交易面板（按钮下单、风险算手数、自动保本移动），没有开仓规则",
+  "func": null
+ },
+ {
+  "id": "78537",
+  "plat": "mt5",
+  "title": "黄金（XAUUSD）H4突破回测自动交易策略",
+  "status": "测",
+  "reason": "首个 H4 区间突破后回踩确认进场，止损止盈按价格百分比，规则清楚",
+  "func": "X78537"
+ },
+ {
+  "id": "78027",
+  "plat": "mt5",
+  "title": "87.8 Percent from 2021 to YTD at 8.5 Percent MaxDD. The Nikkei EA That Only Buys When Volume Is Quiet",
+  "status": "不测",
+  "reason": "核心条件之一是相对 tick 成交量（同时段 20 日平均的 60% 以下），我们没有成交量数据，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "76999",
+  "plat": "mt5",
+  "title": "Safe Risk Manager EA - Daily Loss, Break-Even and Trailing Stop",
+  "status": "不测",
+  "reason": "培训用手动交易面板（按钮开仓、日亏损锁定、保本移动），没有开仓规则",
+  "func": null
+ },
+ {
+  "id": "77748",
+  "plat": "mt5",
+  "title": "ZoneUS30 — US30中的反转与对您有利的掉期",
+  "status": "测",
+  "reason": "昨日高点区间二次触碰做空，止损止盈按价格百分比，规则清楚",
+  "func": "X77748"
+ },
+ {
+  "id": "77538",
+  "plat": "mt5",
+  "title": "一键交易管理器——基于风险的手数设置，一键完成入场、止损和止盈",
+  "status": "不测",
+  "reason": "一键手动下单面板（按风险算手数），作者写明绝不自行交易",
+  "func": null
+ },
+ {
+  "id": "78243",
+  "plat": "mt5",
+  "title": "Prop Firm Equity Guard - Daily Loss Limit and Max Drawdown Protection",
+  "status": "不测",
+  "reason": "自营挑战账户权益保护工具（日亏损/最大回撤到了就全平），不产生交易信号；测试器演示单只是演示",
+  "func": null
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "17490",
+  "plat": "mt5",
+  "title": "骨干",
+  "status": "不测",
+  "reason": "平仓后机械地反方向开仓（多空交替），同向持仓每根 K 线再加一笔直到 10 笔；没有行情信号，去掉加仓也只剩多空交替",
+  "func": null
+ },
+ {
+  "id": "18443",
+  "plat": "mt5",
+  "title": "exp_Amstell-SL",
+  "status": "不测",
+  "reason": "多空同时持仓（对冲）且多单逆势每跌 10 点再补一笔、空单每涨 100 点再补，网格式加仓",
+  "func": null
+ },
+ {
+  "id": "20630",
+  "plat": "mt5",
+  "title": "exp_Amstell",
+  "status": "不测",
+  "reason": "开局买，之后多单逆势每跌 15 点补一笔、空单每涨 15 点补一笔，多空同时持有，虚拟止盈；网格对冲",
+  "func": null
+ },
+ {
+  "id": "73870",
+  "plat": "mt5",
+  "title": "Equity Guard — 带“恐慌面板”的每日亏损限额守护者",
+  "status": "不测",
+  "reason": "账户每日亏损限额守护面板，只平仓不开仓，纯工具",
+  "func": null
+ },
+ {
+  "id": "74137",
+  "plat": "mt5",
+  "title": "003 - Weekly Day Reversal",
+  "status": "测",
+  "reason": "周一阴阳决定周二 00:00 反向开仓，止损 0.5×日线ATR、止盈 2.5R、22:00 平",
+  "func": "X74137"
+ },
+ {
+  "id": "17909",
+  "plat": "mt5",
+  "title": "Exp_ClosePositionsByTime",
+  "status": "不测",
+  "reason": "到设定时间平掉所有持仓的工具，不开仓",
+  "func": null
+ },
+ {
+  "id": "16690",
+  "plat": "mt5",
+  "title": "20/200 expert v 4.2 AntS",
+  "status": "不测",
+  "reason": "和已测 mt4 7891 重复：同一个 20/200 expert v4.2 AntS，规则和默认参数一样（只是手数函数不同，手数本来就忽略）",
+  "func": null
+ },
+ {
+  "id": "23194",
+  "plat": "mt4",
+  "title": "稳健的外表",
+  "status": "不测",
+  "reason": "可编译的部分只是持仓超时提醒工具；注释掉的策略是突破开单 + 亏损加倍手数 + 反向对冲单 + 总盈利清仓，离不开马丁对冲",
+  "func": null
+ },
+ {
+  "id": "74818",
+  "plat": "mt5",
+  "title": "Market Miner",
+  "status": "不测",
+  "reason": "信号持续时每根 K 线加一笔，按账户净值目标/风险整体平仓（篮子式加仓），去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "17352",
+  "plat": "mt5",
+  "title": "up3x1",
+  "status": "测",
+  "reason": "三条 EMA 右移 6 排列转换进场，止损 100 止盈 150、移动 40；和已测 8097/1077（SMA、移动 100）参数不同",
+  "func": "X17352"
+ },
+ {
+  "id": "76811",
+  "plat": "mt5",
+  "title": "GDS Renko SuperTrend Demo EA",
+  "status": "不测",
+  "reason": "Renko 砖块大小 18.0 是写死的绝对价格单位（作者同系列 EA 注明按 XAUUSD 调的），按 tick 建砖；换算到加密货币没有依据",
+  "func": null
+ },
+ {
+  "id": "77718",
+  "plat": "mt5",
+  "title": "Stormbreaker ADX - Supertrend and DMI Trend EA",
+  "status": "测",
+  "reason": "H4 SuperTrend 方向 + ADX≥23 且 DI 同向进场，止损 2×ATR10，ADX<18 或反向平仓",
+  "func": "X77718"
+ },
+ {
+  "id": "77200",
+  "plat": "mt5",
+  "title": "GDS Renko Momentum Demo EA",
+  "status": "不测",
+  "reason": "Renko 砖块大小 6.0 是 XAUUSD 的绝对价格单位（源码说明写明默认参数按黄金选的），按 tick 建砖；换算到加密货币没有依据",
+  "func": null
+ },
+ {
+  "id": "30533",
+  "plat": "mt4",
+  "title": "BetterScalperEa",
+  "status": "不测",
+  "reason": "2500 行多货币面板 EA，按品种开关和时段表、同向最多开 4–5 次、按账户浮亏百分比清仓，逻辑太复杂且依赖加仓",
+  "func": null
+ },
+ {
+  "id": "77845",
+  "plat": "mt5",
+  "title": "Mirror Hedge EA (Same terminal and account only)",
+  "status": "不测",
+  "reason": "镜像同账户里别的 EA 的交易（反向复制）的工具，自身没有交易规则",
+  "func": null
+ },
+ {
+  "id": "77871",
+  "plat": "mt5",
+  "title": "Alpha Engine: Intrinsic-Time Coastline Trader",
+  "status": "不测",
+  "reason": "Alpha Engine 海岸线交易：8 个代理在价格超调时逆势加仓、回撤时分批减仓（多空同时），本质是加仓网格，多文件复杂",
+  "func": null
+ },
+ {
+  "id": "77967",
+  "plat": "mt5",
+  "title": "ORB Risk Managed - Opening Range Breakout with Account Protection",
+  "status": "测",
+  "reason": "16:30 开盘 15 分钟区间突破，OCO 止损单，止损=区间宽、止盈 2R，22:45 平",
+  "func": "X77967"
+ },
+ {
+  "id": "78343",
+  "plat": "mt5",
+  "title": "Monday Dip EA- Index Mean Reversion D1",
+  "status": "测",
+  "reason": "周一日线收跌且 IBS≤0.25 → 周二开盘买，止损 10%，周三收盘后平，只做多",
+  "func": "X78343"
+ },
+ {
+  "id": "67766",
+  "plat": "mt5",
+  "title": "键盘操盘手 (KeyTrader Pro)",
+  "status": "不测",
+  "reason": "键盘 D/J 键手动下单工具，没有交易规则",
+  "func": null
+ },
+ {
+  "id": "17108",
+  "plat": "mt5",
+  "title": "快捷键交易方式",
+  "status": "不测",
+  "reason": "方向键手动下单/平仓工具，没有交易规则",
+  "func": null
+ }
+]
