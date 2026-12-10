@@ -1,0 +1,327 @@
+[
+{
+"round": 24,
+"label": "S0 触发就空",
+"public": true
+},
+{
+"round": 24,
+"label": "S1 RSI(14) 下穿 70",
+"public": true
+},
+{
+"round": 24,
+"label": "S2 SuperTrend(10,3) 转空",
+"public": true
+},
+{
+"round": 24,
+"label": "S3 AlgoAlpha 爆仓反转（看跌）",
+"public": true
+},
+{
+"round": 24,
+"label": "S4 AlgoAlpha 空头爆仓尖峰",
+"public": true
+},
+{
+"round": 24,
+"label": "S5 %R 趋势衰竭",
+"public": true
+},
+{
+"round": 24,
+"label": "S6 Boom Hunter 见顶点",
+"public": true
+},
+{
+"round": 24,
+"label": "S7 Boom Hunter 下跌探测",
+"public": true
+},
+{
+"round": 24,
+"label": "S8 Exhaustion Signal 看跌 9",
+"public": true
+},
+{
+"round": 24,
+"label": "S9 Exhaustion Signal 看跌 14",
+"public": true
+},
+{
+"round": 26,
+"label": "D1 背离（任一指标）",
+"public": true
+},
+{
+"round": 26,
+"label": "D2 背离（≥ 3 个）",
+"public": true
+},
+{
+"round": 26,
+"label": "C1 Laguerre PPO 见顶柱",
+"public": true
+},
+{
+"round": 26,
+"label": "C2 Laguerre PPO 见顶柱结束",
+"public": true
+},
+{
+"round": 26,
+"label": "T1 Tops/Bottoms 红星",
+"public": true
+},
+{
+"round": 26,
+"label": "A1 AlgoAlpha 反转",
+"public": true
+},
+{
+"round": 26,
+"label": "R1 TechnicalLab 反转",
+"public": true
+},
+{
+"round": 26,
+"label": "B1 AlgoAlpha 看跌反转",
+"public": true
+},
+{
+"round": 26,
+"label": "B2 AlgoAlpha 看跌突破",
+"public": true
+},
+{
+"round": 27,
+"label": "N1 反转 K 线（[NM] Reversal Candles）",
+"public": true
+},
+{
+"round": 27,
+"label": "G1 Top G 的 Top",
+"public": true
+},
+{
+"round": 27,
+"label": "G2 Top G 的 v",
+"public": true
+},
+{
+"round": 27,
+"label": "V1 RSI 看跌背离",
+"public": true
+},
+{
+"round": 28,
+"label": "E1 布林反转 R",
+"public": true
+},
+{
+"round": 28,
+"label": "E2 布林反转确认",
+"public": true
+},
+{
+"round": 28,
+"label": "K1 Top Bottom SELL",
+"public": true
+},
+{
+"round": 28,
+"label": "TS1 AlgoAlpha 反转（跟踪止损版）",
+"public": true
+},
+{
+"round": 28,
+"label": "F1 Fun_Trades Sell",
+"public": true
+},
+{
+"round": 28,
+"label": "P1 黄金比例见顶（Pi 周期顶）",
+"public": true
+},
+{
+"round": 29,
+"label": "V1 ENVELOPE RSI Sell",
+"public": true
+},
+{
+"round": 29,
+"label": "P1 SAR + EMA200 + MACD Sell",
+"public": true
+},
+{
+"round": 29,
+"label": "M1 均线死叉（InvestYourAsset）",
+"public": true
+},
+{
+"round": 29,
+"label": "D1 RSI & CCI SELL（DiGet）",
+"public": true
+},
+{
+"round": 29,
+"label": "B1 BigBeluga SAR 转空",
+"public": true
+},
+{
+"round": 29,
+"label": "L1 LOKEN Bearish",
+"public": true
+},
+{
+"round": 29,
+"label": "L2 LOKEN Sell",
+"public": true
+},
+{
+"round": 30,
+"label": "W1 EWO + RSI 开空",
+"public": true
+},
+{
+"round": 30,
+"label": "C1 实体比 + RSI 卖出",
+"public": true
+},
+{
+"round": 30,
+"label": "U1 dump K 线",
+"public": true
+},
+{
+"round": 30,
+"label": "Z1 协整 Sell",
+"public": true
+},
+{
+"round": 31,
+"label": "第31轮·未公开信号1",
+"public": false
+},
+{
+"round": 31,
+"label": "第31轮·未公开信号2",
+"public": false
+},
+{
+"round": 31,
+"label": "第31轮·未公开信号3",
+"public": false
+},
+{
+"round": 31,
+"label": "第31轮·未公开信号4",
+"public": false
+},
+{
+"round": 31,
+"label": "第31轮·未公开信号5",
+"public": false
+},
+{
+"round": 31,
+"label": "第31轮·未公开信号6",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号1",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号2",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号3",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号4",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号5",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号6",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号7",
+"public": false
+},
+{
+"round": 32,
+"label": "第32轮·未公开信号8",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号1",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号2",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号3",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号4",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号5",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号6",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号7",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号8",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号9",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号10",
+"public": false
+},
+{
+"round": 33,
+"label": "第33轮·未公开信号11",
+"public": false
+}
+]
