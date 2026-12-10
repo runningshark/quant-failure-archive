@@ -1,0 +1,202 @@
+[
+ {
+  "id": "315",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 + CCI",
+  "status": "测",
+  "reason": "锤头/上吊线（A 版形态库，MA 5）+ CCI(11, 收盘) 向导投票，开 40 / 平 20，无止损止盈",
+  "func": "X315"
+ },
+ {
+  "id": "16709",
+  "plat": "mt5",
+  "title": "e-Regr",
+  "status": "测",
+  "reason": "e-Regr MT5 移植：传参和缓冲号错位，实际是 2 次回归、3 倍宽、碰下轨买碰中线卖、上轨平；和 8417 规则不同",
+  "func": "X16709"
+ },
+ {
+  "id": "15214",
+  "plat": "mt5",
+  "title": "Exp_Heiken_Ashi_Smoothed",
+  "status": "测",
+  "reason": "Heiken Ashi Smoothed（JJMA 30）颜色翻转开仓、颜色状态平仓，H1，止损 100 / 止盈 200 点",
+  "func": "X15214"
+ },
+ {
+  "id": "19829",
+  "plat": "mt5",
+  "title": "收盘价分形 EA",
+  "status": "测",
+  "reason": "收盘价分形：最近两个下分形抬高做多、上分形降低做空，10–22 点交易，止损 30 止盈 50 点 + 开盘移动止损",
+  "func": "X19829"
+ },
+ {
+  "id": "19487",
+  "plat": "mt5",
+  "title": "KDJ 智能交易系统",
+  "status": "测",
+  "reason": "KDJ(3,6,30)：KDC 转正或 K 上升做多、对称做空，只靠止损 25 / 止盈 45 点出场",
+  "func": "X19487"
+ },
+ {
+  "id": "23279",
+  "plat": "mt5",
+  "title": "Exp_SpearmanRankCorrelation_Histogram",
+  "status": "测",
+  "reason": "Spearman 秩相关(14) 穿零轴开仓/平仓，H4，止损 100 / 止盈 200 点",
+  "func": "X23279"
+ },
+ {
+  "id": "23203",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO_MMRec_Duplex",
+  "status": "测",
+  "reason": "ColorMETRO(7,5,15) 快慢 StepRSI 线交叉，多空两套独立，H4，止损 100 / 止盈 200 点",
+  "func": "X23203"
+ },
+ {
+  "id": "14358",
+  "plat": "mt5",
+  "title": "Exp_LeManTrend",
+  "status": "测",
+  "reason": "LeManTrend(13,21,34,3) Bulls/Bears 交叉，H4，止损 100 / 止盈 200 点",
+  "func": "X14358"
+ },
+ {
+  "id": "17940",
+  "plat": "mt5",
+  "title": "烛形影线百分比",
+  "status": "不测",
+  "reason": "要自定义指标 Candle shadow percent，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "19818",
+  "plat": "mt5",
+  "title": "基于 Price_Extreme_Indicator 的 EA 交易",
+  "status": "不测",
+  "reason": "Price_Extreme：收盘不可能高于包含自身的块最高价，字面永不交易；原意（读右移轨道）无法确定，且每根同向加仓",
+  "func": null
+ },
+ {
+  "id": "20403",
+  "plat": "mt5",
+  "title": "两条 iMA 交叉 v2",
+  "status": "不测",
+  "reason": "和 18440 重复（只多了默认为收盘的应用价格输入，逻辑和默认参数相同）",
+  "func": null
+ },
+ {
+  "id": "19913",
+  "plat": "mt5",
+  "title": "Percentage_Crossover_Channel_EA",
+  "status": "测",
+  "reason": "百分比交叉通道（±0.5%）：碰下轨买、碰上轨卖，反向信号平仓，无止损止盈",
+  "func": "X19913"
+ },
+ {
+  "id": "17713",
+  "plat": "mt5",
+  "title": "Exp_ICHI_OSC",
+  "status": "测",
+  "reason": "ICHI_OSC（Ichimoku 振荡 + JJMA）颜色组合开平仓，H4，止损 100 / 止盈 200 点",
+  "func": "X17713"
+ },
+ {
+  "id": "20943",
+  "plat": "mt5",
+  "title": "Exp_SilverTrend_Duplex",
+  "status": "测",
+  "reason": "SilverTrend(9,3) 彩色 K 线，多空两套独立，H4，止损 100 / 止盈 200 点（开空条件 >0 照字面）",
+  "func": "X20943"
+ },
+ {
+  "id": "22882",
+  "plat": "mt5",
+  "title": "Exp_RJTX_Matches_Smoothed_Duplex",
+  "status": "测",
+  "reason": "RJTX：SMA12(收) 对 10 根前 SMA12(开) 的多空状态，多空两套独立，H4，止损 100 / 止盈 200 点",
+  "func": "X22882"
+ },
+ {
+  "id": "17054",
+  "plat": "mt5",
+  "title": "Exp_RSIOMA",
+  "status": "测",
+  "reason": "RSIOMA(14)：源码把颜色缓冲当信号线（照字面，约等于穿 3），H4，止损 100 / 止盈 200 点",
+  "func": "X17054"
+ },
+ {
+  "id": "1101",
+  "plat": "mt5",
+  "title": "Exp_BrakeParb",
+  "status": "测",
+  "reason": "BrakeParb(1.5,1,10) 抛物线刹车线转向开仓、状态平仓，H4，止损 100 / 止盈 200 点",
+  "func": "X1101"
+ },
+ {
+  "id": "1099",
+  "plat": "mt5",
+  "title": "Exp_BrakeMA",
+  "status": "不测",
+  "reason": "和 1100 重复：文件和 1100 的 BrakeExp 源码逐字节相同（标题 BrakeMA 的源码不在）",
+  "func": null
+ },
+ {
+  "id": "1100",
+  "plat": "mt5",
+  "title": "Exp_BrakeExp",
+  "status": "测",
+  "reason": "BrakeExp(3,1) 指数刹车线转向开仓、状态平仓，H4，止损 100 / 止盈 200 点",
+  "func": "X1100"
+ },
+ {
+  "id": "17064",
+  "plat": "mt5",
+  "title": "Exp_BykovTrend_ReOpen",
+  "status": "不测",
+  "reason": "和 17065 等价：BykovTrend 的 WPR(9) ±30 阈值与 SilverTrend(9,3) 数学上相同，EA 是同一 ReOpen 模板",
+  "func": null
+ },
+ {
+  "id": "17065",
+  "plat": "mt5",
+  "title": "Exp_SilverTrend_Signal_ReOpen",
+  "status": "测",
+  "reason": "SilverTrend_Signal(9,3) 箭头开仓、最近箭头方向平仓，H4，止损 100 / 止盈 200 点；ReOpen 盈利加仓省略",
+  "func": "X17065"
+ },
+ {
+  "id": "16993",
+  "plat": "mt5",
+  "title": "Exp_Zonal_Trading",
+  "status": "测",
+  "reason": "AO 和 AC 颜色同绿做多、同红做空、任一反色平仓（Bill Williams 区间交易），H4，止损 100 / 止盈 200 点",
+  "func": "X16993"
+ },
+ {
+  "id": "15545",
+  "plat": "mt5",
+  "title": "Exp_trend_arrows",
+  "status": "测",
+  "reason": "trend_arrows(15)：收盘突破前 15 个 4 小时块高点均值/低点均值转向，H1，止损 100 / 止盈 200 点",
+  "func": "X15545"
+ },
+ {
+  "id": "18448",
+  "plat": "mt5",
+  "title": "Exp_NRTR_ATR_STOP",
+  "status": "测",
+  "reason": "NRTR_ATR_STOP(20,2) 箭头开仓、反向线平仓，H1，止损 100 / 止盈 200 点",
+  "func": "X18448"
+ },
+ {
+  "id": "21771",
+  "plat": "mt5",
+  "title": "DLMv",
+  "status": "不测",
+  "reason": "DLMv 网格：同向每 15 点再开最多 5 单加限价挂单和净值保护，去掉网格就不是原策略",
+  "func": null
+ }
+]

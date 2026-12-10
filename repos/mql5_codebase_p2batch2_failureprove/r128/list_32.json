@@ -1,0 +1,331 @@
+[
+ {
+  "plat": "mt5",
+  "id": "311",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; CCI",
+  "downloads": 2772,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/311_acandlepatterns.mqh",
+   "./mql5_src/src5/311_acbh_bh_cci.mqh",
+   "./mql5_src/src5/311_expert_abh_bh_cci.mq5"
+  ],
+  "desc": "基于 牛市孕育/ 熊市孕育形态的交易信号，由 Commodity Channel Index (CCI - 商品通道指数) 指标确认。基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; CCI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "312",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; MFI",
+  "downloads": 2661,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/312_acandlepatterns.mqh",
+   "./mql5_src/src5/312_acbh_bh_mfi.mqh",
+   "./mql5_src/src5/312_expert_abh_bh_mfi.mq5"
+  ],
+  "desc": "基于 牛市孕育/ 熊市孕育形态的交易信号，由 Market Facilitation Index (MFI - 市场促进指数) 指标确认。基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; MFI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "19643",
+  "title": "箭头和曲线 EA",
+  "downloads": 2452,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/19643_Arrows_and_Curves_EA.mq5",
+   "./mql5_src/src5/19643_arrows_curves.mq5"
+  ],
+  "desc": "一个基于 &quot;箭头和曲线&quot; 指标的 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;箭头和曲线 EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "19110",
+  "title": "多时段交易工具",
+  "downloads": 2356,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/19110_Multi_Time_Frame_Trader.mq5"
+  ],
+  "desc": "这个EA交易根据 i-Regr 指标信号进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;多时段交易工具&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "21929",
+  "title": "横盘趋势 EA",
+  "downloads": 2280,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21929_FlatTrend.mq5",
+   "./mql5_src/src5/21929_Flat_Trend_EA.mq5"
+  ],
+  "desc": "基于 FlatTrend 指标的 EA。 您还可以包括操作时间。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;横盘趋势 EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "15852",
+  "title": "Exp_Volume_Weighted_MA_StDev",
+  "downloads": 2249,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15852_Exp_Volume_Weighted_MA_StDev.mq5",
+   "./mql5_src/src5/15852_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15852_Volume_Weighted_MA_StDev.mq5"
+  ],
+  "desc": "基于 Volume_Weighted_MA_StDev 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Volume_Weighted_MA_StDev&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "16526",
+  "title": "Exp_RSI_Slowdown",
+  "downloads": 2087,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16526_Exp_RSI_Slowdown.mq5",
+   "./mql5_src/src5/16526_RSI_Slowdown.mq5",
+   "./mql5_src/src5/16526_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 RSI_Slowdown 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_RSI_Slowdown&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.01.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "17639",
+  "title": "Exp_ChandelExitSign_ReOpen",
+  "downloads": 2003,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/17639_ChandelExitSign.mq5",
+   "./mql5_src/src5/17639_Exp_ChandelExitSign_ReOpen.mq5",
+   "./mql5_src/src5/17639_TradeAlgorithms.mqh"
+  ],
+  "desc": "Exp_ChandelExitSign_ReOpen 交易系统是基于 ChandelExitSign 指标信号的，并且有跟随趋势的仓位缩放。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ChandelExitSign_ReOpen&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "17027",
+  "title": "Exp_Fractal_ADX_Cloud",
+  "downloads": 1928,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/17027_Exp_Fractal_ADX_Cloud.mq5",
+   "./mql5_src/src5/17027_Fractal_ADX_Cloud.mq5",
+   "./mql5_src/src5/17027_Fractal_ADX_Cloud_HTF.mq5",
+   "./mql5_src/src5/17027_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 Fractal_ADX_Cloud 指标 DI&#x2B; 和 DI 线交叉的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Fractal_ADX_Cloud&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "7967",
+  "title": "一个关于KDJ指标及KDJ自动交易系统的代码",
+  "downloads": 1843,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7967_AutoKdj.mq4",
+   "./mql5_src/src4/7967_kdj.mq4"
+  ],
+  "desc": "1.本指标针对KDJ在短期窄幅波动下指标钝化的问题，调整了参数的周期， 为30，3,6，并加入了两个新的指标线，RSV：收盘价波动幅度， KDC：K-D的差指标，以此来确定价格的变动趋势并判断头寸的进出点 2.本交易系统和指标主要是以EURUSB为测试对象，特别适于欧元/美元 交易，日线为最佳周期，测试结果见图 - 在MQL5代码库免费下载MetaTrader 4的&#x27;一个关于KDJ指标及KDJ自动交易系统的代码&#x27; (&#x27;yyy9991&#x27;)EA, 2008.03.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17704",
+  "title": "Exp_ThreeCandles",
+  "downloads": 1736,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/17704_Exp_ThreeCandles.mq5",
+   "./mql5_src/src5/17704_ThreeCandles.mq5",
+   "./mql5_src/src5/17704_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 ThreeCandles 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ThreeCandles&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "16044",
+  "title": "Exp_PFE_Extr",
+  "downloads": 1675,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16044_Exp_PFE_Extr.mq5",
+   "./mql5_src/src5/16044_PFE.mq5",
+   "./mql5_src/src5/16044_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/16044_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 PFE 振荡指标信号的 Exp_PFE_Extr 突破交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_PFE_Extr&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.12.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "22499",
+  "title": "Exp_AdaptiveRenko_Duplex",
+  "downloads": 1660,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/22499_AdaptiveRenko.mq5",
+   "./mql5_src/src5/22499_Exp_AdaptiveRenko_Duplex.mq5",
+   "./mql5_src/src5/22499_TradeAlgorithms.mqh"
+  ],
+  "desc": "两套相同的交易系统（针对多头和空头）基于同一 AdaptiveRenko 指标信号，可在一个智能交易系统中以不同方式配置 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_AdaptiveRenko_Duplex&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.12.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "21998",
+  "title": "Exp_TrendManager_Tm_Plus",
+  "downloads": 1623,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21998_Exp_TrendManager_Tm_Plus.mq5",
+   "./mql5_src/src5/21998_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/21998_TradeAlgorithms.mqh",
+   "./mql5_src/src5/21998_TrendManager.mq5"
+  ],
+  "desc": "基于 TrendManager 指标信号的交易系统，可以设置固定的持仓时间 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TrendManager_Tm_Plus&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.11.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "17581",
+  "title": "T3MA",
+  "downloads": 1570,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/17581_T3MA.mq5"
+  ],
+  "desc": "基于 T3MA-ALARM 指标的 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;T3MA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "2192",
+  "title": "Exp_The_20s_v020",
+  "downloads": 1547,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/2192_exp_the_20s_v020.mq5",
+   "./mql5_src/src5/2192_the_20s_v020.mq5",
+   "./mql5_src/src5/2192_tradealgorithms.mqh"
+  ],
+  "desc": "一款使用 The_20s_v020 信号量指标的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_The_20s_v020&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.06.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "17120",
+  "title": "Exp_Fractal_MFI",
+  "downloads": 1503,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/17120_Exp_Fractal_MFI.mq5",
+   "./mql5_src/src5/17120_Fractal_MFI.mq5",
+   "./mql5_src/src5/17120_TradeAlgorithms.mqh"
+  ],
+  "desc": "最简单的 EA, 基于分形 MFI。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Fractal_MFI&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "21612",
+  "title": "Exp_wajdyss_Ichimoku_Candle_MMRec",
+  "downloads": 1487,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21612_Exp_wajdyss_Ichimoku_Candle_MMRec.mq5",
+   "./mql5_src/src5/21612_TradeAlgorithms.mqh",
+   "./mql5_src/src5/21612_wajdyss_Ichimoku_Candle.mq5"
+  ],
+  "desc": "交易系统基于 Wajdyss_Ichimoku_Candle 指标发出的信号，能够根据此交易系统之前交易的结果改变未来的交易量。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_wajdyss_Ichimoku_Candle_MMRec&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "15294",
+  "title": "Exp_XDPO_Histogram",
+  "downloads": 1463,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15294_Exp_XDPO_Histogram.mq5",
+   "./mql5_src/src5/15294_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/15294_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15294_XDPO_Histogram.mq5"
+  ],
+  "desc": "基于 XDPO_Histogram 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_XDPO_Histogram&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "21216",
+  "title": "Exp_BykovTrend_ColorX2MA",
+  "downloads": 1430,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/21216_BykovTrend_V2.mq5",
+   "./mql5_src/src5/21216_ColorX2MA.mq5",
+   "./mql5_src/src5/21216_Exp_BykovTrend_ColorX2MA.mq5",
+   "./mql5_src/src5/21216_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/21216_TradeAlgorithms.mqh"
+  ],
+  "desc": "在一个 EA 内使用 BykovTrend_V2 和 ColorX2MA 指标的两套独立交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_BykovTrend_ColorX2MA&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "18783",
+  "title": "Exp_AFStar",
+  "downloads": 1400,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/18783_AFStar.mq5",
+   "./mql5_src/src5/18783_Exp_AFStar.mq5",
+   "./mql5_src/src5/18783_TradeAlgorithms.mqh"
+  ],
+  "desc": "一个基于 AFStar 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_AFStar&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "18748",
+  "title": "Exp_Color_PEMA_Envelopes_Digit_System",
+  "downloads": 1389,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/18748_Color_PEMA_Envelopes_Digit_System.mq5",
+   "./mql5_src/src5/18748_Exp_Color_PEMA_Envelopes_Digit_System.mq5",
+   "./mql5_src/src5/18748_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/18748_TradeAlgorithms.mqh"
+  ],
+  "desc": "一个基于 Color_PEMA_Envelopes_Digit_System 指标信号的突破交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Color_PEMA_Envelopes_Digit_System&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "16883",
+  "title": "Exp_Bezier_ReOpen",
+  "downloads": 1377,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16883_Bezier.mq5",
+   "./mql5_src/src5/16883_Exp_Bezier_ReOpen.mq5",
+   "./mql5_src/src5/16883_TradeAlgorithms.mqh"
+  ],
+  "desc": "Exp_Bezier_ReOpen 交易系统是基于 Bezier 指标颜色的变化，来增加跟随趋势的仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Bezier_ReOpen&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "16673",
+  "title": "Exp_X2MA_JJRSX",
+  "downloads": 1343,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16673_ColorJJRSX.mq5",
+   "./mql5_src/src5/16673_ColorJJRSX_HTF.mq5",
+   "./mql5_src/src5/16673_ColorX2MA.mq5",
+   "./mql5_src/src5/16673_ColorX2MA_HTF.mq5",
+   "./mql5_src/src5/16673_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/16673_TradeAlgorithms.mqh",
+   "./mql5_src/src5/16673_exp_x2ma_jjrsx.mq5"
+  ],
+  "desc": "Exp_X2MA_JJRSX 跟随趋势的交易系统是基于 ColorX2MA 和 ColorJJRSX 指标信号的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_X2MA_JJRSX&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "17006",
+  "title": "Exp_Fractal_WPR",
+  "downloads": 1310,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/17006_Exp_Fractal_WPR.mq5",
+   "./mql5_src/src5/17006_Fractal_WPR.mq5",
+   "./mql5_src/src5/17006_TradeAlgorithms.mqh"
+  ],
+  "desc": "最简单的 EA, 基于分形 WPR。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Fractal_WPR&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.07"
+ }
+]

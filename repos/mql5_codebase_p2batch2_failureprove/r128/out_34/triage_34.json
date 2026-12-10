@@ -1,0 +1,202 @@
+[
+ {
+  "id": "20984",
+  "plat": "mt5",
+  "title": "Renko Level EA",
+  "status": "测",
+  "reason": "Renko Level 网格（30 点）上沿抬高 → 反手做多、降低 → 反手做空，一直在场、无止损止盈",
+  "func": "X20984"
+ },
+ {
+  "id": "299",
+  "plat": "mt5",
+  "title": "MQL5 向导 -  基于乌云盖顶/刺穿线和MFI的交易信号。",
+  "status": "不测",
+  "reason": "向导形态 + MFI（CiMFI 是资金流量指数，要成交量），按补充 2 要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "18314",
+  "plat": "mt5",
+  "title": "Exp_TotalPowerIndicatorX",
+  "status": "测",
+  "reason": "Exp_：TotalPowerIndicatorX 多头强度线由 ≤ 空头线变 > 开多/反之开空（H4），每天服务器 23:59 强平；uint 回绕照字面",
+  "func": "X18314"
+ },
+ {
+  "id": "19067",
+  "plat": "mt5",
+  "title": "EA Trix",
+  "status": "测",
+  "reason": "TRIX ARROWS（周期 14 / 8 的三重 EMA 变化率交叉）箭头反手，SL 50 / TP 150 点 + 2 点保本 + 10 点移动",
+  "func": "X19067"
+ },
+ {
+  "id": "19759",
+  "plat": "mt5",
+  "title": "ZigZagEvgeTrofi 版本1",
+  "status": "不测",
+  "reason": "用的是终端自带 Examples\\ZigZag（源码不在文件里），按补充 2 不测",
+  "func": null
+ },
+ {
+  "id": "61998",
+  "plat": "mt5",
+  "title": "Popular MACD Strategy from Viral YouTube Video (3.5M+ Views)",
+  "status": "测",
+  "reason": "MACD 交叉 + SupportResistance 触碰（各 7 根有效）+ EMA200 过滤，止损在 EMA200 外 5 点、止盈 1.5 倍；每信号开新单",
+  "func": "X61998"
+ },
+ {
+  "id": "22881",
+  "plat": "mt5",
+  "title": "Exp_FineTuningMACandle",
+  "status": "测",
+  "reason": "Exp_：FineTuningMACandle（默认参数 = 10 根等权平滑蜡烛）颜色由非涨转涨开多、由非跌转跌开空（H4）",
+  "func": "X22881"
+ },
+ {
+  "id": "12543",
+  "plat": "mt5",
+  "title": "Exp_Ozymandias",
+  "status": "测",
+  "reason": "Exp_：Ozymandias 趋势颜色翻转开仓/反手（H4）",
+  "func": "X12543"
+ },
+ {
+  "id": "1064",
+  "plat": "mt5",
+  "title": "Exp_AMkA",
+  "status": "测",
+  "reason": "Exp_：AMkA（Kaufman AMA 的变化超过 1 倍标准差出点）方向翻转开仓，按最近点方向平仓（H4）",
+  "func": "X1064"
+ },
+ {
+  "id": "21014",
+  "plat": "mt5",
+  "title": "Exp_BlauTVI_Tm",
+  "status": "不测",
+  "reason": "BlauTVI 用 tick volume 算上涨/下跌 tick，按补充 2 要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "20527",
+  "plat": "mt5",
+  "title": "FX-CHAOS_SCALP",
+  "status": "测",
+  "reason": "前 H1 高点突破 + AO<0 + D1 ZigZag on Fractals 过滤做多；卖出分支源码误调 OpenBuy 被拒，照字面只做多；SL/TP 各 5 点",
+  "func": "X20527"
+ },
+ {
+  "id": "15262",
+  "plat": "mt5",
+  "title": "Exp_Elliott_Wave_Oscillator",
+  "status": "测",
+  "reason": "Exp_：Elliott Wave Oscillator（SMA5 − JJMA35 中价）斜率转折开仓（H4）",
+  "func": "X15262"
+ },
+ {
+  "id": "15947",
+  "plat": "mt5",
+  "title": "Exp_ADXDMI",
+  "status": "测",
+  "reason": "Exp_：ADXDMI 的 +DI/−DI 交叉开仓/反手（H8）",
+  "func": "X15947"
+ },
+ {
+  "id": "21086",
+  "plat": "mt5",
+  "title": "ExFractals",
+  "status": "测",
+  "reason": "分形突破（最近两个上/下分形均值）+ exvol（价格实体和，反向过滤）开仓，可同向多单，SL 40 / TP 100 / 移动 30 点",
+  "func": "X21086"
+ },
+ {
+  "id": "20089",
+  "plat": "mt5",
+  "title": "SerialMA_EA",
+  "status": "测",
+  "reason": "SerialMA（从上次穿越起算的累计均值）穿越后下一根收盘在均线哪边就开哪边，每信号加一张，反向信号平",
+  "func": "X20089"
+ },
+ {
+  "id": "16037",
+  "plat": "mt5",
+  "title": "Exp_PFE",
+  "status": "测",
+  "reason": "Exp_：PFE（分形效率）的 JJMA 斜率转折开仓（H4）",
+  "func": "X16037"
+ },
+ {
+  "id": "14269",
+  "plat": "mt5",
+  "title": "Exp_Super_Trend",
+  "status": "测",
+  "reason": "Exp_：Super_Trend（CCI 穿 −70 换趋势线）信号开仓/反手，无信号按最近趋势线方向平仓（H1）",
+  "func": "X14269"
+ },
+ {
+  "id": "15817",
+  "plat": "mt5",
+  "title": "Exp_FRASMAv2",
+  "status": "测",
+  "reason": "Exp_：FRASMAv2（分形维数自适应均线）方向翻转开仓（H4）",
+  "func": "X15817"
+ },
+ {
+  "id": "17684",
+  "plat": "mt5",
+  "title": "Exp_XOSignal_ReOpen",
+  "status": "测",
+  "reason": "Exp_：XOSignal 点数图翻转箭头开仓/反手（H4）；顺势加仓（ReOpen）忽略，只测信号",
+  "func": "X17684"
+ },
+ {
+  "id": "17787",
+  "plat": "mt5",
+  "title": "e_RP_250",
+  "status": "不测",
+  "reason": "要自定义指标 rPoint，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "22871",
+  "plat": "mt5",
+  "title": "Exp_i-KlPrice_Vol_Direct",
+  "status": "不测",
+  "reason": "i-KlPrice_Vol_Direct 把价格振荡乘以 tick volume 再平滑，方向依赖成交量，按补充 2 不测",
+  "func": null
+ },
+ {
+  "id": "13620",
+  "plat": "mt5",
+  "title": "Exp_Fast2",
+  "status": "测",
+  "reason": "Exp_：Fast2（三根实体加权和的 LWMA3/LWMA9）交叉开仓/反手（H8）",
+  "func": "X13620"
+ },
+ {
+  "id": "18160",
+  "plat": "mt5",
+  "title": "Exp_Kolier_SuperTrend_X2",
+  "status": "测",
+  "reason": "Exp_：H6 Kolier SuperTrend 定趋势，M30 Kolier SuperTrend 刚翻转时顺势进场，趋势反向平仓",
+  "func": "X18160"
+ },
+ {
+  "id": "17114",
+  "plat": "mt5",
+  "title": "ZeroLagEA-AIP v0.0.4",
+  "status": "测",
+  "reason": "零滞后 MACD 与「信号线」（实为缓冲 1 上升段）刚交叉才动作，服务器 9–15 点交易；照字面只会出卖出信号",
+  "func": "X17114"
+ },
+ {
+  "id": "22477",
+  "plat": "mt5",
+  "title": "Exp_Hans_Indicator_Cloud_System",
+  "status": "测",
+  "reason": "Exp_：Hans 区间突破（偏移时间 04–08 点区间 ±10 点）颜色进入多/空区开仓（M30）",
+  "func": "X22477"
+ }
+]
