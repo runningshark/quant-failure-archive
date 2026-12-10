@@ -1,0 +1,42 @@
+{
+ "study": "第二十轮事先登记：持仓量骤降、月相、周一效应、月初效应",
+ "threshold_t": 3.6,
+ "registered": 4,
+ "failed": 4,
+ "cumulative_registered": 112,
+ "data": "Binance Vision (CC BY-NC-SA 4.0); Coin Metrics Community Data (CC BY-NC 4.0); lunar phases computed with Meeus, Astronomical Algorithms, ch. 49",
+ "entries": [
+  {
+   "no": 114,
+   "id": "OI1",
+   "name": "持仓量一天跌 8% 以上、价格也跌，做多 7 天（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场差不多）",
+   "report": "reports/114_OI1_oi_flush_long.md"
+  },
+  {
+   "no": 115,
+   "id": "MOON1",
+   "name": "新月前后 15 天持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（新月满月没有差别）",
+   "report": "reports/115_MOON1_lunar_new_moon_timing.md"
+  },
+  {
+   "no": 116,
+   "id": "DOW1",
+   "name": "只在周一持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（不扣成本还在，付不起成本）",
+   "report": "reports/116_DOW1_monday_effect_timing.md"
+  },
+  {
+   "no": 117,
+   "id": "TOM1",
+   "name": "月末最后一天到月初第 3 天持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（2020 年以后没有了）",
+   "report": "reports/117_TOM1_turn_of_month_timing.md"
+  }
+ ]
+}
