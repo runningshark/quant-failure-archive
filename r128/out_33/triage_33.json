@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8460",
+  "plat": "mt4",
+  "title": "智能交易以Laptrend 和其他一些指标为基础",
+  "status": "测",
+  "reason": "MT4 2008：H1/M15 LabTrend 方向 + M15 Fisher_Yur4ik 穿 0 + M15 ADX 开仓，止损100/止盈40/开仓即跟踪100点，ADX 三线靠拢全平；在 M15 收盘逐根判断",
+  "func": "X8460"
+ },
+ {
+  "id": "319",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 + CCI",
+  "status": "测",
+  "reason": "MQL5 向导：约会线 + CCI(18)，开 40 / 平 20，无止损止盈；形态库和打分照 out_28 写法",
+  "func": "X319"
+ },
+ {
+  "id": "58268",
+  "plat": "mt5",
+  "title": "波段 R 平方",
+  "status": "不测",
+  "reason": "要终端自带的 Free Indicators\\Donchian Channel（iCustom），源码不在文件里（缓冲编号也无法确认）",
+  "func": null
+ },
+ {
+  "id": "19137",
+  "plat": "mt5",
+  "title": "Vortex 指标系统",
+  "status": "不测",
+  "reason": "要自定义指标 Vortex（code 19126，iCustom），源码不在文件里（文件里只有 EA）",
+  "func": null
+ },
+ {
+  "id": "16255",
+  "plat": "mt5",
+  "title": "Exp_StochasticDiff",
+  "status": "测",
+  "reason": "StochasticDiff（T3 平滑的随机指标主线−信号线）由降转升开多、由升转降开空，H6，止损止盈 100/200 点",
+  "func": "X16255"
+ },
+ {
+  "id": "23292",
+  "plat": "mt5",
+  "title": "Exp_ColorMaRsi-Trigger_MMRec_Duplex",
+  "status": "测",
+  "reason": "ColorMaRsi-Trigger（EMA5/10 与 RSI3/13 合成 ±1）翻正开多、翻负开空，H4，多空两套独立；MMRec 手数忽略",
+  "func": "X23292"
+ },
+ {
+  "id": "16081",
+  "plat": "mt5",
+  "title": "Exp_CandlesticksBW",
+  "status": "测",
+  "reason": "CandlesticksBW（AO、AC 同升/同降的蜡烛颜色）转色开仓，H4",
+  "func": "X16081"
+ },
+ {
+  "id": "23141",
+  "plat": "mt5",
+  "title": "Exp_Slow-Stoch_Duplex",
+  "status": "测",
+  "reason": "Slow-Stoch（JJMA 平滑的随机指标）主线穿信号线，H8，多空两套独立",
+  "func": "X23141"
+ },
+ {
+  "id": "63971",
+  "plat": "mt5",
+  "title": "ExpPinBar - 针形柱状价格行动模式的智能交易系统",
+  "status": "测",
+  "reason": "iPinBars 针形柱：下一根开盘进场，止损在影线外 60 点、止盈 50 点，每个信号单独开单（对冲账户）",
+  "func": "X63971"
+ },
+ {
+  "id": "16066",
+  "plat": "mt5",
+  "title": "Exp_PPO_Cloud",
+  "status": "测",
+  "reason": "PPO_Cloud：PPO 穿信号线开仓/反手，H4",
+  "func": "X16066"
+ },
+ {
+  "id": "22429",
+  "plat": "mt5",
+  "title": "Exp_TimeZonePivotsOpenSystem",
+  "status": "测",
+  "reason": "TimeZonePivotsOpenSystem：服务器 0 点开盘价 ±10 点通道，收盘首次突破开仓，H1",
+  "func": "X22429"
+ },
+ {
+  "id": "23180",
+  "plat": "mt5",
+  "title": "Exp_VortexIndicator_MMRec_Duplex",
+  "status": "测",
+  "reason": "VortexIndicator：VI+ / VI− 交叉，H4，多空两套独立；MMRec 手数忽略",
+  "func": "X23180"
+ },
+ {
+  "id": "16029",
+  "plat": "mt5",
+  "title": "Exp_i-CAiChannel_System_Digit",
+  "status": "测",
+  "reason": "i-CAiChannel_System_Digit：收盘突破 2 根前的 CAi 通道（±100 点、10 点取整）开仓，H12",
+  "func": "X16029"
+ },
+ {
+  "id": "22898",
+  "plat": "mt5",
+  "title": "Exp_FineTuningMACandle_Duplex",
+  "status": "测",
+  "reason": "FineTuningMACandle（默认参数等于 SMA10 收盘的升降）转向开仓，H4，多空两套独立",
+  "func": "X22898"
+ },
+ {
+  "id": "11208",
+  "plat": "mt5",
+  "title": "Exp_wlxBWWiseMan-2",
+  "status": "测",
+  "reason": "wlxBWWiseMan-2：AO 五根形态箭头开仓/反手，无箭头按最近箭头平反向仓，H4",
+  "func": "X11208"
+ },
+ {
+  "id": "16764",
+  "plat": "mt5",
+  "title": "PivotHeiken 3",
+  "status": "测",
+  "reason": "Heiken ashi smoothed oscillator + pivot-2：振荡值与枢轴位置组合开仓、反向条件平仓，止损50/止盈350/第2类跟踪50点（只在新K线开盘挪），H1",
+  "func": "X16764"
+ },
+ {
+  "id": "18749",
+  "plat": "mt5",
+  "title": "Exp_Omni_Trend",
+  "status": "测",
+  "reason": "Omni_Trend：EMA13±1.3ATR11 趋势线转向箭头开仓，趋势线存在时平反向仓，H4",
+  "func": "X18749"
+ },
+ {
+  "id": "16409",
+  "plat": "mt5",
+  "title": "Exp_Waddah_Attar_Trend",
+  "status": "测",
+  "reason": "Waddah_Attar_Trend：(T3 MACD)×JJMA 柱子转升开多、转降开空（DIRECT），H4",
+  "func": "X16409"
+ },
+ {
+  "id": "16863",
+  "plat": "mt5",
+  "title": "CandelsHighOpen",
+  "status": "不测",
+  "reason": "信号模块 SignalCandelsHighOpen.mqh 不在文件里，开平仓规则无从确定",
+  "func": null
+ },
+ {
+  "id": "17844",
+  "plat": "mt5",
+  "title": "Exp_SSL",
+  "status": "测",
+  "reason": "SSL（本版只看收盘是否低于 SMA12(最低)）转色开仓，H4",
+  "func": "X17844"
+ },
+ {
+  "id": "19463",
+  "plat": "mt5",
+  "title": "Vortex 振荡器系统",
+  "status": "不测",
+  "reason": "要自定义指标 Vortex Oscillator（code 19460，iCustom），源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "16560",
+  "plat": "mt5",
+  "title": "Exp_WPR_Slowdown",
+  "status": "测",
+  "reason": "WPR_Slowdown：WPR(12) 在 −20 以上且放缓买、−80 以下且放缓卖，箭头型，H6",
+  "func": "X16560"
+ },
+ {
+  "id": "21363",
+  "plat": "mt5",
+  "title": "Exp_BrainTrend2_AbsolutelyNoLagLwma_MMRec",
+  "status": "测",
+  "reason": "BrainTrend2_V2 颜色转向 + AbsolutelyNoLagLwma 转向两套信号，各自多空独立（4 个 magic），H6，止损止盈 200/500 点；MMRec 手数忽略",
+  "func": "X21363"
+ },
+ {
+  "id": "22971",
+  "plat": "mt5",
+  "title": "Vlado",
+  "status": "测",
+  "reason": "WPR Custom(14)：< −75 做多、> −25 做空，反向信号先平再开，无止损止盈，H1",
+  "func": "X22971"
+ },
+ {
+  "id": "12548",
+  "plat": "mt5",
+  "title": "Exp_ElderImpulseSystem",
+  "status": "测",
+  "reason": "ElderImpulseSystem 颜色变绿开多、变红开空，H4",
+  "func": "X12548"
+ }
+]

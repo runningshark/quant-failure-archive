@@ -1,0 +1,202 @@
+[
+ {
+  "id": "311",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 + CCI",
+  "status": "测",
+  "reason": "向导 牛孕线/熊孕线 + CCI(11)（收盘价），开 40 / 平 20，无止损止盈",
+  "func": "X311"
+ },
+ {
+  "id": "312",
+  "plat": "mt5",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 + MFI",
+  "status": "不测",
+  "reason": "确认指标是 MFI（资金流量指数，m_applied=VOLUME_TICK），要成交量",
+  "func": null
+ },
+ {
+  "id": "19643",
+  "plat": "mt5",
+  "title": "箭头和曲线 EA",
+  "status": "测",
+  "reason": "Arrows&Curves 箭头开仓、反向箭头只平仓；EA 读缓冲 0（Sell 箭头）开多，照字面是反着做；止损止盈 50 点",
+  "func": "X19643"
+ },
+ {
+  "id": "19110",
+  "plat": "mt5",
+  "title": "多时段交易工具",
+  "status": "测",
+  "reason": "i-Regr(线性,2σ,250) 在 M1/M5/H1：H1 斜率定方向，M5 和 M1 同时碰轨逆向进，止盈 M5 中线、止损半个通道；指标源码取自 16709 页面同名文件",
+  "func": "X19110"
+ },
+ {
+  "id": "21929",
+  "plat": "mt5",
+  "title": "横盘趋势 EA",
+  "status": "测",
+  "reason": "FlatTrend（SAR+MT5 ADX 的 ±DI）四态：Buy 开多、Sell 开空、其余状态平仓；服务器 10–19 点开仓，止损止盈 50 点，移动止损 5 点",
+  "func": "X21929"
+ },
+ {
+  "id": "15852",
+  "plat": "mt5",
+  "title": "Exp_Volume_Weighted_MA_StDev",
+  "status": "不测",
+  "reason": "Volume_Weighted_MA_StDev 是成交量加权均线（tick volume），要成交量",
+  "func": null
+ },
+ {
+  "id": "16526",
+  "plat": "mt5",
+  "title": "Exp_RSI_Slowdown",
+  "status": "测",
+  "reason": "Exp_ 系列：RSI(2) 极值且放缓出箭头（≥90 买、≤10 卖，顺势），H6，止损 100 止盈 200 点",
+  "func": "X16526"
+ },
+ {
+  "id": "17639",
+  "plat": "mt5",
+  "title": "Exp_ChandelExitSign_ReOpen",
+  "status": "测",
+  "reason": "Exp_ 系列：ChandelExitSign 箭头开仓/反向平仓（H4）；顺势加仓按单仓忽略",
+  "func": "X17639"
+ },
+ {
+  "id": "17027",
+  "plat": "mt5",
+  "title": "Exp_Fractal_ADX_Cloud",
+  "status": "测",
+  "reason": "Exp_ 系列：Fractal_ADX_Cloud 自适应周期 +DI/−DI 交叉（H4）",
+  "func": "X17027"
+ },
+ {
+  "id": "7967",
+  "plat": "mt4",
+  "title": "一个关于KDJ指标及KDJ自动交易系统的代码",
+  "status": "测",
+  "reason": "KDJ(30,3,6) 的 K−D 和 K 斜率，新 K 线第一笔判断开平（D1，描述写日线最佳），止损 100 点",
+  "func": "X7967"
+ },
+ {
+  "id": "17704",
+  "plat": "mt5",
+  "title": "Exp_ThreeCandles",
+  "status": "不测",
+  "reason": "ThreeCandles 指标默认 VolumeType=VOLUME_TICK，形态要靠 tick 成交量过滤，要成交量",
+  "func": null
+ },
+ {
+  "id": "16044",
+  "plat": "mt5",
+  "title": "Exp_PFE_Extr",
+  "status": "测",
+  "reason": "Exp_ 系列：PFE（JJMA 平滑）突破 ±0.5 开仓（H4）",
+  "func": "X16044"
+ },
+ {
+  "id": "22499",
+  "plat": "mt5",
+  "title": "Exp_AdaptiveRenko_Duplex",
+  "status": "测",
+  "reason": "Exp_ 系列 Duplex：AdaptiveRenko 趋势翻转，多空两本独立（H4）",
+  "func": "X22499"
+ },
+ {
+  "id": "21998",
+  "plat": "mt5",
+  "title": "Exp_TrendManager_Tm_Plus",
+  "status": "测",
+  "reason": "Exp_ 系列：TrendManager（SMA23−SMA84 超过 7 点）颜色翻转（H4），止损 200 止盈 600 点，持仓上限 12000 分钟",
+  "func": "X21998"
+ },
+ {
+  "id": "17581",
+  "plat": "mt5",
+  "title": "T3MA",
+  "status": "测",
+  "reason": "T3MA-ALARM（双重 EMA4 拐点）箭头开仓，对冲账户每个箭头一单，止损 20 止盈 125 点；指标源码取自 1150 页面同名文件",
+  "func": "X17581"
+ },
+ {
+  "id": "2192",
+  "plat": "mt5",
+  "title": "Exp_The_20s_v020",
+  "status": "测",
+  "reason": "Exp_ 系列：The_20s_v020（前一根开收在两端 20% + 突破 10 点）箭头（H1）",
+  "func": "X2192"
+ },
+ {
+  "id": "17120",
+  "plat": "mt5",
+  "title": "Exp_Fractal_MFI",
+  "status": "不测",
+  "reason": "Fractal_MFI 是资金流量指数（tick volume），要成交量",
+  "func": null
+ },
+ {
+  "id": "21612",
+  "plat": "mt5",
+  "title": "Exp_wajdyss_Ichimoku_Candle_MMRec",
+  "status": "测",
+  "reason": "Exp_ 系列：wajdyss_Ichimoku_Candle 收盘穿越 kijun 颜色翻转，多空两个魔术号（H1）；按亏损减手数忽略",
+  "func": "X21612"
+ },
+ {
+  "id": "15294",
+  "plat": "mt5",
+  "title": "Exp_XDPO_Histogram",
+  "status": "测",
+  "reason": "Exp_ 系列：XDPO_Histogram（收盘−SMA12 再 JJMA5）拐点（H4）",
+  "func": "X15294"
+ },
+ {
+  "id": "21216",
+  "plat": "mt5",
+  "title": "Exp_BykovTrend_ColorX2MA",
+  "status": "测",
+  "reason": "Exp_ 系列：BykovTrend_V2 和 ColorX2MA 两套独立系统合在一个 EA（H4，四个魔术号）",
+  "func": "X21216"
+ },
+ {
+  "id": "18783",
+  "plat": "mt5",
+  "title": "Exp_AFStar",
+  "status": "测",
+  "reason": "Exp_ 系列：AFStar 箭头（H4）",
+  "func": "X18783"
+ },
+ {
+  "id": "18748",
+  "plat": "mt5",
+  "title": "Exp_Color_PEMA_Envelopes_Digit_System",
+  "status": "测",
+  "reason": "Exp_ 系列：PEMA 包络（0.1%）收盘突破（H4）",
+  "func": "X18748"
+ },
+ {
+  "id": "16883",
+  "plat": "mt5",
+  "title": "Exp_Bezier_ReOpen",
+  "status": "测",
+  "reason": "Exp_ 系列：Bezier 线拐点（H4）；顺势加仓按单仓忽略",
+  "func": "X16883"
+ },
+ {
+  "id": "16673",
+  "plat": "mt5",
+  "title": "Exp_X2MA_JJRSX",
+  "status": "测",
+  "reason": "Exp_ 系列：H4 ColorX2MA 定趋势 + M30 ColorJJRSX 转向进场",
+  "func": "X16673"
+ },
+ {
+  "id": "17006",
+  "plat": "mt5",
+  "title": "Exp_Fractal_WPR",
+  "status": "测",
+  "reason": "Exp_ 系列：Fractal_WPR 上穿 −70 买、下穿 −30 卖（H1，DIRECT）",
+  "func": "X17006"
+ }
+]
