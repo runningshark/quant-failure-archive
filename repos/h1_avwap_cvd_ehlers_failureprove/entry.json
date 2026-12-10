@@ -1,0 +1,122 @@
+{
+ "study": "第四十九轮事先登记：1 小时图上的 14 条进场规则",
+ "threshold_t": 3.7,
+ "registered": 14,
+ "failed": 14,
+ "cumulative_registered": 178,
+ "data": "Binance Vision (data.binance.vision), CC BY-NC-SA 4.0",
+ "entries": [
+  {
+   "no": 165,
+   "id": "X1",
+   "name": "摆动点锚定 VWAP 收复 / 跌破",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著）",
+   "report": "reports/165_X1_swing_anchored_vwap.md"
+  },
+  {
+   "no": 166,
+   "id": "X2",
+   "name": "CVD 背离（摆动点）",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著）",
+   "report": "reports/166_X2_cvd_divergence.md"
+  },
+  {
+   "no": 167,
+   "id": "X3",
+   "name": "高成交量节点回踩",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/167_X3_high_volume_node_retest.md"
+  },
+  {
+   "no": 168,
+   "id": "X4",
+   "name": "旗形突破",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/168_X4_flag_breakout.md"
+  },
+  {
+   "no": 169,
+   "id": "X5",
+   "name": "楔形突破",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著）",
+   "report": "reports/169_X5_wedge_breakout.md"
+  },
+  {
+   "no": 170,
+   "id": "X6",
+   "name": "Nadaraya-Watson 包络回归（不重绘）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏）",
+   "report": "reports/170_X6_nadaraya_watson_envelope.md"
+  },
+  {
+   "no": 171,
+   "id": "X7",
+   "name": "线性回归通道回归",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏）",
+   "report": "reports/171_X7_regression_channel.md"
+  },
+  {
+   "no": 172,
+   "id": "X8",
+   "name": "NR7 突破",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/172_X8_nr7_breakout.md"
+  },
+  {
+   "no": 173,
+   "id": "X9",
+   "name": "内包线突破",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/173_X9_inside_bar_breakout.md"
+  },
+  {
+   "no": 174,
+   "id": "X10",
+   "name": "Ehlers MAMA / FAMA 交叉",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场好，但付不起成本）",
+   "report": "reports/174_X10_ehlers_mama_fama.md"
+  },
+  {
+   "no": 175,
+   "id": "X11",
+   "name": "Ehlers Even Better Sinewave",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场好，但付不起成本）",
+   "report": "reports/175_X11_ehlers_even_better_sinewave.md"
+  },
+  {
+   "no": 176,
+   "id": "X12",
+   "name": "Ehlers Roofing 滤波器拐头",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/176_X12_ehlers_roofing_filter.md"
+  },
+  {
+   "no": 177,
+   "id": "X13",
+   "name": "等高、等低被扫后反着做",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/177_X13_equal_highs_lows_sweep.md"
+  },
+  {
+   "no": 178,
+   "id": "X14",
+   "name": "折价区顺势做多、溢价区顺势做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后亏）",
+   "report": "reports/178_X14_premium_discount.md"
+  }
+ ]
+}

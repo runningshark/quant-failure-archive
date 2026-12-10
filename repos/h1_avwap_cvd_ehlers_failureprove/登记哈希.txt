@@ -1,0 +1,14 @@
+213b78c5d02ae20d24284b9d469ae2c938edb3bfe07698a9c6afc5726e946007  事先登记_第四十七到四十九轮.md
+b2c48ba77820196aae45a36422d965970d46ed813b97c5a9ced05d6e34013dae  signals47.py
+c9b649897e7374cf08e5043490879e623c051ce6eeedf9bffb2db1b6ab56189c  run47.py
+278b7e0f483edbc6ba73c44455b26f0c83146fd9d9fcc9b9d6e922daf95358b4  signals.py（登记时的文件名是 signals49.py，内容没有改）
+cf7a5e4c91e9f34780936ad769a3b9c1233307dcb5e5602b61501c3e8f55d941  specs.py（登记时的文件名是 specs49.py）
+ece56cbd7db8930965128a571674abadaf4f3b83ecac85b33ea3d3f196b53876  base43.py
+d9daed8cfdc6e0fd7dbdab118805bdda074da742854cdb253ba52302028abb92  pa_engine.py
+Sun Nov 29 04:20:02 UTC 2026
+
+公开时 specs.py 只把引用的模块名 signals49 改成了 signals：
+39c7b653713f96b53690944783c3d3edf93b5dc56a3a83ab5ff33c043070b14f  specs.py
+signals.py 和登记时逐字节相同：
+278b7e0f483edbc6ba73c44455b26f0c83146fd9d9fcc9b9d6e922daf95358b4  signals.py
+signals47.py、run47.py 属于第四十七、四十八轮，在另一个仓库（avwap_cvd_oi_pump_fade_failureprove）。
