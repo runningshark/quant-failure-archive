@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+raw4/
+# Deribit 的逐笔成交和小时线不随仓库分发，用 py download_data.py 下载
+data/trades_*.csv.gz
+data/perp1h_*.csv.gz
+data/delivery_BTC.csv
+data/delivery_ETH.csv
