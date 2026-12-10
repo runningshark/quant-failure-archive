@@ -1,0 +1,58 @@
+{
+ "study": "第十四轮事先登记：资金费和基差的极端值、BTC 和山寨的轮动、低贝塔和偏度",
+ "threshold_t": 3.5,
+ "registered": 6,
+ "failed": 6,
+ "cumulative_registered": 75,
+ "data": "Binance Vision (data.binance.vision), CC BY-NC-SA 4.0",
+ "entries": [
+  {
+   "no": 78,
+   "id": "H1",
+   "name": "负资金费做多",
+   "verdict": "失败",
+   "conclusion": "确认失败（2024 年起没有了）",
+   "report": "reports/78_H1_negative_funding_long.md"
+  },
+  {
+   "no": 79,
+   "id": "H2",
+   "name": "升水过高做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（牛市里做空，还是亏）",
+   "report": "reports/79_H2_high_basis_short.md"
+  },
+  {
+   "no": 80,
+   "id": "H3",
+   "name": "BTC 领涨、山寨补涨",
+   "verdict": "失败",
+   "conclusion": "确认失败（落后的不补涨）",
+   "report": "reports/80_H3_btc_lead_alt_catchup.md"
+  },
+  {
+   "no": 81,
+   "id": "H4",
+   "name": "BTC 强势之后换山寨",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有规律）",
+   "report": "reports/81_H4_btc_alt_rotation.md"
+  },
+  {
+   "no": 82,
+   "id": "H5",
+   "name": "低贝塔",
+   "verdict": "失败",
+   "conclusion": "确认失败（主要是拿着 BTC）",
+   "report": "reports/82_H5_low_beta_bab.md"
+  },
+  {
+   "no": 83,
+   "id": "H6",
+   "name": "偏度（彩票效应）",
+   "verdict": "失败",
+   "conclusion": "确认失败（做空彩票币亏钱）",
+   "report": "reports/83_H6_skewness_lottery.md"
+  }
+ ]
+}
