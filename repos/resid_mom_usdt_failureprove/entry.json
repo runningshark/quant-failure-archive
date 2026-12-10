@@ -1,0 +1,50 @@
+{
+ "study": "第十七轮事先登记：52 周高点、残差动量和残差反转、USDT 增发、现货带动的大涨",
+ "threshold_t": 3.5,
+ "registered": 5,
+ "failed": 5,
+ "cumulative_registered": 98,
+ "data": "Binance Vision (CC BY-NC-SA 4.0); Coin Metrics Community Data (CC BY-NC 4.0)",
+ "entries": [
+  {
+   "no": 99,
+   "id": "X1",
+   "name": "52 周高点（周度横截面）",
+   "verdict": "失败",
+   "conclusion": "确认失败（这一轮最接近，但 t 不到 2）",
+   "report": "reports/99_X1_52w_high_weekly.md"
+  },
+  {
+   "no": 100,
+   "id": "X2",
+   "name": "残差动量（周度横截面）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后接近 0）",
+   "report": "reports/100_X2_residual_momentum_weekly.md"
+  },
+  {
+   "no": 101,
+   "id": "X3",
+   "name": "残差短期反转（周度横截面）",
+   "verdict": "失败",
+   "conclusion": "确认失败（方向反了，反过来也付不起成本）",
+   "report": "reports/101_X3_residual_reversal_weekly.md"
+  },
+  {
+   "no": 102,
+   "id": "E1",
+   "name": "USDT 增发后做多 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（只是赶上了牛市）",
+   "report": "reports/102_E1_usdt_mint_long_btc.md"
+  },
+  {
+   "no": 103,
+   "id": "E2",
+   "name": "现货带动的大涨做多、合约带动的大涨做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（两种大涨之后没有区别）",
+   "report": "reports/103_E2_spot_vs_perp_led_pumps.md"
+  }
+ ]
+}
