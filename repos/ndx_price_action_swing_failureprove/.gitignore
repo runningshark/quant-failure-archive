@@ -1,0 +1,4 @@
+__pycache__/
+r107/data/*.csv
+r108/data/
+*.orig
