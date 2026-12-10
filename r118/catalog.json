@@ -1,0 +1,4195 @@
+[
+{
+"id": "78414",
+"title": "一款基于天眼指标的自动化交易系统",
+"rating": null,
+"n_rating": 0,
+"downloads": 226,
+"files": [
+"Tianji-Sync.mq4"
+],
+"pub": ""
+},
+{
+"id": "70467",
+"title": "VR Rsi Robot - 多时间框架交易策略",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 2120,
+"files": [
+"VR_Rsi_Robot.mq4"
+],
+"pub": ""
+},
+{
+"id": "69562",
+"title": "VR Breakdown level - 基于突破前期高点或低点的交易策略",
+"rating": 4.0,
+"n_rating": 2,
+"downloads": 2188,
+"files": [
+"VR_Breakdown_level.mq4"
+],
+"pub": ""
+},
+{
+"id": "26947",
+"title": "VR Locker Lite - 基于正向锁的交易策略",
+"rating": 4.0,
+"n_rating": 3,
+"downloads": 1719,
+"files": [
+"VR_Locker_Lite.mq4"
+],
+"pub": ""
+},
+{
+"id": "68251",
+"title": "交易策略正面或反面 (Heads or Tails)",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 1091,
+"files": [
+"VR_Heads_or_Tails.mq4"
+],
+"pub": ""
+},
+{
+"id": "66620",
+"title": "手动批量下单EA面板3.05（精简代码-修复：极限版函数里有索引错位， 有些地方止损止盈判断不完整， 有些地方只改单边时逻辑写错， 函数版本太多，后期很难维护等问题）",
+"rating": null,
+"n_rating": 0,
+"downloads": 841,
+"files": [
+"Place_orders_in_bulk3_05.mq4"
+],
+"pub": ""
+},
+{
+"id": "66167",
+"title": "一个简单的交易面板(新)",
+"rating": null,
+"n_rating": 0,
+"downloads": 813,
+"files": [
+"O_C_Pan_2_0.mq4",
+"O_C_Pan_2_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "58462",
+"title": "RRS Impulse",
+"rating": 4.0,
+"n_rating": 13,
+"downloads": 4654,
+"files": [
+"RRS_Impulse_EA_-_V1.mq4",
+"RRS_Impulse_EA_-_V2.mq4",
+"RRS_Impulse_Plus_EA.mq4"
+],
+"pub": ""
+},
+{
+"id": "58250",
+"title": "Adjustable Moving Average EA",
+"rating": 4.5,
+"n_rating": 4,
+"downloads": 3497,
+"files": [
+"Adjustable_MA.mq4"
+],
+"pub": ""
+},
+{
+"id": "55160",
+"title": "一个简单的交易面板",
+"rating": 5.0,
+"n_rating": 2,
+"downloads": 2315,
+"files": [
+"O_C_Panel.mq4"
+],
+"pub": ""
+},
+{
+"id": "42271",
+"title": "黄金交易自动跟随，批量下单，批量修改止损",
+"rating": 4.0,
+"n_rating": 10,
+"downloads": 6691,
+"files": [
+"BatchHH.mq4"
+],
+"pub": ""
+},
+{
+"id": "36497",
+"title": "账号信息",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 1696,
+"files": [
+"utemyniudng.mq4"
+],
+"pub": ""
+},
+{
+"id": "35583",
+"title": "MT4持仓助手 辅助性EA 订单半自动管理 大量快捷键",
+"rating": 4.5,
+"n_rating": 36,
+"downloads": 9390,
+"files": [
+"MT4v1_4.mq4"
+],
+"pub": ""
+},
+{
+"id": "34432",
+"title": "Multi currency transaction program architecture design",
+"rating": 2.0,
+"n_rating": 2,
+"downloads": 637,
+"files": [
+"MultiSymbols.mq4"
+],
+"pub": ""
+},
+{
+"id": "34431",
+"title": "多币种交易程序架构设计-Multi currency transaction program architecture design",
+"rating": 2.0,
+"n_rating": 3,
+"downloads": 1202,
+"files": [
+"MultiSymbols.mq4"
+],
+"pub": ""
+},
+{
+"id": "33020",
+"title": "一键平仓",
+"rating": 3.0,
+"n_rating": 17,
+"downloads": 5583,
+"files": [
+"AmelyClose.mq4"
+],
+"pub": ""
+},
+{
+"id": "31660",
+"title": "数据获取EA(非交易)",
+"rating": 3.0,
+"n_rating": 2,
+"downloads": 1144,
+"files": [
+"BaseData.mq4"
+],
+"pub": ""
+},
+{
+"id": "30533",
+"title": "BetterScalperEa",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 760,
+"files": [
+"BetterSclperEA_V1_0.mq4"
+],
+"pub": ""
+},
+{
+"id": "28337",
+"title": "影线反转开仓Demo",
+"rating": 4.5,
+"n_rating": 13,
+"downloads": 5180,
+"files": [
+"r_No_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "25786",
+"title": "GbpChf 4",
+"rating": 1.0,
+"n_rating": 1,
+"downloads": 1123,
+"files": [
+"GbpChf_4.mq4"
+],
+"pub": ""
+},
+{
+"id": "25698",
+"title": "震荡头皮",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 7745,
+"files": [
+"MDP-Plus_2_2_3EU_1M.mq4"
+],
+"pub": ""
+},
+{
+"id": "22913",
+"title": "剥头皮",
+"rating": 4.5,
+"n_rating": 8,
+"downloads": 4812,
+"files": [
+"EA.mq4"
+],
+"pub": ""
+},
+{
+"id": "23194",
+"title": "稳健的外表",
+"rating": 1.0,
+"n_rating": 2,
+"downloads": 1081,
+"files": [
+"myea.mq4"
+],
+"pub": ""
+},
+{
+"id": "18936",
+"title": "简单的均线EA",
+"rating": 4.0,
+"n_rating": 26,
+"downloads": 17183,
+"files": [
+"MAcross_1_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7788",
+"title": "Universal_1.64",
+"rating": 3.5,
+"n_rating": 22,
+"downloads": 10020,
+"files": [
+"omzdwwi7739cyjayvs_1_65.mq4"
+],
+"pub": ""
+},
+{
+"id": "7720",
+"title": "AG",
+"rating": 4.0,
+"n_rating": 41,
+"downloads": 13312,
+"files": [
+"AG.mq4"
+],
+"pub": ""
+},
+{
+"id": "7718",
+"title": "AK47_A1",
+"rating": 4.0,
+"n_rating": 28,
+"downloads": 29463,
+"files": [
+"AK47_A1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7704",
+"title": "Disaster",
+"rating": 3.0,
+"n_rating": 16,
+"downloads": 12828,
+"files": [
+"disaster.mq4"
+],
+"pub": ""
+},
+{
+"id": "7699",
+"title": "FarhadCrab1",
+"rating": 3.5,
+"n_rating": 22,
+"downloads": 10653,
+"files": [
+"Farhadcrab1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7680",
+"title": "Farhad",
+"rating": 3.5,
+"n_rating": 12,
+"downloads": 5154,
+"files": [
+"Farhad_hill_version_2.mq4"
+],
+"pub": ""
+},
+{
+"id": "7678",
+"title": "Exp_karacatica",
+"rating": 4.0,
+"n_rating": 11,
+"downloads": 5142,
+"files": [
+"Exp_karakatica.mq4"
+],
+"pub": ""
+},
+{
+"id": "7675",
+"title": "EMA - 基于两个移动平均交叉的EA交易",
+"rating": 3.5,
+"n_rating": 25,
+"downloads": 20868,
+"files": [
+"Ema.mq4"
+],
+"pub": ""
+},
+{
+"id": "7659",
+"title": "Blockbuster EA",
+"rating": 3.5,
+"n_rating": 10,
+"downloads": 6166,
+"files": [
+"Blockbuster_ea_ron_mt4_v03c.mq4"
+],
+"pub": ""
+},
+{
+"id": "7658",
+"title": "Binario",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 8196,
+"files": [
+"Binario_3.mq4"
+],
+"pub": ""
+},
+{
+"id": "7651",
+"title": "Avalanche_v1.0",
+"rating": 3.5,
+"n_rating": 12,
+"downloads": 3649,
+"files": [
+"Avalanche_v1_2.mq4"
+],
+"pub": ""
+},
+{
+"id": "7650",
+"title": "ArtificialIntelligence_Right",
+"rating": 3.5,
+"n_rating": 19,
+"downloads": 10812,
+"files": [
+"ArtificialIntelligence_Right.mq4"
+],
+"pub": ""
+},
+{
+"id": "7632",
+"title": "exp_iCustom_v1",
+"rating": 5.0,
+"n_rating": 27,
+"downloads": 6607,
+"files": [],
+"pub": ""
+},
+{
+"id": "7628",
+"title": "MyFriend",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 5131,
+"files": [
+"Myfriend_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7627",
+"title": "NinaEA",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 4564,
+"files": [
+"Ninaeatest_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7615",
+"title": "Semilong",
+"rating": 3.0,
+"n_rating": 10,
+"downloads": 4819,
+"files": [
+"Semilong_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7613",
+"title": "MartingailExpert",
+"rating": 3.5,
+"n_rating": 25,
+"downloads": 8555,
+"files": [
+"MartingailExpert.mq4"
+],
+"pub": ""
+},
+{
+"id": "7594",
+"title": "Varmovavg_v0011",
+"rating": 2.5,
+"n_rating": 8,
+"downloads": 2690,
+"files": [
+"Varmovavg_v0011_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7591",
+"title": "Wss_trader",
+"rating": 3.5,
+"n_rating": 12,
+"downloads": 3496,
+"files": [
+"Wss_trader_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7590",
+"title": "Zs1",
+"rating": 3.5,
+"n_rating": 16,
+"downloads": 7532,
+"files": [
+"Zs1_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7347",
+"title": "Cronex DeMarker",
+"rating": 4.0,
+"n_rating": 16,
+"downloads": 6990,
+"files": [
+"Cronex_DeMarker.mq4"
+],
+"pub": ""
+},
+{
+"id": "7286",
+"title": "随机振荡交易",
+"rating": 3.5,
+"n_rating": 22,
+"downloads": 17213,
+"files": [
+"rmkp_9yj4qp1gn8fucubyqnvb.mq4"
+],
+"pub": ""
+},
+{
+"id": "7285",
+"title": "Price_vs_Alpha",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 4279,
+"files": [
+"Mc_valute_v7_final.mq4",
+"Mc_valute_v8_final.mq4",
+"price_vs_alpha_v0_6wf.mq4"
+],
+"pub": ""
+},
+{
+"id": "7259",
+"title": "MACD EA",
+"rating": 3.5,
+"n_rating": 20,
+"downloads": 14979,
+"files": [
+"MACD_v1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7255",
+"title": "云之交易 2",
+"rating": 4.0,
+"n_rating": 13,
+"downloads": 7000,
+"files": [
+"cloudzs_trade_2.mq4"
+],
+"pub": ""
+},
+{
+"id": "7105",
+"title": "操盘手交易 v 7.51 MACD",
+"rating": 3.5,
+"n_rating": 20,
+"downloads": 14221,
+"files": [
+"Dealers_Trade_v_7_74_MACD.mq4"
+],
+"pub": ""
+},
+{
+"id": "7104",
+"title": "操盘手交易 v 7.51 RIVOT",
+"rating": 4.0,
+"n_rating": 18,
+"downloads": 10639,
+"files": [
+"Dealers_Trade_v_7_51_RIVOT.mq4"
+],
+"pub": ""
+},
+{
+"id": "7102",
+"title": "Swaper",
+"rating": 4.0,
+"n_rating": 11,
+"downloads": 10999,
+"files": [
+"Swaper_1_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7094",
+"title": "awo 假日",
+"rating": 4.0,
+"n_rating": 10,
+"downloads": 5176,
+"files": [],
+"pub": ""
+},
+{
+"id": "7087",
+"title": "套利",
+"rating": 4.0,
+"n_rating": 35,
+"downloads": 20557,
+"files": [
+"ArbitrageReverse_1_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8290",
+"title": "BROTHER - 根据趋势高点彩虹桥的结果(By Rainbow On Trend High Extreme Results) - 5分钟人工系统EA",
+"rating": 4.5,
+"n_rating": 54,
+"downloads": 23384,
+"files": [
+"TrendFollowerRainbowMethodkyast773.mq4"
+],
+"pub": ""
+},
+{
+"id": "8492",
+"title": "Ilan1.4",
+"rating": 3.0,
+"n_rating": 36,
+"downloads": 24220,
+"files": [
+"Ilan1_4.mq4"
+],
+"pub": ""
+},
+{
+"id": "7475",
+"title": "Lucky",
+"rating": 4.0,
+"n_rating": 15,
+"downloads": 7376,
+"files": [
+"Lucky_acnl6p6j89zn91fa.mq4"
+],
+"pub": ""
+},
+{
+"id": "7263",
+"title": "e-TurboFx",
+"rating": 3.5,
+"n_rating": 14,
+"downloads": 15632,
+"files": [
+"e-TurboFx.mq4"
+],
+"pub": ""
+},
+{
+"id": "7066",
+"title": "TrendMeLeaveMe",
+"rating": 4.0,
+"n_rating": 30,
+"downloads": 35030,
+"files": [
+"TrendMeLeaveMe.mq4"
+],
+"pub": ""
+},
+{
+"id": "8320",
+"title": "EES 对冲 - 取交易的另一侧 - 当做空时买入, 当做多时卖出",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 6986,
+"files": [
+"EES_Hedger.mq4"
+],
+"pub": ""
+},
+{
+"id": "8315",
+"title": "х1",
+"rating": 3.0,
+"n_rating": 5,
+"downloads": 8560,
+"files": [
+"qf1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8313",
+"title": "移动均线仓位系统",
+"rating": 3.5,
+"n_rating": 10,
+"downloads": 13626,
+"files": [
+"MovingAveragePositionSystem.mq4"
+],
+"pub": ""
+},
+{
+"id": "8311",
+"title": "Altarius_RSI&amp;Stoh",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 16473,
+"files": [
+"AltariusRSIxampnSTOH.mq4"
+],
+"pub": ""
+},
+{
+"id": "8942",
+"title": "ytg_Multi_Stoch",
+"rating": 5.0,
+"n_rating": 8,
+"downloads": 8799,
+"files": [
+"ytg_Multi_Stoch.mq4"
+],
+"pub": ""
+},
+{
+"id": "8936",
+"title": "TST",
+"rating": 5.0,
+"n_rating": 6,
+"downloads": 6141,
+"files": [
+"TST.mq4"
+],
+"pub": ""
+},
+{
+"id": "8930",
+"title": "MultiHedg_1",
+"rating": 5.0,
+"n_rating": 6,
+"downloads": 12101,
+"files": [
+"MultiHedg_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8304",
+"title": "ZigAndZag_V2",
+"rating": 5.0,
+"n_rating": 8,
+"downloads": 18322,
+"files": [
+"16_ZigAndZag_trade_V2.mq4",
+"ZigAndZag.mq4"
+],
+"pub": ""
+},
+{
+"id": "8929",
+"title": "OpenTime",
+"rating": 5.0,
+"n_rating": 6,
+"downloads": 9818,
+"files": [
+"OpenTime.mq4"
+],
+"pub": ""
+},
+{
+"id": "8926",
+"title": "ytg_Parabolic_exp",
+"rating": 5.0,
+"n_rating": 7,
+"downloads": 3396,
+"files": [
+"ytg_Parabolic_exp.mq4"
+],
+"pub": ""
+},
+{
+"id": "8297",
+"title": "Natuseko Protrader 4H 策略",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 9886,
+"files": [
+"NatusekoProtrader4HStrategy.mq4"
+],
+"pub": ""
+},
+{
+"id": "8789",
+"title": "AIS3 交易机器人模板",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 5731,
+"files": [
+"AIS3TR.mq4"
+],
+"pub": ""
+},
+{
+"id": "8783",
+"title": "ytg_2MA_4Level.",
+"rating": 5.0,
+"n_rating": 7,
+"downloads": 15902,
+"files": [
+"ytg_2MA_4Level.mq4"
+],
+"pub": ""
+},
+{
+"id": "8779",
+"title": "Gandalf_PRO",
+"rating": 4.0,
+"n_rating": 13,
+"downloads": 17141,
+"files": [
+"Gandalf_PRO.mq4"
+],
+"pub": ""
+},
+{
+"id": "8294",
+"title": "MacdPatternTraderAll0.01. 时间&#x2B;马丁格尔",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 12496,
+"files": [
+"MacdPatternTraderAllv0_01.mq4"
+],
+"pub": ""
+},
+{
+"id": "8773",
+"title": "AIS2 交易机器人",
+"rating": 3.0,
+"n_rating": 7,
+"downloads": 5899,
+"files": [
+"AIS2TR.mq4"
+],
+"pub": ""
+},
+{
+"id": "8746",
+"title": "阶梯策略",
+"rating": 4.0,
+"n_rating": 10,
+"downloads": 3544,
+"files": [
+"Logical.mq4",
+"Logical.mqh",
+"Stairs.mq4",
+"Trade.mq4"
+],
+"pub": ""
+},
+{
+"id": "8666",
+"title": "一个使用抛物线和斐波那契线的优秀EA",
+"rating": 2.5,
+"n_rating": 15,
+"downloads": 37555,
+"files": [
+"FT_0tk80i9uw4ep_Parabolic.mq4"
+],
+"pub": ""
+},
+{
+"id": "8274",
+"title": "MacdPatternTraderAll - 一款可盈利 EA。",
+"rating": 4.0,
+"n_rating": 19,
+"downloads": 22173,
+"files": [
+"MacdPatternTraderAll.mq4"
+],
+"pub": ""
+},
+{
+"id": "8260",
+"title": "模糊逻辑",
+"rating": 4.5,
+"n_rating": 9,
+"downloads": 13657,
+"files": [
+"Fuzzy_logic.mq4"
+],
+"pub": ""
+},
+{
+"id": "8249",
+"title": "MACD 趋势继续形态的实现。完美结果。",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 11896,
+"files": [
+"MacdPatternTraderv05cb.mq4"
+],
+"pub": ""
+},
+{
+"id": "8247",
+"title": "gazonkos",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 16282,
+"files": [
+"gazonkos_expert.mq4"
+],
+"pub": ""
+},
+{
+"id": "8225",
+"title": "MacdPatternTraderv04. 双峰。从 200 - 1900。",
+"rating": 4.0,
+"n_rating": 2,
+"downloads": 16262,
+"files": [
+"MacdPatternTraderv04cb.mq4"
+],
+"pub": ""
+},
+{
+"id": "8618",
+"title": "MTrendLine 是参考趋势线挂单非常方便的自动调节器",
+"rating": 3.0,
+"n_rating": 5,
+"downloads": 8702,
+"files": [
+"MTrendLine.mq4"
+],
+"pub": ""
+},
+{
+"id": "8611",
+"title": "Burg 推算器",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 11234,
+"files": [
+"Burg_Extrapolator.mq4"
+],
+"pub": ""
+},
+{
+"id": "8609",
+"title": "实例: 矩阵处理",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 4497,
+"files": [
+"ACB7.mq4"
+],
+"pub": ""
+},
+{
+"id": "8607",
+"title": "Backbone",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 12895,
+"files": [
+"Backbone.mq4"
+],
+"pub": ""
+},
+{
+"id": "8601",
+"title": "JimsCloseOrders",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 8337,
+"files": [
+"JimsCloseOrders.mq4"
+],
+"pub": ""
+},
+{
+"id": "8213",
+"title": "SHE kanskigor",
+"rating": 3.5,
+"n_rating": 14,
+"downloads": 18345,
+"files": [
+"SHE_kanskigor.mq4"
+],
+"pub": ""
+},
+{
+"id": "8595",
+"title": "PROphet",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 26113,
+"files": [
+"PROphet.mq4"
+],
+"pub": ""
+},
+{
+"id": "8167",
+"title": "Pipsover",
+"rating": 3.5,
+"n_rating": 10,
+"downloads": 16985,
+"files": [
+"Pipsover.mq4"
+],
+"pub": ""
+},
+{
+"id": "8594",
+"title": "A 系统: 2008自动交易锦标赛最终版",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 51637,
+"files": [
+"ACB6.mq4"
+],
+"pub": ""
+},
+{
+"id": "8586",
+"title": "A 系统: 2008年自动交易锦标赛修改版",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 13869,
+"files": [
+"ACB1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8584",
+"title": "一个实例: 图表度量",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 3441,
+"files": [
+"ACB3.mq4"
+],
+"pub": ""
+},
+{
+"id": "8583",
+"title": "一个例子: 手数计算",
+"rating": 4.5,
+"n_rating": 7,
+"downloads": 4231,
+"files": [
+"ACB4.mq4"
+],
+"pub": ""
+},
+{
+"id": "8582",
+"title": "一个例子: 手数调整",
+"rating": 3.0,
+"n_rating": 5,
+"downloads": 4019,
+"files": [
+"ACB5.mq4"
+],
+"pub": ""
+},
+{
+"id": "8578",
+"title": "OpenTiks",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 35926,
+"files": [
+"OpenTiks.mq4"
+],
+"pub": ""
+},
+{
+"id": "8159",
+"title": "EA 模板",
+"rating": 4.0,
+"n_rating": 11,
+"downloads": 9864,
+"files": [
+"Manual_EA.mq4"
+],
+"pub": ""
+},
+{
+"id": "8155",
+"title": "up3x1 投资者",
+"rating": 4.0,
+"n_rating": 8,
+"downloads": 9072,
+"files": [
+"up3x1_Investor.mq4"
+],
+"pub": ""
+},
+{
+"id": "8564",
+"title": "ExpertClor_v01",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 9363,
+"files": [
+"ExpertCLOR_2MAwampxStATR_v01.mq4"
+],
+"pub": ""
+},
+{
+"id": "8539",
+"title": "基于 FXRaider 的交易策略的 EA",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 3621,
+"files": [
+"AwesomeFxTradera.mq4",
+"t_ma.mq4"
+],
+"pub": ""
+},
+{
+"id": "8537",
+"title": "从底层开始 - GBP100 开始的 RabbitM2",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 9666,
+"files": [
+"RabbitM2.mq4"
+],
+"pub": ""
+},
+{
+"id": "8523",
+"title": "HTH Trader",
+"rating": 4.5,
+"n_rating": 10,
+"downloads": 11799,
+"files": [
+"HTH.mq4"
+],
+"pub": ""
+},
+{
+"id": "8518",
+"title": "与昨日趋势相反 一天二十个点",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 8958,
+"files": [
+"20pipsOnceADayOppositeLastNHourTrend.mq4"
+],
+"pub": ""
+},
+{
+"id": "8510",
+"title": "e-CA",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 7730,
+"files": [
+"e-CA-5.mq4"
+],
+"pub": ""
+},
+{
+"id": "8491",
+"title": "DailyFX CSV MQL4 基本面交易者",
+"rating": 4.0,
+"n_rating": 20,
+"downloads": 13130,
+"files": [
+"Fundamental_Trader_DailyFX_MQL4_v0_04.mq4"
+],
+"pub": ""
+},
+{
+"id": "8479",
+"title": "Swetten",
+"rating": 3.5,
+"n_rating": 4,
+"downloads": 3980,
+"files": [
+"EURUSD.mq4",
+"Swetten.mq4"
+],
+"pub": ""
+},
+{
+"id": "8014",
+"title": "精英 eFibo 操盘手",
+"rating": 4.0,
+"n_rating": 20,
+"downloads": 30175,
+"files": [
+"Elite_eFibo_Trader_v2_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8468",
+"title": "与昨日趋势相反, 一天十个点",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 13617,
+"files": [
+"10pipsOnceADayOppositeLastNHourTrend.mq4"
+],
+"pub": ""
+},
+{
+"id": "8466",
+"title": "Bill Willams. 混沌理论. 买入/卖出的&quot;杯托&quot;信号",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 10771,
+"files": [
+"FT_BillWillams_AO.mq4"
+],
+"pub": ""
+},
+{
+"id": "8465",
+"title": "Bill Williams. 混沌理论. 市场的第一维度",
+"rating": 4.0,
+"n_rating": 10,
+"downloads": 20154,
+"files": [
+"FT_BillWillams_Trader.mq4"
+],
+"pub": ""
+},
+{
+"id": "8453",
+"title": "SupportResistTrade",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 13453,
+"files": [
+"SupportResistTrade.mq4"
+],
+"pub": ""
+},
+{
+"id": "8441",
+"title": "图表上的 Open_close EA",
+"rating": 2.5,
+"n_rating": 3,
+"downloads": 4481,
+"files": [
+"open_close.mq4"
+],
+"pub": ""
+},
+{
+"id": "7917",
+"title": "自动交易系统 &quot;合集&quot;",
+"rating": 3.5,
+"n_rating": 23,
+"downloads": 41290,
+"files": [
+"Combo_Right.mq4"
+],
+"pub": ""
+},
+{
+"id": "8326",
+"title": "20_Pips",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 10548,
+"files": [
+"20_pips.mq4",
+"Price_Channel.mq4"
+],
+"pub": ""
+},
+{
+"id": "7881",
+"title": "Kijun Sen 机器人 (KSRobot)",
+"rating": 2.5,
+"n_rating": 3,
+"downloads": 13734,
+"files": [
+"KSRobot_1_5_h1_v1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8324",
+"title": "Sidus_v.1",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 10885,
+"files": [
+"Sidus_v1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8323",
+"title": "Ravi&#x2B;AO",
+"rating": 4.0,
+"n_rating": 10,
+"downloads": 5756,
+"files": [
+"RAVIiAO.mq4",
+"Ravi.mq4"
+],
+"pub": ""
+},
+{
+"id": "7746",
+"title": "MA2CCI",
+"rating": 4.0,
+"n_rating": 18,
+"downloads": 22435,
+"files": [
+"MA2CCI.mq4"
+],
+"pub": ""
+},
+{
+"id": "7744",
+"title": "IsConnected",
+"rating": 5.0,
+"n_rating": 17,
+"downloads": 5447,
+"files": [
+"tIsConnectedo.mq4"
+],
+"pub": ""
+},
+{
+"id": "7653",
+"title": "简单 FX",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 34938,
+"files": [
+"simplefx2.mq4"
+],
+"pub": ""
+},
+{
+"id": "7114",
+"title": "开源外汇",
+"rating": 3.0,
+"n_rating": 5,
+"downloads": 8413,
+"files": [
+"OSF.mq4"
+],
+"pub": ""
+},
+{
+"id": "7097",
+"title": "Frank_ud",
+"rating": 3.5,
+"n_rating": 10,
+"downloads": 29506,
+"files": [
+"Frank_ud.mq4"
+],
+"pub": ""
+},
+{
+"id": "9027",
+"title": "exp_Amstell",
+"rating": 5.0,
+"n_rating": 4,
+"downloads": 6282,
+"files": [
+"exp_Amstell.mq4"
+],
+"pub": ""
+},
+{
+"id": "8959",
+"title": "Elli",
+"rating": 5.0,
+"n_rating": 7,
+"downloads": 11043,
+"files": [
+"Elli.mq4"
+],
+"pub": ""
+},
+{
+"id": "9185",
+"title": "交易模拟器",
+"rating": 4.5,
+"n_rating": 66,
+"downloads": 15852,
+"files": [
+"Training.mq4"
+],
+"pub": ""
+},
+{
+"id": "14927",
+"title": "DD Report EA",
+"rating": 5.0,
+"n_rating": 7,
+"downloads": 1960,
+"files": [
+"DD_Report.mq4"
+],
+"pub": ""
+},
+{
+"id": "14302",
+"title": "抛硬币",
+"rating": 4.0,
+"n_rating": 47,
+"downloads": 11882,
+"files": [
+"coin_flip.mq4"
+],
+"pub": ""
+},
+{
+"id": "14277",
+"title": "背离",
+"rating": 5.0,
+"n_rating": 34,
+"downloads": 7736,
+"files": [
+"Common_GetSymbolInfo.mqh",
+"Common_MathUtils.mqh",
+"Common_Trade.mqh",
+"Divergence_CalculateSignal.mqh",
+"Divergence_CalculateTradeType.mqh",
+"Divergence_Expert.mq4"
+],
+"pub": ""
+},
+{
+"id": "14206",
+"title": "尾随级别",
+"rating": 4.0,
+"n_rating": 32,
+"downloads": 5832,
+"files": [
+"levels_with_trail.mq4"
+],
+"pub": ""
+},
+{
+"id": "14200",
+"title": "简单消息",
+"rating": 4.0,
+"n_rating": 25,
+"downloads": 5713,
+"files": [
+"simple_news.mq4"
+],
+"pub": ""
+},
+{
+"id": "14181",
+"title": "更新的Updated Nevalyashka",
+"rating": 4.0,
+"n_rating": 34,
+"downloads": 6052,
+"files": [
+"nevalyashka.mq4"
+],
+"pub": ""
+},
+{
+"id": "14119",
+"title": "尾随停止可以做到一切",
+"rating": 4.0,
+"n_rating": 82,
+"downloads": 19213,
+"files": [
+"cm_universal_trailing_stop.mq4"
+],
+"pub": ""
+},
+{
+"id": "14072",
+"title": "凌驾 MaZi 之上",
+"rating": 4.0,
+"n_rating": 26,
+"downloads": 6098,
+"files": [
+"ha_mazi.mq4"
+],
+"pub": ""
+},
+{
+"id": "13960",
+"title": "Expert_RSI_Stochastic_MA",
+"rating": 5.0,
+"n_rating": 50,
+"downloads": 17823,
+"files": [
+"ea_rsi_stocho_ma.mq4"
+],
+"pub": ""
+},
+{
+"id": "13901",
+"title": "波动行为",
+"rating": 3.5,
+"n_rating": 29,
+"downloads": 6366,
+"files": [
+"volatile_action.mq4"
+],
+"pub": ""
+},
+{
+"id": "13859",
+"title": "简单威廉姆斯",
+"rating": 3.5,
+"n_rating": 24,
+"downloads": 4535,
+"files": [
+"bill_williams.mq4"
+],
+"pub": ""
+},
+{
+"id": "13853",
+"title": "虚拟尾随停止",
+"rating": 4.0,
+"n_rating": 57,
+"downloads": 13903,
+"files": [
+"virtual_trailing_stop.mq4"
+],
+"pub": ""
+},
+{
+"id": "13809",
+"title": "RSI_Expert",
+"rating": 4.0,
+"n_rating": 32,
+"downloads": 8840,
+"files": [
+"rsi_expert.mq4"
+],
+"pub": ""
+},
+{
+"id": "13802",
+"title": "基于交通灯趋势策略的 EA",
+"rating": 4.0,
+"n_rating": 26,
+"downloads": 5275,
+"files": [
+"traffic_light_strategy.mq4",
+"traffic_light_strategy_m00013-capsule.mq4"
+],
+"pub": ""
+},
+{
+"id": "13769",
+"title": "OrderTimeAlert",
+"rating": 4.0,
+"n_rating": 14,
+"downloads": 2306,
+"files": [
+"ordertimealert.mq4"
+],
+"pub": ""
+},
+{
+"id": "9790",
+"title": "网格EA交易系统",
+"rating": 3.5,
+"n_rating": 14,
+"downloads": 23905,
+"files": [
+"fazfvbEA.mq4"
+],
+"pub": ""
+},
+{
+"id": "9427",
+"title": "根据自己的策略改成的ea",
+"rating": 4.0,
+"n_rating": 16,
+"downloads": 13557,
+"files": [
+"RSI__3ijf08u02svo__QQE____V01____.mq4"
+],
+"pub": ""
+},
+{
+"id": "9407",
+"title": "一个可统计某一账户下任意自定义时间段的交易量的脚本工具",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 5859,
+"files": [],
+"pub": ""
+},
+{
+"id": "9370",
+"title": "小ea 供新人学习",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 6156,
+"files": [
+"13-5qqeaV4_1.mq4",
+"SlopeuDirectioneLine.mq4"
+],
+"pub": ""
+},
+{
+"id": "9110",
+"title": "新的均线交易系统",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 19677,
+"files": [
+"j3rrbk6ha3w6vjk9k6s6f67f.mq4"
+],
+"pub": ""
+},
+{
+"id": "9209",
+"title": "OrdersGuardian持仓管理EA",
+"rating": 4.5,
+"n_rating": 26,
+"downloads": 15890,
+"files": [],
+"pub": ""
+},
+{
+"id": "9086",
+"title": "Pinball machine",
+"rating": 5.0,
+"n_rating": 6,
+"downloads": 11301,
+"files": [
+"Pinball_machine.mq4"
+],
+"pub": ""
+},
+{
+"id": "9073",
+"title": "exp_Amstell-SL",
+"rating": 5.0,
+"n_rating": 9,
+"downloads": 9761,
+"files": [
+"exp_Amstell-SL.mq4"
+],
+"pub": ""
+},
+{
+"id": "9016",
+"title": "账户状态web发布系统",
+"rating": 4.5,
+"n_rating": 7,
+"downloads": 2285,
+"files": [
+"Publisher.mq4"
+],
+"pub": ""
+},
+{
+"id": "8812",
+"title": "AIS4 Trade Machine",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 4278,
+"files": [
+"AIS4TM.mq4"
+],
+"pub": ""
+},
+{
+"id": "8700",
+"title": "AIS1 Trading Robot",
+"rating": 1.5,
+"n_rating": 5,
+"downloads": 14071,
+"files": [
+"AIS1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8610",
+"title": "21hour",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 15560,
+"files": [
+"21hour.mq4"
+],
+"pub": ""
+},
+{
+"id": "8540",
+"title": "Rabbit3   £100 start   Zero to Hero    Updated",
+"rating": 2.5,
+"n_rating": 3,
+"downloads": 12253,
+"files": [
+"RabbitM3.mq4"
+],
+"pub": ""
+},
+{
+"id": "7225",
+"title": "Prototype-IX. An Exemplary Multicurrency EA",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 15056,
+"files": [
+"ProtoType-IX.mq4"
+],
+"pub": ""
+},
+{
+"id": "8635",
+"title": "MultiNeyro",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 7139,
+"files": [
+"N7S_AO_772012.mq4"
+],
+"pub": ""
+},
+{
+"id": "7934",
+"title": "Modified Indicator KDJ and KDJ Automated Trading System",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 8060,
+"files": [],
+"pub": ""
+},
+{
+"id": "8585",
+"title": "Tick counter",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 5446,
+"files": [
+"ACB2.mq4"
+],
+"pub": ""
+},
+{
+"id": "8587",
+"title": "MA Reverse",
+"rating": 2.0,
+"n_rating": 3,
+"downloads": 15088,
+"files": [
+"MA_Reverse.mq4"
+],
+"pub": ""
+},
+{
+"id": "8239",
+"title": "Momo_trades",
+"rating": 5.0,
+"n_rating": 3,
+"downloads": 7701,
+"files": [
+"Momo_Trades_V3.mq4"
+],
+"pub": ""
+},
+{
+"id": "8273",
+"title": "Trix EA",
+"rating": 3.0,
+"n_rating": 9,
+"downloads": 9836,
+"files": [
+"TRIX.mq4",
+"Trix_EA.mq4",
+"uMTF_Trix.mq4"
+],
+"pub": ""
+},
+{
+"id": "8573",
+"title": "汇率规律性策略",
+"rating": 3.0,
+"n_rating": 2,
+"downloads": 8523,
+"files": [
+"qxzmgtewn886fn6arbfeblujyj2.mq4"
+],
+"pub": ""
+},
+{
+"id": "8322",
+"title": "Trend RDS",
+"rating": 4.5,
+"n_rating": 6,
+"downloads": 7594,
+"files": [
+"Trend_RDS.mq4"
+],
+"pub": ""
+},
+{
+"id": "8543",
+"title": "Brakeout_Trader_v1.mq4",
+"rating": 2.0,
+"n_rating": 6,
+"downloads": 11436,
+"files": [
+"BT_v4.mq4"
+],
+"pub": ""
+},
+{
+"id": "8550",
+"title": "Pivots_Test",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 9685,
+"files": [
+"Pivots.mq4",
+"Pivots_test.mq4"
+],
+"pub": ""
+},
+{
+"id": "8305",
+"title": "Vector",
+"rating": 2.0,
+"n_rating": 1,
+"downloads": 10107,
+"files": [
+"ytmyrv93lgp9lwiq9w.mq4"
+],
+"pub": ""
+},
+{
+"id": "7875",
+"title": "ASC&#x2B;&#x2B;",
+"rating": 3.0,
+"n_rating": 3,
+"downloads": 5955,
+"files": [
+"ASCkl.mq4"
+],
+"pub": ""
+},
+{
+"id": "7862",
+"title": "1_Otkat Sys.",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 5383,
+"files": [
+"1_Otkat_Sys.mq4"
+],
+"pub": ""
+},
+{
+"id": "7863",
+"title": "2_Otkat Sys v1.1",
+"rating": 3.5,
+"n_rating": 2,
+"downloads": 5552,
+"files": [
+"2_Otkat_Sys_v1_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7873",
+"title": "Eugene",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 12152,
+"files": [
+"Eugene.mq4"
+],
+"pub": ""
+},
+{
+"id": "8296",
+"title": "Demark Lines EA",
+"rating": 3.5,
+"n_rating": 12,
+"downloads": 24530,
+"files": [
+"DeMark_lines.mq4",
+"DemarkLinesEA.mq4"
+],
+"pub": ""
+},
+{
+"id": "8216",
+"title": "The Puncher 1:10 M15",
+"rating": 4.0,
+"n_rating": 14,
+"downloads": 18937,
+"files": [
+"ThePuncher.mq4"
+],
+"pub": ""
+},
+{
+"id": "8490",
+"title": "Bull vs Medved",
+"rating": 3.5,
+"n_rating": 4,
+"downloads": 14015,
+"files": [
+"Bull_vs_Medved.mq4"
+],
+"pub": ""
+},
+{
+"id": "8499",
+"title": "MTS Neural network plus MACD",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 18746,
+"files": [
+"Neuro_y_MACD.mq4"
+],
+"pub": ""
+},
+{
+"id": "8513",
+"title": "RSI_Test",
+"rating": 4.0,
+"n_rating": 17,
+"downloads": 13254,
+"files": [
+"RSI_Test.mq4",
+"auto_optimization.mqh"
+],
+"pub": ""
+},
+{
+"id": "8507",
+"title": "Trend Follower智能交易",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 13123,
+"files": [
+"FT_TrendFollower.mq4"
+],
+"pub": ""
+},
+{
+"id": "8488",
+"title": "Improve",
+"rating": 2.5,
+"n_rating": 2,
+"downloads": 6769,
+"files": [
+"CashMachine.mq4"
+],
+"pub": ""
+},
+{
+"id": "8484",
+"title": "10棒之前60棒内高低点为支撑压力位。",
+"rating": 1.0,
+"n_rating": 1,
+"downloads": 3450,
+"files": [
+"hilow.mq4"
+],
+"pub": ""
+},
+{
+"id": "8431",
+"title": "e_RP_250",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 10768,
+"files": [
+"e_RPoint_250.mq4"
+],
+"pub": ""
+},
+{
+"id": "8456",
+"title": "open_close&amp;stochastic_strategy",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 5156,
+"files": [
+"open_closefampbstochastic_strategy.mq4"
+],
+"pub": ""
+},
+{
+"id": "8463",
+"title": "MA Cross",
+"rating": 3.0,
+"n_rating": 8,
+"downloads": 23821,
+"files": [
+"MA_cross_Method_PriceMode.mq4"
+],
+"pub": ""
+},
+{
+"id": "8460",
+"title": "智能交易以Laptrend 和其他一些指标为基础",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 2756,
+"files": [
+"Fisher_Yur4ik_Alert.mq4",
+"Inform.mq4",
+"Laptrend_1.mq4",
+"labtrend1_v2_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8458",
+"title": "The MasterMind 3 (Championship Edition)",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 22951,
+"files": [
+"TheMasterMind3.mq4"
+],
+"pub": ""
+},
+{
+"id": "8462",
+"title": "SimpleTrade - high profit!",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 15136,
+"files": [
+"SimpleTrade.mq4"
+],
+"pub": ""
+},
+{
+"id": "8440",
+"title": "ZigZagEvgeTrofi ver. 1",
+"rating": 3.0,
+"n_rating": 3,
+"downloads": 7752,
+"files": [
+"ZigZagEvgeTrofi_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8452",
+"title": "智能交易 Robot_MACD_12.26.9",
+"rating": 5.0,
+"n_rating": 5,
+"downloads": 14165,
+"files": [
+"Robot_MACD_12_26_9.mq4"
+],
+"pub": ""
+},
+{
+"id": "8366",
+"title": "Straddle&amp;Trail",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 18357,
+"files": [
+"Straddle_Trail.mq4"
+],
+"pub": ""
+},
+{
+"id": "8397",
+"title": "CyberiaTrader",
+"rating": 3.5,
+"n_rating": 14,
+"downloads": 56895,
+"files": [
+"CyberiaTrader.mq4"
+],
+"pub": ""
+},
+{
+"id": "8356",
+"title": "MAMACD",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 9472,
+"files": [
+"MAMACD_novlt.mq4"
+],
+"pub": ""
+},
+{
+"id": "8416",
+"title": "MartingailExpert_v1.0",
+"rating": 4.0,
+"n_rating": 8,
+"downloads": 32485,
+"files": [
+"MartingailExpert_v1_0_Stochastic.mq4"
+],
+"pub": ""
+},
+{
+"id": "8417",
+"title": "Metatrader Expert Advisor e-Regr  and Metatrader  Indicator i-Regr",
+"rating": 4.5,
+"n_rating": 65,
+"downloads": 54354,
+"files": [
+"e-Regr.mq4",
+"i-Regr.mq4"
+],
+"pub": ""
+},
+{
+"id": "8425",
+"title": "CCI_MA. 智能交易使用不同寻常的 CCI 和 MA",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 10486,
+"files": [
+"CCI_MA_v1_5.mq4"
+],
+"pub": ""
+},
+{
+"id": "7850",
+"title": "TicksInMySQL",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 6090,
+"files": [
+"TicksInMySQL.mq4"
+],
+"pub": ""
+},
+{
+"id": "8379",
+"title": "背离交易者",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 15124,
+"files": [
+"Divergence_Trader.mq4"
+],
+"pub": ""
+},
+{
+"id": "8394",
+"title": "EMA CROSS",
+"rating": 3.5,
+"n_rating": 20,
+"downloads": 17723,
+"files": [
+"EMA_CROSS_2.mq4"
+],
+"pub": ""
+},
+{
+"id": "8402",
+"title": "risk",
+"rating": 4.0,
+"n_rating": 8,
+"downloads": 7994,
+"files": [
+"risk.mq4"
+],
+"pub": ""
+},
+{
+"id": "8405",
+"title": "FXTticksCollector",
+"rating": null,
+"n_rating": 0,
+"downloads": 1081,
+"files": [
+"FXTticksCollector.mq4"
+],
+"pub": ""
+},
+{
+"id": "8246",
+"title": "CashMachine | 5 min | Hidden Stop Loss &amp; Hidden Take Profit thresholds || EURUSD",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 17607,
+"files": [
+"CashMachine_5min.mq4"
+],
+"pub": ""
+},
+{
+"id": "8250",
+"title": "3MaCross EA",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 9440,
+"files": [
+"3MaCross_EA.mq4",
+"Price_Channel.mq4",
+"_3_MA_Cross_w_Alert_v2.mq4"
+],
+"pub": ""
+},
+{
+"id": "7756",
+"title": "TC TradeChannel",
+"rating": 3.5,
+"n_rating": 15,
+"downloads": 8682,
+"files": [
+"TradeChannel.mq4"
+],
+"pub": ""
+},
+{
+"id": "8158",
+"title": "HarVesteR",
+"rating": 3.5,
+"n_rating": 4,
+"downloads": 9169,
+"files": [
+"HarVesteR.mq4"
+],
+"pub": ""
+},
+{
+"id": "8217",
+"title": "MultiIndicatorOptimizer",
+"rating": 4.5,
+"n_rating": 4,
+"downloads": 4722,
+"files": [
+"MultiIndicatorOptimizer.mq4"
+],
+"pub": ""
+},
+{
+"id": "8223",
+"title": "Pendulum 1_01",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 14196,
+"files": [
+"Pendulum_1_01.mq4"
+],
+"pub": ""
+},
+{
+"id": "8164",
+"title": "gpfTCPivotLimit",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 3302,
+"files": [
+"gpfTCPivotLimit.mq4"
+],
+"pub": ""
+},
+{
+"id": "8165",
+"title": "gpfTCPivotStop",
+"rating": 4.0,
+"n_rating": 10,
+"downloads": 3998,
+"files": [
+"gpfTCPivotStop.mq4"
+],
+"pub": ""
+},
+{
+"id": "8214",
+"title": "Polish Layer Expert Advisor System Efficient  - at a glance: &quot;PLEASE&quot;",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 12402,
+"files": [
+"Polish_Layer_Expert_Advisor_System_Efficient_.mq4"
+],
+"pub": ""
+},
+{
+"id": "8215",
+"title": "The MasterMind 2 (Version2.0)",
+"rating": 3.0,
+"n_rating": 12,
+"downloads": 46210,
+"files": [
+"TheMasterMind2.mq4"
+],
+"pub": ""
+},
+{
+"id": "8188",
+"title": "MacdPatternTraderv01. &#x2B;300点/月",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 21198,
+"files": [
+"MacdPatternTraderv01.mq4"
+],
+"pub": ""
+},
+{
+"id": "8194",
+"title": "MacdPatternTraderv02",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 6463,
+"files": [
+"MacdPatternTraderv02.mq4"
+],
+"pub": ""
+},
+{
+"id": "8212",
+"title": "MACD模式- 头和肩。",
+"rating": 4.5,
+"n_rating": 2,
+"downloads": 8980,
+"files": [
+"MacdPatternTraderv03.mq4"
+],
+"pub": ""
+},
+{
+"id": "8211",
+"title": "ZigAndZag_trader",
+"rating": 5.0,
+"n_rating": 3,
+"downloads": 9994,
+"files": [
+"ZigAndZag_trader.mq4"
+],
+"pub": ""
+},
+{
+"id": "8210",
+"title": "Waddah Attar Win Expert",
+"rating": 4.0,
+"n_rating": 23,
+"downloads": 16646,
+"files": [
+"Waddah_Attar_Win.mq4"
+],
+"pub": ""
+},
+{
+"id": "8207",
+"title": "The MasterMind",
+"rating": 3.5,
+"n_rating": 13,
+"downloads": 25405,
+"files": [
+"TheMasterMind.mq4"
+],
+"pub": ""
+},
+{
+"id": "8087",
+"title": "GTerminal_V5   Graphic orders and indicators",
+"rating": 4.0,
+"n_rating": 9,
+"downloads": 13960,
+"files": [
+"GTerminal_V5a.mq4"
+],
+"pub": ""
+},
+{
+"id": "7998",
+"title": "_Fibo_Pivot_multiVal",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 12666,
+"files": [
+"_Fibo_Pivot_multiVal.mq4"
+],
+"pub": ""
+},
+{
+"id": "8104",
+"title": "Hercules A.T.C. 2006 EA",
+"rating": 4.0,
+"n_rating": 11,
+"downloads": 17324,
+"files": [
+"Hercules_v1_3_MAJORS.mq4"
+],
+"pub": ""
+},
+{
+"id": "8131",
+"title": "1-2-3",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 5825,
+"files": [
+"1-2-3_forCodeBase_v01.mq4",
+"RelDownTrLen_forCodeBase_v01.mq4",
+"RelUpTrLen_forCodeBase_v01.mq4"
+],
+"pub": ""
+},
+{
+"id": "8192",
+"title": "Kloss_",
+"rating": 3.0,
+"n_rating": 7,
+"downloads": 8711,
+"files": [
+"Kloss_.mq4"
+],
+"pub": ""
+},
+{
+"id": "8146",
+"title": "TrendCapture",
+"rating": 3.0,
+"n_rating": 8,
+"downloads": 17046,
+"files": [
+"TrendCapture.mq4"
+],
+"pub": ""
+},
+{
+"id": "8160",
+"title": "Volatility Quality EA",
+"rating": 4.0,
+"n_rating": 17,
+"downloads": 17171,
+"files": [
+"VQ.mq4",
+"VQ_EA.mq4"
+],
+"pub": ""
+},
+{
+"id": "8177",
+"title": "RndTrade",
+"rating": 4.0,
+"n_rating": 2,
+"downloads": 7569,
+"files": [
+"RndTrade.mq4"
+],
+"pub": ""
+},
+{
+"id": "7464",
+"title": "Lucky",
+"rating": 3.5,
+"n_rating": 18,
+"downloads": 15202,
+"files": [
+"Lucky_code.mq4"
+],
+"pub": ""
+},
+{
+"id": "8174",
+"title": "FullDump",
+"rating": 2.5,
+"n_rating": 3,
+"downloads": 5814,
+"files": [
+"FullDamp.mq4"
+],
+"pub": ""
+},
+{
+"id": "8176",
+"title": "Need a Top_Bottom fishing addition..",
+"rating": 3.0,
+"n_rating": 2,
+"downloads": 5192,
+"files": [
+"AMA_TRADER_v2_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7262",
+"title": "e-TurboFx",
+"rating": 4.0,
+"n_rating": 11,
+"downloads": 14707,
+"files": [
+"e-TurboFx.mq4"
+],
+"pub": ""
+},
+{
+"id": "8097",
+"title": "up3x1",
+"rating": 4.5,
+"n_rating": 8,
+"downloads": 13972,
+"files": [
+"up3x1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8079",
+"title": "Universal Investor",
+"rating": 4.5,
+"n_rating": 9,
+"downloads": 16115,
+"files": [
+"Universal_Investor.mq4"
+],
+"pub": ""
+},
+{
+"id": "7891",
+"title": "20/200 expert v 4.2 AntS",
+"rating": 3.0,
+"n_rating": 14,
+"downloads": 49487,
+"files": [
+"20_200_expert_v4_2_AntS.mq4"
+],
+"pub": ""
+},
+{
+"id": "8102",
+"title": "Currency Loader",
+"rating": 4.5,
+"n_rating": 13,
+"downloads": 12653,
+"files": [
+"Currency_Loader.mq4"
+],
+"pub": ""
+},
+{
+"id": "8101",
+"title": "up3x1 Krohabor D",
+"rating": 3.5,
+"n_rating": 10,
+"downloads": 9214,
+"files": [
+"up3x1_Krohabor_D.mq4"
+],
+"pub": ""
+},
+{
+"id": "8147",
+"title": "杀虫剂",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 9134,
+"files": [
+"81utqma6xlaf82y6.mq4"
+],
+"pub": ""
+},
+{
+"id": "7740",
+"title": "CrossMA",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 28506,
+"files": [
+"CrossMA.mq4"
+],
+"pub": ""
+},
+{
+"id": "8078",
+"title": "et4 MTC v1",
+"rating": 3.5,
+"n_rating": 9,
+"downloads": 12757,
+"files": [
+"et4_MTC_v1.mq4"
+],
+"pub": ""
+},
+{
+"id": "8074",
+"title": "10 pips",
+"rating": 2.5,
+"n_rating": 12,
+"downloads": 21791,
+"files": [
+"10pips.mq4"
+],
+"pub": ""
+},
+{
+"id": "8088",
+"title": "ADX &amp; MA",
+"rating": 2.5,
+"n_rating": 5,
+"downloads": 12650,
+"files": [
+"ADX_MA.mq4"
+],
+"pub": ""
+},
+{
+"id": "8056",
+"title": "TRAYLER&#x2B;",
+"rating": 5.0,
+"n_rating": 5,
+"downloads": 7805,
+"files": [
+"TRAYLERm.mq4"
+],
+"pub": ""
+},
+{
+"id": "8001",
+"title": "МТС &quot;MoneyRain&quot;",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 12232,
+"files": [
+"MoneyRain.mq4"
+],
+"pub": ""
+},
+{
+"id": "8134",
+"title": "BHS system",
+"rating": 4.0,
+"n_rating": 8,
+"downloads": 7226,
+"files": [
+"HBS_system.mq4"
+],
+"pub": ""
+},
+{
+"id": "8031",
+"title": "短期趋势",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 12119,
+"files": [
+"Get_trend.mq4"
+],
+"pub": ""
+},
+{
+"id": "7912",
+"title": "up3x1_premium_v2M",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 14534,
+"files": [
+"up3x1_Premium_2vM.mq4"
+],
+"pub": ""
+},
+{
+"id": "8117",
+"title": "&quot;Forex Profit&quot;系统",
+"rating": 4.0,
+"n_rating": 8,
+"downloads": 16279,
+"files": [
+"Forex_Profit_System.mq4"
+],
+"pub": ""
+},
+{
+"id": "7994",
+"title": "OzFx",
+"rating": 4.0,
+"n_rating": 23,
+"downloads": 10352,
+"files": [
+"OzFx.mq4",
+"OzFx1_02.mq4"
+],
+"pub": ""
+},
+{
+"id": "7999",
+"title": "Universum 3.0",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 19875,
+"files": [
+"Universum_3_0.mq4"
+],
+"pub": ""
+},
+{
+"id": "8006",
+"title": "VLT_TRADER",
+"rating": 3.0,
+"n_rating": 12,
+"downloads": 9695,
+"files": [
+"VLT_TRADER.mq4"
+],
+"pub": ""
+},
+{
+"id": "8121",
+"title": "TicksInMySQL",
+"rating": null,
+"n_rating": 0,
+"downloads": 1061,
+"files": [
+"TicksInMySQL.mq4"
+],
+"pub": ""
+},
+{
+"id": "7904",
+"title": "T3MA",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 11635,
+"files": [
+"T3MA4MTCy.mq4"
+],
+"pub": ""
+},
+{
+"id": "8055",
+"title": "FX-CHAOS",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 4194,
+"files": [
+"FX-AO.mq4",
+"FX-CHAOS.mq4",
+"ZIGZAG-FRACTALS.mq4",
+"zzf.mq4"
+],
+"pub": ""
+},
+{
+"id": "8040",
+"title": "移动平均数交易系统(Moving Average Trade System)",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 13974,
+"files": [
+"4_SMA.mq4"
+],
+"pub": ""
+},
+{
+"id": "8092",
+"title": "1H EUR_USD",
+"rating": 3.5,
+"n_rating": 13,
+"downloads": 5900,
+"files": [
+"Alert_MACD_Slow.mq4"
+],
+"pub": ""
+},
+{
+"id": "8105",
+"title": "MA.S.R_Trading",
+"rating": 5.0,
+"n_rating": 2,
+"downloads": 4338,
+"files": [
+"MA_S_R_Trading.mq4",
+"MA_S_R_Trading_02.mq4"
+],
+"pub": ""
+},
+{
+"id": "7703",
+"title": "E-Friday",
+"rating": 3.0,
+"n_rating": 3,
+"downloads": 4398,
+"files": [
+"E-friday.mq4"
+],
+"pub": ""
+},
+{
+"id": "7713",
+"title": "1h-4h-1d",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 7224,
+"files": [
+"1h-4h-1d.mq4"
+],
+"pub": ""
+},
+{
+"id": "7708",
+"title": "Currencyprofits_01.1",
+"rating": 1.5,
+"n_rating": 2,
+"downloads": 10905,
+"files": [
+"Currencyprofits_01_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7710",
+"title": "Breadandbutter2",
+"rating": 4.0,
+"n_rating": 3,
+"downloads": 4814,
+"files": [
+"Breadandbutter2.mq4"
+],
+"pub": ""
+},
+{
+"id": "8004",
+"title": "TREND_alexcud v_2",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 21995,
+"files": [
+"5matf.mq4"
+],
+"pub": ""
+},
+{
+"id": "8053",
+"title": "FX-CHAOS_SCALP",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 8280,
+"files": [
+"FX-AO.mq4",
+"FX-CHAOS_SCALP.mq4",
+"ZIGZAG-FRACTALS.mq4",
+"zzf.mq4"
+],
+"pub": ""
+},
+{
+"id": "7700",
+"title": "EMA Cross Contest Hedged",
+"rating": 4.0,
+"n_rating": 2,
+"downloads": 8044,
+"files": [
+"Ema_cross_contest_hedged.mq4"
+],
+"pub": ""
+},
+{
+"id": "7702",
+"title": "EMA 6.12",
+"rating": 3.0,
+"n_rating": 3,
+"downloads": 7705,
+"files": [
+"Ema_6_12.mq4"
+],
+"pub": ""
+},
+{
+"id": "7706",
+"title": "DLMv1.4 - MQL4Contest",
+"rating": 2.5,
+"n_rating": 2,
+"downloads": 5133,
+"files": [
+"Dlmv1j16_4-mql4contest.mq4"
+],
+"pub": ""
+},
+{
+"id": "7714",
+"title": "Two PerBar",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 4970,
+"files": [
+"kea2twoperbar_ron_mt4_vtest01.mq4"
+],
+"pub": ""
+},
+{
+"id": "7709",
+"title": "Bronze Warrioir01",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 4206,
+"files": [
+"Bronzew_pan.mq4"
+],
+"pub": ""
+},
+{
+"id": "7712",
+"title": "5_8 MACross",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 13555,
+"files": [
+"5_8macrossv2.mq4"
+],
+"pub": ""
+},
+{
+"id": "7672",
+"title": "e-News-Lucky$",
+"rating": 4.5,
+"n_rating": 5,
+"downloads": 6281,
+"files": [
+"E-news-lucky7.mq4"
+],
+"pub": ""
+},
+{
+"id": "7711",
+"title": "Bad Orders",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 9912,
+"files": [
+"Badorders.mq4"
+],
+"pub": ""
+},
+{
+"id": "7691",
+"title": "GlamTrader",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 4364,
+"files": [
+"Glamtrader.mq4"
+],
+"pub": ""
+},
+{
+"id": "7693",
+"title": "FxDownloader  2006",
+"rating": 3.5,
+"n_rating": 3,
+"downloads": 5034,
+"files": [
+"Gselector.mq4"
+],
+"pub": ""
+},
+{
+"id": "7690",
+"title": "Get Rich or Die Trying GBP",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 9051,
+"files": [
+"Get_rich_or_die_trying_any_gbp.mq4"
+],
+"pub": ""
+},
+{
+"id": "7687",
+"title": "GBP9AM",
+"rating": 4.0,
+"n_rating": 3,
+"downloads": 5617,
+"files": [
+"Gbp9am.mq4"
+],
+"pub": ""
+},
+{
+"id": "7686",
+"title": "FX10EA",
+"rating": 3.5,
+"n_rating": 4,
+"downloads": 4038,
+"files": [
+"Fx10ea.mq4"
+],
+"pub": ""
+},
+{
+"id": "7657",
+"title": "Envelope 2",
+"rating": 4.5,
+"n_rating": 4,
+"downloads": 6434,
+"files": [
+"Bb_0_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7698",
+"title": "Firebird v0.60",
+"rating": 4.5,
+"n_rating": 4,
+"downloads": 7475,
+"files": [
+"Firebird_v0_60_reac1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7696",
+"title": "Fractured Fractals",
+"rating": 1.0,
+"n_rating": 2,
+"downloads": 7155,
+"files": [
+"Fractured_fractals.mq4"
+],
+"pub": ""
+},
+{
+"id": "7695",
+"title": "Gaps",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 5244,
+"files": [
+"Gaps.mq4"
+],
+"pub": ""
+},
+{
+"id": "7660",
+"title": "BreakOut15",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 5818,
+"files": [
+"Breakout15.mq4"
+],
+"pub": ""
+},
+{
+"id": "7662",
+"title": "Channels",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 7433,
+"files": [
+"Channels.mq4"
+],
+"pub": ""
+},
+{
+"id": "7694",
+"title": "GoldWarrior02b MT4",
+"rating": 3.0,
+"n_rating": 4,
+"downloads": 6563,
+"files": [
+"Goldwarrior02b.mq4"
+],
+"pub": ""
+},
+{
+"id": "7692",
+"title": "Graal-003",
+"rating": 1.0,
+"n_rating": 1,
+"downloads": 5652,
+"files": [
+"Graal-003q23.mq4"
+],
+"pub": ""
+},
+{
+"id": "7685",
+"title": "FrBestExp02 1",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 11835,
+"files": [
+"Frbestexp02_1_maloma_mod.mq4"
+],
+"pub": ""
+},
+{
+"id": "7684",
+"title": "TDSGlobal 4hr",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 4174,
+"files": [
+"Franks_4hour_limit_orders.mq4"
+],
+"pub": ""
+},
+{
+"id": "7681",
+"title": "FitFul 13",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 4224,
+"files": [
+"Fitful_13.mq4"
+],
+"pub": ""
+},
+{
+"id": "7682",
+"title": "Flat Trend v1.0",
+"rating": 3.5,
+"n_rating": 2,
+"downloads": 5196,
+"files": [
+"Flat_trend_v1_0.mq4"
+],
+"pub": ""
+},
+{
+"id": "7674",
+"title": "Elder",
+"rating": 3.5,
+"n_rating": 2,
+"downloads": 5002,
+"files": [
+"Elder030aug05u.mq4"
+],
+"pub": ""
+},
+{
+"id": "7661",
+"title": "Bruno v1",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 4496,
+"files": [
+"Bruno_v1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7671",
+"title": "e.2.12 5 min",
+"rating": 3.5,
+"n_rating": 2,
+"downloads": 4705,
+"files": [
+"E_2_12_5min.mq4"
+],
+"pub": ""
+},
+{
+"id": "7670",
+"title": "DT RSI EXP1",
+"rating": 2.0,
+"n_rating": 4,
+"downloads": 4588,
+"files": [
+"Dt-rsi-exp1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7669",
+"title": "DoubleMA Crossover EA",
+"rating": 4.0,
+"n_rating": 8,
+"downloads": 10915,
+"files": [
+"Doublema_breakout_ea.mq4"
+],
+"pub": ""
+},
+{
+"id": "7663",
+"title": "Contrarian trade MA",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 4633,
+"files": [
+"Contrarian_trade_ma.mq4"
+],
+"pub": ""
+},
+{
+"id": "7667",
+"title": "DojiTrader",
+"rating": 3.5,
+"n_rating": 3,
+"downloads": 7798,
+"files": [
+"Dojitrader623sep05t.mq4"
+],
+"pub": ""
+},
+{
+"id": "7666",
+"title": "Doji Arrows",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 6609,
+"files": [
+"Doji_arrows_expert1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7655",
+"title": "ASCV",
+"rating": 4.0,
+"n_rating": 7,
+"downloads": 4844,
+"files": [
+"Avpb.mq4"
+],
+"pub": ""
+},
+{
+"id": "7654",
+"title": "Arttrader_v1_5",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 5476,
+"files": [
+"Arttrader_v1_5.mq4"
+],
+"pub": ""
+},
+{
+"id": "7656",
+"title": "Bago_EA",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 4572,
+"files": [
+"Bago_ea.mq4"
+],
+"pub": ""
+},
+{
+"id": "7622",
+"title": "Pedroxxmod",
+"rating": 3.5,
+"n_rating": 3,
+"downloads": 3690,
+"files": [
+"Pedroxxmod_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7621",
+"title": "Pivotema3",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 5846,
+"files": [
+"Pivotema3rlhv4_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7619",
+"title": "Plan x",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 3746,
+"files": [
+"Plan_x_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7617",
+"title": "RSI trader v0.15",
+"rating": 4.5,
+"n_rating": 8,
+"downloads": 10928,
+"files": [
+"Rsi_trader_v0_10_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7616",
+"title": "Russian20-hp1",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 5010,
+"files": [
+"Russian20-hp1_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7641",
+"title": "Trade on qualified RSI",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 10392,
+"files": [
+"5min_rsi_qual_01a_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7642",
+"title": "L3_H3_Expert",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 4672,
+"files": [
+"Adeleteme_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7643",
+"title": "Anubis",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 8797,
+"files": [
+"Anubis_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7626",
+"title": "Noah10pips2006",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 4377,
+"files": [
+"Noah10pips2006_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7631",
+"title": "Multibreakout",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 5334,
+"files": [
+"Multibreakout_v0y1s_1_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7636",
+"title": "BollTrade",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 13829,
+"files": [
+"rea4bolltrade_ron_mt4_v03c_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7637",
+"title": "3 Screens",
+"rating": 4.5,
+"n_rating": 4,
+"downloads": 5699,
+"files": [
+"3_1z58meu24iiw__www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7635",
+"title": "Autotrade",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 15830,
+"files": [
+"523pp2v7zdw7qerbua_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7638",
+"title": "3MA Bunny Cross Expert",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 5924,
+"files": [
+"3ma01exp_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7645",
+"title": "Abovebelowma",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 5910,
+"files": [
+"Abovebelowma_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7649",
+"title": "AOCCI",
+"rating": 2.5,
+"n_rating": 5,
+"downloads": 5658,
+"files": [
+"Aocci.mq4"
+],
+"pub": ""
+},
+{
+"id": "7648",
+"title": "Alexav SpeedUp M1",
+"rating": 3.0,
+"n_rating": 10,
+"downloads": 6962,
+"files": [
+"Alexav_speedup_m1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7647",
+"title": "Alexav D1 Profit GBPUSD",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 5605,
+"files": [
+"Alexav_d1_profit_gbpusd.mq4"
+],
+"pub": ""
+},
+{
+"id": "7664",
+"title": "Daydream01",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 5082,
+"files": [
+"Daydream01.mq4"
+],
+"pub": ""
+},
+{
+"id": "7639",
+"title": "3sma",
+"rating": 4.5,
+"n_rating": 8,
+"downloads": 5837,
+"files": [
+"3sma_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7610",
+"title": "SimplePivot",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 5469,
+"files": [
+"Simplepivot_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7750",
+"title": "MA2CCI",
+"rating": 3.5,
+"n_rating": 12,
+"downloads": 12643,
+"files": [
+"MA2CCI.mq4"
+],
+"pub": ""
+},
+{
+"id": "7623",
+"title": "OverHedgeV2",
+"rating": 4.0,
+"n_rating": 3,
+"downloads": 5763,
+"files": [
+"Overhedgev2_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7624",
+"title": "NRTR_Revers",
+"rating": 3.0,
+"n_rating": 3,
+"downloads": 4567,
+"files": [
+"Nrtr_revers_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7609",
+"title": "SMC MaxMin at 1200",
+"rating": 4.5,
+"n_rating": 2,
+"downloads": 4374,
+"files": [
+"Smc_hilo_v11_1_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7606",
+"title": "Steve Cartwright Trader Camel CCI MACD",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 10016,
+"files": [
+"Smc_trader_camel_cci_macd1_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7668",
+"title": "Donchain counter - channel system",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 6942,
+"files": [
+"Donchain_counter-channel_system.mq4"
+],
+"pub": ""
+},
+{
+"id": "7603",
+"title": "Suffic369",
+"rating": 3.5,
+"n_rating": 4,
+"downloads": 3748,
+"files": [
+"Suffic369_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7602",
+"title": "Surefirething",
+"rating": 4.5,
+"n_rating": 5,
+"downloads": 6402,
+"files": [
+"Surefirething_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7612",
+"title": "EURUSD breakout v0.30",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 9294,
+"files": [
+"Session_breakout_v01_mbk_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7601",
+"title": "Sweet_Spot_Extreme",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 4873,
+"files": [
+"Sweet_spot_extreme_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7611",
+"title": "imple-MACD-EA",
+"rating": 4.5,
+"n_rating": 4,
+"downloads": 5796,
+"files": [
+"Simple-macd-ea_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7597",
+"title": "TTT",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 4092,
+"files": [
+"Tttttt_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7595",
+"title": "UniversalMACrossEA",
+"rating": 4.0,
+"n_rating": 3,
+"downloads": 6704,
+"files": [
+"Universalmacrossea_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7596",
+"title": "Tunnelmethod",
+"rating": 4.0,
+"n_rating": 2,
+"downloads": 4928,
+"files": [
+"Tunnelmethod_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7605",
+"title": "Starter_v6mod.",
+"rating": 5.0,
+"n_rating": 3,
+"downloads": 9276,
+"files": [
+"Starter_v6mod_e_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7604",
+"title": "StrategyTester Ea",
+"rating": 4.0,
+"n_rating": 3,
+"downloads": 4868,
+"files": [
+"Strategytester1_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7618",
+"title": "RPM5_MT4_[ea]",
+"rating": 3.5,
+"n_rating": 4,
+"downloads": 4188,
+"files": [
+"Rpm5_mt4v1_yea4_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7593",
+"title": "Vlado",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 4401,
+"files": [
+"Vlado_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7592",
+"title": "Volume trader",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 6189,
+"files": [
+"Volume_trader_v2_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7598",
+"title": "Terminator_v2.0",
+"rating": 3.5,
+"n_rating": 14,
+"downloads": 24774,
+"files": [
+"Terminator_v2_0_www_forex-instruments_info.mq4"
+],
+"pub": ""
+},
+{
+"id": "7737",
+"title": "EqualVolumeBars",
+"rating": 5.0,
+"n_rating": 13,
+"downloads": 15178,
+"files": [
+"equalvolumebars.mq4"
+],
+"pub": ""
+},
+{
+"id": "7754",
+"title": "Equivolume Bars Builder",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 5973,
+"files": [
+"Ticks.mq4"
+],
+"pub": ""
+},
+{
+"id": "7967",
+"title": "一个关于KDJ指标及KDJ自动交易系统的代码",
+"rating": 1.5,
+"n_rating": 2,
+"downloads": 1843,
+"files": [
+"AutoKdj.mq4",
+"kdj.mq4"
+],
+"pub": ""
+},
+{
+"id": "7872",
+"title": "Nextbar",
+"rating": 2.0,
+"n_rating": 7,
+"downloads": 5067,
+"files": [
+"nextbar.mq4"
+],
+"pub": ""
+},
+{
+"id": "7877",
+"title": "Probe",
+"rating": 2.0,
+"n_rating": 3,
+"downloads": 4623,
+"files": [
+"UsdChf_new.mq4"
+],
+"pub": ""
+},
+{
+"id": "7876",
+"title": "SilverTrend v3",
+"rating": 3.5,
+"n_rating": 7,
+"downloads": 14162,
+"files": [
+"SilverTrendV3.mq4"
+],
+"pub": ""
+},
+{
+"id": "7882",
+"title": "ichimok2005",
+"rating": 3.5,
+"n_rating": 2,
+"downloads": 7511,
+"files": [
+"ichimok2005.mq4"
+],
+"pub": ""
+},
+{
+"id": "7879",
+"title": "DoubleUp with a twist",
+"rating": 3.0,
+"n_rating": 9,
+"downloads": 33355,
+"files": [
+"DoubleUp2.mq4"
+],
+"pub": ""
+},
+{
+"id": "7867",
+"title": "MACDCCI",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 19100,
+"files": [
+"DoubleUp.mq4"
+],
+"pub": ""
+},
+{
+"id": "7817",
+"title": "MostasHaR15 Pivot",
+"rating": 4.5,
+"n_rating": 6,
+"downloads": 5913,
+"files": [
+"MoStAsHaR15_Pivot_Expert630AUG050.mq4"
+],
+"pub": ""
+},
+{
+"id": "7823",
+"title": "LBS V 1.0",
+"rating": 4.0,
+"n_rating": 9,
+"downloads": 5328,
+"files": [
+"LBS_V12.mq4"
+],
+"pub": ""
+},
+{
+"id": "7828",
+"title": "JK sinkhro",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 5808,
+"files": [
+"JK_sinkhro1.mq4"
+],
+"pub": ""
+},
+{
+"id": "7810",
+"title": "一个用Dxdcn的EA模板改编的EA  仅供参考",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 949,
+"files": [
+"GMMALong6.mq4",
+"GMMAShort6.mq4",
+"aaaea-gubi.mq4"
+],
+"pub": ""
+},
+{
+"id": "7856",
+"title": "Graal-Crossmuvingi",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 5502,
+"files": [
+"sGraal-CROSSmuvingi.mq4"
+],
+"pub": ""
+},
+{
+"id": "7777",
+"title": "替克收集 TickSave",
+"rating": 5.0,
+"n_rating": 25,
+"downloads": 15985,
+"files": [
+"ticksave.mq4"
+],
+"pub": ""
+},
+{
+"id": "7801",
+"title": "True Scalper Profit Lock",
+"rating": 3.5,
+"n_rating": 11,
+"downloads": 14668,
+"files": [
+"TrueScalperProfitLock.mq4"
+],
+"pub": ""
+},
+{
+"id": "7772",
+"title": "Trend Me Leave Me",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 7409,
+"files": [
+"Trendcapture.mq4"
+],
+"pub": ""
+},
+{
+"id": "10281",
+"title": "Artificial Intellegence",
+"rating": 3.0,
+"n_rating": 13,
+"downloads": 53513,
+"files": [
+"ArtificialIntelligence.mq4"
+],
+"pub": ""
+},
+{
+"id": "11177",
+"title": "ZeroLagEA-AIP v0.0.4",
+"rating": null,
+"n_rating": 0,
+"downloads": 3440,
+"files": [
+"ZeroLagEA-AIP_v0_0_4.mq4"
+],
+"pub": ""
+},
+{
+"id": "10247",
+"title": "Contrarian trade MA",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 10336,
+"files": [
+"Contrarian_trade_MA.mq4"
+],
+"pub": ""
+},
+{
+"id": "10090",
+"title": "ZeroLagEA-AIP v0.0.4",
+"rating": 3.5,
+"n_rating": 6,
+"downloads": 19072,
+"files": [
+"ZeroLagEA-AIP_v0_0_4.mq4"
+],
+"pub": ""
+},
+{
+"id": "9975",
+"title": "10 points 3",
+"rating": 4.0,
+"n_rating": 4,
+"downloads": 28922,
+"files": [
+"10_points_3.mq4"
+],
+"pub": ""
+},
+{
+"id": "9681",
+"title": "JK BullP AutoTrader",
+"rating": 2.5,
+"n_rating": 6,
+"downloads": 16957,
+"files": [
+"JK_BullP_AutoTrader2.mq4"
+],
+"pub": ""
+},
+{
+"id": "9562",
+"title": "Stoch",
+"rating": 3.0,
+"n_rating": 7,
+"downloads": 25100,
+"files": [
+"Stoch.mq4"
+],
+"pub": ""
+},
+{
+"id": "9662",
+"title": "MACD signal",
+"rating": 4.0,
+"n_rating": 6,
+"downloads": 20798,
+"files": [
+"MACD_signal_mq4_.mq4"
+],
+"pub": ""
+},
+{
+"id": "9643",
+"title": "MARE5.1",
+"rating": 3.5,
+"n_rating": 5,
+"downloads": 13446,
+"files": [
+"MARE5_1.mq4"
+],
+"pub": ""
+},
+{
+"id": "9532",
+"title": "TDSGlobal",
+"rating": 4.5,
+"n_rating": 9,
+"downloads": 13972,
+"files": [
+"TDSGlobal_4.mq4"
+],
+"pub": ""
+},
+{
+"id": "9601",
+"title": "MySystem",
+"rating": 3.0,
+"n_rating": 6,
+"downloads": 11855,
+"files": [
+"MySystem.mq4"
+],
+"pub": ""
+},
+{
+"id": "9500",
+"title": "Dodgy Backtest Example",
+"rating": 4.0,
+"n_rating": 5,
+"downloads": 9595,
+"files": [
+"_GrailExpertMAV1_0.mq4"
+],
+"pub": ""
+},
+{
+"id": "9348",
+"title": "RobotPowerM5 meta4V12",
+"rating": 3.5,
+"n_rating": 10,
+"downloads": 39013,
+"files": [
+"RobotPowerM5_meta4V12.mq4"
+],
+"pub": ""
+},
+{
+"id": "9330",
+"title": "Multi Lot Scalper",
+"rating": 3.5,
+"n_rating": 19,
+"downloads": 67609,
+"files": [
+"Multi_Lot_Scalper.mq4"
+],
+"pub": ""
+},
+{
+"id": "8995",
+"title": "Fractal ZigZag Expert",
+"rating": 3.5,
+"n_rating": 21,
+"downloads": 42196,
+"files": [
+"Fractal_ZigZag_Expert.mq4"
+],
+"pub": ""
+},
+{
+"id": "8830",
+"title": "ADX System",
+"rating": 3.5,
+"n_rating": 8,
+"downloads": 23449,
+"files": [
+"ADX_System.mq4"
+],
+"pub": ""
+},
+{
+"id": "8659",
+"title": "FXTticksCollector",
+"rating": 3.5,
+"n_rating": 13,
+"downloads": 13347,
+"files": [
+"FXTticksCollector.mq4"
+],
+"pub": ""
+},
+{
+"id": "8553",
+"title": "CyberiaTrader",
+"rating": 3.5,
+"n_rating": 22,
+"downloads": 53169,
+"files": [
+"CyberiaTrader.mq4"
+],
+"pub": ""
+},
+{
+"id": "8606",
+"title": "EMA CROSS",
+"rating": 3.5,
+"n_rating": 16,
+"downloads": 38988,
+"files": [
+"EMA_CROSS_2.mq4"
+],
+"pub": ""
+},
+{
+"id": "8589",
+"title": "TicksInMySQL",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 13005,
+"files": [
+"TicksInMySQL.mq4"
+],
+"pub": ""
+},
+{
+"id": "8579",
+"title": "Divergence Trader",
+"rating": 4.0,
+"n_rating": 17,
+"downloads": 18253,
+"files": [
+"Divergence_Trader.mq4"
+],
+"pub": ""
+},
+{
+"id": "8544",
+"title": "DayTrading",
+"rating": 3.5,
+"n_rating": 19,
+"downloads": 51660,
+"files": [
+"DayTrading.mq4"
+],
+"pub": ""
+},
+{
+"id": "8515",
+"title": "Starter",
+"rating": 4.0,
+"n_rating": 10,
+"downloads": 16986,
+"files": [
+"starter.mq4"
+],
+"pub": ""
+},
+{
+"id": "8068",
+"title": "gpfTCPivotLimit",
+"rating": 4.0,
+"n_rating": 14,
+"downloads": 21508,
+"files": [
+"gpfTCPivotLimit.mq4"
+],
+"pub": ""
+},
+{
+"id": "8060",
+"title": "gpfTCPivotStop",
+"rating": 4.0,
+"n_rating": 12,
+"downloads": 14716,
+"files": [
+"gpfTCPivotStop.mq4"
+],
+"pub": ""
+},
+{
+"id": "7948",
+"title": "在通道中交易",
+"rating": 4.0,
+"n_rating": 23,
+"downloads": 10247,
+"files": [
+"TradeChannel.mq4"
+],
+"pub": ""
+},
+{
+"id": "7927",
+"title": "Moving Average",
+"rating": 4.0,
+"n_rating": 31,
+"downloads": 31870,
+"files": [
+"Moving_Average.mq4"
+],
+"pub": ""
+},
+{
+"id": "10363",
+"title": "MA2CCI",
+"rating": 4.5,
+"n_rating": 4,
+"downloads": 1842,
+"files": [
+"MA2CCI.mq4"
+],
+"pub": ""
+},
+{
+"id": "7150",
+"title": "MACD 样本",
+"rating": 4.0,
+"n_rating": 39,
+"downloads": 32830,
+"files": [
+"MACD_Sample.mq4"
+],
+"pub": ""
+}
+]
