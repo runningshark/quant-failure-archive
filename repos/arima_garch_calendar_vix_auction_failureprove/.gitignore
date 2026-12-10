@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+r86/data/*.csv
+r89/data/*.csv
+r89/raw/
+r90/data/*.csv
+r90/data/*.json
+r90/data/vx/
+r91/data/*.csv
+r*/results/results??.json
+r*/results/detail*.csv
+!r87/results/detail*.csv
+!r88/results/detail*.csv
