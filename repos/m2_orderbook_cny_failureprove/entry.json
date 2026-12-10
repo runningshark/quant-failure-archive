@@ -1,0 +1,58 @@
+{
+ "study": "第十八轮事先登记：广度推力、美国 M2、订单簿买卖盘、资金费结算前、春节前",
+ "threshold_t": 3.5,
+ "registered": 6,
+ "failed": 6,
+ "cumulative_registered": 104,
+ "data": "Binance Vision (CC BY-NC-SA 4.0); Federal Reserve Board H.6; Coin Metrics Community Data (CC BY-NC 4.0)",
+ "entries": [
+  {
+   "no": 104,
+   "id": "B1",
+   "name": "广度推力后做多 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（不如随手挑一天买）",
+   "report": "reports/104_B1_breadth_thrust_long_btc.md"
+  },
+  {
+   "no": 105,
+   "id": "M4",
+   "name": "美国 M2 增长时持有 BTC（滞后 70 天）",
+   "verdict": "失败",
+   "conclusion": "确认失败（错过了 2023 年的上涨）",
+   "report": "reports/105_M4_us_m2_lag_timing.md"
+  },
+  {
+   "no": 106,
+   "id": "OB1",
+   "name": "订单簿买盘比卖盘厚时持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有预测力，换仓太多）",
+   "report": "reports/106_OB1_orderbook_bid_heavy_timing.md"
+  },
+  {
+   "no": 107,
+   "id": "OB2",
+   "name": "订单簿极端失衡的日子跟着做（BTC、ETH）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后接近 0）",
+   "report": "reports/107_OB2_orderbook_extreme_imbalance.md"
+  },
+  {
+   "no": 108,
+   "id": "FS1",
+   "name": "资金费高时结算前做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（结算前后价格反而在涨）",
+   "report": "reports/108_FS1_short_before_funding.md"
+  },
+  {
+   "no": 109,
+   "id": "CNY",
+   "name": "春节前两周空仓",
+   "verdict": "失败",
+   "conclusion": "确认失败（春节前多数年份在涨）",
+   "report": "reports/109_CNY_flat_before_chinese_new_year.md"
+  }
+ ]
+}
