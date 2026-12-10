@@ -1,0 +1,66 @@
+{
+ "t0": "2026-11-27 15:00:00",
+ "top": {
+  "time": "2026-11-28 02:00:00",
+  "high": 0.05699
+ },
+ "last_close": 0.01666,
+ "signals": [
+  {
+   "signal": "S0 触发就空",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "E1 布林反转 R",
+   "first": "2026-11-27 18:00:00",
+   "entry": 0.039,
+   "hours_after_t0": 3,
+   "all_hits": [
+    "2026-11-27 18:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.46128205128205124,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5708205128205128
+  },
+  {
+   "signal": "E2 布林反转确认",
+   "first": null
+  },
+  {
+   "signal": "K1 Top Bottom SELL",
+   "first": null
+  },
+  {
+   "signal": "TS1 AlgoAlpha 反转（跟踪止损版）",
+   "first": null
+  },
+  {
+   "signal": "F1 Fun_Trades Sell",
+   "first": "2026-11-27 19:00:00",
+   "entry": 0.03839,
+   "hours_after_t0": 4,
+   "all_hits": [
+    "2026-11-27 19:00:00",
+    "2026-11-28 00:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.48450117218025524,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5640328210471477
+  },
+  {
+   "signal": "P1 黄金比例见顶（Pi 周期顶）",
+   "first": null
+  }
+ ]
+}
