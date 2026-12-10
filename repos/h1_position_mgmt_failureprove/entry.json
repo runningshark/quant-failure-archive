@@ -1,0 +1,64 @@
+{
+ "study": "第十三轮事先登记：仓位和执行",
+ "threshold_t": 3.4,
+ "registered": 6,
+ "failed": 6,
+ "cumulative_registered": 69,
+ "data": "Binance Vision (data.binance.vision), CC BY-NC-SA 4.0",
+ "entries": [
+  {
+   "no": 72,
+   "id": "E1",
+   "name": "网格（合约中性网格）",
+   "group": "A",
+   "verdict": "失败",
+   "conclusion": "确认失败（单边行情里大亏）",
+   "report": "reports/72_E1_grid_neutral.md"
+  },
+  {
+   "no": 73,
+   "id": "E2",
+   "name": "马丁格尔（摊平加仓）",
+   "group": "A",
+   "verdict": "失败",
+   "conclusion": "确认失败（赚的是上涨，不是摊平）",
+   "report": "reports/73_E2_martingale_dca.md"
+  },
+  {
+   "no": 74,
+   "id": "E3",
+   "name": "随机进场加移动止损（Van Tharp）",
+   "group": "A",
+   "verdict": "失败",
+   "conclusion": "确认失败（有一点趋势，付不起成本）",
+   "report": "reports/74_E3_random_entry_trailing_stop.md"
+  },
+  {
+   "no": 75,
+   "id": "E4",
+   "name": "保本止损",
+   "group": "B",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有改进）",
+   "report": "reports/75_E4_breakeven_stop.md"
+  },
+  {
+   "no": 76,
+   "id": "E5",
+   "name": "分批止盈",
+   "group": "B",
+   "verdict": "失败",
+   "conclusion": "确认失败（胜率变高，赚的一样）",
+   "report": "reports/76_E5_partial_take_profit.md"
+  },
+  {
+   "no": 77,
+   "id": "E6",
+   "name": "浮盈加仓",
+   "group": "B",
+   "verdict": "失败",
+   "conclusion": "确认失败（多赚的被成本吃光）",
+   "report": "reports/77_E6_pyramiding.md"
+  }
+ ]
+}
