@@ -1,0 +1,34 @@
+{
+ "study": "第十六轮事先登记：BTC 周期指标和月份季节性",
+ "threshold_t": 3.5,
+ "registered": 6,
+ "failed": 3,
+ "cumulative_registered": 93,
+ "data": "Coin Metrics Community Data (github.com/coinmetrics/data), CC BY-NC 4.0",
+ "entries": [
+  {
+   "no": 96,
+   "id": "P1",
+   "name": "梅耶倍数（2.4 卖、1.0 买）",
+   "verdict": "失败",
+   "conclusion": "确认失败（卖早了、买贵了）",
+   "report": "reports/96_P1_mayer_multiple.md"
+  },
+  {
+   "no": 97,
+   "id": "P3",
+   "name": "两年均线乘数（5 倍卖、1 倍买）",
+   "verdict": "失败",
+   "conclusion": "确认失败（2021 年没碰到线）",
+   "report": "reports/97_P3_two_year_ma_multiplier.md"
+  },
+  {
+   "no": 98,
+   "id": "S1",
+   "name": "五月卖出（11 月到 4 月持有）",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有择时超额）",
+   "report": "reports/98_S1_sell_in_may.md"
+  }
+ ]
+}
