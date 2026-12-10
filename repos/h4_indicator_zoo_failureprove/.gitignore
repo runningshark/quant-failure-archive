@@ -1,0 +1,3 @@
+data/raw_1h/
+__pycache__/
+results/_trunc.npz
