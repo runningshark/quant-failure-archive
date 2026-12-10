@@ -1,0 +1,202 @@
+[
+ {
+  "id": "59303",
+  "plat": "mt5",
+  "title": "RSI Expert Advisor - Automated Trading Tool Based on RSI",
+  "status": "测",
+  "reason": "RSI14上穿20买、下穿80卖，反向信号平仓反手，默认无止损止盈",
+  "func": "X59303"
+ },
+ {
+  "id": "20672",
+  "plat": "mt5",
+  "title": "AO 闪电",
+  "status": "测",
+  "reason": "AO下降平空加多、上升平多加空（逆势），每根加一张最多10张，反向信号全平",
+  "func": "X20672"
+ },
+ {
+  "id": "16885",
+  "plat": "mt5",
+  "title": "根据时间建仓和平仓，版本2",
+  "status": "测",
+  "reason": "服务器05:00按EMA50/200(中价)方向开仓，止损30止盈50点，21:01平",
+  "func": "X16885"
+ },
+ {
+  "id": "1086",
+  "plat": "mt5",
+  "title": "SHE_kanskigor",
+  "status": "不测",
+  "reason": "和已测的mt4 8213 SHE_kanskigor同一策略同参数的MT5移植（仅多了有持仓不开新单），重复",
+  "func": null
+ },
+ {
+  "id": "17582",
+  "plat": "mt5",
+  "title": "Brakeout_Trader_v1",
+  "status": "不测",
+  "reason": "突破价位AppPrice要手动输入，默认0永远不触发",
+  "func": null
+ },
+ {
+  "id": "21563",
+  "plat": "mt5",
+  "title": "行情捕捉",
+  "status": "不测",
+  "reason": "每10点一级的网格开单、无止损、按净值平亏损单，网格策略",
+  "func": null
+ },
+ {
+  "id": "46309",
+  "plat": "mt5",
+  "title": "Random Trader with Customizable Risk/Reward Ratio, Break-Even",
+  "status": "测",
+  "reason": "空仓即随机开多/空（固定种子），止损20止盈40点，浮盈10点保本",
+  "func": "X46309"
+ },
+ {
+  "id": "13678",
+  "plat": "mt5",
+  "title": "负点差",
+  "status": "不测",
+  "reason": "只在报价出现负点差时交易，tick级点差异常套利",
+  "func": null
+ },
+ {
+  "id": "16856",
+  "plat": "mt5",
+  "title": "Exp_MFI",
+  "status": "不测",
+  "reason": "MFI需要成交量，数据里没有成交量",
+  "func": null
+ },
+ {
+  "id": "21743",
+  "plat": "mt5",
+  "title": "55 MA",
+  "status": "测",
+  "reason": "8–20点每根开盘按EMA55(中价)当前根与上一根之差开多/否则开空，每根一张，止损30止盈50点",
+  "func": "X21743"
+ },
+ {
+  "id": "74135",
+  "plat": "mt5",
+  "title": "Simple EMA Cross EA with SL/TP and Magic Number",
+  "status": "测",
+  "reason": "EMA9/21交叉，空仓才开，止损30止盈60点（5位点÷10）",
+  "func": "X74135"
+ },
+ {
+  "id": "17138",
+  "plat": "mt5",
+  "title": "ExpBuySellSide",
+  "status": "不测",
+  "reason": "止损距离由账户余额/杠杆/合约大小推算（依赖账户），指标用未收盘根且写法含糊",
+  "func": null
+ },
+ {
+  "id": "17113",
+  "plat": "mt5",
+  "title": "FT BillWillams 交易者",
+  "status": "测",
+  "reason": "鳄鱼线(SMA)+分形突破，止损止盈50点，收盘穿颚线平，唇/齿线移动止损；MT5版与已测MT4 8465的斜率均线和持仓遍历顺序不同",
+  "func": "X17113"
+ },
+ {
+  "id": "20565",
+  "plat": "mt5",
+  "title": "吸收 (Absorption)",
+  "status": "测",
+  "reason": "外包线且为10根最低→两边挂止损单OCO，8小时有效，止损在另一端，止盈10点",
+  "func": "X20565"
+ },
+ {
+  "id": "18507",
+  "plat": "mt5",
+  "title": "EveningStar",
+  "status": "测",
+  "reason": "黄昏之星三根K线形态卖出，止损50止盈150点；加密货币无跳空，按InpGap=false测",
+  "func": "X18507"
+ },
+ {
+  "id": "17289",
+  "plat": "mt5",
+  "title": "e-TurboFx",
+  "status": "不测",
+  "reason": "和已测的mt4 7262 e-TurboFx同一逻辑同参数，重复",
+  "func": null
+ },
+ {
+  "id": "77220",
+  "plat": "mt5",
+  "title": "ZetaBurst Scalper EA",
+  "status": "不测",
+  "reason": "4秒窗口tick收益率z分数剥头皮，tick级",
+  "func": null
+ },
+ {
+  "id": "17000",
+  "plat": "mt5",
+  "title": "VR---STEALS-2",
+  "status": "不测",
+  "reason": "持仓管理工具（虚拟止损止盈/保本），只在启动时开一张测试单",
+  "func": null
+ },
+ {
+  "id": "17794",
+  "plat": "mt5",
+  "title": "NUp1Down",
+  "status": "测",
+  "reason": "3根走高阳线后1根阴线卖；源码移动止损把止盈清零并立即把止损拉到价格+10点，10点移动止损",
+  "func": "X17794"
+ },
+ {
+  "id": "17187",
+  "plat": "mt5",
+  "title": "Gandalf_PRO",
+  "status": "不测",
+  "reason": "和已测的mt4 8779 Gandalf_PRO同一逻辑同参数，重复",
+  "func": null
+ },
+ {
+  "id": "49892",
+  "plat": "mt5",
+  "title": "KopierMaschineMT5",
+  "status": "不测",
+  "reason": "账户间复制交易工具，不是策略",
+  "func": null
+ },
+ {
+  "id": "21595",
+  "plat": "mt5",
+  "title": "GBP9AM",
+  "status": "测",
+  "reason": "服务器10点在现价+18/−22点挂止损单OCO，止损止盈相对挂单时现价，18点全平；与已测MT4 7687止损止盈算法不同",
+  "func": "X21595"
+ },
+ {
+  "id": "19535",
+  "plat": "mt5",
+  "title": "Dealers Trade v 7.74 MACD",
+  "status": "不测",
+  "reason": "每隔15点加仓、手数×1.6的马丁网格，去掉就不是原策略（且与mt4 7105同源）",
+  "func": null
+ },
+ {
+  "id": "19726",
+  "plat": "mt5",
+  "title": "Reduce_risks",
+  "status": "不测",
+  "reason": "只许M1、写死品种，26个条件混用M1/M15/H1和按点数写死的M1幅度，tick级剥头皮",
+  "func": null
+ },
+ {
+  "id": "17279",
+  "plat": "mt5",
+  "title": "21hour",
+  "status": "测",
+  "reason": "服务器8点和22点在现价±5点挂止损单OCO，止盈40点无止损，21/23点全平；与已测MT4 8610参数不同",
+  "func": "X17279"
+ }
+]

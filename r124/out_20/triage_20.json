@@ -1,0 +1,202 @@
+[
+ {
+  "id": "18751",
+  "plat": "mt5",
+  "title": "Multi Arbitration 1.1xx",
+  "status": "不测",
+  "reason": "两个品种同时持仓、价格低于最低买单就再买（逆势加仓）、整体浮盈平仓——多品种 + 网格加仓",
+  "func": null
+ },
+ {
+  "id": "71195",
+  "plat": "mt5",
+  "title": "Dominance EA",
+  "status": "测",
+  "reason": "每个新服务器日按昨天24根H1阳阴线个数+最后一根相对SMA14定方向开一单，止损昨日末根高低点±2.5ATR、止盈2倍止损距离",
+  "func": "X71195"
+ },
+ {
+  "id": "17474",
+  "plat": "mt5",
+  "title": "10pipsOnceADayOppositeLastNHourTrend",
+  "status": "测",
+  "reason": "服务器7点按过去30小时反方向开一单，止损50止盈10点、21小时强平；马丁手数忽略",
+  "func": "X17474"
+ },
+ {
+  "id": "19563",
+  "plat": "mt5",
+  "title": "ichimok2005",
+  "status": "测",
+  "reason": "云内阳线买/阴线卖并平反向单，每信号一单，止损30止盈60点",
+  "func": "X19563"
+ },
+ {
+  "id": "76331",
+  "plat": "mt5",
+  "title": "HybridMicrostructure EA",
+  "status": "不测",
+  "reason": "M1黄金tick级微结构（tick速度、VWAP偏离、扫单拒绝）高频剥头皮，还要外部AI确认",
+  "func": null
+ },
+ {
+  "id": "17080",
+  "plat": "mt5",
+  "title": "MACD 信号",
+  "status": "不测",
+  "reason": "和已测 mt4 9662 MACD_signal 同一源码同参数，重复",
+  "func": null
+ },
+ {
+  "id": "19971",
+  "plat": "mt5",
+  "title": "通道",
+  "status": "不测",
+  "reason": "和已测 mt4 7662 Channels 同一策略同参数（EMA2穿EMA220包络线、移动止损30），重复",
+  "func": null
+ },
+ {
+  "id": "20936",
+  "plat": "mt5",
+  "title": "拦截器",
+  "status": "不测",
+  "reason": "1700行、8种子信号（随机背离、锤子线、均线扇形号角等），阈值按GBPUSD M5点数写死，逻辑含糊难以确定原意",
+  "func": null
+ },
+ {
+  "id": "22127",
+  "plat": "mt5",
+  "title": "One Two Three",
+  "status": "不测",
+  "reason": "Chaikin振荡器要成交量，数据没有成交量",
+  "func": null
+ },
+ {
+  "id": "69562",
+  "plat": "mt4",
+  "title": "VR Breakdown level - 基于突破前期高点或低点的交易策略",
+  "status": "测",
+  "reason": "前一根高低点突破即市价进场，每根每方向一次，止损20止盈40点（5位÷10）",
+  "func": "X69562"
+ },
+ {
+  "id": "18584",
+  "plat": "mt5",
+  "title": "IStochastic_Trading",
+  "status": "不测",
+  "reason": "随机指标信号后逆势每7点加一单、手数翻倍、最多3单——逆势补单+马丁是策略本身",
+  "func": null
+ },
+ {
+  "id": "15849",
+  "plat": "mt5",
+  "title": "定时交易",
+  "status": "不测",
+  "reason": "演示代码：定时器每次同时开一多一空（对冲），没有交易信号",
+  "func": null
+ },
+ {
+  "id": "70467",
+  "plat": "mt4",
+  "title": "VR Rsi Robot - 多时间框架交易策略",
+  "status": "测",
+  "reason": "（bug版）只用H1 RSI12：上升且≥20翻多、下降且≤80翻空，无止损止盈",
+  "func": "X70467"
+ },
+ {
+  "id": "16728",
+  "plat": "mt5",
+  "title": "按时建仓和平仓",
+  "status": "不测",
+  "reason": "纯工具：用户指定时刻开仓、指定时刻平仓，默认只持有1分钟",
+  "func": null
+ },
+ {
+  "id": "17866",
+  "plat": "mt5",
+  "title": "20PRExp-3",
+  "status": "不测",
+  "reason": "入场要求M30成交量比>1.5，数据没有成交量",
+  "func": null
+ },
+ {
+  "id": "20500",
+  "plat": "mt5",
+  "title": "N-_Candles_v7",
+  "status": "测",
+  "reason": "3根同向K线顺势开（每方向≤2单），黑羊K线全平、合计浮盈30点全平，止损止盈50点+开盘移动止损",
+  "func": "X20500"
+ },
+ {
+  "id": "21374",
+  "plat": "mt5",
+  "title": "SimplePivot",
+  "status": "不测",
+  "reason": "和已测 mt4 7610 SimplePivot 同一策略，重复",
+  "func": null
+ },
+ {
+  "id": "19510",
+  "plat": "mt5",
+  "title": "N Candles v5",
+  "status": "不测",
+  "reason": "和已测 18219 N Candles v2 信号与止损止盈移动止损相同，只多每方向最多2单，近似重复",
+  "func": null
+ },
+ {
+  "id": "16987",
+  "plat": "mt5",
+  "title": "三个周期的随机振荡",
+  "status": "测",
+  "reason": "M5/M15/M30三周期随机指标同向+M5交叉入场，只做与上一笔相反方向，止损10止盈30点，M5随机反向平仓",
+  "func": "X16987"
+ },
+ {
+  "id": "20721",
+  "plat": "mt5",
+  "title": "TST",
+  "status": "测",
+  "reason": "本根开盘价下方且从本根高点回落15点买、上方且从低点反弹15点卖，每根一单，止损30止盈90，台阶移动止损",
+  "func": "X20721"
+ },
+ {
+  "id": "20346",
+  "plat": "mt5",
+  "title": "ChannelEA1",
+  "status": "测",
+  "reason": "11点在1–10点区间低点挂买限、高点挂卖限，止盈对侧，无止损，次日1点全平",
+  "func": "X20346"
+ },
+ {
+  "id": "17250",
+  "plat": "mt5",
+  "title": "大狗(BIG DOG)",
+  "status": "测",
+  "reason": "14–16点区间<50点时17–24点在区间两端挂止损单，止损对侧、止盈50点，换日删单",
+  "func": "X17250"
+ },
+ {
+  "id": "17841",
+  "plat": "mt5",
+  "title": "Steve Cartwright Trader Camel CCI MACD",
+  "status": "测",
+  "reason": "CCI30+MACD+EMA高低价骆驼通道顺势入场，止盈40点无止损，MACD/CCI反向平仓，平仓后冷却1小时；参数与已测7606不同",
+  "func": "X17841"
+ },
+ {
+  "id": "22889",
+  "plat": "mt5",
+  "title": "Precipice",
+  "status": "不测",
+  "reason": "随机数入场",
+  "func": null
+ },
+ {
+  "id": "10363",
+  "plat": "mt4",
+  "title": "MA2CCI",
+  "status": "测",
+  "reason": "SMA4/8交叉+CCI4穿0入场，止损=ATR4（开盘第一笔口径），均线反向交叉平仓",
+  "func": "X10363"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "20860",
+  "plat": "mt5",
+  "title": "TradingBoxing",
+  "status": "不测",
+  "reason": "交易面板（CDialog 按钮），没有自动开平仓逻辑",
+  "func": null
+ },
+ {
+  "id": "20453",
+  "plat": "mt5",
+  "title": "期货投资组合控制移仓",
+  "status": "不测",
+  "reason": "莫斯科交易所期货多品种组合、手填各品种手数和到期移仓，不是信号策略",
+  "func": null
+ },
+ {
+  "id": "18326",
+  "plat": "mt5",
+  "title": "分形最小距离",
+  "status": "测",
+  "reason": "shift3 分形：上分形平多、与上次下分形距离≥15点则开空（可叠加），下分形对称，无止损止盈",
+  "func": "X18326"
+ },
+ {
+  "id": "20195",
+  "plat": "mt5",
+  "title": "Aeron JJN Scalper EA",
+  "status": "测",
+  "reason": "阳线+前一根大阴线→在前一根开盘挂买入止损10分钟有效，止损止盈各ATR8，开盘阶梯移动止损",
+  "func": "X20195"
+ },
+ {
+  "id": "21342",
+  "plat": "mt5",
+  "title": "Exp_GTakeProfit_Tm",
+  "status": "不测",
+  "reason": "只负责按总盈利或时间段平仓的工具，不开仓",
+  "func": null
+ },
+ {
+  "id": "55160",
+  "plat": "mt4",
+  "title": "一个简单的交易面板",
+  "status": "不测",
+  "reason": "手动按钮交易面板",
+  "func": null
+ },
+ {
+  "id": "60347",
+  "plat": "mt5",
+  "title": "Tuyul GAP",
+  "status": "测",
+  "reason": "周五23点在前11根H1高低点挂双向止损单，周一删，买单止损6点，盈利5美元（按5点）平",
+  "func": "X60347"
+ },
+ {
+  "id": "19402",
+  "plat": "mt5",
+  "title": "Spreader 2",
+  "status": "不测",
+  "reason": "两个货币对之间的价差交易（多品种）",
+  "func": null
+ },
+ {
+  "id": "16741",
+  "plat": "mt5",
+  "title": "RobotPowerM5 meta4V12",
+  "status": "测",
+  "reason": "Bulls+Bears(5) 正负方向，空仓即开，M5，止损10.5止盈15点，1点PROphet式移动（参数和MT4 9348不同）",
+  "func": "X16741"
+ },
+ {
+  "id": "17511",
+  "plat": "mt5",
+  "title": "Rabbit3",
+  "status": "测",
+  "reason": "WPR62两根同在超买/超卖+CCI15超±80反向开，最多2张，止损45止盈110",
+  "func": "X17511"
+ },
+ {
+  "id": "17562",
+  "plat": "mt5",
+  "title": "Get trend",
+  "status": "测",
+  "reason": "M15/H1 双SMMA位置+M15随机指标超卖金叉/超买死叉，止损90止盈540，开盘移动20点（参数和MT4 8031不同）",
+  "func": "X17562"
+ },
+ {
+  "id": "20000",
+  "plat": "mt5",
+  "title": "N Candles v6",
+  "status": "测",
+  "reason": "3根同向K线顺势开（每方向最多2张），出现杂色K线全平，止损止盈50，开盘阶梯移动10点",
+  "func": "X20000"
+ },
+ {
+  "id": "57157",
+  "plat": "mt5",
+  "title": "基于 2 个 MA 的指标",
+  "status": "不测",
+  "reason": "均线过滤后回撤进场，之后顺势加仓和逆势补仓，第一张单无止损，加仓/补仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "12442",
+  "plat": "mt5",
+  "title": "回到未来",
+  "status": "不测",
+  "reason": "从 Google Finance 网页抓报价做领先信号，无法复现",
+  "func": null
+ },
+ {
+  "id": "19048",
+  "plat": "mt5",
+  "title": "Carbophos",
+  "status": "不测",
+  "reason": "上下各5张限价单网格，按总盈亏平仓",
+  "func": null
+ },
+ {
+  "id": "21311",
+  "plat": "mt5",
+  "title": "Urdala_Trol",
+  "status": "不测",
+  "reason": "同时开多空两张，亏损一侧按步长加仓、止损后加手数（对冲+加仓）",
+  "func": null
+ },
+ {
+  "id": "22613",
+  "plat": "mt5",
+  "title": "AO 执行者",
+  "status": "测",
+  "reason": "AO 在零下谷底拐头买/零上顶部拐头卖（离零≥10点），AO反号平仓，止损止盈50，逐tick移动5点",
+  "func": "X22613"
+ },
+ {
+  "id": "22609",
+  "plat": "mt5",
+  "title": "VR---STEALS",
+  "status": "不测",
+  "reason": "虚拟止损止盈/移动止损工具，不产生开仓信号",
+  "func": null
+ },
+ {
+  "id": "17194",
+  "plat": "mt5",
+  "title": "打孔机(The Puncher)",
+  "status": "测",
+  "reason": "随机指标(100,收盘)信号线和RSI14同时<30买/>70卖，反向信号平仓，补满3张，止损20止盈50移动10（和MT4 8216不同）",
+  "func": "X17194"
+ },
+ {
+  "id": "22977",
+  "plat": "mt5",
+  "title": "Secwenta",
+  "status": "测",
+  "reason": "默认只做多：连续2根阳线买，出现阴线平，无止损止盈",
+  "func": "X22977"
+ },
+ {
+  "id": "17774",
+  "plat": "mt5",
+  "title": "Nevalyashka3_1",
+  "status": "测",
+  "reason": "一直在场：权益创新高则同向、否则反手，止损70止盈94，浮盈25后70点阶梯移动（和MT4 14181不同）",
+  "func": "X17774"
+ },
+ {
+  "id": "14733",
+  "plat": "mt5",
+  "title": "OrderExample",
+  "status": "不测",
+  "reason": "图表按钮用 OrderSendAsync 发单的示例，无信号",
+  "func": null
+ },
+ {
+  "id": "21617",
+  "plat": "mt5",
+  "title": "缺口",
+  "status": "测",
+  "reason": "字面（非序列数组）：上一根开盘比当前开盘低/高超过1点则买/卖，每信号开一张，止损止盈50，移动5点",
+  "func": "X21617"
+ },
+ {
+  "id": "21653",
+  "plat": "mt5",
+  "title": "OHLC 检查",
+  "status": "测",
+  "reason": "上一根收阳买/收阴卖，空仓才开，有仓时反向信号只平，止损50止盈100",
+  "func": "X21653"
+ },
+ {
+  "id": "17195",
+  "plat": "mt5",
+  "title": "Hercules A.T.C. 2006",
+  "status": "不测",
+  "reason": "和已测的 mt4 8104 Hercules v1.3 同一逻辑同参数的 MT5 移植，重复",
+  "func": null
+ }
+]

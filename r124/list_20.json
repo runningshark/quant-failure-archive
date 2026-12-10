@@ -1,0 +1,255 @@
+[
+ {
+  "plat": "mt5",
+  "id": "18751",
+  "title": "Multi Arbitration 1.1xx",
+  "downloads": 2395,
+  "files": [
+   "src5/18751_Multi_Arbitration_1_1xx.mq5"
+  ],
+  "desc": "以较低的价格买入证券(建立买入仓位), 以较高的价格卖出证券 (建立卖出仓位)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Multi Arbitration 1.1xx&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "71195",
+  "title": "Dominance EA",
+  "downloads": 2365,
+  "files": [
+   "src5/71195_Dominance_EA.mq5"
+  ],
+  "desc": "日线偏态智能交易系统，通过 MA 确认分析前一天的看涨与看跌控制，执行单笔最低交易量交易，并进行基于 ATR 的风险管理，从而主导市场。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Dominance EA&#x27; (&#x27;Bikeen&#x27;)EA, 2026.04.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "17474",
+  "title": "10pipsOnceADayOppositeLastNHourTrend",
+  "downloads": 2355,
+  "files": [
+   "src5/17474_10pipsOnceADayOppositeLastNHourTrend.mq5"
+  ],
+  "desc": "每日 10 点利, 与 &quot;昨天的趋势&quot; 相反。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;10pipsOnceADayOppositeLastNHourTrend&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "19563",
+  "title": "ichimok2005",
+  "downloads": 2333,
+  "files": [
+   "src5/19563_ichimok2005.mq5"
+  ],
+  "desc": "一款基于 iIchimoku (Ichimoku Kinko Hyo) 指标的智能交易系统。固定手数。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ichimok2005&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "76331",
+  "title": "HybridMicrostructure EA",
+  "downloads": 2318,
+  "files": [
+   "src5/76331_AIBridge.mqh",
+   "src5/76331_AIBridgeUX.mqh",
+   "src5/76331_HybridMicrostructure_EA.mq5",
+   "src5/76331_ParamUX.mqh"
+  ],
+  "desc": "“混合微结构”EA是一款先进的高频剥头皮专家顾问，专为M1时间周期的XAUUSD（黄金）设计。 与依赖滞后OHLC数学模型的传统指标不同，该EA基于 tick 级微结构动态运行——追踪 tick 速度、成交量加权平均价格（VWAP）偏差，以及机构执行的流动性扫盘拒绝（止损狩猎）。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;HybridMicrostructure EA&#x27; (&#x27;RitzFalih&#x27;)EA, 2026.09.19"
+ },
+ {
+  "plat": "mt5",
+  "id": "17080",
+  "title": "MACD 信号",
+  "downloads": 2301,
+  "files": [
+   "src5/17080_MACD_signal.mq5"
+  ],
+  "desc": "本 EA 交易使用了以下指标的信号: 平均方向移动指数 (iADX, ADX) 和指数平滑异动移动平均线 (iMACD, MACD)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACD 信号&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "19971",
+  "title": "通道",
+  "downloads": 2280,
+  "files": [
+   "src5/19971_Channels.mq5"
+  ],
+  "desc": "在通道中进行交易，依据是一个周期数为220的移动平均以及三个周期数为220、不同高度的三条包络线。仓位的跟踪止损. - 在MQL5代码库免费下载MetaTrader 5的&#x27;通道&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "20936",
+  "title": "拦截器",
+  "downloads": 2227,
+  "files": [
+   "src5/20936_Interceptor.mq5"
+  ],
+  "desc": "分析图表 M5，M15，H1 上的移动平均线。 在所有三个图表 (M5，M15 和 H1) 上同时检查 iMA (移动平均线，MA) &quot;扇形&quot; 的存在。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;拦截器&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "22127",
+  "title": "One Two Three",
+  "downloads": 2196,
+  "files": [
+   "src5/22127_One_Two_Three.mq5"
+  ],
+  "desc": "这个交易系统使用 iChaikin (蔡金振荡指标, CHO) 指标来定义盘整/趋势. - 在MQL5代码库免费下载MetaTrader 5的&#x27;One Two Three&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "69562",
+  "title": "VR Breakdown level - 基于突破前期高点或低点的交易策略",
+  "downloads": 2188,
+  "files": [
+   "src4/69562_VR_Breakdown_level.mq4"
+  ],
+  "desc": "基于简单突破前期高点或低点的交易策略 - 在MQL5代码库免费下载MetaTrader 4的&#x27;VR Breakdown level - 基于突破前期高点或低点的交易策略&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.02.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "18584",
+  "title": "IStochastic_Trading",
+  "downloads": 2180,
+  "files": [
+   "src5/18584_IStochastic_Trading.mq5"
+  ],
+  "desc": "本EA交易基于随机震荡指标生成的信号进行交易。平均。有限的仓位数量。跟踪止损. - 在MQL5代码库免费下载MetaTrader 5的&#x27;IStochastic_Trading&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "15849",
+  "title": "定时交易",
+  "downloads": 2143,
+  "files": [
+   "src5/15849_timer_trade.mq5"
+  ],
+  "desc": "演示了基于 OnTimer 事件进行交易的简单代码。当计时器触发时，EA交易会交替进行买入和卖出交易，使用的是固定的止损和获利值。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;定时交易&#x27; (&#x27;oschenker&#x27;)EA, 2017.01.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "70467",
+  "title": "VR Rsi Robot - 多时间框架交易策略",
+  "downloads": 2120,
+  "files": [
+   "src4/70467_VR_Rsi_Robot.mq4"
+  ],
+  "desc": "仅有两个时间框架 — H1 和 D1 — 同步工作，以过滤掉市场噪音，只捕捉RSI从超买和超卖区域发出的强力反转信号。没有随机入场，只有来自“老大哥”的明确方向确认。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;VR Rsi Robot - 多时间框架交易策略&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.03.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "16728",
+  "title": "按时建仓和平仓",
+  "downloads": 2082,
+  "files": [
+   "src5/16728_Opening_and_ilosing_on_time.mq5"
+  ],
+  "desc": "按照一定的时间建仓和平仓。在指定的交易品种中，建立指定交易量的仓位。选择仓位类型：买入或者卖出。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;按时建仓和平仓&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "17866",
+  "title": "20PRExp-3",
+  "downloads": 2068,
+  "files": [
+   "src5/17866_20PRExp-3.mq5"
+  ],
+  "desc": "日内波动突破系统。使用了抛物线 SAR 指标 - 在MQL5代码库免费下载MetaTrader 5的&#x27;20PRExp-3&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "20500",
+  "title": "N-_Candles_v7",
+  "downloads": 2038,
+  "files": [
+   "src5/20500_N-_Candles_v7.mq5"
+  ],
+  "desc": "智能交易系统搜索连续 N 根相同的烛条。 它在看涨烛条时买入，并在看跌烛条时卖出。 已参考账户类型，即，是否为净持还是对冲。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;N-_Candles_v7&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "21374",
+  "title": "SimplePivot",
+  "downloads": 2013,
+  "files": [
+   "src5/21374_SimplePivot.mq5"
+  ],
+  "desc": "一个简单的枢轴。 没有使用止损和止盈。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SimplePivot&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "19510",
+  "title": "N Candles v5",
+  "downloads": 1997,
+  "files": [
+   "src5/19510_N_Candles_v5.mq5"
+  ],
+  "desc": "智能交易系统搜索连续 N 根相同的蜡烛条。若为看涨蜡烛条则买入, 若为看跌蜡烛条则卖出。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;N Candles v5&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "16987",
+  "title": "三个周期的随机振荡",
+  "downloads": 1985,
+  "files": [
+   "src5/16987_stochastic_three_periods.mq5"
+  ],
+  "desc": "使用来自三个不同时间帧的 iStochastic (随机振荡) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;三个周期的随机振荡&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "20721",
+  "title": "TST",
+  "downloads": 1972,
+  "files": [
+   "src5/20721_TST.mq5"
+  ],
+  "desc": "智能交易系统未使用任何指标。 它仅使用当前价格和零柱线的 OHLC。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TST&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "20346",
+  "title": "ChannelEA1",
+  "downloads": 1934,
+  "files": [
+   "src5/20346_ChannelEA1.mq5"
+  ],
+  "desc": "ChannelEA1 - 一款依据通道操作的智能交易系统，使用限价挂单 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ChannelEA1&#x27; (&#x27;Scriptor&#x27;)EA, 2018.06.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "17250",
+  "title": "大狗(BIG DOG)",
+  "downloads": 1924,
+  "files": [
+   "src5/17250_BIG_DOG.mq5"
+  ],
+  "desc": "本 EA 交易设置止损挂单，如 BUY_STOP 和 SELL_STOP。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;大狗(BIG DOG)&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "17841",
+  "title": "Steve Cartwright Trader Camel CCI MACD",
+  "downloads": 1880,
+  "files": [
+   "src5/17841_Steve_Cartwright_Trader_Camel_CCI_MACD.mq5"
+  ],
+  "desc": "本EA交易使用了两个移动平均，一个 MACD 和一个 CCI。OnTradeTransaction 是用于取得仓位建立时间的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Steve Cartwright Trader Camel CCI MACD&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.02.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "22889",
+  "title": "Precipice",
+  "downloads": 1868,
+  "files": [
+   "src5/22889_Precipice.mq5"
+  ],
+  "desc": "随机入场。随机数生成器入场。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Precipice&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "10363",
+  "title": "MA2CCI",
+  "downloads": 1842,
+  "files": [
+   "src4/10363_MA2CCI.mq4"
+  ],
+  "desc": "Sample Trading Sistem for cross 2MA &amp; CCI - 在MQL5代码库免费下载MetaTrader 4的&#x27;MA2CCI&#x27; (&#x27;George-on-Don&#x27;)EA, 2005.11.16"
+ }
+]

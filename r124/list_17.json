@@ -1,0 +1,256 @@
+[
+ {
+  "plat": "mt5",
+  "id": "59303",
+  "title": "RSI Expert Advisor - Automated Trading Tool Based on RSI",
+  "downloads": 2399,
+  "files": [
+   "src5/59303_MQLTA_ErrorHandling.mqh",
+   "src5/59303_MQLTA_Utils.mqh",
+   "src5/59303_RSI_EA_MT5.mq5"
+  ],
+  "desc": "RSI 专家顾问（EA）是为 MetaTrader 5 (MT5) 平台开发的自动交易工具。该 EA 利用相对强弱指数 (RSI) 来识别买入和卖出信号，并结合风险管理、部分平仓和交易时间限制来优化交易性能。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RSI Expert Advisor - Automated Trading Tool Based on RSI&#x27; (&#x27;WazaTrader&#x27;)EA, 2025.06.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "20672",
+  "title": "AO 闪电",
+  "downloads": 2383,
+  "files": [
+   "src5/20672_AO_Lightning.mq5"
+  ],
+  "desc": "EA 使用动量振荡指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;AO 闪电&#x27; (&#x27;Evgen333&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "16885",
+  "title": "根据时间建仓和平仓，版本2",
+  "downloads": 2364,
+  "files": [
+   "src5/16885_Opening_and_slosing_on_time_v2.mq5"
+  ],
+  "desc": "本EA交易在一定的时间通过比较两个不同周期数的iMA指标来建仓和平仓。在指定的交易品种中，建立指定交易量的仓位。设置止损和获利。选择仓位类型：买入或者卖出。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;根据时间建仓和平仓，版本2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "1086",
+  "title": "SHE_kanskigor",
+  "downloads": 2355,
+  "files": [
+   "src5/1086_she_kanskigor.mq5"
+  ],
+  "desc": "该 EA 在指定时间以昨天日线柱线的相反方向开仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SHE_kanskigor&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "17582",
+  "title": "Brakeout_Trader_v1",
+  "downloads": 2331,
+  "files": [
+   "src5/17582_Brakeout_Trader_v1.mq5"
+  ],
+  "desc": "本EA交易在突破的方向上开展交易，手数是根据保证金的风险百分比来计算的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Brakeout_Trader_v1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "21563",
+  "title": "行情捕捉",
+  "downloads": 2316,
+  "files": [
+   "src5/21563_Market_Capture.mq5"
+  ],
+  "desc": "基于“行情捕捉”策略的剥头皮智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;行情捕捉&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.10.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "46309",
+  "title": "Random Trader with Customizable Risk/Reward Ratio, Break-Even",
+  "downloads": 2291,
+  "files": [
+   "src5/46309_random_trader_codebase.mq5"
+  ],
+  "desc": "当没有开仓时，EA 会随机开仓（买入或卖出的几率各占一半）。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Random Trader with Customizable Risk/Reward Ratio, Break-Even&#x27; (&#x27;SalmanSoltaniyan&#x27;)EA, 2025.05.31"
+ },
+ {
+  "plat": "mt5",
+  "id": "13678",
+  "title": "负点差",
+  "downloads": 2254,
+  "files": [
+   "src5/13678_negative_spread.mq5",
+   "src5/13678_negative_spread_forts.mq5"
+  ],
+  "desc": "此 EA 搜索负点差并用它进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;负点差&#x27; (&#x27;1987pavlov&#x27;)EA, 2015.11.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "16856",
+  "title": "Exp_MFI",
+  "downloads": 2216,
+  "files": [
+   "src5/16856_Exp_MFI.mq5",
+   "src5/16856_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 MFI 的最简单的 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_MFI&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "21743",
+  "title": "55 MA",
+  "downloads": 2196,
+  "files": [
+   "src5/21743_55_MA.mq5"
+  ],
+  "desc": "一款基于 iMA（移动平均线，MA）的交易系统，均线周期为 55（平均周期是硬编码的，在输入参数中不可改）。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;55 MA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.10.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "74135",
+  "title": "Simple EMA Cross EA with SL/TP and Magic Number",
+  "downloads": 2188,
+  "files": [
+   "src5/74135_EMA_Cross_EA5.mq5"
+  ],
+  "desc": "这是一个基于两条EMA（快线和慢线）交叉的简单专家顾问，支持自定义止损、止盈、手数和魔术号码。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Simple EMA Cross EA with SL/TP and Magic Number&#x27; (&#x27;EdgarBenitez20&#x27;)EA, 2026.07.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "17138",
+  "title": "ExpBuySellSide",
+  "downloads": 2170,
+  "files": [
+   "src5/17138_ExpBuySellSide.mq5"
+  ],
+  "desc": "ExpBuySellSide 是一个 MetaTrader 5 EA交易，基于 ATRStops 和 StepUpDown 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ExpBuySellSide&#x27; (&#x27;3rjfx&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "17113",
+  "title": "FT BillWillams 交易者",
+  "downloads": 2138,
+  "files": [
+   "src5/17113_FT_BillWillams_Trader.mq5"
+  ],
+  "desc": "智能交易系统基于 iAlligator (鳄鱼), iMA (移动均线) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;FT BillWillams 交易者&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "20565",
+  "title": "吸收 (Absorption)",
+  "downloads": 2120,
+  "files": [
+   "src5/20565_Absorption.mq5"
+  ],
+  "desc": "EA 依据吸收形态进行交易。 操作是以 Buy Stop 和 Sell Stop 挂单进行。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;吸收 (Absorption)&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "18507",
+  "title": "EveningStar",
+  "downloads": 2075,
+  "files": [
+   "src5/18507_EveningStar.mq5"
+  ],
+  "desc": "EveningStar EA交易根据 &quot;Evening Star（黄昏之星）&quot; 模式进行交易。手数是根据可用保证金的风险百分比来计算的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EveningStar&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "17289",
+  "title": "e-TurboFx",
+  "downloads": 2064,
+  "files": [
+   "src5/17289_e-TurboFx.mq5"
+  ],
+  "desc": "柱的分析，如果它们包含了N个连续的相同类型的柱。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;e-TurboFx&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "77220",
+  "title": "ZetaBurst Scalper EA",
+  "downloads": 2029,
+  "files": [
+   "src5/77220_Zeta_Burst.mq5"
+  ],
+  "desc": "一种基于 tick 数据的短线交易策略，仅交易真正的统计异常价格波动，并通过合理的仓位管理和风险控制措施，确保能在实际经纪商执行延迟的情况下生存下来。回测结果如下。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ZetaBurst Scalper EA&#x27; (&#x27;RanaAli878&#x27;)EA, 2026.10.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "17000",
+  "title": "VR---STEALS-2",
+  "downloads": 2005,
+  "files": [
+   "src5/17000_VR---STEALS-2.mq5"
+  ],
+  "desc": "智能交替系统使用标签管理仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;VR---STEALS-2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17794",
+  "title": "NUp1Down",
+  "downloads": 1996,
+  "files": [
+   "src5/17794_NUp1Down.mq5"
+  ],
+  "desc": "策略: N 个柱上升而1个柱下降。跟踪止损. 根据可用保证金的风险百分比计算手数。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;NUp1Down&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "17187",
+  "title": "Gandalf_PRO",
+  "downloads": 1979,
+  "files": [
+   "src5/17187_Gandalf_PRO.mq5"
+  ],
+  "desc": "本 EA 交易的创建来源是 &quot;神经网络 - 从哪里开始进行研究&quot;. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Gandalf_PRO&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "49892",
+  "title": "KopierMaschineMT5",
+  "downloads": 1971,
+  "files": [
+   "src5/49892_KopierMaschine.mq5"
+  ],
+  "desc": "KopierMaschine 是一款本地复制器，可在一台电脑上以任何方向复制不同 MetaTrader 4 和 MetaTrader 5 账户之间的交易，界面直观。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;KopierMaschineMT5&#x27; (&#x27;zaqcde&#x27;)EA, 2025.11.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "21595",
+  "title": "GBP9AM",
+  "downloads": 1927,
+  "files": [
+   "src5/21595_GBP9AM.mq5"
+  ],
+  "desc": "使用突破买入 (Buy Stop) 和突破卖出 (Sell Stop) 挂单操作。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;GBP9AM&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "19535",
+  "title": "Dealers Trade v 7.74 MACD",
+  "downloads": 1898,
+  "files": [
+   "src5/19535_Dealers_Trade_v_7_74_MACD.mq5"
+  ],
+  "desc": "EA 使用 iMACD (移动平均聚合/发散, MACD) 指标的信号进行交易。当开仓数增加时手数增加 (马丁格尔) - 在MQL5代码库免费下载MetaTrader 5的&#x27;Dealers Trade v 7.74 MACD&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "19726",
+  "title": "Reduce_risks",
+  "downloads": 1876,
+  "files": [
+   "src5/19726_Reduce_risks.mq5"
+  ],
+  "desc": "这是在文章 &quot;如何减少交易者的风险&quot; (https://www.mql5.com/zh/articles/4233) 中所述 EA 交易的 MQL5 版本。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Reduce_risks&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.02.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "17279",
+  "title": "21hour",
+  "downloads": 1866,
+  "files": [
+   "src5/17279_21hour.mq5"
+  ],
+  "desc": "本 EA 交易在某一时间设置两个挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;21hour&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ }
+]
