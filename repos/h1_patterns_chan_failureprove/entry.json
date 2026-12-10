@@ -1,0 +1,58 @@
+{
+ "study": "第十二轮事先登记：图形和缠论",
+ "threshold_t": 3.4,
+ "registered": 6,
+ "failed": 6,
+ "cumulative_registered": 63,
+ "data": "Binance Vision (data.binance.vision), CC BY-NC-SA 4.0",
+ "entries": [
+  {
+   "no": 66,
+   "id": "G1",
+   "name": "双底、双顶",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/66_G1_double_top_bottom.md"
+  },
+  {
+   "no": 67,
+   "id": "G2",
+   "name": "头肩底、头肩顶",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著，样本少）",
+   "report": "reports/67_G2_head_and_shoulders.md"
+  },
+  {
+   "no": 68,
+   "id": "G3",
+   "name": "收敛三角形突破",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/68_G3_triangle_breakout.md"
+  },
+  {
+   "no": 69,
+   "id": "C1",
+   "name": "缠论一买、一卖（笔的背驰）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/69_C1_chan_buy1.md"
+  },
+  {
+   "no": 70,
+   "id": "C2",
+   "name": "缠论二买、二卖",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/70_C2_chan_buy2.md"
+  },
+  {
+   "no": 71,
+   "id": "C3",
+   "name": "缠论三买、三卖",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/71_C3_chan_buy3.md"
+  }
+ ]
+}
