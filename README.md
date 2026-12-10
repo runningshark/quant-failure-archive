@@ -732,6 +732,30 @@
 | 771 | MQL5 代码库 EA · E-Friday（MT5 23108，下载 1,357）：和已测 mt4 7703 e-Friday 规则完全不同（MT5 版周五禁止交易、5–10 点按当前 K 线颜色反向开、止损止盈 50），照测；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 16,056 笔，每笔净 −0.19%（t = −5.72） | [mql5_codebase_batch7_failureprove · r125](https://github.com/runningshark/mql5_codebase_batch7_failureprove/tree/master/r125/) |
 | 772 | MQL5 代码库 EA · Hans123_Trader（MT5 20149，下载 1,344）：6–9点每根H1在80根高低点挂双向止损单、成交后撤其余，止损止盈50、移动10/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,297 笔，每笔净 −0.04%（t = −0.57） | [mql5_codebase_batch7_failureprove · r125](https://github.com/runningshark/mql5_codebase_batch7_failureprove/tree/master/r125/) |
 | 773 | MQL5 代码库 EA · MACDSimpleReshetov（MT5 19977，下载 1,316）：MACD(11,13,10) 主线和信号线同号开仓、主线变号平仓，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,053 笔，每笔净 +0.07%（t = 0.99） | [mql5_codebase_batch7_failureprove · r125](https://github.com/runningshark/mql5_codebase_batch7_failureprove/tree/master/r125/) |
+| 774 | MQL5 代码库 EA · 大师观念 3（MT5 17002，下载 1,285）：和已测 mt4 8458 同一策略，但 MT5 版默认 TradeAtCloseBar=false（逐 tick 都可开/平，MT4 版只在每根前 5 分钟），规则不同，照测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 145 笔，每笔净 −13.32%（t = −2.89） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 775 | MQL5 代码库 EA · JK BullP AutoTrader（MT5 17185，下载 1,275）：Bulls(13) 正且下降卖（可叠2笔）、负则买，止损100止盈350，MT5式移动100/40；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,419 笔，每笔净 −2.53%（t = −3.69） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 776 | MQL5 代码库 EA · 002 - Inside Bar（MT5 73884，下载 1,207）：内包线形态，沿主K线方向挂止损单，止损0.62倍主振幅、止盈2.5倍风险，3根失效；源码没写周期按H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 526 笔，每笔净 +0.04%（t = 0.25） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 777 | MQL5 代码库 EA · MasterMind 2（MT5 16726，下载 1,196）：和已测 mt4 8215 同一策略，但 MT5 版默认参数不同（止损止盈 500、移动 50/100、保本 150，MT4 是止损 2000 无止盈无移动），且平仓逻辑有 bug，照测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 47 笔，每笔净 −0.23%（t = −0.66） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 778 | MQL5 代码库 EA · OzFx（MT5 18827，下载 1,167）：Stoch>50 且 AC 由负翻正买、对称卖，反向条件平；5笔分批按整单止损100止盈50；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 33,519 笔，每笔净 −0.15%（t = −6.66） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 779 | MQL5 代码库 EA · 003 - Weekly Day Reversal（MT5 74137，下载 1,157）：周一阴阳决定周二 00:00 反向开仓，止损 0.5×日线ATR、止盈 2.5R、22:00 平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,084 笔，每笔净 −0.17%（t = −1.42） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 780 | MQL5 代码库 EA · Exp_WPR（MT5 16867，下载 1,153）：H4 WPR14 穿越 −60/−40 开平仓，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,018 笔，每笔净 −0.15%（t = −2.02） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 781 | MQL5 代码库 EA · Exp_Sar_Tm_Plus（MT5 20629，下载 1,112）：H4 抛物线 SAR 翻转开仓、固定持有 240 分钟，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,686 笔，每笔净 −0.10%（t = −3.64） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 782 | MQL5 代码库 EA · Exp_3STO（MT5 16732，下载 1,052）：M30/M15 Stoch 定趋势、M5 Stoch 上穿进场，任一周期反向平仓，止损100止盈200；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 254,749 笔，每笔净 −0.14%（t = −98.95） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 783 | MQL5 代码库 EA · up3x1（MT5 17352，下载 998）：三条 EMA 右移 6 排列转换进场，止损 100 止盈 150、移动 40；和已测 8097/1077（SMA、移动 100）参数不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,593 笔，每笔净 −0.15%（t = −0.46） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 784 | MQL5 代码库 EA · EA资金管理（MT5 74208，下载 962）：开盘价 Foster–Stuart 记录数趋势判断，6 组参数，止损止盈由价格极差算出，可以翻；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 157,647 笔，每笔净 −0.29%（t = −2.77） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 785 | MQL5 代码库 EA · Exp_3RVI（MT5 16733，下载 934）：同 3STO 框架换成 RVI(13)：M30/M15 定趋势、M5 上穿进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 193,917 笔，每笔净 −0.15%（t = −73.81） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 786 | MQL5 代码库 EA · EMA 跨周期短线交易策略 M15（XAUUSD，WIB时段过滤器）（MT5 77180，下载 913）：M15 EMA10/30 交叉加时段过滤，规则清楚（照字面数组下标方向相反，见规则）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 8,009 笔，每笔净 −0.14%（t = −6.12） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 787 | MQL5 代码库 EA · Long-Only Trend Breakout with Dynamic Risk Management（MT5 73638，下载 875）：只做多：收盘突破前一根最高买，止损前一根最低，止盈1倍风险；最小风险5000点按BTC报价理解；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 45,803 笔，每笔净 −0.13%（t = −9.87） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 788 | MQL5 代码库 EA · Stormbreaker ADX - Supertrend and DMI Trend EA（MT5 77718，下载 867）：H4 SuperTrend 方向 + ADX≥23 且 DI 同向进场，止损 2×ATR10，ADX<18 或反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,096 笔，每笔净 +0.49%（t = 1.70） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 789 | MQL5 代码库 EA · AAPL cfd - ORB strategy（MT5 76333，下载 859）：开盘区间突破（ORB），挂止损单、R 倍数止盈、保本移动、时间平仓，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 14,107 笔，每笔净 −0.10%（t = −5.82） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 790 | MQL5 代码库 EA · RSI超买反转 - 欧元兑美元（MT5 77738，下载 710）：M5 服务器14–17点 RSI14 上穿65做空，止损止盈各4 ATR，96根超时平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 10,919 笔，每笔净 −0.11%（t = −4.75） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 791 | MQL5 代码库 EA · 黄金（XAUUSD）H4突破回测自动交易策略（MT5 78537，下载 696）：首个 H4 区间突破后回踩确认进场，止损止盈按价格百分比，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,541 笔，每笔净 −0.11%（t = −2.83） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 792 | MQL5 代码库 EA · FxCraft 示例 EA——带挂单的区间突破策略（MT5 78688，下载 621）：00–07点区间突破，07:00双向止损挂单，止损区间外2点，1倍风险止盈，20点撤单22点平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,581 笔，每笔净 −0.06%（t = −1.25） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 793 | MQL5 代码库 EA · ORB Risk Managed - Opening Range Breakout with Account Protection（MT5 77967，下载 612）：16:30 开盘 15 分钟区间突破，OCO 止损单，止损=区间宽、止盈 2R，22:45 平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,276 笔，每笔净 −0.09%（t = −3.03） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 794 | MQL5 代码库 EA · EMA Cross Demo EA with ATR Stops（MT5 77653，下载 557）：EMA12/26交叉反手，止损2 ATR止盈3 ATR；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,430 笔，每笔净 −0.06%（t = −1.86） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 795 | MQL5 代码库 EA · Monday Dip EA- Index Mean Reversion D1（MT5 78343，下载 535）：周一日线收跌且 IBS≤0.25 → 周二开盘买，止损 10%，周三收盘后平，只做多；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 304 笔，每笔净 −0.19%（t = −0.31） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 796 | MQL5 代码库 EA · ZoneUS30 — US30中的反转与对您有利的掉期（MT5 77748，下载 495）：昨日高点区间二次触碰做空，止损止盈按价格百分比，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,240 笔，每笔净 −0.13%（t = −2.56） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
+| 797 | MQL5 代码库 EA · RiskGuard Lite - Percent-Risk EMA/ATR EA（MT5 77470，下载 492）：空仓时EMA20/50交叉开仓，止损2 ATR止盈3 ATR，不反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,283 笔，每笔净 −0.06%（t = −0.89） | [mql5_codebase_batch8_failureprove · r126](https://github.com/runningshark/mql5_codebase_batch8_failureprove/tree/master/r126/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3795,6 +3819,16 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/mql5_codebase_batch7_failureprove
 cd mql5_codebase_batch7_failureprove
+py verify.py
+```
+
+### 774–797 · 第一百二十六轮：MQL5 代码库全量翻查第 8 批（规则型最后一批）
+
+排队清单剩下的 60 个 EA，3 个子助手翻译、我核对后登记再跑。登记 25 个，这里是 24 个失败的。到这里规则型 EA 全部读完。
+
+```bash
+git clone https://github.com/runningshark/mql5_codebase_batch8_failureprove
+cd mql5_codebase_batch8_failureprove
 py verify.py
 ```
 
