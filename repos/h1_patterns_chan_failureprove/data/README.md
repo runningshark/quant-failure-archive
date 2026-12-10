@@ -11,8 +11,8 @@
 
 - **K 线**：币安官方数据站 **Binance Vision**（<https://data.binance.vision>）的月度文件
   `data/futures/um/monthly/klines/<合约>/1h/`，2026-11-27 下载。`download_data.py` 可以重新下载并合成同样的文件。
-  和第十轮、第十一轮（合集第 54–65 条，仓库 [h1_price_action_failureprove](https://github.com/runningshark/h1_price_action_failureprove)、[h1_levels_divergence_failureprove](https://github.com/runningshark/h1_levels_divergence_failureprove)）是同一份数据。
-- **币池和资金费**：来自第一轮的数据（合集第 14–24 条的仓库 [factor_study_failureprove](https://github.com/runningshark/factor_study_failureprove)），
+  和第十轮、第十一轮（合集第 54–65 条，仓库 [h1_price_action_failureprove](../../h1_price_action_failureprove/)、[h1_levels_divergence_failureprove](../../h1_levels_divergence_failureprove/)）是同一份数据。
+- **币池和资金费**：来自第一轮的数据（合集第 14–24 条的仓库 [factor_study_failureprove](../../factor_study_failureprove/)），
   原始来源同样是币安官方数据站和币安合约的公开接口。币池按第一轮的现货日成交额选：每个季度第一天，现货有连续 90 天以上的价格、永续合约已经上线至少 30 天，
   按此前 30 天现货日成交额的中位数排前 10（不含稳定币）。
 - **许可**：Binance Vision Dataset Terms（1.0 版，2026-08-26，<https://data.binance.vision/Binance_Vision-Terms_of_Use.pdf>）规定，

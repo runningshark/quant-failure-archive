@@ -19,8 +19,8 @@
 - 数据：`data/`（说明在 [data/README.md](data/README.md)）；`download_daily.py`、`download_coinmetrics.py` 重新下载，`build_data.py` 合成
 
 ```bash
-git clone https://github.com/runningshark/resid_mom_usdt_failureprove
-cd resid_mom_usdt_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/resid_mom_usdt_failureprove && cd repos/resid_mom_usdt_failureprove
 pip install pandas numpy
 py verify.py
 ```

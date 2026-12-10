@@ -54,8 +54,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/tv_weekly_valuation_h1_rules_failureprove
-cd tv_weekly_valuation_h1_rules_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tv_weekly_valuation_h1_rules_failureprove && cd repos/tv_weekly_valuation_h1_rules_failureprove
 pip install pandas numpy
 py verify.py            # 第 57、58、59 轮从数据重算；第 56 轮要先 py dl56.py（下载 Coinbase 日线）
 ```

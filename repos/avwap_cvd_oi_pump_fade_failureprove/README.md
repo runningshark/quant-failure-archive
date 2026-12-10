@@ -20,8 +20,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/avwap_cvd_oi_pump_fade_failureprove
-cd avwap_cvd_oi_pump_fade_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/avwap_cvd_oi_pump_fade_failureprove && cd repos/avwap_cvd_oi_pump_fade_failureprove
 pip install pandas numpy
 py verify.py                       # 用逐笔结果重算两轮的统计和判定
 py dl_stage1.py && py dl_stage2.py && py dl_metrics25.py data/events24.csv && py dl_m1.py && py verify.py --full   # 全部重算

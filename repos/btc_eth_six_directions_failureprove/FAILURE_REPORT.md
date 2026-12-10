@@ -51,8 +51,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/btc_eth_six_directions_failureprove
-cd btc_eth_six_directions_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/btc_eth_six_directions_failureprove && cd repos/btc_eth_six_directions_failureprove
 pip install pandas numpy
 py verify.py            # 第 50、52、53、55 轮从数据重算；第 51 轮用每周明细重算主要统计；第 54 轮要先 py dl_data.py（下载纳指）
 py selftest50.py

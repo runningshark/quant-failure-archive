@@ -24,8 +24,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/negative_funding_eul_type_failureprove
-cd negative_funding_eul_type_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/negative_funding_eul_type_failureprove && cd repos/negative_funding_eul_type_failureprove
 pip install pandas numpy
 py dl67.py m1        # 下载事件前后的 1 分钟线，约 670 MB
 py verify.py

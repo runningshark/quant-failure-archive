@@ -12,8 +12,8 @@
 - 每条规则一行的明细：`results/rules_B.csv`（30 币等权）、`results/rules_ETH.csv`（ETH，参考）
 
 ```bash
-git clone https://github.com/runningshark/d1_indicator_zoo_failureprove
-cd d1_indicator_zoo_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/d1_indicator_zoo_failureprove && cd repos/d1_indicator_zoo_failureprove
 pip install pandas numpy
 py verify.py
 ```

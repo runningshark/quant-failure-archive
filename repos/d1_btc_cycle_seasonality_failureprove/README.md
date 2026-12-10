@@ -20,8 +20,8 @@
 - 数据：`data/coinmetrics_btc_price.csv`，Coin Metrics 社区数据的 BTC 每日价格，到 2026-05-23 为止；`download_data.py` 可以重新下载
 
 ```bash
-git clone https://github.com/runningshark/d1_btc_cycle_seasonality_failureprove
-cd d1_btc_cycle_seasonality_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/d1_btc_cycle_seasonality_failureprove && cd repos/d1_btc_cycle_seasonality_failureprove
 pip install pandas numpy
 py verify.py
 ```

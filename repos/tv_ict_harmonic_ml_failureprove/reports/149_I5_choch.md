@@ -62,8 +62,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/tv_ict_harmonic_ml_failureprove
-cd tv_ict_harmonic_ml_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tv_ict_harmonic_ml_failureprove && cd repos/tv_ict_harmonic_ml_failureprove
 pip install pandas numpy
 py verify.py I5
 ```

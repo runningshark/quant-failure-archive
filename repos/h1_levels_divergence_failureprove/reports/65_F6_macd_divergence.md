@@ -63,8 +63,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/h1_levels_divergence_failureprove
-cd h1_levels_divergence_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_levels_divergence_failureprove && cd repos/h1_levels_divergence_failureprove
 pip install pandas numpy
 py verify.py F6
 ```

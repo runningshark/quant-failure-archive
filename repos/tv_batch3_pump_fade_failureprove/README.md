@@ -34,8 +34,8 @@ PORTALUSDT 2026-11-27 那次（样板，不计入检验）：有 3 个信号都"
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/tv_batch3_pump_fade_failureprove
-cd tv_batch3_pump_fade_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tv_batch3_pump_fade_failureprove && cd repos/tv_batch3_pump_fade_failureprove
 pip install pandas numpy
 py verify.py
 ```

@@ -32,8 +32,8 @@ R：进场价到止损价的距离，亏到止损是 −1R。和随手进场比�
 - 数据：`data/h1/`（48 个合约的 1 小时 K 线）、`data/h1tb/`（同一批文件，多一列主动买入成交额）；`download_data.py`、`dl_h1tb.py` 可以从 Binance Vision 重新下载
 
 ```bash
-git clone https://github.com/runningshark/h1_avwap_cvd_ehlers_failureprove
-cd h1_avwap_cvd_ehlers_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_avwap_cvd_ehlers_failureprove && cd repos/h1_avwap_cvd_ehlers_failureprove
 pip install pandas numpy
 py verify.py
 ```

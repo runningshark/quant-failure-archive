@@ -40,8 +40,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/signal_pump20_short_failureprove
-cd signal_pump20_short_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/signal_pump20_short_failureprove && cd repos/signal_pump20_short_failureprove
 pip install pandas numpy
 py verify.py
 ```

@@ -19,8 +19,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/wikipedia_attention_failureprove
-cd wikipedia_attention_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/wikipedia_attention_failureprove && cd repos/wikipedia_attention_failureprove
 pip install pandas numpy
 py verify.py        # 用仓库里的数据重跑一遍，和归档的数字逐个比
 py selftest41.py    # 自检

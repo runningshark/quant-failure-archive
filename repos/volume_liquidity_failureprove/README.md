@@ -17,8 +17,8 @@
 - 数据：`data/`，币安现货日线和成交额（含已下架的币）和永续合约资金费率的快照，截至 2026-11-25；`download_data.py` 可以重新下载
 
 ```bash
-git clone https://github.com/runningshark/volume_liquidity_failureprove
-cd volume_liquidity_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/volume_liquidity_failureprove && cd repos/volume_liquidity_failureprove
 pip install pandas numpy
 py verify.py
 ```

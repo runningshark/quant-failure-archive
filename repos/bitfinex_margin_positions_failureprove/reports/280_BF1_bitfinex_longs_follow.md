@@ -42,8 +42,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/bitfinex_margin_positions_failureprove
-cd bitfinex_margin_positions_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/bitfinex_margin_positions_failureprove && cd repos/bitfinex_margin_positions_failureprove
 pip install numpy pandas
 py dl74.py   # 重新下载 Bitfinex 的仓位（约 1 小时，原始数据不随仓库转发）
 py verify.py

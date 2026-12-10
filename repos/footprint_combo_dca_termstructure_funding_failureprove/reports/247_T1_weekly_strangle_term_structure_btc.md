@@ -42,8 +42,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove
-cd footprint_combo_dca_termstructure_funding_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/footprint_combo_dca_termstructure_funding_failureprove && cd repos/footprint_combo_dca_termstructure_funding_failureprove
 pip install pandas numpy
 py verify.py 65
 ```

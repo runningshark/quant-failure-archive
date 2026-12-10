@@ -41,8 +41,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove
-cd vix_funding_lowvol_nasdaq_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/vix_funding_lowvol_nasdaq_failureprove && cd repos/vix_funding_lowvol_nasdaq_failureprove
 pip install numpy pandas statsmodels scipy
 py verify.py
 ```

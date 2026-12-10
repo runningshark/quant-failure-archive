@@ -22,8 +22,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/trend_session_dip_limit_failureprove
-cd trend_session_dip_limit_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/trend_session_dip_limit_failureprove && cd repos/trend_session_dip_limit_failureprove
 pip install numpy pandas statsmodels
 py verify.py
 ```

@@ -55,7 +55,7 @@
 ## 已知缺陷 / 未验证部分
 
 - **Footprint 没有用逐笔成交。** F1、F2 用一分钟 K 线里的主动买入量、卖出量做近似，看不到同一分钟里不同价位的失衡；TradingView 上的 Footprint 脚本多数闭源，没法照着写。这两条不能代表真正的 Footprint。
-- **更正（2026-11-29）：** 上面“Footprint 脚本多数闭源”的说法不准确，登记第 17 行说 Footprint IQ Pro 是闭源的也是错的：Footprint IQ Pro [TradingIQ] 是开源、免费的脚本。登记文件已经记了哈希，不能改，所以在这里更正。按它公开的说明重写的版本（用 1 分钟 K 线拆价格格子、70% 失衡、堆叠失衡）后来在 BTC、ETH 上测了，见合集第 239、240 条（[footprint_combo_dca_termstructure_funding_failureprove](https://github.com/runningshark/footprint_combo_dca_termstructure_funding_failureprove)），也是失败。这一条（山寨币暴涨之后做空）的结论不变。
+- **更正（2026-11-29）：** 上面“Footprint 脚本多数闭源”的说法不准确，登记第 17 行说 Footprint IQ Pro 是闭源的也是错的：Footprint IQ Pro [TradingIQ] 是开源、免费的脚本。登记文件已经记了哈希，不能改，所以在这里更正。按它公开的说明重写的版本（用 1 分钟 K 线拆价格格子、70% 失衡、堆叠失衡）后来在 BTC、ETH 上测了，见合集第 239、240 条（[footprint_combo_dca_termstructure_funding_failureprove](../../footprint_combo_dca_termstructure_funding_failureprove/)），也是失败。这一条（山寨币暴涨之后做空）的结论不变。
 - 锚定 VWAP、CVD 各有很多写法，这里各写了 3 条明确的规则，不是某一个脚本（比如 Zeiierman 的 Dynamic Swing Anchored VWAP）的移植。
 - C3、F2 的门槛是看了信号个数以后放宽的（原来几乎不出信号），没有看收益。
 - 1 倍空单按“最高价到开仓价 2 倍就爆仓”算，没有模拟逐仓保证金、插针时的滑点和强平手续费。
@@ -66,8 +66,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/avwap_cvd_oi_pump_fade_failureprove
-cd avwap_cvd_oi_pump_fade_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/avwap_cvd_oi_pump_fade_failureprove && cd repos/avwap_cvd_oi_pump_fade_failureprove
 pip install pandas numpy
 py verify.py
 ```

@@ -73,8 +73,8 @@ TradingView 社区的 14 个热门脚本、36 条规则，在 BTC 上最好的�
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/tradingview_scripts_failureprove
-cd tradingview_scripts_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tradingview_scripts_failureprove && cd repos/tradingview_scripts_failureprove
 pip install pandas numpy
 py verify.py      # 两组一起，约 15 秒；末尾一行是 “2 / 2 组和归档数字一致”
 py selftest.py    # 自检，约 15 秒

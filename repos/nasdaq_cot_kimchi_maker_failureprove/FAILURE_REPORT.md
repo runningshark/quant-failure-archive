@@ -33,8 +33,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/nasdaq_cot_kimchi_maker_failureprove
-cd nasdaq_cot_kimchi_maker_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/nasdaq_cot_kimchi_maker_failureprove && cd repos/nasdaq_cot_kimchi_maker_failureprove
 pip install numpy pandas statsmodels
 py r71/dl71.py && py r73/dl73.py
 py verify.py

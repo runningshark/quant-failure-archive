@@ -21,8 +21,8 @@
 - 数据：见 [data/README.md](data/README.md)；`download_data.py` 可以重新下载合约行情
 
 ```bash
-git clone https://github.com/runningshark/token_events_failureprove
-cd token_events_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/token_events_failureprove && cd repos/token_events_failureprove
 pip install pandas numpy
 py verify.py
 ```

@@ -20,8 +20,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/h1_intraday_sessions_failureprove
-cd h1_intraday_sessions_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_intraday_sessions_failureprove && cd repos/h1_intraday_sessions_failureprove
 pip install pandas numpy
 py verify.py        # 用仓库里的数据重跑一遍，和归档的数字逐个比
 py selftest37.py    # 自检

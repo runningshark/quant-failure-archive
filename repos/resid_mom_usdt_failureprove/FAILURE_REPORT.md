@@ -49,8 +49,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/resid_mom_usdt_failureprove
-cd resid_mom_usdt_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/resid_mom_usdt_failureprove && cd repos/resid_mom_usdt_failureprove
 pip install pandas numpy
 py verify.py          # 5 条全部，约 30 秒；末尾一行是 “5 / 5 条和归档数字一致”
 py verify.py X1       # 只跑一条

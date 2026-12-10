@@ -81,8 +81,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/d1_indicator_zoo_failureprove
-cd d1_indicator_zoo_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/d1_indicator_zoo_failureprove && cd repos/d1_indicator_zoo_failureprove
 pip install pandas numpy
 py verify.py      # 约 1 分钟；末尾一行是 “2 / 2 项和归档数字一致”
 py selftest.py    # 自检，约 3 分钟

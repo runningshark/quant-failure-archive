@@ -42,8 +42,8 @@ CME 缺口回补、议息前埋伏、每天固定两小时买入：3 个全部�
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/h1_calendar_failureprove
-cd h1_calendar_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_calendar_failureprove && cd repos/h1_calendar_failureprove
 pip install pandas numpy
 py verify.py       # 3 条全部；末尾一行是 “3 / 3 条和归档数字一致”
 py verify.py G1    # 只跑一条

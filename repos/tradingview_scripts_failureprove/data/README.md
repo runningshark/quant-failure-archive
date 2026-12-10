@@ -1,6 +1,6 @@
 # data/ 里的数据
 
-和第 118–119 条的仓库（[d1_indicator_zoo2_failureprove](https://github.com/runningshark/d1_indicator_zoo2_failureprove)）的 `data/` 逐个相同。
+和第 118–119 条的仓库（[d1_indicator_zoo2_failureprove](../../d1_indicator_zoo2_failureprove/)）的 `data/` 逐个相同。
 
 | 文件 | 内容 | 来源和许可 |
 |---|---|---|

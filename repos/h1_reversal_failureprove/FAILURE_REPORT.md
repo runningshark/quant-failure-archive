@@ -41,8 +41,8 @@
 
 ## 7. 复现命令
 ```
-git clone https://github.com/runningshark/h1_reversal_failureprove
-cd h1_reversal_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_reversal_failureprove && cd repos/h1_reversal_failureprove
 python verify.py
 ```
 只需要 Python 3，不用装任何库。结果写到 `results/output.txt`。

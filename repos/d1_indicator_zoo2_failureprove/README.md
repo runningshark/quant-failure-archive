@@ -17,8 +17,8 @@
 - 每条规则一行的明细：`results/rules_A.csv`（BTC）、`results/rules_B.csv`（10 个币）
 
 ```bash
-git clone https://github.com/runningshark/d1_indicator_zoo2_failureprove
-cd d1_indicator_zoo2_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/d1_indicator_zoo2_failureprove && cd repos/d1_indicator_zoo2_failureprove
 pip install pandas numpy
 py verify.py
 ```

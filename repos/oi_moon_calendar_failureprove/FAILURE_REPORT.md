@@ -46,8 +46,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/oi_moon_calendar_failureprove
-cd oi_moon_calendar_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/oi_moon_calendar_failureprove && cd repos/oi_moon_calendar_failureprove
 pip install pandas numpy
 py verify.py          # 4 条全部，约 20 秒；末尾一行是 “4 / 4 条和归档数字一致”
 py verify.py DOW1     # 只跑一条
@@ -64,7 +64,7 @@ py download_metrics.py && py download_cm.py   # 可选：重新下载、合成�
 - 写登记的时候已经知道前几轮的结果（CME 缺口、议息前、每天 21–23 点、五月卖出、按持仓量增速排序都失败，十月效应还在“待观察”）。
 - 累计登记了 112 个候选，Bonferroni 校正是 3.511，门槛往上取一位小数定在 3.6。这一轮 4 个全部失败，没有留下的。
 - 数据和许可见 [data/README.md](data/README.md)：Binance Vision（CC BY-NC-SA 4.0）、Coin Metrics 社区数据（CC BY-NC 4.0）。这个仓库和这些机构都没有关系。
-- **和第三轮部分重复（登记之后才发现）。** DOW1、TOM1 和第三轮（合集第 30 条，[d1_indicator_zoo_failureprove](https://github.com/runningshark/d1_indicator_zoo_failureprove)）登记的日历类规则部分重复：第三轮的 467 条里有“只在星期一持有”和“只在月末 2 天和月初 3 天持有”，在 30 个币、ETH 和 BTC 上都测过。写这一轮的登记时漏查了第三轮的规则清单，登记里说周内、月初效应“都还没有测过”是错的（月相确实是第一次测）。这两条在累计的检验数里又算了一次，只会让门槛更严，不改变判定；第三轮的结果也是没有择时能力（见 DOW1、TOM1 两条的说明）。
+- **和第三轮部分重复（登记之后才发现）。** DOW1、TOM1 和第三轮（合集第 30 条，[d1_indicator_zoo_failureprove](../d1_indicator_zoo_failureprove/)）登记的日历类规则部分重复：第三轮的 467 条里有“只在星期一持有”和“只在月末 2 天和月初 3 天持有”，在 30 个币、ETH 和 BTC 上都测过。写这一轮的登记时漏查了第三轮的规则清单，登记里说周内、月初效应“都还没有测过”是错的（月相确实是第一次测）。这两条在累计的检验数里又算了一次，只会让门槛更严，不改变判定；第三轮的结果也是没有择时能力（见 DOW1、TOM1 两条的说明）。
 - 第 114 条（OI1）：metrics 里有 3 个日子最后一个快照的持仓量记成 0（BTCUSDT 2022-03-07、2024-07-10，ETHUSDT 2022-03-07），是数据错误，第一次运行之后才发现。第一次运行把它们算成 −100%，多出 3 笔（都是赚的），那时是 67 笔每笔 +1.41%（t 1.32），超出随手进场 +0.70%（t 0.65），也是失败；之后改成当作没有数据（`sim.py` 的 `load_oi`）。只有 BTC、ETH 两个合约。
 - 第 115 条（MOON1）：新月是哪一天按 UTC 定，时刻是力学时减 69 秒；论文用的是股票指数（只在交易日有收益），加密货币每天都交易。
 - 第 116 条（DOW1）：周一按 UTC 算（周日 24:00 到周一 24:00）；说法如果指的是美国时间的周一，会差几个小时。第三轮（合集第 30 条）测过同一条规则（币安现货日线，2018-09 起，Reality Check 里的 467 条之一）：30 个币上择时超额 −14.4%/年（t −1.14），ETH 上 −1.3%/年（t −0.12）。

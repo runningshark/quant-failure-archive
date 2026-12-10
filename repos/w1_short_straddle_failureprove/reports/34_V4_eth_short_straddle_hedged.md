@@ -47,8 +47,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/w1_short_straddle_failureprove
-cd w1_short_straddle_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/w1_short_straddle_failureprove && cd repos/w1_short_straddle_failureprove
 pip install pandas numpy
 py verify.py V4
 ```

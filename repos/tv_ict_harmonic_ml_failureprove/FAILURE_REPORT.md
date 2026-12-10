@@ -61,8 +61,8 @@ AMD / Power of Three、前一天高低点突破、Killzone、BOS、CHoCH、OTE�
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/tv_ict_harmonic_ml_failureprove
-cd tv_ict_harmonic_ml_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tv_ict_harmonic_ml_failureprove && cd repos/tv_ict_harmonic_ml_failureprove
 pip install pandas numpy
 py verify.py       # 18 条全部，约 4 分钟；末尾一行是 “18 / 18 条和归档数字一致”
 py verify.py H1    # 只跑一条

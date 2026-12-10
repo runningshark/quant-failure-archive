@@ -62,8 +62,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/orderflow_ml_macro_failureprove
-cd orderflow_ml_macro_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/orderflow_ml_macro_failureprove && cd repos/orderflow_ml_macro_failureprove
 pip install pandas numpy
 py verify.py OF1
 ```

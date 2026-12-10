@@ -1,6 +1,6 @@
 # oi_ls_pump_fade_failureprove
 
-**山寨币暴涨之后：持仓量骤降、多空人数比能不能抓到顶**。这是 [量化失败合集 quant-failure-archive](https://github.com/runningshark/quant-failure-archive) 的第 125 条，来自第二十五轮事先登记的研究。它是第 124 条（[pump_fade_tradingview_failureprove](https://github.com/runningshark/pump_fade_tradingview_failureprove)）的续篇。
+**山寨币暴涨之后：持仓量骤降、多空人数比能不能抓到顶**。这是 [量化失败合集 quant-failure-archive](https://github.com/runningshark/quant-failure-archive) 的第 125 条，来自第二十五轮事先登记的研究。它是第 124 条（[pump_fade_tradingview_failureprove](../pump_fade_tradingview_failureprove/)）的续篇。
 
 ## 为什么测这个
 
@@ -50,8 +50,8 @@ t 最高的一条是"持仓量从触发后的高点回落 20% 再空，持有 24
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/oi_ls_pump_fade_failureprove
-cd oi_ls_pump_fade_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/oi_ls_pump_fade_failureprove && cd repos/oi_ls_pump_fade_failureprove
 pip install pandas numpy
 py verify.py                       # 用逐笔结果重算统计和判定
 py dl_stage1.py && py dl_stage2.py && py dl_metrics25.py data/events24.csv && py verify.py --full   # 全部重算

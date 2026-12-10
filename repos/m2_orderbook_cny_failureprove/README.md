@@ -20,8 +20,8 @@
 - 数据：`data/`（说明在 [data/README.md](data/README.md)）；`download_daily.py`、`download_h1.py`、`download_bookdepth.py`、`download_more.py`、`download_cm.py` 重新下载，`build_data.py` 合成
 
 ```bash
-git clone https://github.com/runningshark/m2_orderbook_cny_failureprove
-cd m2_orderbook_cny_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/m2_orderbook_cny_failureprove && cd repos/m2_orderbook_cny_failureprove
 pip install pandas numpy
 py verify.py
 ```

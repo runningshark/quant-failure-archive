@@ -1,6 +1,6 @@
 # 第二轮事先登记的 5 个候选：全部失败
 
-属于 [量化失败合集](https://github.com/runningshark/quant-failure-archive) 的第 25 到 29 条。每一条单独的档案在 [reports/](reports/)，这份是总览。第一轮（14 个候选，11 个失败）在 [factor_study_failureprove](https://github.com/runningshark/factor_study_failureprove)。
+属于 [量化失败合集](https://github.com/runningshark/quant-failure-archive) 的第 25 到 29 条。每一条单独的档案在 [reports/](reports/)，这份是总览。第一轮（14 个候选，11 个失败）在 [factor_study_failureprove](../factor_study_failureprove/)。
 
 ## 一句话结论
 
@@ -48,8 +48,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/factor_study2_failureprove
-cd factor_study2_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/factor_study2_failureprove && cd repos/factor_study2_failureprove
 pip install pandas numpy
 py verify.py                  # 5 条全部，约半分钟；末尾一行是 “5 / 5 条和归档数字一致”
 py verify.py N1               # 只跑一条

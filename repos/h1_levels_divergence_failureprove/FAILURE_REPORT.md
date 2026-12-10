@@ -51,8 +51,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/h1_levels_divergence_failureprove
-cd h1_levels_divergence_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_levels_divergence_failureprove && cd repos/h1_levels_divergence_failureprove
 pip install pandas numpy
 py verify.py       # 6 条全部，约 2 分钟；末尾一行是 “6 / 6 条和归档数字一致”
 py verify.py F1    # 只跑一条

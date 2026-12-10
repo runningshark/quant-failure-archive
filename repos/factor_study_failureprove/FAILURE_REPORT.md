@@ -69,8 +69,8 @@ t 一栏：T1、T3 有市场敞口，用的是相对 BTC 的超额的 t；其余
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/factor_study_failureprove
-cd factor_study_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/factor_study_failureprove && cd repos/factor_study_failureprove
 pip install pandas numpy
 py download_data.py --yahoo   # 只有第 22 条（跨资产趋势）需要：ETF 日线不随仓库分发
 py verify.py                  # 11 条全部，约 1 分钟；末尾一行是 “11 / 11 条和归档数字一致”

@@ -55,8 +55,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/multifactor_scalping_v23_failureprove
-cd multifactor_scalping_v23_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/multifactor_scalping_v23_failureprove && cd repos/multifactor_scalping_v23_failureprove
 pip install numpy pandas numba sortedcontainers orjson
 py prep68.py        # 下载 24 天的逐笔成交和盘口，约 5 GB，整理要一个小时左右
 py verify.py

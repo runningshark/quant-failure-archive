@@ -14,8 +14,8 @@
 - 总览：[FAILURE_REPORT.md](FAILURE_REPORT.md)；档案：[reports/](reports/)；每一轮的登记和代码在 `r77/`、`r78/`、`r79/`
 
 ```bash
-git clone https://github.com/runningshark/trend_session_dip_limit_failureprove
-cd trend_session_dip_limit_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/trend_session_dip_limit_failureprove && cd repos/trend_session_dip_limit_failureprove
 pip install numpy pandas statsmodels
 py verify.py
 ```

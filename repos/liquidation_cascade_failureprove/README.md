@@ -19,8 +19,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/liquidation_cascade_failureprove
-cd liquidation_cascade_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/liquidation_cascade_failureprove && cd repos/liquidation_cascade_failureprove
 pip install pandas numpy
 py verify.py        # 用仓库里的数据重跑一遍，和归档的数字逐个比
 py selftest39.py    # 自检

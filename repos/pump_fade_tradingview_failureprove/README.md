@@ -53,8 +53,8 @@ t 最高的一条是"Boom Hunter 下跌探测，持有 24 小时"：
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/pump_fade_tradingview_failureprove
-cd pump_fade_tradingview_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/pump_fade_tradingview_failureprove && cd repos/pump_fade_tradingview_failureprove
 pip install pandas numpy
 py verify.py                       # 用逐笔结果重算统计和判定，几秒钟
 py dl_stage1.py && py dl_stage2.py && py verify.py --full    # 从原始 K 线全部重算

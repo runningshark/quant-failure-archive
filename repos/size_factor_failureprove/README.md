@@ -18,8 +18,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/size_factor_failureprove
-cd size_factor_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/size_factor_failureprove && cd repos/size_factor_failureprove
 pip install pandas numpy
 py verify.py        # 用仓库里的数据重跑一遍，和归档的数字逐个比
 py selftest42.py    # 自检

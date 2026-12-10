@@ -33,8 +33,8 @@
 - 总览：[FAILURE_REPORT.md](FAILURE_REPORT.md)；档案：[reports/](reports/)；每一轮的登记和代码在 `r86/` 到 `r91/`
 
 ```bash
-git clone https://github.com/runningshark/arima_garch_calendar_vix_auction_failureprove
-cd arima_garch_calendar_vix_auction_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/arima_garch_calendar_vix_auction_failureprove && cd repos/arima_garch_calendar_vix_auction_failureprove
 pip install numpy pandas statsmodels scipy scikit-learn arch openpyxl
 py verify.py
 ```

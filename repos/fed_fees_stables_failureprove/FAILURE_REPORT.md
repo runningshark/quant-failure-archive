@@ -46,8 +46,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/fed_fees_stables_failureprove
-cd fed_fees_stables_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/fed_fees_stables_failureprove && cd repos/fed_fees_stables_failureprove
 pip install pandas numpy
 py verify.py          # 4 条全部，约 30 秒；末尾一行是 “4 / 4 条和归档数字一致”
 py verify.py UD1      # 只跑一条

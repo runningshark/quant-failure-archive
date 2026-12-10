@@ -21,8 +21,8 @@
 - 总览：[FAILURE_REPORT.md](FAILURE_REPORT.md)；档案：[reports/](reports/)；每一轮的登记和代码在 `r80/` 到 `r84/`
 
 ```bash
-git clone https://github.com/runningshark/vix_funding_lowvol_nasdaq_failureprove
-cd vix_funding_lowvol_nasdaq_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/vix_funding_lowvol_nasdaq_failureprove && cd repos/vix_funding_lowvol_nasdaq_failureprove
 pip install numpy pandas statsmodels scipy
 py verify.py
 ```

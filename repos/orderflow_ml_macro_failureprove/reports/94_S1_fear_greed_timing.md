@@ -61,8 +61,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/orderflow_ml_macro_failureprove
-cd orderflow_ml_macro_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/orderflow_ml_macro_failureprove && cd repos/orderflow_ml_macro_failureprove
 pip install pandas numpy
 py download_data.py fng    # S1 要先下载恐惧贪婪指数（仓库里不放）
 py build_data.py fng

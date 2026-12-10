@@ -22,8 +22,8 @@ A 组和“同一批 K 线打乱顺序”的结果比；B 组用同一批随机�
 - 数据：`data/h1/`，48 个合约的 1 小时 K 线；`download_data.py` 可以从 Binance Vision 重新下载
 
 ```bash
-git clone https://github.com/runningshark/h1_position_mgmt_failureprove
-cd h1_position_mgmt_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_position_mgmt_failureprove && cd repos/h1_position_mgmt_failureprove
 pip install pandas numpy
 py verify.py
 ```

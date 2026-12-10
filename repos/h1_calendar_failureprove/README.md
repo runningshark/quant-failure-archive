@@ -17,8 +17,8 @@
 - 数据：`data/`，币安 BTCUSDT、ETHUSDT 永续的 1 小时 K 线和资金费率，截至 2026-11-25；`download_data.py` 可以重新下载
 
 ```bash
-git clone https://github.com/runningshark/h1_calendar_failureprove
-cd h1_calendar_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_calendar_failureprove && cd repos/h1_calendar_failureprove
 pip install pandas numpy
 py verify.py
 ```

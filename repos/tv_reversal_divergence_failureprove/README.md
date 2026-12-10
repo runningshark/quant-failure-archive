@@ -1,6 +1,6 @@
 # tv_reversal_divergence_failureprove
 
-**山寨币暴涨之后做空：TradingView 第二批热门脚本（背离、反转、见顶）**。这是 [量化失败合集 quant-failure-archive](https://github.com/runningshark/quant-failure-archive) 的第 126 条，来自第二十六轮事先登记的研究。它是第 124 条（[pump_fade_tradingview_failureprove](https://github.com/runningshark/pump_fade_tradingview_failureprove)）的第二批脚本。
+**山寨币暴涨之后做空：TradingView 第二批热门脚本（背离、反转、见顶）**。这是 [量化失败合集 quant-failure-archive](https://github.com/runningshark/quant-failure-archive) 的第 126 条，来自第二十六轮事先登记的研究。它是第 124 条（[pump_fade_tradingview_failureprove](../pump_fade_tradingview_failureprove/)）的第二批脚本。
 
 ## 测了什么
 
@@ -42,8 +42,8 @@ PORTALUSDT 2026-11-27 那次（样板，不计入检验）：只有 Tops/Bottoms
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/tv_reversal_divergence_failureprove
-cd tv_reversal_divergence_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tv_reversal_divergence_failureprove && cd repos/tv_reversal_divergence_failureprove
 pip install pandas numpy
 py verify.py                                       # 用逐笔结果重算统计和判定
 py dl_stage1.py && py dl_stage2.py && py verify.py --full   # 从原始 K 线全部重算

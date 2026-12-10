@@ -17,8 +17,8 @@ TradingView 社区里流传最广的 14 个开源脚本，用默认参数、按�
 - 每条规则一行的明细：`results/rules_A.csv`（BTC）、`results/rules_B.csv`（10 个币）
 
 ```bash
-git clone https://github.com/runningshark/tradingview_scripts_failureprove
-cd tradingview_scripts_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tradingview_scripts_failureprove && cd repos/tradingview_scripts_failureprove
 pip install pandas numpy
 py verify.py
 ```

@@ -12,8 +12,8 @@
 - 代码：`sig69.py`（信号、交易）、`r69.py`（统计、判定）、`prep68.py`（下载、整理数据，和合集第 256 条用的是同一份）
 
 ```bash
-git clone https://github.com/runningshark/cvd_obi_two_signals_failureprove
-cd cvd_obi_two_signals_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/cvd_obi_two_signals_failureprove && cd repos/cvd_obi_two_signals_failureprove
 pip install numpy pandas sortedcontainers orjson
 py prep68.py        # 下载并整理 24 天的 Bybit 逐笔成交和盘口，约 5 GB
 py verify.py

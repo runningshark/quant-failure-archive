@@ -43,8 +43,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/volume_liquidity_failureprove
-cd volume_liquidity_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/volume_liquidity_failureprove && cd repos/volume_liquidity_failureprove
 pip install pandas numpy
 py verify.py       # 3 条全部；末尾一行是 “3 / 3 条和归档数字一致”
 py verify.py L1    # 只跑一条

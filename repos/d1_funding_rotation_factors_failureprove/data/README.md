@@ -16,7 +16,7 @@
   `data/futures/um/monthly/klines/<合约>/1d/` 和 `data/spot/monthly/klines/<现货>/1d/`，2026-11-27 下载，`download_daily.py` 可以重新下载并合成同样的文件。
   和第一轮一样，成交额为 0 的日子当作没有数据。
   - 事先登记的那一次分析，程序读的是第一轮的日线快照（截至 2026-11-25，从币安的公开行情接口下载：现货是 data-api.binance.vision，合约是 fapi.binance.com；见合集第 14–24 条的仓库
-    [factor_study_failureprove](https://github.com/runningshark/factor_study_failureprove)）。登记里写的是“Binance Vision”，不准确。
+    [factor_study_failureprove](../../factor_study_failureprove/)）。登记里写的是“Binance Vision”，不准确。
   - 公开之前，用 Binance Vision 的文件重新合成了这两个文件，和快照逐个比较：现货的 101,859 个数全部相同；合约的 95,184 个数里，
     除了快照里 BTC、ETH、BCH 在 2020 年以前的 163 个（Binance Vision 的合约日线从 2020 年 1 月开始）和 LUNAUSDT 2022-09 以后的 1,513 个（快照里拼上了新 LUNA，这一轮用不到），其余全部相同。
     Binance Vision 的月度文件里，不少币缺 2022-02-26 到 02-28、2022-04-01 到 04-02 这 5 天，用日度文件补上以后和快照一样。

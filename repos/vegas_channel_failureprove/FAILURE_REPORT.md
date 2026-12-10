@@ -76,8 +76,8 @@
 ## 7. 复现命令
 
 ```bash
-git clone https://github.com/runningshark/vegas_channel_failureprove.git
-cd vegas_channel_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/vegas_channel_failureprove && cd repos/vegas_channel_failureprove
 python verify.py
 cat results/output.txt
 ```

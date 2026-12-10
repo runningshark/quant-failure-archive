@@ -18,8 +18,8 @@
 - 复现：`py verify.py`
 
 ```bash
-git clone https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove
-cd camarilla_limit_coinbase_hourly_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/camarilla_limit_coinbase_hourly_failureprove && cd repos/camarilla_limit_coinbase_hourly_failureprove
 pip install pandas numpy
 py verify.py
 ```

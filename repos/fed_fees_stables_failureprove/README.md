@@ -18,8 +18,8 @@
 - 数据：`data/`（说明在 [data/README.md](data/README.md)）；`download_more.py`、`download_cm.py`、`download_daily.py` 重新下载，`build_data.py` 合成
 
 ```bash
-git clone https://github.com/runningshark/fed_fees_stables_failureprove
-cd fed_fees_stables_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/fed_fees_stables_failureprove && cd repos/fed_fees_stables_failureprove
 pip install pandas numpy
 py verify.py
 ```

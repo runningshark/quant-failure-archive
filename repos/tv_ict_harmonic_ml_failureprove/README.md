@@ -36,8 +36,8 @@ R：进场价到止损价的距离，亏到止损是 −1R。和随手进场比�
 - 数据：`data/h1/`，48 个合约的 1 小时 K 线；`download_data.py` 可以从 Binance Vision 重新下载
 
 ```bash
-git clone https://github.com/runningshark/tv_ict_harmonic_ml_failureprove
-cd tv_ict_harmonic_ml_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tv_ict_harmonic_ml_failureprove && cd repos/tv_ict_harmonic_ml_failureprove
 pip install pandas numpy
 py verify.py
 ```

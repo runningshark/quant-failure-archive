@@ -49,8 +49,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/token_events_failureprove
-cd token_events_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/token_events_failureprove && cd repos/token_events_failureprove
 pip install pandas numpy
 py verify.py U1
 ```
@@ -59,7 +59,7 @@ py verify.py U1
 
 ## 已知缺陷 / 未验证部分
 
-- **U1、U2、U3 不能只靠这个仓库复现。** 解锁时间表取自 DefiLlama（取数方式见登记文件第 1 节）。按它的使用条款数据不能转载，所以仓库里没有这份数据，也没有对应的下载脚本；有数据授权的人按 [data/README.md](https://github.com/runningshark/token_events_failureprove/blob/master/data/README.md) 的格式准备两个文件后可以重算。D1、M1 可以直接复现。
+- **U1、U2、U3 不能只靠这个仓库复现。** 解锁时间表取自 DefiLlama（取数方式见登记文件第 1 节）。按它的使用条款数据不能转载，所以仓库里没有这份数据，也没有对应的下载脚本；有数据授权的人按 [data/README.md](../data/README.md) 的格式准备两个文件后可以重算。D1、M1 可以直接复现。
 - 解锁时间表是 2026-11-26 的版本，项目中途改过时间表的看不出来；DefiLlama 没有收录的项目不在样本里。
 - “项目 → 合约”的价格核对规则误伤了两个对应关系（HFT、UXLINK：合约最后一个交易日的价格和现货差得远），按登记的规则没有改。
 - 币安公告的标题和发布时间取自币安网站的公告接口；`data/announcements.csv` 只保留了规则用到的 65 条。公告类只有 2024 年以后有像样的样本。

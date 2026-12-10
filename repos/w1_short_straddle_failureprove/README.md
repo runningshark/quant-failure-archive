@@ -18,8 +18,8 @@
 - 数据：`data/selected.csv.gz` 是每周选出的行权价、成交均价、到期交割价和对冲价；逐笔成交不随仓库分发，运行 `download_data.py` 可以重新下载
 
 ```bash
-git clone https://github.com/runningshark/w1_short_straddle_failureprove
-cd w1_short_straddle_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/w1_short_straddle_failureprove && cd repos/w1_short_straddle_failureprove
 pip install pandas numpy
 py verify.py
 ```

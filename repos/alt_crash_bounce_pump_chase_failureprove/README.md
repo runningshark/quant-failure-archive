@@ -1,6 +1,6 @@
 # alt_crash_bounce_pump_chase_failureprove
 
-**山寨币 24 小时腰斩之后接多；24 小时涨五成时追多**。这是 [量化失败合集 quant-failure-archive](https://github.com/runningshark/quant-failure-archive) 的第 132、133 条，来自第三十六轮事先登记的研究。它们是第 124 条（[pump_fade_tradingview_failureprove](https://github.com/runningshark/pump_fade_tradingview_failureprove)，山寨币翻倍之后做空）的镜像。
+**山寨币 24 小时腰斩之后接多；24 小时涨五成时追多**。这是 [量化失败合集 quant-failure-archive](https://github.com/runningshark/quant-failure-archive) 的第 132、133 条，来自第三十六轮事先登记的研究。它们是第 124 条（[pump_fade_tradingview_failureprove](../pump_fade_tradingview_failureprove/)，山寨币翻倍之后做空）的镜像。
 
 ## 测了什么
 
@@ -29,8 +29,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/alt_crash_bounce_pump_chase_failureprove
-cd alt_crash_bounce_pump_chase_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/alt_crash_bounce_pump_chase_failureprove && cd repos/alt_crash_bounce_pump_chase_failureprove
 pip install pandas numpy
 py verify.py                                        # 用逐笔结果重算统计和判定
 py dl_stage1.py && py dl36.py && py verify.py --full   # 从原始数据全部重算

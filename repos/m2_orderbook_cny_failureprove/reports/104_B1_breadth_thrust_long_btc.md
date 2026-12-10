@@ -60,8 +60,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/m2_orderbook_cny_failureprove
-cd m2_orderbook_cny_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/m2_orderbook_cny_failureprove && cd repos/m2_orderbook_cny_failureprove
 pip install pandas numpy
 py verify.py B1
 ```

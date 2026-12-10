@@ -37,8 +37,8 @@ PORTALUSDT 2026-11-27 那次（样板，不计入检验）：只有 dump K 线�
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/tv_batch6_pump_fade_failureprove
-cd tv_batch6_pump_fade_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/tv_batch6_pump_fade_failureprove && cd repos/tv_batch6_pump_fade_failureprove
 pip install pandas numpy
 py verify.py
 ```

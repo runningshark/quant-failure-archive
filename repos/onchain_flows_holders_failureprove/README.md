@@ -20,8 +20,8 @@
 ## 复现
 
 ```bash
-git clone https://github.com/runningshark/onchain_flows_holders_failureprove
-cd onchain_flows_holders_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/onchain_flows_holders_failureprove && cd repos/onchain_flows_holders_failureprove
 pip install pandas numpy
 py verify.py        # 用仓库里的数据重跑一遍，和归档的数字逐个比
 py selftest40.py    # 自检

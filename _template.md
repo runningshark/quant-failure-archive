@@ -1,6 +1,6 @@
 # 条目模板
 
-复制这份文件到新仓库的 `FAILURE_REPORT.md`，按顺序填。填不出来的格子，说明这条还没资格入库。
+在本仓库 `repos/` 下新建一个文件夹（命名如 `xxx_failureprove`），把这份文件复制成里面的 `FAILURE_REPORT.md`，按顺序填。不再为单条策略单独开仓库。填不出来的格子，说明这条还没资格入库。
 
 ---
 
@@ -47,8 +47,8 @@
 ## 复现命令
 
 ```bash
-git clone <repo>
-cd <repo>
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/<文件夹> && cd repos/<文件夹>
 py main.py tests
 py verify/01_xxx.py
 ```

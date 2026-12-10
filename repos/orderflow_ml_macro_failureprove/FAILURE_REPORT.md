@@ -64,8 +64,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/orderflow_ml_macro_failureprove
-cd orderflow_ml_macro_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/orderflow_ml_macro_failureprove && cd repos/orderflow_ml_macro_failureprove
 pip install pandas numpy
 py verify.py          # 12 条全部，约 3 分钟；末尾一行是 “11 / 11 条和归档数字一致（S1 没有数据，跳过）”
 py download_data.py fng && py build_data.py fng   # 可选：下载恐惧贪婪指数，再跑 py verify.py S1

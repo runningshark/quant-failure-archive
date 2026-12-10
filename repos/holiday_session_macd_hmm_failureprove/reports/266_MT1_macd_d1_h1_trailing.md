@@ -44,8 +44,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/holiday_session_macd_hmm_failureprove
-cd holiday_session_macd_hmm_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/holiday_session_macd_hmm_failureprove && cd repos/holiday_session_macd_hmm_failureprove
 pip install numpy pandas numba python-dateutil
 py verify.py
 ```

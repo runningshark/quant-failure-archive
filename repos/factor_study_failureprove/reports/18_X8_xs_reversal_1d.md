@@ -47,8 +47,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/factor_study_failureprove
-cd factor_study_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/factor_study_failureprove && cd repos/factor_study_failureprove
 pip install pandas numpy
 py verify.py X8
 ```

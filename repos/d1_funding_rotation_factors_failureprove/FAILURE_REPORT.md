@@ -51,8 +51,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/d1_funding_rotation_factors_failureprove
-cd d1_funding_rotation_factors_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/d1_funding_rotation_factors_failureprove && cd repos/d1_funding_rotation_factors_failureprove
 pip install pandas numpy
 py verify.py          # 6 条全部，不到 1 分钟；末尾一行是 “6 / 6 条和归档数字一致”
 py verify.py H1       # 只跑一条

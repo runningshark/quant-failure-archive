@@ -2,7 +2,7 @@
 
 **支撑阻力和背离：登记的 6 个候选全部失败**。属于 [量化失败合集 quant-failure-archive](https://github.com/runningshark/quant-failure-archive) 的第 60 到 65 条。
 
-这 6 条来自同一次事先登记的研究，共用一套代码和数据，所以放在同一个仓库里。检验的问题是：斐波那契 0.618、整数关口、枢轴点、VWAP、RSI 背离、MACD 背离这些“在哪里开单”的说法，在同样的方向、同样的止损止盈下，比随手进场好不好，扣成本以后能不能赚钱。方法和数据与第十轮（[h1_price_action_failureprove](https://github.com/runningshark/h1_price_action_failureprove)）相同。
+这 6 条来自同一次事先登记的研究，共用一套代码和数据，所以放在同一个仓库里。检验的问题是：斐波那契 0.618、整数关口、枢轴点、VWAP、RSI 背离、MACD 背离这些“在哪里开单”的说法，在同样的方向、同样的止损止盈下，比随手进场好不好，扣成本以后能不能赚钱。方法和数据与第十轮（[h1_price_action_failureprove](../h1_price_action_failureprove/)）相同。
 
 | # | 编号 | 策略 | 结论 | 笔数 | 胜率 | 每笔净 R | t | 和随手进场比（毛 R） | t | 档案 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -22,8 +22,8 @@ R：进场价到止损价的距离，亏到止损是 −1R。和随手进场比�
 - 数据：`data/h1/`，48 个合约的 1 小时 K 线；`download_data.py` 可以从 Binance Vision 重新下载
 
 ```bash
-git clone https://github.com/runningshark/h1_levels_divergence_failureprove
-cd h1_levels_divergence_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/h1_levels_divergence_failureprove && cd repos/h1_levels_divergence_failureprove
 pip install pandas numpy
 py verify.py
 ```

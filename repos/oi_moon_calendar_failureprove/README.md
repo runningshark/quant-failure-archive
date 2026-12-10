@@ -18,8 +18,8 @@
 - 数据：`data/`（说明在 [data/README.md](data/README.md)）；`download_metrics.py`、`download_cm.py`、`download_daily.py` 重新下载，`moon.py` 重新算月相
 
 ```bash
-git clone https://github.com/runningshark/oi_moon_calendar_failureprove
-cd oi_moon_calendar_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/oi_moon_calendar_failureprove && cd repos/oi_moon_calendar_failureprove
 pip install pandas numpy
 py verify.py
 ```

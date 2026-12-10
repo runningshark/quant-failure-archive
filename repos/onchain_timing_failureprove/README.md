@@ -21,8 +21,8 @@
 - 数据：`data/coinmetrics_btc.csv`，Coin Metrics 社区数据的比特币日数据，到 2026-05-23 为止；`download_data.py` 可以重新下载
 
 ```bash
-git clone https://github.com/runningshark/onchain_timing_failureprove
-cd onchain_timing_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/onchain_timing_failureprove && cd repos/onchain_timing_failureprove
 pip install pandas numpy
 py verify.py
 ```

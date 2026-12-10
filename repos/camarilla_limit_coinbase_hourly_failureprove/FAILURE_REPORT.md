@@ -25,8 +25,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/camarilla_limit_coinbase_hourly_failureprove
-cd camarilla_limit_coinbase_hourly_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/camarilla_limit_coinbase_hourly_failureprove && cd repos/camarilla_limit_coinbase_hourly_failureprove
 pip install pandas numpy
 py verify.py            # 第 60 轮从数据重算；第 61 轮要先 py dl61.py（下载 Coinbase 小时线）
 ```

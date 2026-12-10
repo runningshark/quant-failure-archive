@@ -71,8 +71,8 @@
 ## 复现命令
 
 ```bash
-git clone https://github.com/runningshark/onchain_timing_failureprove
-cd onchain_timing_failureprove
+git clone --depth 1 --filter=blob:none --sparse https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive && git sparse-checkout set repos/onchain_timing_failureprove && cd repos/onchain_timing_failureprove
 pip install pandas numpy
 py verify.py O2
 ```
