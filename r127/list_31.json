@@ -1,0 +1,298 @@
+[
+ {
+  "plat": "mt4",
+  "id": "10090",
+  "title": "ZeroLagEA-AIP v0.0.4",
+  "downloads": 19072,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/10090_ZeroLagEA-AIP_v0_0_4.mq4"
+  ],
+  "desc": "The Expert Adviser ZeroLagEA-AIP v0.0.4 uses for calculation of the signal indicator ZeroLag MACD, which is an indicator Moving Average Convergence/Divergence, MACD with zero delay. - 在MQL5代码库免费下载MetaTrader 4的&#x27;ZeroLagEA-AIP v0.0.4&#x27; (&#x27;Collector&#x27;)EA, 2006.10.31"
+ },
+ {
+  "plat": "mt4",
+  "id": "8515",
+  "title": "Starter",
+  "downloads": 16986,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8515_starter.mq4"
+  ],
+  "desc": "Starter Expert Advisors. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Starter&#x27; (&#x27;Collector&#x27;)EA, 2006.07.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "268",
+  "title": "MQL5向导 - 基于反转 K 线形态的交易信号",
+  "downloads": 13164,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/268_expert_candles.mq5",
+   "./mql5_src/src5/268_signalcandles.mqh"
+  ],
+  "desc": "基于反转 K 线形态的交易信号。基于此策略的交易程序代码，可由 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5向导 - 基于反转 K 线形态的交易信号&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "7904",
+  "title": "T3MA",
+  "downloads": 11635,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7904_T3MA4MTCy.mq4"
+  ],
+  "desc": "我等待你们意见。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;T3MA&#x27; (&#x27;SAW1&#x27;)EA, 2008.05.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "8326",
+  "title": "20_Pips",
+  "downloads": 10548,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8326_20_pips.mq4",
+   "./mql5_src/src4/8326_Price_Channel.mq4"
+  ],
+  "desc": "本EA交易是基于统计学的, 并且带有马丁格尔的元素. - 在MQL5代码库免费下载MetaTrader 4的&#x27;20_Pips&#x27; (&#x27;FateevVV&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8550",
+  "title": "Pivots_Test",
+  "downloads": 9685,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8550_Pivots.mq4",
+   "./mql5_src/src4/8550_Pivots_test.mq4"
+  ],
+  "desc": "在支撑和阻力水平放置挂单。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Pivots_Test&#x27; (&#x27;zerkmax1&#x27;)EA, 2008.11.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "11777",
+  "title": "配对交易",
+  "downloads": 8945,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/11777_Double_trading.mq5"
+  ],
+  "desc": "此机器人打开两个仓位，其中利润相互重叠，并等待获利。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;配对交易&#x27; (&#x27;1987pavlov&#x27;)EA, 2015.02.06"
+ },
+ {
+  "plat": "mt4",
+  "id": "8053",
+  "title": "FX-CHAOS_SCALP",
+  "downloads": 8280,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8053_FX-AO.mq4",
+   "./mql5_src/src4/8053_FX-CHAOS_SCALP.mq4",
+   "./mql5_src/src4/8053_ZIGZAG-FRACTALS.mq4",
+   "./mql5_src/src4/8053_zzf.mq4"
+  ],
+  "desc": "智能交易使用 ZIGZAG-FRACTALS 在小时时间图表中先前柱的 high/low 预测当天趋势。 赢利13点。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;FX-CHAOS_SCALP&#x27; (&#x27;FX-CHAOS&#x27;)EA, 2008.04.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "248",
+  "title": "MQL5向导 - 基于价格交叉移动平均线指标的交易信号",
+  "downloads": 7673,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/248_crossoverma.mq5",
+   "./mql5_src/src5/248_signalma.mqh"
+  ],
+  "desc": "基于价格交叉移动平均线指标的交易信号(CSignalMA来自MQL5标准库)被考虑. 基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5向导 - 基于价格交叉移动平均线指标的交易信号&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "264",
+  "title": "MQL5向导 - 基于两条移动平均线带日内时间过滤的交易信号",
+  "downloads": 7240,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/264_expert_2ema_itf.mq5",
+   "./mql5_src/src5/264_signal2ema-itf.mqh"
+  ],
+  "desc": "基于两条指数平滑移动平均线交叉带日内过滤的交易信号 被考虑。基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5向导 - 基于两条移动平均线带日内时间过滤的交易信号&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.01"
+ },
+ {
+  "plat": "mt4",
+  "id": "7694",
+  "title": "GoldWarrior02b MT4",
+  "downloads": 6563,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7694_Goldwarrior02b.mq4"
+  ],
+  "desc": "智能交易 GoldWarrior02b MT4。使用指标: DayImpuls, ZigZag 和 iCCI。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;GoldWarrior02b MT4&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.17"
+ },
+ {
+  "plat": "mt4",
+  "id": "14072",
+  "title": "凌驾 MaZi 之上",
+  "downloads": 6098,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/14072_ha_mazi.mq4"
+  ],
+  "desc": "基于 &quot;凌驾 MaZi 之上&quot; 策略的 EA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;凌驾 MaZi 之上&#x27; (&#x27;MrGold166&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "1397",
+  "title": "突破柱趋势 EA",
+  "downloads": 5655,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/1397_breakoutbarstrend_ea.mq5"
+  ],
+  "desc": "本EA交易基于突破柱趋势v2指标. 它依赖的进场设置是在趋势反转的时候, 在一些误差信号之后. - 在MQL5代码库免费下载MetaTrader 5的&#x27;突破柱趋势 EA&#x27; (&#x27;Rone&#x27;)EA, 2014.02.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "7678",
+  "title": "Exp_karacatica",
+  "downloads": 5142,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7678_Exp_karakatica.mq4"
+  ],
+  "desc": "基于两个指标(ADX 和 Momentum)并有内建优化器的EA交易。基于优化的结果，它会选择最佳的指标周期数以及交易方向或者不进行交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Exp_karacatica&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "7604",
+  "title": "StrategyTester Ea",
+  "downloads": 4868,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7604_Strategytester1_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 StrategyTester Ea. - 在MQL5代码库免费下载MetaTrader 4的&#x27;StrategyTester Ea&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "297",
+  "title": "MQL5 向导 -  基于Dark Cloud Cover/Piercing Line 和 Stochastic 的交易信号。",
+  "downloads": 4577,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/297_acandlepatterns.mqh",
+   "./mql5_src/src5/297_acdc_pl_stoch.mqh",
+   "./mql5_src/src5/297_expert_adc_pl_stoch.mq5"
+  ],
+  "desc": "本节讨论基于蜡烛图模式 &quot;乌云盖顶(Dark Cloud Cover)/刺穿线(PiercingLine) &quot; 并由Stochastic指标确认的交易信号。基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 -  基于Dark Cloud Cover/Piercing Line 和 Stochastic 的交易信号。&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "7691",
+  "title": "GlamTrader",
+  "downloads": 4364,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7691_Glamtrader.mq4"
+  ],
+  "desc": "智能交易GlamTrader。使用指标Laguerre。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;GlamTrader&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "19525",
+  "title": "3MACross EA",
+  "downloads": 4156,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/19525_3MACross_EA.mq5"
+  ],
+  "desc": "基于指标 &quot;MA Cross 3MACross Alert WarnSig&quot; (https://www.mql5.com/zh/code/19519) 和 &quot;价格通道&quot; (https://www.mql5.com/zh/code/44) 的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;3MACross EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "283",
+  "title": "MQL5 向导 - 基于 3 乌鸦/3 白兵 &#x2B; Stochastic",
+  "downloads": 3937,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/283_acandlepatterns.mqh",
+   "./mql5_src/src5/283_acbc_ws_stoch.mqh",
+   "./mql5_src/src5/283_expert_abc_ws_stoch.mq5"
+  ],
+  "desc": "基于 &quot;3 乌鸦/3 白兵&quot; K 线形态的交易信号，考虑用 Stochastic （随机振荡）指标进行确认。基于此策略的交易程序代码，可由 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 3 乌鸦/3 白兵 &#x2B; Stochastic&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "1163",
+  "title": "VLT_TRADER",
+  "downloads": 3704,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/1163_ivlt.mq5",
+   "./mql5_src/src5/1163_vlt_trader.mq5"
+  ],
+  "desc": "当市场活跃度下降, 则 EA 放置两个挂单 - 在MQL5代码库免费下载MetaTrader 5的&#x27;VLT_TRADER&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "452",
+  "title": "共振猎手",
+  "downloads": 3450,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/452_exp_resonancehunter.mq5",
+   "./mql5_src/src5/452_multistochastic.mq5",
+   "./mql5_src/src5/452_multistochastic_exp.mq5"
+  ],
+  "desc": "一个多币种EA交易, 它分析相关金融资产的共振事件. - 在MQL5代码库免费下载MetaTrader 5的&#x27;共振猎手&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "310",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; Stochastic",
+  "downloads": 3348,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/310_acandlepatterns.mqh",
+   "./mql5_src/src5/310_acbh_bh_stoch.mqh",
+   "./mql5_src/src5/310_expert_abh_bh_stoch.mq5"
+  ],
+  "desc": "基于 牛市孕育/ 熊市孕育形态的交易信号，由 Stochastic （随机震荡）指标确认．基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; Stochastic&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "276",
+  "title": "图表同步",
+  "downloads": 3248,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/276_synccharts.mq5"
+  ],
+  "desc": "该智能交易系统用于图表同步。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;图表同步&#x27; (&#x27;FinGeR&#x27;)EA, 2014.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "306",
+  "title": "MQL5 向导 -  基于Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）和 CCI 的交易信号。",
+  "downloads": 3122,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/306_acandlepatterns.mqh",
+   "./mql5_src/src5/306_acbe_be_cci.mqh",
+   "./mql5_src/src5/306_expert_abe_be_cci.mq5"
+  ],
+  "desc": "本节讨论基于 &quot;Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）&quot; K线图模式并由Commodity Channel Index (CCI)指标确认的交易信号。基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 -  基于Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）和 CCI 的交易信号。&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "318",
+  "title": "MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; Stochastic",
+  "downloads": 2845,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/318_acandlepatterns.mqh",
+   "./mql5_src/src5/318_acml_stoch.mqh",
+   "./mql5_src/src5/318_expert_aml_stoch.mq5"
+  ],
+  "desc": "基于 牛市约会线 / 熊市约会线形态的交易信号，由 Stochastic （随机震荡）指标确认．基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市约会线 / 熊市约会线形态的交易信号 &#x2B; Stochastic&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.11"
+ }
+]

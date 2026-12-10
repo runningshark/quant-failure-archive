@@ -1,0 +1,302 @@
+[
+ {
+  "plat": "mt4",
+  "id": "8290",
+  "title": "BROTHER - 根据趋势高点彩虹桥的结果(By Rainbow On Trend High Extreme Results) - 5分钟人工系统EA",
+  "downloads": 23384,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8290_TrendFollowerRainbowMethodkyast773.mq4"
+  ],
+  "desc": "这不是一个自动的系统. 它是完全人工的. - 在MQL5代码库免费下载MetaTrader 4的&#x27;BROTHER - 根据趋势高点彩虹桥的结果(By Rainbow On Trend High Extreme Results) - 5分钟人工系统EA&#x27; (&#x27;puncher&#x27;)EA, 2016.04.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "8160",
+  "title": "Volatility Quality EA",
+  "downloads": 17171,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8160_VQ.mq4",
+   "./mql5_src/src4/8160_VQ_EA.mq4"
+  ],
+  "desc": "这个智能交易以波动质量指数指标为基础由 raff1410创建。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Volatility Quality EA&#x27; (&#x27;funyoo&#x27;)EA, 2008.06.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "9427",
+  "title": "根据自己的策略改成的ea",
+  "downloads": 13557,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/9427_RSI__3ijf08u02svo__QQE____V01____.mq4"
+  ],
+  "desc": "根据自己的策略改成的ea， 在变为代码的过程中失去了很多机会和利润，初期写的代码，很粗糙，大家将就着看吧 ea内涉及到的指标 因考虑到非本人原创  大家可以到网上找到 - 在MQL5代码库免费下载MetaTrader 4的&#x27;根据自己的策略改成的ea&#x27; (&#x27;keyila1&#x27;)EA, 2009.12.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "7685",
+  "title": "FrBestExp02 1",
+  "downloads": 11835,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7685_Frbestexp02_1_maloma_mod.mq4"
+  ],
+  "desc": "智能交易 FrBestExp02 1. - 在MQL5代码库免费下载MetaTrader 4的&#x27;FrBestExp02 1&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.15"
+ },
+ {
+  "plat": "mt4",
+  "id": "8431",
+  "title": "e_RP_250",
+  "downloads": 10768,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8431_e_RPoint_250.mq4"
+  ],
+  "desc": "该智能交易的运行指标为 RPoint视为客户编写的。改变了指标中的参量，得到了现在的智能交易。 在安装指标前将 ReversPoint  值设定位 250。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8273",
+  "title": "Trix EA",
+  "downloads": 9836,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8273_TRIX.mq4",
+   "./mql5_src/src4/8273_Trix_EA.mq4",
+   "./mql5_src/src4/8273_uMTF_Trix.mq4"
+  ],
+  "desc": "智能交易以 Trix指标为基础由 raff1410创建。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Trix EA&#x27; (&#x27;funyoo&#x27;)EA, 2008.11.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "1554",
+  "title": "两条均线差异",
+  "downloads": 8954,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/1554_madelta_ea.mq5",
+   "./mql5_src/src5/1554_madelta_inc.mq5"
+  ],
+  "desc": "一款基于两条均线差异的 EA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;两条均线差异&#x27; (&#x27;winston&#x27;)EA, 2014.02.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "7114",
+  "title": "开源外汇",
+  "downloads": 8413,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7114_OSF.mq4"
+  ],
+  "desc": "这款 EA 的概念是监控若干指标, 并基于这些指标返回的数值进行交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;开源外汇&#x27; (&#x27;eesfx&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8510",
+  "title": "e-CA",
+  "downloads": 7730,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8510_e-CA-5.mq4"
+  ],
+  "desc": "在平缓波动市场上您保证可以赢 50-60-100 个点. - 在MQL5代码库免费下载MetaTrader 4的&#x27;e-CA&#x27; (&#x27;Scriptor&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "114",
+  "title": "Heiken Ashi 为基础的 EA",
+  "downloads": 7462,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/114_ha_kea.mq5"
+  ],
+  "desc": "本 EA 基于 Heiken Ashi 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Heiken Ashi 为基础的 EA&#x27; (&#x27;Kurl&#x27;)EA, 2014.01.23"
+ },
+ {
+  "plat": "mt4",
+  "id": "7666",
+  "title": "Doji Arrows",
+  "downloads": 6609,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7666_Doji_arrows_expert1.mq4"
+  ],
+  "desc": "智能交易 Doji Arrows.由指标构建。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Doji Arrows&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.12"
+ },
+ {
+  "plat": "mt5",
+  "id": "250",
+  "title": "MQL5向导 - 基于三条移动平均线的交易信号",
+  "downloads": 6118,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/250_signal3ema.mqh",
+   "./mql5_src/src5/250_threeema.mq5"
+  ],
+  "desc": "基于三条移动平均线的交易信号 被考虑. 基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5向导 - 基于三条移动平均线的交易信号&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.01"
+ },
+ {
+  "plat": "mt4",
+  "id": "8323",
+  "title": "Ravi&#x2B;AO",
+  "downloads": 5756,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8323_RAVIiAO.mq4",
+   "./mql5_src/src4/8323_Ravi.mq4"
+  ],
+  "desc": "一个在工作中使用两个指标的简单EA交易, 使用的指标是 AO 和 RAVI (在附件中). 没有经过优化!!!在 EUR/USD - H1 上的优秀表现. - "
+ },
+ {
+  "plat": "mt4",
+  "id": "7682",
+  "title": "Flat Trend v1.0",
+  "downloads": 5196,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7682_Flat_trend_v1_0.mq4"
+  ],
+  "desc": "智能交易Flat Trend v1.0。使用指标 FlatTrend V2。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Flat Trend v1.0&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "305",
+  "title": "MQL5 向导 -  基于Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）和 Stochastic 的交易信号。",
+  "downloads": 4906,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/305_acandlepatterns.mqh",
+   "./mql5_src/src5/305_acbe_be_stoch.mqh",
+   "./mql5_src/src5/305_expert_abe_be_stoch.mq5"
+  ],
+  "desc": "本节讨论基于 &quot;Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）&quot; K线图模式并由Stochastic指标确认的交易信号。基于该策略的EA交易的代码可以被MQL5向导自动生成 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 -  基于Bullish Engulfing（牛市吞烛）/Bearish Engulfing（熊市吞烛）和 Stochastic 的交易信号。&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "7670",
+  "title": "DT RSI EXP1",
+  "downloads": 4588,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/7670_Dt-rsi-exp1.mq4"
+  ],
+  "desc": "智能交易 DT-RSI-EXP1. 使用指标 RSI 和RFTL。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;DT RSI EXP1&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "316",
+  "title": "MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 &#x2B; MFI",
+  "downloads": 4400,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/316_acandlepatterns.mqh",
+   "./mql5_src/src5/316_ach_hm_mfi.mqh",
+   "./mql5_src/src5/316_expert_ah_hm_mfi.mq5"
+  ],
+  "desc": "基于 锤头 / 上吊线形态的交易信号，由 MFI （市场促进指数）指标确认．基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 锤头 / 上吊线形态的交易信号 &#x2B; MFI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "8055",
+  "title": "FX-CHAOS",
+  "downloads": 4194,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src4/8055_FX-AO.mq4",
+   "./mql5_src/src4/8055_FX-CHAOS.mq4",
+   "./mql5_src/src4/8055_ZIGZAG-FRACTALS.mq4",
+   "./mql5_src/src4/8055_zzf.mq4"
+  ],
+  "desc": "离线智能交易在4小时图表上第一天运行。使用固定的资金管理方法和金字塔比例。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;FX-CHAOS&#x27; (&#x27;FX-CHAOS&#x27;)EA, 2008.05.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "992",
+  "title": "EA_CCIT3",
+  "downloads": 3964,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/992_ccit3_norecalc_v_3-01.mq5",
+   "./mql5_src/src5/992_ccit3_simple_v_2-01.mq5",
+   "./mql5_src/src5/992_ea_ccit3_1-01.mq5"
+  ],
+  "desc": "本EA交易基于 CCIT3_Simple 和 CCIT3_noReCalc指标. 与指标零线的交叉将用于交易活动. - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA_CCIT3&#x27; (&#x27;Im_hungry&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "1805",
+  "title": "IREA",
+  "downloads": 3742,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/1805_inversereaction.mq5",
+   "./mql5_src/src5/1805_irea.mq5"
+  ],
+  "desc": "IREA是一个自动交易算法，它基于这样的思想：一次不同寻常的价格变化将会被一次反向运动所修正。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;IREA&#x27; (&#x27;erdogenes&#x27;)EA, 2014.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "15239",
+  "title": "Exp_SuperTrend",
+  "downloads": 3503,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15239_Supertrend.mq5",
+   "./mql5_src/src5/15239_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15239_exp_supertrend.mq5"
+  ],
+  "desc": "基于 SuperTrend 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_SuperTrend&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "18440",
+  "title": "两个iMA的交叉",
+  "downloads": 3373,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/18440_Crossing_of_two_iMA.mq5",
+   "./mql5_src/src5/18440_Custom_Moving_Average_Input_Color.mq5"
+  ],
+  "desc": "两个iMAs (移动平均), 另外还有一个 iMA (移动平均)是用作过滤器的。手数: 人工设置或者根据余额风险百分比计算。止损，市场或者限价订单。EA 还会设置止损，获利，以及跟踪止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;两个iMA的交叉&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "313",
+  "title": "MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; RSI",
+  "downloads": 3250,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/313_acandlepatterns.mqh",
+   "./mql5_src/src5/313_acbh_bh_rsi.mqh",
+   "./mql5_src/src5/313_expert_abh_bh_rsi.mq5"
+  ],
+  "desc": "基于 &quot;牛市孕育 / 熊市孕育&quot; K 线形态的交易信号，由 Relative Strength Index (RSI - 相对强度指数) 指标确认。基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 牛市孕育/ 熊市孕育形态的交易信号 &#x2B; RSI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "286",
+  "title": "MQL5 向导 - 基于 3 乌鸦/3 白兵 &#x2B; CCI 的交易信号",
+  "downloads": 3169,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/286_acandlepatterns.mqh",
+   "./mql5_src/src5/286_acbc_ws_cci.mqh",
+   "./mql5_src/src5/286_expert_abc_ws_cci.mq5"
+  ],
+  "desc": "基于 &quot;3 乌鸦/3 白兵&quot; K 线形态的交易信号，考虑用 Commodity Channel Index （CCI - 商品通道指数，又名顺势指数）指标进行确认。基于此策略的交易程序代码，可由 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 3 乌鸦/3 白兵 &#x2B; CCI 的交易信号&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.09.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "323",
+  "title": "MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; MFI",
+  "downloads": 2954,
+  "cat": "向导模块组合",
+  "files": [
+   "./mql5_src/src5/323_acandlepatterns.mqh",
+   "./mql5_src/src5/323_acms_es_mfi.mqh",
+   "./mql5_src/src5/323_expert_ams_es_mfi.mq5"
+  ],
+  "desc": "基于 早晨之星 / 黄昏之星形态的交易信号，由 Market Facilitation Index (MFI - 市场促进指数) 指标确认。基于此交易策略的交易程序代码可使用 MQL5 向导自动生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 - 基于 早晨之星 / 黄昏之星形态的交易信号 &#x2B; MFI&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.21"
+ }
+]
