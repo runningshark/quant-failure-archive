@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8159",
+  "plat": "mt4",
+  "title": "EA 模板",
+  "status": "测",
+  "reason": "Stoch(5,3,3)信号线回穿10/90进场、反向信号平仓，固定止损止盈",
+  "func": "X8159"
+ },
+ {
+  "id": "21362",
+  "plat": "mt5",
+  "title": "虚拟尾随停止",
+  "status": "不测",
+  "reason": "纯虚拟移动止损工具，没有开仓信号（测试器里只同时开多空演示）",
+  "func": null
+ },
+ {
+  "id": "8356",
+  "plat": "mt4",
+  "title": "MAMACD",
+  "status": "测",
+  "reason": "EMA5与两条LWMA上膛后回穿+MACD条件进场，固定止损止盈，规则清楚",
+  "func": "X8356"
+ },
+ {
+  "id": "8101",
+  "plat": "mt4",
+  "title": "up3x1 Krohabor D",
+  "status": "测",
+  "reason": "三条右移SMA排列进场，止损110止盈5点，平仓条件按MQL4布尔比较字面翻",
+  "func": "X8101"
+ },
+ {
+  "id": "8155",
+  "plat": "mt4",
+  "title": "up3x1 投资者",
+  "status": "测",
+  "reason": "上一根大阴线（振幅>60点、实体>50点）进场做空（买入条件字面不可能），固定止损止盈",
+  "func": "X8155"
+ },
+ {
+  "id": "13809",
+  "plat": "mt4",
+  "title": "RSI_Expert",
+  "status": "测",
+  "reason": "RSI(14)回穿30/70进场、反向信号平仓，每个信号都开单",
+  "func": "X13809"
+ },
+ {
+  "id": "7756",
+  "plat": "mt4",
+  "title": "TC TradeChannel",
+  "status": "测",
+  "reason": "20根价格通道顶/底不变时按收盘位置反向进场，止损通道外加ATR(4)，移动止损",
+  "func": "X7756"
+ },
+ {
+  "id": "23152",
+  "plat": "mt5",
+  "title": "RSI EA v2",
+  "status": "测",
+  "reason": "RSI(14)穿越30/70进场、反向穿越平仓，时间过滤，带步长的移动止损",
+  "func": "X23152"
+ },
+ {
+  "id": "2200",
+  "plat": "mt5",
+  "title": "简单 EA",
+  "status": "测",
+  "reason": "永远持仓：止盈后同向再开、止损后反向再开，规则清楚",
+  "func": "X2200"
+ },
+ {
+  "id": "200",
+  "plat": "mt5",
+  "title": "一个EA交易模板",
+  "status": "不测",
+  "reason": "锦标赛EA框架，交易逻辑被删掉，多品种，无可测规则",
+  "func": null
+ },
+ {
+  "id": "8322",
+  "plat": "mt4",
+  "title": "Trend RDS",
+  "status": "测",
+  "reason": "每天服务器08:00按最近三根高低点趋势开仓，止损30点，00:00平仓",
+  "func": "X8322"
+ },
+ {
+  "id": "16920",
+  "plat": "mt5",
+  "title": "最简单的对冲 EA",
+  "status": "不测",
+  "reason": "每根新K线同时开多空两单，对冲锁仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "19963",
+  "plat": "mt5",
+  "title": "TrailingStopAndTake",
+  "status": "不测",
+  "reason": "纯移动止损/止盈工具，没有开仓信号",
+  "func": null
+ },
+ {
+  "id": "7713",
+  "plat": "mt4",
+  "title": "1h-4h-1d",
+  "status": "不测",
+  "reason": "EMA用负平移取当前K线值（未定义），买入条件含精确相等，原意无法确定",
+  "func": null
+ },
+ {
+  "id": "7255",
+  "plat": "mt4",
+  "title": "云之交易 2",
+  "status": "测",
+  "reason": "Stoch交叉+最近两个分形同向进场，价格止损和移动止损，当天平仓后不再开",
+  "func": "X7255"
+ },
+ {
+  "id": "8488",
+  "plat": "mt4",
+  "title": "Improve",
+  "status": "不测",
+  "reason": "EURUSD与USDCHF两品种同时开仓按相关性和总浮盈平仓，多品种对冲",
+  "func": null
+ },
+ {
+  "id": "1107",
+  "plat": "mt5",
+  "title": "幸运",
+  "status": "不测",
+  "reason": "相邻tick价格跳动30点开仓、浮盈即平，tick级剥头皮",
+  "func": null
+ },
+ {
+  "id": "7657",
+  "plat": "mt4",
+  "title": "Envelope 2",
+  "status": "测",
+  "reason": "布林带(144,4)外轨挂止损单突破进场，止损另一轨并跟随，止盈21点（分批按第一档）",
+  "func": "X7657"
+ },
+ {
+  "id": "9027",
+  "plat": "mt4",
+  "title": "exp_Amstell",
+  "status": "不测",
+  "reason": "无止损、价格每逆向10点加一单，网格加仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "16866",
+  "plat": "mt5",
+  "title": "Original Turtle Rules Trader",
+  "status": "测",
+  "reason": "20根唐奇安突破进场、1ATR止损止盈、10根通道反向平仓；默认参数下加仓不触发，忽略加仓",
+  "func": "X16866"
+ },
+ {
+  "id": "7638",
+  "plat": "mt4",
+  "title": "3MA Bunny Cross Expert",
+  "status": "测",
+  "reason": "LWMA5/LWMA20交叉开仓，2根内反向交叉反手，其余单只靠30天上限平（照字面）",
+  "func": "X7638"
+ },
+ {
+  "id": "23039",
+  "plat": "mt5",
+  "title": "Parabolic SAR EA",
+  "status": "测",
+  "reason": "M30抛物线SAR在价格下方开多、上方开空，反手+固定止损止盈",
+  "func": "X23039"
+ },
+ {
+  "id": "7611",
+  "plat": "mt4",
+  "title": "imple-MACD-EA",
+  "status": "不测",
+  "reason": "M1 EMA参数误传、止损按tick计数，tick级逻辑无法按K线还原",
+  "func": null
+ },
+ {
+  "id": "7637",
+  "plat": "mt4",
+  "title": "3 Screens",
+  "status": "测",
+  "reason": "H1 MACD+M15 Stoch+M1(改M5)突破三屏进场，止损+移动止损",
+  "func": "X7637"
+ },
+ {
+  "id": "22001",
+  "plat": "mt5",
+  "title": "TP SL 尾随",
+  "status": "不测",
+  "reason": "纯止损止盈/移动止损工具，开仓代码被注释掉",
+  "func": null
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt4",
+  "id": "8159",
+  "title": "EA 模板",
+  "downloads": 9864,
+  "files": [
+   "src4/8159_Manual_EA.mq4"
+  ],
+  "desc": "一个略微优化的 EA 模板, 来自文章 MetaEditor: 现货立足的模板 - 在MQL5代码库免费下载MetaTrader 4的&#x27;EA 模板&#x27; (&#x27;MetaQuotes&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "21362",
+  "title": "虚拟尾随停止",
+  "downloads": 9726,
+  "files": [
+   "src5/21362_Virtual_Trailing_Stop.mq5"
+  ],
+  "desc": "虚拟尾随止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;虚拟尾随停止&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt4",
+  "id": "8356",
+  "title": "MAMACD",
+  "downloads": 9472,
+  "files": [
+   "src4/8356_MAMACD_novlt.mq4"
+  ],
+  "desc": "结合使用MACD和平均数。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MAMACD&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.09.23"
+ },
+ {
+  "plat": "mt4",
+  "id": "8101",
+  "title": "up3x1 Krohabor D",
+  "downloads": 9214,
+  "files": [
+   "src4/8101_up3x1_Krohabor_D.mq4"
+  ],
+  "desc": "智能交易 up3x1 Krohabor D使用通用的盈利交易技术和设计。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;up3x1 Krohabor D&#x27; (&#x27;izhutov&#x27;)EA, 2008.05.28"
+ },
+ {
+  "plat": "mt4",
+  "id": "8155",
+  "title": "up3x1 投资者",
+  "downloads": 9072,
+  "files": [
+   "src4/8155_up3x1_Investor.mq4"
+  ],
+  "desc": "当 FOREX 市场公布一条重要财经指数, 并导致恐慌时, МТS 执行一笔定向交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;up3x1 投资者&#x27; (&#x27;izhutov&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "13809",
+  "title": "RSI_Expert",
+  "downloads": 8840,
+  "files": [
+   "src4/13809_rsi_expert.mq4"
+  ],
+  "desc": "基于 RSI 指标的简单 EA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;RSI_Expert&#x27; (&#x27;Joni999&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "7756",
+  "title": "TC TradeChannel",
+  "downloads": 8682,
+  "files": [
+   "src4/7756_TradeChannel.mq4"
+  ],
+  "desc": "以佣金为基础的 PriceChannel 中的交易系统。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;TC TradeChannel&#x27; (&#x27;George-on-Don&#x27;)EA, 2008.07.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "23152",
+  "title": "RSI EA v2",
+  "downloads": 8511,
+  "files": [
+   "src5/23152_RSI_EA_v2.mq5"
+  ],
+  "desc": "RSI EA  - 基于 iRSI（相对强弱指数，RSI）指标判定的超买/超卖区域进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RSI EA v2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "2200",
+  "title": "简单 EA",
+  "downloads": 8050,
+  "files": [
+   "src5/2200_simple.mq5"
+  ],
+  "desc": "最简单的买卖机器人! - 在MQL5代码库免费下载MetaTrader 5的&#x27;简单 EA&#x27; (&#x27;vicmos&#x27;)EA, 2014.06.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "200",
+  "title": "一个EA交易模板",
+  "downloads": 7746,
+  "files": [
+   "src5/200_ch2010structure.mq5"
+  ],
+  "desc": "该代码是一个EA交易的模板，由Valery Mazurenko (notused) 编写用于2010年自动交易锦标赛。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;一个EA交易模板&#x27; (&#x27;MetaQuotes&#x27;)EA, 2013.10.01"
+ },
+ {
+  "plat": "mt4",
+  "id": "8322",
+  "title": "Trend RDS",
+  "downloads": 7594,
+  "files": [
+   "src4/8322_Trend_RDS.mq4"
+  ],
+  "desc": "这个智能交易明确了特定时间的趋势，随后转向相反方向。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Trend RDS&#x27; (&#x27;funyoo&#x27;)EA, 2008.11.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "16920",
+  "title": "最简单的对冲 EA",
+  "downloads": 7511,
+  "files": [
+   "src5/16920_Simplest_Hedging_EA_ever.mq5"
+  ],
+  "desc": "仅适用于对冲帐户。在新柱线上相对方向开两仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;最简单的对冲 EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "19963",
+  "title": "TrailingStopAndTake",
+  "downloads": 7397,
+  "files": [
+   "src5/19963_TrailingStopAndTake.mq5"
+  ],
+  "desc": "简单地对开启的仓位跟踪止损和获利。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TrailingStopAndTake&#x27; (&#x27;Scriptor&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt4",
+  "id": "7713",
+  "title": "1h-4h-1d",
+  "downloads": 7224,
+  "files": [
+   "src4/7713_1h-4h-1d.mq4"
+  ],
+  "desc": "智能交易1h-4h-1d。使用指标 MA。优化的时间周期 M1 - M30。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;1h-4h-1d&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.27"
+ },
+ {
+  "plat": "mt4",
+  "id": "7255",
+  "title": "云之交易 2",
+  "downloads": 7000,
+  "files": [
+   "src4/7255_cloudzs_trade_2.mq4"
+  ],
+  "desc": "我尚未发表文章中的例子。一个简单的用于编写自定义交易系统的模板。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8488",
+  "title": "Improve",
+  "downloads": 6769,
+  "files": [
+   "src4/8488_CashMachine.mq4"
+  ],
+  "desc": "没有人知道怎样改善这个智能交易？ 干杯！ - 在MQL5代码库免费下载MetaTrader 4的&#x27;Improve&#x27; (&#x27;cybernet69&#x27;)EA, 2008.10.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "1107",
+  "title": "幸运",
+  "downloads": 6572,
+  "files": [
+   "src5/1107_lucky.mq5"
+  ],
+  "desc": "简单剥头皮 - 在MQL5代码库免费下载MetaTrader 5的&#x27;幸运&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "7657",
+  "title": "Envelope 2",
+  "downloads": 6434,
+  "files": [
+   "src4/7657_Bb_0_1.mq4"
+  ],
+  "desc": "智能交易 Envelope 2。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Envelope 2&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.18"
+ },
+ {
+  "plat": "mt4",
+  "id": "9027",
+  "title": "exp_Amstell",
+  "downloads": 6282,
+  "files": [
+   "src4/9027_exp_Amstell.mq4"
+  ],
+  "desc": "exp_Amstell - 在MQL5代码库免费下载MetaTrader 4的&#x27;exp_Amstell&#x27; (&#x27;satop&#x27;)EA, 2016.03.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "16866",
+  "title": "Original Turtle Rules Trader",
+  "downloads": 6128,
+  "files": [
+   "src5/16866_TurtleTrader.mq5"
+  ],
+  "desc": "Original Turtle Rule Trader EA 交易实现了在 &quot;The Original Turtle Trading Rules(最初的海龟交易规则)&quot; 一书中描述的交易系统。EA的代码中实现了 Donchian 通道的显示, 资金管理，建仓和加仓以及移动止损水平。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Original Turtle Rules Trader&#x27; (&#x27;oschenker&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt4",
+  "id": "7638",
+  "title": "3MA Bunny Cross Expert",
+  "downloads": 5924,
+  "files": [
+   "src4/7638_3ma01exp_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 3MA Bunny Cross Expert. - 在MQL5代码库免费下载MetaTrader 4的&#x27;3MA Bunny Cross Expert&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "23039",
+  "title": "Parabolic SAR EA",
+  "downloads": 5862,
+  "files": [
+   "src5/23039_Parabolic_SAR_EA.mq5"
+  ],
+  "desc": "这个EA使用了 iSAR (抛物线 SAR) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Parabolic SAR EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27"
+ },
+ {
+  "plat": "mt4",
+  "id": "7611",
+  "title": "imple-MACD-EA",
+  "downloads": 5796,
+  "files": [
+   "src4/7611_Simple-macd-ea_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 imple-MACD-EA. - 在MQL5代码库免费下载MetaTrader 4的&#x27;imple-MACD-EA&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "7637",
+  "title": "3 Screens",
+  "downloads": 5699,
+  "files": [
+   "src4/7637_3_1z58meu24iiw__www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 3 Screens. - 在MQL5代码库免费下载MetaTrader 4的&#x27;3 Screens&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "22001",
+  "title": "TP SL 尾随",
+  "downloads": 5632,
+  "files": [
+   "src5/22001_TP_SL_Trailing.mq5"
+  ],
+  "desc": "止损和止盈初始设定。 尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TP SL 尾随&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.05"
+ }
+]
