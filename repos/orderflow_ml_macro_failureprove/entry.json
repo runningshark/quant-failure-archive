@@ -1,0 +1,106 @@
+{
+ "study": "第十五轮事先登记：订单流、机器学习、期权隐含波动率、宏观、情绪指数、BTC 市占率",
+ "threshold_t": 3.5,
+ "registered": 12,
+ "failed": 12,
+ "cumulative_registered": 87,
+ "data": "Binance Vision (CC BY-NC-SA 4.0); Coin Metrics Community Data (CC BY-NC 4.0); U.S. Treasury; Federal Reserve Board; alternative.me (not redistributed)",
+ "entries": [
+  {
+   "no": 84,
+   "id": "OF1",
+   "name": "主动买入占比高的做多（周度横截面）",
+   "verdict": "失败",
+   "conclusion": "确认失败（2024 年起变弱）",
+   "report": "reports/84_OF1_taker_share_weekly.md"
+  },
+  {
+   "no": 85,
+   "id": "OF2",
+   "name": "主动买入占比的极端日",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后是 0）",
+   "report": "reports/85_OF2_taker_share_extreme.md"
+  },
+  {
+   "no": 86,
+   "id": "OF3",
+   "name": "大单日跟随",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场差不多）",
+   "report": "reports/86_OF3_big_trade_days.md"
+  },
+  {
+   "no": 87,
+   "id": "ML1",
+   "name": "岭回归选币（周度）",
+   "verdict": "失败",
+   "conclusion": "确认失败（排名有用，组合不显著）",
+   "report": "reports/87_ML1_ridge_weekly.md"
+  },
+  {
+   "no": 88,
+   "id": "ML2",
+   "name": "梯度提升树选币（周度）",
+   "verdict": "失败",
+   "conclusion": "确认失败（扣成本后接近 0）",
+   "report": "reports/88_ML2_gbm_weekly.md"
+  },
+  {
+   "no": 89,
+   "id": "V1",
+   "name": "隐含波动率飙升后做多 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（样本太小，验证段为负）",
+   "report": "reports/89_V1_bvol_spike_long.md"
+  },
+  {
+   "no": 90,
+   "id": "V2",
+   "name": "波动率风险溢价为正时持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有择时超额）",
+   "report": "reports/90_V2_vrp_timing.md"
+  },
+  {
+   "no": 91,
+   "id": "M1",
+   "name": "实际利率下降时持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有择时超额）",
+   "report": "reports/91_M1_real_yield_timing.md"
+  },
+  {
+   "no": 92,
+   "id": "M2",
+   "name": "美元走弱时持有 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有择时超额）",
+   "report": "reports/92_M2_dollar_timing.md"
+  },
+  {
+   "no": 93,
+   "id": "M3",
+   "name": "FOMC 公布前 24 小时做多 BTC",
+   "verdict": "失败",
+   "conclusion": "确认失败（只来自 2020 年）",
+   "report": "reports/93_M3_pre_fomc_drift.md"
+  },
+  {
+   "no": 94,
+   "id": "S1",
+   "name": "恐惧贪婪指数择时",
+   "verdict": "失败",
+   "conclusion": "确认失败（卖早了，跑输持有）",
+   "report": "reports/94_S1_fear_greed_timing.md"
+  },
+  {
+   "no": 95,
+   "id": "D1",
+   "name": "BTC 市占率趋势",
+   "verdict": "失败",
+   "conclusion": "确认失败（顺着市占率做是亏的）",
+   "report": "reports/95_D1_btc_dominance_trend.md"
+  }
+ ]
+}
