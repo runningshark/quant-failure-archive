@@ -1,0 +1,254 @@
+[
+ {
+  "plat": "mt5",
+  "id": "20860",
+  "title": "TradingBoxing",
+  "downloads": 2396,
+  "files": [
+   "src5/20860_SpinEditDouble.mqh",
+   "src5/20860_TradingBoxing.mq5",
+   "src5/20860_TradingBoxingDialog.mqh"
+  ],
+  "desc": "基于 CDialog 类的交易面板。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TradingBoxing&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "20453",
+  "title": "期货投资组合控制移仓",
+  "downloads": 2370,
+  "files": [
+   "src5/20453_Futures_Portfolio_Control_Expiration.mq5"
+  ],
+  "desc": "一款用于莫斯科证券所 FORTS 市场的投资组合 EA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;期货投资组合控制移仓&#x27; (&#x27;Serj_Che&#x27;)EA, 2018.06.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "18326",
+  "title": "分形最小距离",
+  "downloads": 2359,
+  "files": [
+   "src5/18326_Fractals_minimum_distance.mq5"
+  ],
+  "desc": "本EA交易根据分形(Fractals)指标进行交易。手数计算: 可用保证金的百分比。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;分形最小距离&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "20195",
+  "title": "Aeron JJN Scalper EA",
+  "downloads": 2350,
+  "files": [
+   "src5/20195_Aeron_JJN_Scalper_EA.mq5"
+  ],
+  "desc": "放置 Buy Stop 和 Sell Stop 挂单的智能交易系统。 包括检查订单最小距离点数 (SYMBOL_TRADE_STOPS_LEVEL)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Aeron JJN Scalper EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "21342",
+  "title": "Exp_GTakeProfit_Tm",
+  "downloads": 2325,
+  "files": [
+   "src5/21342_Exp_GTakeProfit_Tm.mq5"
+  ],
+  "desc": "一款负责平仓的智能交易系统，在这些情况下运行: 所有持仓的总盈利超过输入中指定的止盈级别，或者所有持仓超出设置中指定的时间间隔而需要平仓 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_GTakeProfit_Tm&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt4",
+  "id": "55160",
+  "title": "一个简单的交易面板",
+  "downloads": 2315,
+  "files": [
+   "src4/55160_O_C_Panel.mq4"
+  ],
+  "desc": "本实例在MT4上创建几个按钮。分别实现BUY开仓、SELL开仓，BUY平仓、SELL平仓、全部平仓等简易功能。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;一个简单的交易面板&#x27; (&#x27;lyz6276&#x27;)EA, 2025.02.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "60347",
+  "title": "Tuyul GAP",
+  "downloads": 2287,
+  "files": [
+   "src5/60347_TuyulGAP.mq5"
+  ],
+  "desc": "间隙周末交易，有利可图吗？ - 在MQL5代码库免费下载MetaTrader 5的&#x27;Tuyul GAP&#x27; (&#x27;zvickyhac&#x27;)EA, 2025.07.12"
+ },
+ {
+  "plat": "mt5",
+  "id": "19402",
+  "title": "Spreader 2",
+  "downloads": 2232,
+  "files": [
+   "src5/19402_Spreader_2.mq5"
+  ],
+  "desc": "两种货币对的智能交易系统 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Spreader 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "16741",
+  "title": "RobotPowerM5 meta4V12",
+  "downloads": 2210,
+  "files": [
+   "src5/16741_RobotPowerM5_meta4V12.mq5"
+  ],
+  "desc": "在第一个柱分析 iBullsPower 和 iBearsPower 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RobotPowerM5 meta4V12&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "17511",
+  "title": "Rabbit3",
+  "downloads": 2191,
+  "files": [
+   "src5/17511_Rabbit3.mq5"
+  ],
+  "desc": "策略使用两条移动平均线指标 (不同周期的 MA), 商品通道指数 (CCI) 和威廉姆斯的百分比范围 (%R)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Rabbit3&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17562",
+  "title": "Get trend",
+  "downloads": 2187,
+  "files": [
+   "src5/17562_Get_trend.mq5"
+  ],
+  "desc": "短期趋势。两个 iMA 指标, 一个 iStochastic 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Get trend&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "20000",
+  "title": "N Candles v6",
+  "downloads": 2159,
+  "files": [
+   "src5/20000_N_Candles_v6.mq5"
+  ],
+  "desc": "智能交易系统搜索 N 个处于窄带内的蜡烛条。 它在牛市蜡烛条时买入，并在熊市蜡烛条时卖出。 已考虑到帐户类型，即是否为净持或对冲。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;N Candles v6&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "57157",
+  "title": "基于 2 个 MA 的指标",
+  "downloads": 2123,
+  "files": [
+   "src5/57157_atrTrader.mq5"
+  ],
+  "desc": "大家下午好）第一次发布我的代码！！！ - 在MQL5代码库免费下载MetaTrader 5的&#x27;基于 2 个 MA 的指标&#x27; (&#x27;Korollkov&#x27;)EA, 2025.06.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "12442",
+  "title": "回到未来",
+  "downloads": 2120,
+  "files": [
+   "src5/12442_backtothefuture.mq5"
+  ],
+  "desc": "使用监管分析基本面。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;回到未来&#x27; (&#x27;1987pavlov&#x27;)EA, 2015.04.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "19048",
+  "title": "Carbophos",
+  "downloads": 2074,
+  "files": [
+   "src5/19048_Carbophos.mq5"
+  ],
+  "desc": "本EA交易设置一个限价卖出和限价买入挂单的网格。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Carbophos&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "21311",
+  "title": "Urdala_Trol",
+  "downloads": 2061,
+  "files": [
+   "src5/21311_Urdala_Trol.mq5"
+  ],
+  "desc": "EA 在两个方向上执行初始开仓。 然后它试图将剩下的一侧拉回盈利。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Urdala_Trol&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "22613",
+  "title": "AO 执行者",
+  "downloads": 2028,
+  "files": [
+   "src5/22613_Executor_AO.mq5"
+  ],
+  "desc": "基于 iAO 的智能交易系统（Awesome Oscillator 动量震荡器，AO） - 在MQL5代码库免费下载MetaTrader 5的&#x27;AO 执行者&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.12.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "22609",
+  "title": "VR---STEALS",
+  "downloads": 1998,
+  "files": [
+   "src5/22609_VR---STEALS.mq5"
+  ],
+  "desc": "此实用工具智能交易系统使用虚拟止损和止盈。 尾随当前品种持仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;VR---STEALS&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.12.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17194",
+  "title": "打孔机(The Puncher)",
+  "downloads": 1994,
+  "files": [
+   "src5/17194_The_Puncher.mq5"
+  ],
+  "desc": "用于交易的指标: iStochastic (随机震荡指标) 和 iRSI (相对强弱指数, RSI). - 在MQL5代码库免费下载MetaTrader 5的&#x27;打孔机(The Puncher)&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "22977",
+  "title": "Secwenta",
+  "downloads": 1975,
+  "files": [
+   "src5/22977_Secwenta.mq5"
+  ],
+  "desc": "这个EA交易对连续的上升柱形和下降柱形进行计数。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Secwenta&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "17774",
+  "title": "Nevalyashka3_1",
+  "downloads": 1950,
+  "files": [
+   "src5/17774_Nevalyashka3_1.mq5"
+  ],
+  "desc": "&quot;Nevalyashka&quot; EA 交易 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Nevalyashka3_1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "14733",
+  "title": "OrderExample",
+  "downloads": 1926,
+  "files": [
+   "src5/14733_OrderExample.mq5"
+  ],
+  "desc": "智能交易系统使用 OrderSendAsync() 函数发送交易请求。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;OrderExample&#x27; (&#x27;3rjfx&#x27;)EA, 2016.12.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "21617",
+  "title": "缺口",
+  "downloads": 1894,
+  "files": [
+   "src5/21617_Gaps.mq5"
+  ],
+  "desc": "EA 等待指定时间帧内的缺口。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;缺口&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "21653",
+  "title": "OHLC 检查",
+  "downloads": 1874,
+  "files": [
+   "src5/21653_OHLC_Check.mq5"
+  ],
+  "desc": "检查交易系统: 收盘价 &gt; 开盘价 → 买入信号, 收盘价 &lt; 开盘价 → 卖出信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;OHLC 检查&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.10.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "17195",
+  "title": "Hercules A.T.C. 2006",
+  "downloads": 1852,
+  "files": [
+   "src5/17195_Hercules_A_T_C.mq5"
+  ],
+  "desc": "本EA交易根据移动平均的突破进行交易。它使用了以下指标: 两个 iMAs (移动平均, MA), iRSI(相对强弱指数, RSI) 以及两个 iEnvelopes (包络线). - 在MQL5代码库免费下载MetaTrader 5的&#x27;Hercules A.T.C. 2006&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ }
+]

@@ -1,0 +1,253 @@
+[
+ {
+  "plat": "mt5",
+  "id": "17351",
+  "title": "真实锁定剥头皮利润",
+  "downloads": 2396,
+  "files": [
+   "src5/17351_True_Scalper_Profit_Lock.mq5"
+  ],
+  "desc": "使用了两个 iMA 指标，周期数固定为 3 和 7, 并且 iRSI 指标周期数固定为 2. - 在MQL5代码库免费下载MetaTrader 5的&#x27;真实锁定剥头皮利润&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "17464",
+  "title": "5_8 MACross",
+  "downloads": 2367,
+  "files": [
+   "src5/17464_5_8_MACross.mq5"
+  ],
+  "desc": "智能交易系统依据两条 iMA (移动均线) 指标进行交易。尾随停止。TrailingStop - 在MQL5代码库免费下载MetaTrader 5的&#x27;5_8 MACross&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "20676",
+  "title": "Expotest",
+  "downloads": 2355,
+  "files": [
+   "src5/20676_Expotest.mq5"
+  ],
+  "desc": "一款基于 SAR 指标的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Expotest&#x27; (&#x27;satop&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "15224",
+  "title": "来自MasterWindows的交易面板",
+  "downloads": 2340,
+  "files": [
+   "src5/15224_panel_for_trade.mq5"
+  ],
+  "desc": "一个使用了MasterWindows库来创建交易面板的实例。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;来自MasterWindows的交易面板&#x27; (&#x27;DC2008&#x27;)EA, 2016.04.28"
+ },
+ {
+  "plat": "mt5",
+  "id": "17056",
+  "title": "EMA_WMA",
+  "downloads": 2324,
+  "files": [
+   "src5/17056_EMA_WMA.mq5"
+  ],
+  "desc": "EMA_WMA - 用于 MetaTrader 5 的智能交易系统。两条 iMA (MA) 的交汇。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EMA_WMA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17030",
+  "title": "ADX 系统System",
+  "downloads": 2310,
+  "files": [
+   "src5/17030_ADX_System.mq5"
+  ],
+  "desc": "基于 iADX (平均方向移动指数) 指标信号的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ADX 系统System&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17339",
+  "title": "Waddah Attar Win",
+  "downloads": 2287,
+  "files": [
+   "src5/17339_Waddah_Attar_Win.mq5"
+  ],
+  "desc": "限价买入 (BuyLimit) 和限价卖出 (SellLimit) 订单。使用 OnTradeTransaction()。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Waddah Attar Win&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "21394",
+  "title": "MostasHaR15 Pivot",
+  "downloads": 2228,
+  "files": [
+   "src5/21394_MostasHaR15_Pivot.mq5"
+  ],
+  "desc": "EA 使用以下指标: iADX (平均方向移动指数，ADX)，两条 iMA (移动平均线，MA) - 一条指标为收盘价，另一条指标为开盘价，iOsMA (振荡移动平均线，OsMA)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MostasHaR15 Pivot&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "68602",
+  "title": "VR Locker Lite - 基于正向锁的交易策略",
+  "downloads": 2202,
+  "files": [
+   "src5/68602_VR_locker_Lite.mq5"
+  ],
+  "desc": "通过正向锁进行操作，交易机器人创建一个正向锁，交易者自行决定如何处理它。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;VR Locker Lite - 基于正向锁的交易策略&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.01.26"
+ },
+ {
+  "plat": "mt5",
+  "id": "18609",
+  "title": "N Candles v4",
+  "downloads": 2190,
+  "files": [
+   "src5/18609_N_Candles_v4.mq5"
+  ],
+  "desc": "本EA交易搜索连续N个相同方向的烛形，它会在连续上升的烛形时买入，而在下跌烛形时卖出。考虑到了账户的类型，也就是它是单边账户还是锁仓账户。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;N Candles v4&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "20087",
+  "title": "开仓时间 2",
+  "downloads": 2186,
+  "files": [
+   "src5/20087_OpenTime_2.mq5"
+  ],
+  "desc": "智能交易系统在两个时间间隔内开仓。 交易在指定时间平仓。 尾随停止。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;开仓时间 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "20585",
+  "title": "十字星箭头",
+  "downloads": 2146,
+  "files": [
+   "src5/20585_Doji_Arrows.mq5"
+  ],
+  "desc": "一款基于十字星形态的 EA。 持仓尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;十字星箭头&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "14084",
+  "title": "EA_SimpleTPSLpanel",
+  "downloads": 2123,
+  "files": [
+   "src5/14084_ea_tpslpanel.mq5"
+  ],
+  "desc": "用于 MetaTrader 5 的简单止盈/止损面板。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA_SimpleTPSLpanel&#x27; (&#x27;SearchSurf&#x27;)EA, 2015.12.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "20879",
+  "title": "前根蜡烛突破",
+  "downloads": 2118,
+  "files": [
+   "src5/20879_Previous_Candle_Breakdown.mq5"
+  ],
+  "desc": "智能交易系统 &quot;前根蜡烛突破&quot;。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;前根蜡烛突破&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "20824",
+  "title": "执行者蜡烛",
+  "downloads": 2073,
+  "files": [
+   "src5/20824_Executor_Candles.mq5"
+  ],
+  "desc": "依据若干烛条形态进行交易。 可分别为买入和卖出设置止盈，止损和尾随级别。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;执行者蜡烛&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "19207",
+  "title": "e-Skoch 挂单",
+  "downloads": 2059,
+  "files": [
+   "src5/19207_e-Skoch_pending_orders.mq5"
+  ],
+  "desc": "操作挂单 (止损买入和止损卖出)，监控点差百分比。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;e-Skoch 挂单&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "19498",
+  "title": "日线级突破点",
+  "downloads": 2014,
+  "files": [
+   "src5/19498_Daily_BreakPoint.mq5"
+  ],
+  "desc": "日线级柱线突破策略。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;日线级突破点&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "21774",
+  "title": "Nextbar",
+  "downloads": 1998,
+  "files": [
+   "src5/21774_Nextbar.mq5"
+  ],
+  "desc": "此智能交易系统不使用任何指标。 它仅应用 #1 柱线和指定装修按的收盘价分析。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Nextbar&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.10.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "14235",
+  "title": "最后价格",
+  "downloads": 1992,
+  "files": [
+   "src5/14235_lastprice.mq5"
+  ],
+  "desc": "一款剥头皮, 依据最后一笔成交的方向进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;最后价格&#x27; (&#x27;1987pavlov&#x27;)EA, 2015.12.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "17066",
+  "title": "价格回滚",
+  "downloads": 1974,
+  "files": [
+   "src5/17066_Price_Rollback.mq5"
+  ],
+  "desc": "一款逆向交易系统，仅从周四到周五交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;价格回滚&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "17564",
+  "title": "MoneyRain",
+  "downloads": 1942,
+  "files": [
+   "src5/17564_MoneyRain.mq5"
+  ],
+  "desc": "这个EA交易在前面有亏损交易的时候，会增加每个获利交易的手数大小。马丁格尔 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MoneyRain&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "73711",
+  "title": "Universal Breakout Study",
+  "downloads": 1925,
+  "files": [
+   "src5/73711_CBoxSession.mqh",
+   "src5/73711_Universal_Breakout_Study.mq5"
+  ],
+  "desc": "Universal Breakout Study 是一款专为 MetaTrader 5 设计的、以研究为导向的专家顾问，旨在分析和优化区间突破策略。它提供了灵活的参数测试、快速的优化功能，以及一个结构化的框架，用于利用历史数据和前瞻性测试来验证交易思路。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Universal Breakout Study&#x27; (&#x27;dj_ermoloff&#x27;)EA, 2026.07.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "18066",
+  "title": "摩斯代码",
+  "downloads": 1882,
+  "files": [
+   "src5/18066_Morse_code.mq5"
+  ],
+  "desc": "根据预先设置的烛形组合(模式)进行交易，烛形使用&quot;1&quot;(上升)和&quot;0&quot;(下降)来标记。获利，止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;摩斯代码&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.06.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "21147",
+  "title": "蜡烛阴影 v1",
+  "downloads": 1873,
+  "files": [
+   "src5/21147_Candle_shadows_v1.mq5"
+  ],
+  "desc": "分析蜡烛大小和阴影。 在 OnTradeTransaction 中能够截获开仓 (DEAL_ENTRY_IN) 和平仓 (DEAL_ENTRY_OUT)，以及由止损平仓 (DEAL_REASON_SL) 等事件。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;蜡烛阴影 v1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "20495",
+  "title": "ChannelEA2",
+  "downloads": 1850,
+  "files": [
+   "src5/20495_ChannelEA2.mq5"
+  ],
+  "desc": "ChannelEA2 - 在通道中工作的智能交易系统，使用挂单止损订单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ChannelEA2&#x27; (&#x27;Scriptor&#x27;)EA, 2018.06.20"
+ }
+]
