@@ -1,0 +1,206 @@
+[
+ {
+  "plat": "mt5",
+  "id": "17002",
+  "title": "大师观念 3",
+  "downloads": 1285,
+  "files": [
+   "src5/17002_The_MasterMind_3.mq5"
+  ],
+  "desc": "智能交易系统处理四条来自不同均化周期的 iWPR 指标的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;大师观念 3&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "48267",
+  "title": "可点击按钮示例（关闭所有位置）",
+  "downloads": 1221,
+  "files": [
+   "src5/48267_EtridButtonExcemple.mq5"
+  ],
+  "desc": "为顾问添加按钮的示例。 在此示例中，实现了一个按钮，用于关闭所有工具的所有有效仓位。 除按钮事件处理功能外，还实现了关闭相对于符号名称的仓位和计算相对于符号名称的仓位数量的方法。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;可点击按钮示例（关闭所有位置）&#x27; (&#x27;Etrid&#x27;)EA, 2025.12.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "16726",
+  "title": "MasterMind 2",
+  "downloads": 1196,
+  "files": [
+   "src5/16726_The_MasterMind_2.mq5"
+  ],
+  "desc": "从两个指标接收数据: iStochastic 和 iWPR. - 在MQL5代码库免费下载MetaTrader 5的&#x27;MasterMind 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "21341",
+  "title": "Exp_GStopLoss_Tm",
+  "downloads": 1173,
+  "files": [
+   "src5/21341_Exp_GStopLoss_Tm.mq5"
+  ],
+  "desc": "一款负责平仓的智能交易系统，在这些情况下运行: 所有持仓的总亏损超过输入中指定的止损级别，或者所有持仓超出设置中指定的时间间隔而需要平仓 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_GStopLoss_Tm&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "16867",
+  "title": "Exp_WPR",
+  "downloads": 1153,
+  "files": [
+   "src5/16867_Exp_WPR.mq5",
+   "src5/16867_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 WPR 的最简单的 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_WPR&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "19931",
+  "title": "RndTrade",
+  "downloads": 1128,
+  "files": [
+   "src5/19931_RndTrade.mq5"
+  ],
+  "desc": "每隔一定时间随机开启仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RndTrade&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "20629",
+  "title": "Exp_Sar_Tm_Plus",
+  "downloads": 1112,
+  "files": [
+   "src5/20629_Exp_Sar_Tm_Plus.mq5",
+   "src5/20629_TradeAlgorithms.mqh"
+  ],
+  "desc": "一款基于抛物线停止和反转系统指标信号的交易系统，可以设置一个固定的持仓时间。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Sar_Tm_Plus&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "16831",
+  "title": "Exp_ReOpenPositions",
+  "downloads": 1062,
+  "files": [
+   "src5/16831_Exp_ReOpenPositions.mq5",
+   "src5/16831_TradeAlgorithms.mqh"
+  ],
+  "desc": "本 EA 交易在仓位的利润点数超过 EA 输入参数中指定的固定阈值时会加仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ReOpenPositions&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "75690",
+  "title": "Trade Manager Panel Simple Interactive Chart Trading Tool with Risk Management for MT5",
+  "downloads": 1014,
+  "files": [
+   "src5/75690_Trade_Manager.mq5"
+  ],
+  "desc": "一个简单的 MQL5 交易管理面板，支持拖放绘制图表线、基于风险百分比的动态手数设定、ATR/点数止损模式，以及实时浮动盈亏监控。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Trade Manager Panel Simple Interactive Chart Trading Tool with Risk Management for MT5&#x27; (&#x27;Arju0612_&#x27;)EA, 2026.09.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "74208",
+  "title": "EA资金管理",
+  "downloads": 962,
+  "files": [
+   "src5/74208_EA_Money_Management.mq5",
+   "src5/74208_FosterStewartCriterion.mqh"
+  ],
+  "desc": "基于趋势指标构建的简单指标 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA资金管理&#x27; (&#x27;Aleksej1966&#x27;)EA, 2026.07.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "77180",
+  "title": "EMA 跨周期短线交易策略 M15（XAUUSD，WIB时段过滤器）",
+  "downloads": 913,
+  "files": [
+   "src5/77180_EMA_Cross_Scalper_M15.mq5"
+  ],
+  "desc": "适用于XAUUSD的M15周期EMA(10)×EMA(30)短线交易策略，带雅加达交易时段过滤器。教学示例：固定手数，止损/止盈以点为单位，最多1个仓位，点差过滤器。基于100%真实行情数据进行测试。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EMA 跨周期短线交易策略 M15（XAUUSD，WIB时段过滤器）&#x27; (&#x27;boosandr&#x27;)EA, 2026.10.10"
+ },
+ {
+  "plat": "mt5",
+  "id": "76333",
+  "title": "AAPL cfd - ORB strategy",
+  "downloads": 859,
+  "files": [
+   "src5/76333_AAPL_Pro.mq5"
+  ],
+  "desc": "在AAPL差价合约交易中运用ORB策略 - 在MQL5代码库免费下载MetaTrader 5的&#x27;AAPL cfd - ORB strategy&#x27; (&#x27;andrewmagar&#x27;)EA, 2026.09.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "77234",
+  "title": "GDS Renko ADX Demo EA",
+  "downloads": 790,
+  "files": [
+   "src5/77234_GDS_Renko_ADX_Demo.mq5"
+  ],
+  "desc": "一个小型教学型专家顾问，演示如何直接从已形成的经典Renko砖块中计算出怀尔德的ADX和方向性运动指标。&#xD;&#xA;&#xD;&#xA;该EA在内部基于买价（BID）报价构建固定大小的Renko砖块。无需离线图表、自定义符号、DLL文件或外部指标。&#x2B;DI、-DI和ADX仅在Renko砖块形成后才会更新。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;GDS Renko ADX Demo EA&#x27; (&#x27;gavaav&#x27;)EA, 2026.10.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "76534",
+  "title": "Interactive On-Chart Risk Management and Execution Panel",
+  "downloads": 716,
+  "files": [
+   "src5/76534_RiskDashboardPanel.mq5"
+  ],
+  "desc": "一款专为手工交易者和量化开发者设计的MetaTrader 5交互式图形用户界面（GUI）面板。它可根据账户权益的精确风险比例自动进行动态仓位管理，具备一键下单（买入/卖出）、即时止损、平仓所有头寸功能，以及持续的实时追踪止损管理。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Interactive On-Chart Risk Management and Execution Panel&#x27; (&#x27;jojoale&#x27;)EA, 2026.09.24"
+ },
+ {
+  "plat": "mt5",
+  "id": "78537",
+  "title": "黄金（XAUUSD）H4突破回测自动交易策略",
+  "downloads": 696,
+  "files": [
+   "src5/78537_H4BreakoutRetest_XAU.mq5"
+  ],
+  "desc": "Gold EA：突破首根H4蜡烛并经回测确认，设定固定比例的止损和目标价，基于风险的仓位大小及回撤保护。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;黄金（XAUUSD）H4突破回测自动交易策略&#x27; (&#x27;fratomo69&#x27;)EA, 2026.11.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "78027",
+  "title": "87.8 Percent from 2021 to YTD at 8.5 Percent MaxDD. The Nikkei EA That Only Buys When Volume Is Quiet",
+  "downloads": 646,
+  "files": [
+   "src5/78027_Jpn225_quietdrift.mq5"
+  ],
+  "desc": "一款适用于M15周期的免费、完全开源的JPN225（日经225）自动交易策略。当价格呈上行趋势、动能未过度扩张且成交量清淡时买入。 2022年至2026年的回测结果：盈利因子1.68，年化收益率&#x2B;18.5%，通过了15次压力测试。17:00前持平。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;87.8 Percent from 2021 to YTD at 8.5 Percent MaxDD. The Nikkei EA That Only Buys When Volume Is Quiet&#x27; (&#x27;tomekforszpania&#x27;)"
+ },
+ {
+  "plat": "mt5",
+  "id": "76999",
+  "title": "Safe Risk Manager EA - Daily Loss, Break-Even and Trailing Stop",
+  "downloads": 564,
+  "files": [
+   "src5/76999_SafeRiskManagerEA.mq5"
+  ],
+  "desc": "用于MT5对冲账户的培训交易面板，具备风险控制、点差保护、持久的每日亏损锁定、盈亏平衡和追踪止损功能。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Safe Risk Manager EA - Daily Loss, Break-Even and Trailing Stop&#x27; (&#x27;24024688&#x27;)EA, 2026.10.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "77748",
+  "title": "ZoneUS30 — US30中的反转与对您有利的掉期",
+  "downloads": 495,
+  "files": [
+   "src5/77748_ZoneUS30.mq5"
+  ],
+  "desc": "ZoneUS30 是一款简单的 US30 专家顾问，专注于价格上涨后出现的做空机会。&#xD;&#xA;&#xD;&#xA;该策略将均值回归概念与套利交易理念相结合：当空头头寸获得正的隔夜掉期收益时，该EA既能从价格回调中获利，又能从长期持仓中获益。&#xA;&#xA;本策略专为US30设计，仅供实验和教育用途。逆势交易存在重大风险，尤其是使用大仓位时。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ZoneUS30 — US30中的反转与对您有利的掉期&#x27; (&#x27;isaaccarv100&#x27;)EA, 2026.10.28"
+ },
+ {
+  "plat": "mt5",
+  "id": "77538",
+  "title": "一键交易管理器——基于风险的手数设置，一键完成入场、止损和止盈",
+  "downloads": 410,
+  "files": [
+   "src5/77538_OneClickTradeManager.mq5"
+  ],
+  "desc": "根据您的风险比例和止损距离计算出交易手数，然后在已设置止损和止盈的情况下开仓。绝不会自行进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;一键交易管理器——基于风险的手数设置，一键完成入场、止损和止盈&#x27; (&#x27;amul1&#x27;)EA, 2026.10.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "78243",
+  "title": "Prop Firm Equity Guard - Daily Loss Limit and Max Drawdown Protection",
+  "downloads": 318,
+  "files": [
+   "src5/78243_PropFirmEquityGuard.mq5"
+  ],
+  "desc": "当达到每日亏损限额、最大亏损或盈利目标时，将平仓所有交易并阻止新交易。专为自营交易公司挑战而设计。支持手动交易及任何其他自动交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Prop Firm Equity Guard - Daily Loss Limit and Max Drawdown Protection&#x27; (&#x27;shanawazm&#x27;)EA, 2026.11.10"
+ }
+]
