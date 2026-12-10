@@ -1,0 +1,58 @@
+{
+ "study": "第十轮事先登记：价格行为（SMC 和 K 线形态）",
+ "threshold_t": 3.3,
+ "registered": 6,
+ "failed": 6,
+ "cumulative_registered": 51,
+ "data": "Binance Vision (data.binance.vision), CC BY-NC-SA 4.0",
+ "entries": [
+  {
+   "no": 54,
+   "id": "P1",
+   "name": "扫前低（前高）后收回",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/54_P1_liquidity_sweep.md"
+  },
+  {
+   "no": 55,
+   "id": "P2",
+   "name": "前低下方挂单接针",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/55_P2_limit_below_swing_low.md"
+  },
+  {
+   "no": 56,
+   "id": "P3",
+   "name": "FVG 回踩",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/56_P3_fair_value_gap.md"
+  },
+  {
+   "no": 57,
+   "id": "P4",
+   "name": "订单块回踩",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/57_P4_order_block.md"
+  },
+  {
+   "no": 58,
+   "id": "P5",
+   "name": "锤子线、射击之星",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/58_P5_pin_bar.md"
+  },
+  {
+   "no": 59,
+   "id": "P6",
+   "name": "吞没形态",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/59_P6_engulfing.md"
+  }
+ ]
+}
