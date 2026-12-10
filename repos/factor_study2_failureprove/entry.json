@@ -1,0 +1,52 @@
+{
+ "study": "第二轮事先登记的 5 个候选",
+ "data_end": "2026-11-25",
+ "cost_per_side": 0.001,
+ "split": "2024-01-01",
+ "threshold_t": 3.1,
+ "registered": 5,
+ "failed": 5,
+ "cumulative_registered": 19,
+ "entries": [
+  {
+   "no": 25,
+   "id": "N1",
+   "name": "新上线永续做空（上线第 7–90 天）",
+   "verdict": "失败",
+   "conclusion": "确认失败（新币会跌，但做空不赚钱）",
+   "report": "reports/25_N1_new_listing_short_7_90.md"
+  },
+  {
+   "no": 26,
+   "id": "N2",
+   "name": "上线第 91–365 天做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（牛市里被逼空）",
+   "report": "reports/26_N2_new_listing_short_91_365.md"
+  },
+  {
+   "no": 27,
+   "id": "P1",
+   "name": "散户多空账户比（反向）",
+   "verdict": "失败",
+   "conclusion": "确认失败（样本外反转）",
+   "report": "reports/27_P1_retail_ls_ratio.md"
+  },
+  {
+   "no": 28,
+   "id": "P2",
+   "name": "大户持仓多空比（跟随）",
+   "verdict": "失败",
+   "conclusion": "确认失败（跟着大户反而亏）",
+   "report": "reports/28_P2_top_trader_ratio.md"
+  },
+  {
+   "no": 29,
+   "id": "P3",
+   "name": "持仓量增速（反向）",
+   "verdict": "失败",
+   "conclusion": "确认失败（方向相反）",
+   "report": "reports/29_P3_oi_growth.md"
+  }
+ ]
+}
