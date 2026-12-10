@@ -1,0 +1,33 @@
+{
+ "study": "第七轮事先登记：日历和时段",
+ "threshold_t": 3.2,
+ "registered": 3,
+ "failed": 3,
+ "cumulative_registered": 36,
+ "entries": [
+  {
+   "no": 38,
+   "id": "G1",
+   "name": "CME 缺口回补",
+   "verdict": "失败",
+   "conclusion": "确认失败（高胜率陷阱）",
+   "report": "reports/38_G1_cme_gap.md"
+  },
+  {
+   "no": 39,
+   "id": "F1",
+   "name": "议息前 24 小时做多",
+   "verdict": "失败",
+   "conclusion": "确认失败（只有 2020 年有效）",
+   "report": "reports/39_F1_pre_fomc.md"
+  },
+  {
+   "no": 40,
+   "id": "T1",
+   "name": "每天 21 点到 23 点做多",
+   "verdict": "失败",
+   "conclusion": "确认失败（被手续费吃光）",
+   "report": "reports/40_T1_hours_21_23.md"
+  }
+ ]
+}
