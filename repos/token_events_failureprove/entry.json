@@ -1,0 +1,54 @@
+{
+ "study": "第六轮事先登记：事件类",
+ "threshold_t": 3.2,
+ "registered": 5,
+ "failed": 5,
+ "cumulative_registered": 33,
+ "entries": [
+  {
+   "no": 41,
+   "id": "U1",
+   "name": "解锁前做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（不显著，挑日子没有用）",
+   "report": "reports/41_U1_short_before_unlock.md",
+   "reproducible_from_repo": false
+  },
+  {
+   "no": 42,
+   "id": "U2",
+   "name": "解锁后做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（前段是亏的）",
+   "report": "reports/42_U2_short_after_unlock.md",
+   "reproducible_from_repo": false
+  },
+  {
+   "no": 43,
+   "id": "U3",
+   "name": "稀释多空",
+   "verdict": "失败",
+   "conclusion": "确认失败（不显著）",
+   "report": "reports/43_U3_dilution_long_short.md",
+   "reproducible_from_repo": false
+  },
+  {
+   "no": 44,
+   "id": "D1",
+   "name": "下架公告后做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（样本不足，放宽后亏损）",
+   "report": "reports/44_D1_short_after_delist_notice.md",
+   "reproducible_from_repo": true
+  },
+  {
+   "no": 45,
+   "id": "M1",
+   "name": "观察标签后做空",
+   "verdict": "失败",
+   "conclusion": "确认失败（消息当天就消化完了）",
+   "report": "reports/45_M1_short_after_monitoring_tag.md",
+   "reproducible_from_repo": true
+  }
+ ]
+}

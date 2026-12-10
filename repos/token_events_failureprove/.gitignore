@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+raw_px/
+# DefiLlama 的数据不随仓库分发（它的使用条款不允许转载）
+data/unlocks.json.gz
+data/llama_price_check.csv
