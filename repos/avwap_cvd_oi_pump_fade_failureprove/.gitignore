@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/h1/
+data/m15/
+data/funding/
+data/d1/
+data/metrics/
+data/m1/
