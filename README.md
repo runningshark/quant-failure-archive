@@ -368,6 +368,13 @@
 | 407 | SMC · MQL5 文章 16340：顺趋势订单块回踩，且已从最近 20 根高点回撤 61.8% 才进场，止损区域外 0.2 ATR、止盈 2R，BTC/ETH/SOL/BNB/XRP/DOGE 永续 1 小时（1 分钟判先后）2020-01 到 2026-11 | **确认失败**（显著为负） | 5,827 笔，每笔净 −0.161R（t = −7.64） | [mql5_smc_ob_fvg_bos_failureprove · r117](https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove/tree/master/r117/) |
 | 408 | SMC · 同上，顺趋势公允价值缺口一形成就在中点挂限价单 | **确认失败**（显著为负） | 31,629 笔，每笔净 −0.231R（t = −20.36） | [mql5_smc_ob_fvg_bos_failureprove · r117](https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove/tree/master/r117/) |
 | 409 | SMC · 同上，收盘越过最近摆动高点（低点）就追，止损在最近摆动低点（高点）外 | **确认失败**（为负） | 24,088 笔，每笔净 −0.017R（t = −1.05） | [mql5_smc_ob_fvg_bos_failureprove · r117](https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove/tree/master/r117/) |
+| 410 | MQL5 代码库 EA · DayTrading（下载 51,660）：抛物线翻转 + 动量 + MACD + 随机指标同时满足进场，止盈 20 点、无止损、移动止损 15 点，1 小时（1 分钟判先后），BTC/ETH/SOL/BNB/XRP/DOGE 永续 2020-01 到 2026-11，点数按 ATR 换算，来回 0.14% | **确认失败**（为负） | 601 笔，每笔净 −1.31%（t = −1.09） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
+| 411 | MQL5 代码库 EA · EMA CROSS（下载 38,988）：EMA5/EMA60 交叉（源码实际反着做），止损 30 点、止盈 20 点，同上 | **确认失败**（显著为负） | 7,537 笔，每笔净 −0.18%（t = −4.15） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
+| 412 | MQL5 代码库 EA · MACD Sample（官方样例，下载 32,830）：零轴下方金叉且 EMA26 上升做多（反之做空），止盈 50 点、移动止损 30 点，同上 | **确认失败**（为负） | 1,957 笔，每笔净 −0.71%（t = −2.22） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
+| 413 | MQL5 代码库 EA · Moving Average（官方样例，下载 31,870）：K 线穿过右移 6 根的 SMA12 进场、反穿平仓，同上 | **确认失败**（为负） | 29,039 笔，每笔净 −0.05%（t = −1.44） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
+| 414 | MQL5 代码库 EA · PROphet（下载 26,113）：前三根 5 分钟高低点加权组合 > 0、服务器 10–18 点开仓 19 点平，5 分钟，同上 | **确认失败**（显著为负） | 15,242 笔，每笔净 −0.11%（t = −4.36） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
+| 415 | MQL5 代码库 EA · ADX System（下载 23,449）：ADX 上升时 +DI/−DI 上穿 ADX，止损 30 点、止盈 100 点，同上 | **确认失败**（为负） | 4,594 笔，每笔净 −0.10%（t = −0.94） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
+| 416 | MQL5 代码库 EA · MA2CCI（下载 22,435）：SMA4/8 交叉且 CCI(4) 同时过零，止损 1 倍 ATR(4)，反向交叉平仓，同上 | **确认失败**（为负） | 4,976 笔，每笔净 −0.07%（t = −1.93） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3351,6 +3358,16 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove
 cd mql5_smc_ob_fvg_bos_failureprove
+py verify.py
+```
+
+### 410–416 · 第一百一十八轮：MQL5 MT4 代码库下载最多的 EA
+
+把 MQL5 中文站 MT4 代码库 EA 分类的 378 个全部抓下来，按下载次数从高往低读源码，留下规则写死、用标准指标、一次一单、不加倍加仓的，照源码搬到币安永续上。这些 EA 原本是给欧元美元写的，点数统一换成 ATR 倍数（1 小时 1 点 = ATR14÷12，5 分钟 ÷3.5），服务器时间按 GMT+2。7 个全部扣费后为负，没有一个接近门槛 3.89。DayTrading 胜率 82.5% 却每笔亏 1.31%：没有止损，偶尔一笔亏光前面所有。Moving Average、PROphet、MA2CCI 费前有 0.03–0.09%，扣掉 0.14% 来回费用就没了。
+
+```bash
+git clone https://github.com/runningshark/mql5_codebase_top_ea_failureprove
+cd mql5_codebase_top_ea_failureprove
 py verify.py
 ```
 
