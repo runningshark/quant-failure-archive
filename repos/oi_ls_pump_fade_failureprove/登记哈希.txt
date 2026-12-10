@@ -1,0 +1,4 @@
+7b4d261228e9fc124be6c601416f73e7fc8392b44ffc41e07139f4ba3f3b208c  事先登记_第二十五轮.md
+3652883f99b307c5be6e7c4fbe4b6c4c0d82c6dd0624ad7268117d03e75ac04d  run25.py
+93e1bd1fd79f7c12f5a963bff3bda2719e8dad4d353e80be079729c144483c5b  metrics25.py
+（公开仓库里的 run25.py 和研究时用的只差一行：第二十四轮代码所在的目录改成本仓库自己。第二十四轮的 events24.py、run24.py、signals24.py、dl_stage1.py、dl_stage2.py 原样放在这里，SHA-256 见第 124 条的仓库。）
