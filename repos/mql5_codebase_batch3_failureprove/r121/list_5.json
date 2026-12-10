@@ -1,0 +1,255 @@
+[
+ {
+  "plat": "mt4",
+  "id": "7711",
+  "title": "Bad Orders",
+  "downloads": 9912,
+  "files": [
+   "src4/7711_Badorders.mq4"
+  ],
+  "desc": "智能交易 BadOrders。简单实用的智能交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Bad Orders&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "9073",
+  "title": "exp_Amstell-SL",
+  "downloads": 9761,
+  "files": [
+   "src4/9073_exp_Amstell-SL.mq4"
+  ],
+  "desc": "exp_Amstell-SL - 在MQL5代码库免费下载MetaTrader 4的&#x27;exp_Amstell-SL&#x27; (&#x27;satop&#x27;)EA, 2009.08.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "9500",
+  "title": "Dodgy Backtest Example",
+  "downloads": 9595,
+  "files": [
+   "src4/9500__GrailExpertMAV1_0.mq4"
+  ],
+  "desc": "Expert shows how Backtest results are unreliable when you open and close an order on the same bar. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Dodgy Backtest Example&#x27; (&#x27;systrad5&#x27;)EA, 2006.09.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "20881",
+  "title": "随机振荡器 EA",
+  "downloads": 9223,
+  "files": [
+   "src5/20881_EA_Stochastic.mq5"
+  ],
+  "desc": "基于指标 iStochastic (随机振荡器，随机指标) 进行交易。 可启用/禁用持仓的止损, 止盈, 和尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;随机振荡器 EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "8147",
+  "title": "杀虫剂",
+  "downloads": 9134,
+  "files": [
+   "src4/8147_81utqma6xlaf82y6.mq4"
+  ],
+  "desc": "无指标系统。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;杀虫剂&#x27; (&#x27;z_e_e_d&#x27;)EA, 2008.05.28"
+ },
+ {
+  "plat": "mt4",
+  "id": "8518",
+  "title": "与昨日趋势相反 一天二十个点",
+  "downloads": 8958,
+  "files": [
+   "src4/8518_20pipsOnceADayOppositeLastNHourTrend.mq4"
+  ],
+  "desc": "与&quot;昨日趋势&quot;相反, 一天10点的EA的加强版 - 在MQL5代码库免费下载MetaTrader 4的&#x27;与昨日趋势相反 一天二十个点&#x27; (&#x27;navodar&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8192",
+  "title": "Kloss_",
+  "downloads": 8711,
+  "files": [
+   "src4/8192_Kloss_.mq4"
+  ],
+  "desc": "适用于前不久智能交易Kloss优化。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Kloss_&#x27; (&#x27;TheXpert&#x27;)EA, 2008.06.20"
+ },
+ {
+  "plat": "mt4",
+  "id": "8573",
+  "title": "汇率规律性策略",
+  "downloads": 8523,
+  "files": [
+   "src4/8573_qxzmgtewn886fn6arbfeblujyj2.mq4"
+  ],
+  "desc": "两个定单放置在指定的时间 - 在MQL5代码库免费下载MetaTrader 4的&#x27;汇率规律性策略&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.11.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "7658",
+  "title": "Binario",
+  "downloads": 8196,
+  "files": [
+   "src4/7658_Binario_3.mq4"
+  ],
+  "desc": "Binario 不是一个交易系统，而是个交易思路。它包含了在突破时进场并追随趋势。建议的方法可以用于所有的时段。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Binario&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "15848",
+  "title": "通用尾随停止",
+  "downloads": 7757,
+  "files": [
+   "src5/15848_cm_universal_trailing_stop_hedge.mq5"
+  ],
+  "desc": "此智能交易程序即可工作于单一持仓的正常模式, 也可工作于多持仓的对冲模式。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;通用尾随停止&#x27; (&#x27;cmillion&#x27;)EA, 2016.07.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "220",
+  "title": "eInTradePanel",
+  "downloads": 7609,
+  "files": [
+   "src5/220_cintegertradepanel_2.mqh",
+   "src5/220_eintradepanel_2.mq5"
+  ],
+  "desc": "这个 eInTradePanel 是一款用于手工交易的面板, 它有一些有用的功能。它需要最小的图表空间。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;eInTradePanel&#x27; (&#x27;Integer&#x27;)EA, 2014.01.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "7882",
+  "title": "ichimok2005",
+  "downloads": 7511,
+  "files": [
+   "src4/7882_ichimok2005.mq4"
+  ],
+  "desc": "智能交易ichimok2005.使用指标 Ichimoku. - 在MQL5代码库免费下载MetaTrader 4的&#x27;ichimok2005&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7772",
+  "title": "Trend Me Leave Me",
+  "downloads": 7409,
+  "files": [
+   "src4/7772_Trendcapture.mq4"
+  ],
+  "desc": "智能Trend Me Leave Me. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Trend Me Leave Me&#x27; (&#x27;Scriptor&#x27;)EA, 2008.01.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "8134",
+  "title": "BHS system",
+  "downloads": 7226,
+  "files": [
+   "src4/8134_HBS_system.mq4"
+  ],
+  "desc": "&quot;圆形&quot;数字上的系统 - 在MQL5代码库免费下载MetaTrader 4的&#x27;BHS system&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "159",
+  "title": "真正随机的机器人",
+  "downloads": 7076,
+  "files": [
+   "src5/159_gurooex01.mq5"
+  ],
+  "desc": "这个机器人使用随机数生成器模拟以投硬币的方式决定每个交易的方向. 它提供了一个使用面向对象方式编程的最简单EA交易的实例. 它也提供了使用替代入场方式的基础. - 在MQL5代码库免费下载MetaTrader 5的&#x27;真正随机的机器人&#x27; (&#x27;soulsurfer&#x27;)EA, 2014.01.24"
+ },
+ {
+  "plat": "mt5",
+  "id": "955",
+  "title": "Tandem",
+  "downloads": 6924,
+  "files": [
+   "src5/955_mymql_v2k1.mqh",
+   "src5/955_printlog.mqh",
+   "src5/955_tandem.mq5"
+  ],
+  "desc": "配对交易. 对冲. 市场中立策略. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Tandem&#x27; (&#x27;EvgeTrofi&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "275",
+  "title": "&quot;Bobsley&quot; EA",
+  "downloads": 6675,
+  "files": [
+   "src5/275_bobnaley.mq5"
+  ],
+  "desc": "该智能交易系统使用移动平均和随即震荡指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;&quot;Bobsley&quot; EA&#x27; (&#x27;AM2&#x27;)EA, 2014.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "1814",
+  "title": "MA",
+  "downloads": 6451,
+  "files": [
+   "src5/1814_ma.mq5"
+  ],
+  "desc": "一个非常简单的 EA，基于两条移动均线的交叉。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MA&#x27; (&#x27;chuk&#x27;)EA, 2015.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "14535",
+  "title": "ManualTradeOnStrategyTester",
+  "downloads": 6317,
+  "files": [
+   "src5/14535_strategytesterpracticetrade.mq5"
+  ],
+  "desc": "如何能有一种简单的方法, 让 EA 可以从外部链接手动订单命令, 并在 MetaTrader 5 策略测试器里使用它。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ManualTradeOnStrategyTester&#x27; (&#x27;SearchSurf&#x27;)EA, 2016.12.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "8936",
+  "title": "TST",
+  "downloads": 6141,
+  "files": [
+   "src4/8936_TST.mq4"
+  ],
+  "desc": "没有显示的EA交易 - 在MQL5代码库免费下载MetaTrader 4的&#x27;TST&#x27; (&#x27;satop&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7875",
+  "title": "ASC&#x2B;&#x2B;",
+  "downloads": 5955,
+  "files": [
+   "src4/7875_ASCkl.mq4"
+  ],
+  "desc": "智能交易ASC&#x2B;&#x2B;. - 在MQL5代码库免费下载MetaTrader 4的&#x27;ASC&#x2B;&#x2B;&#x27; (&#x27;Scriptor&#x27;)EA, 2008.11.09"
+ },
+ {
+  "plat": "mt4",
+  "id": "8773",
+  "title": "AIS2 交易机器人",
+  "downloads": 5899,
+  "files": [
+   "src4/8773_AIS2TR.mq4"
+  ],
+  "desc": "交易机器人 - 在MQL5代码库免费下载MetaTrader 4的&#x27;AIS2 交易机器人&#x27; (&#x27;Ais&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7828",
+  "title": "JK sinkhro",
+  "downloads": 5808,
+  "files": [
+   "src4/7828_JK_sinkhro1.mq4"
+  ],
+  "desc": "智能交易JK sinkhro. 非常简单的智能交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;JK sinkhro&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "8789",
+  "title": "AIS3 交易机器人模板",
+  "downloads": 5731,
+  "files": [
+   "src4/8789_AIS3TR.mq4"
+  ],
+  "desc": "100% 可用于交易策略集成 - 在MQL5代码库免费下载MetaTrader 4的&#x27;AIS3 交易机器人模板&#x27; (&#x27;Ais&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7692",
+  "title": "Graal-003",
+  "downloads": 5652,
+  "files": [
+   "src4/7692_Graal-003q23.mq4"
+  ],
+  "desc": "智能交易Graal-003。使用指标 iFractals。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Graal-003&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.17"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "7711",
+  "plat": "mt4",
+  "title": "Bad Orders",
+  "status": "不测",
+  "reason": "演示代码：每 tick 选第 1 单平掉再挂买入止损单，不是交易策略",
+  "func": null
+ },
+ {
+  "id": "9073",
+  "plat": "mt4",
+  "title": "exp_Amstell-SL",
+  "status": "不测",
+  "reason": "无信号，价格每逆向 10 点就再开一单同向（逆势加仓），加仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "9500",
+  "plat": "mt4",
+  "title": "Dodgy Backtest Example",
+  "status": "测",
+  "reason": "前 6 根新高后回撤 25 点、EMA14 斜率定方向的 K 线内回调进场，止盈 20 止损 50，分钟级状态机",
+  "func": "X9500"
+ },
+ {
+  "id": "20881",
+  "plat": "mt5",
+  "title": "随机振荡器 EA",
+  "status": "测",
+  "reason": "Stoch(5,3,3) 主线超卖买/超买卖，止损止盈+移动止损（多空同时成立的对冲情形不开）",
+  "func": "X20881"
+ },
+ {
+  "id": "8147",
+  "plat": "mt4",
+  "title": "杀虫剂",
+  "status": "不测",
+  "reason": "上下各 15 个挂单网格，按账户净值整体止盈止损，网格就是策略本身",
+  "func": null
+ },
+ {
+  "id": "8518",
+  "plat": "mt4",
+  "title": "与昨日趋势相反 一天二十个点",
+  "status": "不测",
+  "reason": "和已测的 8468（一天十个点）同一份逻辑、参数完全相同，重复",
+  "func": null
+ },
+ {
+  "id": "8192",
+  "plat": "mt4",
+  "title": "Kloss_",
+  "status": "测",
+  "reason": "CCI(10)/Stoch(5) 极值+收盘站上 EMA5 反转进场，反向信号平仓，同向最多 3 单",
+  "func": "X8192"
+ },
+ {
+  "id": "8573",
+  "plat": "mt4",
+  "title": "汇率规律性策略",
+  "status": "测",
+  "reason": "每天服务器 9 点开盘价 ±20 点双向止损挂单，止盈 20，服务器 2 点平仓撤单",
+  "func": "X8573"
+ },
+ {
+  "id": "7658",
+  "plat": "mt4",
+  "title": "Binario",
+  "status": "测",
+  "reason": "EMA144 高/低通道 ±25 点突破挂单，止损跟随另一条轨，多空两本账",
+  "func": "X7658"
+ },
+ {
+  "id": "15848",
+  "plat": "mt5",
+  "title": "通用尾随停止",
+  "status": "不测",
+  "reason": "纯尾随止损工具，不开仓",
+  "func": null
+ },
+ {
+  "id": "220",
+  "plat": "mt5",
+  "title": "eInTradePanel",
+  "status": "不测",
+  "reason": "手工交易面板，不自动下单",
+  "func": null
+ },
+ {
+  "id": "7882",
+  "plat": "mt4",
+  "title": "ichimok2005",
+  "status": "测",
+  "reason": "先行 B 突破+两根阳线的一目信号，信号翻转反手，止损 30 止盈 60",
+  "func": "X7882"
+ },
+ {
+  "id": "7772",
+  "plat": "mt4",
+  "title": "Trend Me Leave Me",
+  "status": "不测",
+  "reason": "和已测的 8146 TrendCapture 同一份代码（只有排版不同），重复",
+  "func": null
+ },
+ {
+  "id": "8134",
+  "plat": "mt4",
+  "title": "BHS system",
+  "status": "不测",
+  "reason": "按 EURUSD 的 0.01 绝对整数关口挂单，整数关口换到币价没有对应，只能瞎猜",
+  "func": null
+ },
+ {
+  "id": "159",
+  "plat": "mt5",
+  "title": "真正随机的机器人",
+  "status": "不测",
+  "reason": "随机数（投硬币）决定方向开单",
+  "func": null
+ },
+ {
+  "id": "955",
+  "plat": "mt5",
+  "title": "Tandem",
+  "status": "不测",
+  "reason": "两品种配对交易/对冲，多品种",
+  "func": null
+ },
+ {
+  "id": "275",
+  "plat": "mt5",
+  "title": "\"Bobsley\" EA",
+  "status": "测",
+  "reason": "SMA76 斜率+Stoch(5,收盘/收盘) 超买超卖（数组下标按字面），止损 35 止盈 70",
+  "func": "X275"
+ },
+ {
+  "id": "1814",
+  "plat": "mt5",
+  "title": "MA",
+  "status": "测",
+  "reason": "EMA57 与 LWMA3 同向连升/连降的新 K 线开盘信号，止损止盈 100，净额账户反向信号只平仓",
+  "func": "X1814"
+ },
+ {
+  "id": "14535",
+  "plat": "mt5",
+  "title": "ManualTradeOnStrategyTester",
+  "status": "不测",
+  "reason": "靠外部 buy.txt/sell.txt 文件手动下单，测试器练习工具",
+  "func": null
+ },
+ {
+  "id": "8936",
+  "plat": "mt4",
+  "title": "TST",
+  "status": "测",
+  "reason": "K 线内从高点回撤 50 点且低于开盘就买（对称卖），止损 50 止盈 10，按 5 位报价 ÷10",
+  "func": "X8936"
+ },
+ {
+  "id": "7875",
+  "plat": "mt4",
+  "title": "ASC++",
+  "status": "不测",
+  "reason": "几百行 tick 级状态计数（按分钟累加信号值），且用价格乘以价格单位的波幅，只对外汇价位成立，原意难定",
+  "func": null
+ },
+ {
+  "id": "8773",
+  "plat": "mt4",
+  "title": "AIS2 交易机器人",
+  "status": "不测",
+  "reason": "M15 突破进场但出场靠 0.5×M1 振幅移动止损，持仓以分钟计，属于分钟内剥头皮，1 分钟线模拟不可信",
+  "func": null
+ },
+ {
+  "id": "7828",
+  "plat": "mt4",
+  "title": "JK sinkhro",
+  "status": "测",
+  "reason": "服务器 21 点按前 17 根阴阳线多数逆势开单，止损 82、浮盈 36 平、移动 30",
+  "func": "X7828"
+ },
+ {
+  "id": "8789",
+  "plat": "mt4",
+  "title": "AIS3 交易机器人模板",
+  "status": "不测",
+  "reason": "交易机器人模板，策略函数是空的，不下单",
+  "func": null
+ },
+ {
+  "id": "7692",
+  "plat": "mt4",
+  "title": "Graal-003",
+  "status": "不测",
+  "reason": "要 DLL、有到期锁，挂单+多仓按总盈利整体平仓的篮子逻辑，1500 行",
+  "func": null
+ }
+]

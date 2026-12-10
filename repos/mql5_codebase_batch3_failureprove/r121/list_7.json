@@ -1,0 +1,253 @@
+[
+ {
+  "plat": "mt5",
+  "id": "103",
+  "title": "简单均线 EA",
+  "downloads": 9853,
+  "files": [
+   "src5/103_k_esimplema.mq5"
+  ],
+  "desc": "这些东西是给那些谁想要尝试测试新​​策略, 但没有任何 EA 的人。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;简单均线 EA&#x27; (&#x27;tsaktuo&#x27;)EA, 2014.01.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "8006",
+  "title": "VLT_TRADER",
+  "downloads": 9695,
+  "files": [
+   "src4/8006_VLT_TRADER.mq4"
+  ],
+  "desc": "该系统以波动压缩为基础。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;VLT_TRADER&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.09"
+ },
+ {
+  "plat": "mt4",
+  "id": "7612",
+  "title": "EURUSD breakout v0.30",
+  "downloads": 9294,
+  "files": [
+   "src4/7612_Session_breakout_v01_mbk_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易EURUSD breakout v0.30. - 在MQL5代码库免费下载MetaTrader 4的&#x27;EURUSD breakout v0.30&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "8158",
+  "title": "HarVesteR",
+  "downloads": 9169,
+  "files": [
+   "src4/8158_HarVesteR.mq4"
+  ],
+  "desc": "MACD和平均数组合。所有参量都进行了改动。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;HarVesteR&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.07.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "7690",
+  "title": "Get Rich or Die Trying GBP",
+  "downloads": 9051,
+  "files": [
+   "src4/7690_Get_rich_or_die_trying_any_gbp.mq4"
+  ],
+  "desc": "智能交易Get Rich or Die Trying GBP。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Get Rich or Die Trying GBP&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "8942",
+  "title": "ytg_Multi_Stoch",
+  "downloads": 8799,
+  "files": [
+   "src4/8942_ytg_Multi_Stoch.mq4"
+  ],
+  "desc": "基于随机振荡指标的多货币对EA交易. - 在MQL5代码库免费下载MetaTrader 4的&#x27;ytg_Multi_Stoch&#x27; (&#x27;satop&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8315",
+  "title": "х1",
+  "downloads": 8560,
+  "files": [
+   "src4/8315_qf1.mq4"
+  ],
+  "desc": "一款简单的无指标系统, 基于按照递减交易量加仓, 直至必要的盈利级别。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;х1&#x27; (&#x27;z_e_e_d&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "18487",
+  "title": "多头与空头吞噬",
+  "downloads": 8482,
+  "files": [
+   "src5/18487_Bullish_and_Bearish_Engulfing.mq5"
+  ],
+  "desc": "本 EA 根据 &quot;多头与空头吞噬&quot; 模式进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;多头与空头吞噬&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt4",
+  "id": "8056",
+  "title": "TRAYLER&#x2B;",
+  "downloads": 7805,
+  "files": [
+   "src4/8056_TRAYLERm.mq4"
+  ],
+  "desc": "建议智能交易使用追踪，在创建过程中添加 &quot;图表定单管理&quot; - 在MQL5代码库免费下载MetaTrader 4的&#x27;TRAYLER&#x2B;&#x27; (&#x27;FAQ&#x27;)EA, 2008.05.18"
+ },
+ {
+  "plat": "mt4",
+  "id": "25698",
+  "title": "震荡头皮",
+  "downloads": 7745,
+  "files": [
+   "src4/25698_MDP-Plus_2_2_3EU_1M.mq4"
+  ],
+  "desc": "这是一个针对震荡行情设计的剥头皮EA,它可以应用与常用的货币对，点差不能高出10点。它的优点是可以很快盈利，缺点是浮动亏损较大。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;震荡头皮&#x27; (&#x27;Yangou&#x27;)EA, 2019.06.01"
+ },
+ {
+  "plat": "mt4",
+  "id": "8177",
+  "title": "RndTrade",
+  "downloads": 7569,
+  "files": [
+   "src4/8177_RndTrade.mq4"
+  ],
+  "desc": "智能交易以开放仓位策略按照&quot;字儿\\背儿&quot;（硬币的正反面）尽可能获取赢利。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;RndTrade&#x27; (&#x27;Fduch&#x27;)EA, 2008.06.06"
+ },
+ {
+  "plat": "mt4",
+  "id": "7662",
+  "title": "Channels",
+  "downloads": 7433,
+  "files": [
+   "src4/7662_Channels.mq4"
+  ],
+  "desc": "智能交易 Channels,使用指标 МА。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Channels&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "17992",
+  "title": "Bollinger",
+  "downloads": 7395,
+  "files": [
+   "src5/17992_bollinger.mq5"
+  ],
+  "desc": "本EA交易在一个通道内进行交易，在通道的边界建立反向仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Bollinger&#x27; (&#x27;DC2008&#x27;)EA, 2017.06.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "7696",
+  "title": "Fractured Fractals",
+  "downloads": 7155,
+  "files": [
+   "src4/7696_Fractured_fractals.mq4"
+  ],
+  "desc": "智能交易Fractured Fractals。使用指标 iFractals。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Fractured Fractals&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.18"
+ },
+ {
+  "plat": "mt4",
+  "id": "8320",
+  "title": "EES 对冲 - 取交易的另一侧 - 当做空时买入, 当做多时卖出",
+  "downloads": 6986,
+  "files": [
+   "src4/8320_EES_Hedger.mq4"
+  ],
+  "desc": "您曾需要进行一笔交易的反向操作？使用手工交易或其它 EA, EES 对冲可以立即按照指定参数进行反向开仓。指导: 例如, 您正在使用 SAR EA 在 GBPUSD 和 SAR 上进行交易 - 在MQL5代码库免费下载MetaTrader 4的&#x27;EES 对冲 - 取交易的另一侧 - 当做空时买入, 当做多时卖出&#x27; (&#x27;eesfx&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7595",
+  "title": "UniversalMACrossEA",
+  "downloads": 6704,
+  "files": [
+   "src4/7595_Universalmacrossea_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易Universal MA Cross EA. - 在MQL5代码库免费下载MetaTrader 4的&#x27;UniversalMACrossEA&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "15708",
+  "title": "组合套利",
+  "downloads": 6570,
+  "files": [
+   "src5/15708_ArbSint.mq5"
+  ],
+  "desc": "这个交易机器人在EURGBP和它的组合报价之间进行套利(三角套利)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;组合套利&#x27; (&#x27;dmitrievsky&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt4",
+  "id": "7602",
+  "title": "Surefirething",
+  "downloads": 6402,
+  "files": [
+   "src4/7602_Surefirething_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易Surefirething. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Surefirething&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "726",
+  "title": "EQUILIBRIUM-2011",
+  "downloads": 6226,
+  "files": [
+   "src5/726_e04lc07-v4.mq5",
+   "src5/726_eq3-06.mq5"
+  ],
+  "desc": "多币种 &quot;网格&quot; 自带风险控制 (自动交易冠军杯 2011 年参赛版本, 以及升级版)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EQUILIBRIUM-2011&#x27; (&#x27;IvanBG&#x27;)EA, 2014.01.27"
+ },
+ {
+  "plat": "mt4",
+  "id": "14181",
+  "title": "更新的Updated Nevalyashka",
+  "downloads": 6052,
+  "files": [
+   "src4/14181_nevalyashka.mq4"
+  ],
+  "desc": "此 EA 平仓并开反向单。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;更新的Updated Nevalyashka&#x27; (&#x27;cmillion&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "7817",
+  "title": "MostasHaR15 Pivot",
+  "downloads": 5913,
+  "files": [
+   "src4/7817_MoStAsHaR15_Pivot_Expert630AUG050.mq4"
+  ],
+  "desc": "智能交易MostasHaR15 Pivot. - 在MQL5代码库免费下载MetaTrader 4的&#x27;MostasHaR15 Pivot&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "7639",
+  "title": "3sma",
+  "downloads": 5837,
+  "files": [
+   "src4/7639_3sma_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 3sma. - 在MQL5代码库免费下载MetaTrader 4的&#x27;3sma&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "1862",
+  "title": "多货币对EA",
+  "downloads": 5784,
+  "files": [
+   "src5/1862_multicurrea.mq5"
+  ],
+  "desc": "一个如何创建布林带指标来交易多个货币对的EA例子。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;多货币对EA&#x27; (&#x27;paladin800&#x27;)EA, 2014.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "1160",
+  "title": "20_200 expert_v4.2_AntS",
+  "downloads": 5694,
+  "files": [
+   "src5/1160_20_200_expert_v4a2_ants.mq5"
+  ],
+  "desc": "该 EA 十分简单, 分析两根柱线价格, 若有亏损则增加交易手数 - 在MQL5代码库免费下载MetaTrader 5的&#x27;20_200 expert_v4.2_AntS&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "7687",
+  "title": "GBP9AM",
+  "downloads": 5617,
+  "files": [
+   "src4/7687_Gbp9am.mq4"
+  ],
+  "desc": "智能交易 GBP9AM。在GBPUSD上运行。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;GBP9AM&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.21"
+ }
+]

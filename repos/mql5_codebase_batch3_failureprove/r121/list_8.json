@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt4",
+  "id": "8929",
+  "title": "OpenTime",
+  "downloads": 9818,
+  "files": [
+   "src4/8929_OpenTime.mq4"
+  ],
+  "desc": "本EA交易会使用户及时在市场上建仓, 买入, 卖出或者锁单. 它也可以在一定时间或者通过跟踪止损进行平仓. - 在MQL5代码库免费下载MetaTrader 4的&#x27;OpenTime&#x27; (&#x27;satop&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8537",
+  "title": "从底层开始 - GBP100 开始的 RabbitM2",
+  "downloads": 9666,
+  "files": [
+   "src4/8537_RabbitM2.mq4"
+  ],
+  "desc": "使用组合指标, MA用于趋势判断, 而威廉姆斯%R和CCI指标用来产生信号, 使用Dochian带退出, RabbitM2 EA用于从零开始的成功. 欢迎大家进行测试并给我反馈. - 在MQL5代码库免费下载MetaTrader 4的&#x27;从底层开始 - GBP100 开始的 RabbitM2&#x27; (&#x27;tootrue&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7605",
+  "title": "Starter_v6mod.",
+  "downloads": 9276,
+  "files": [
+   "src4/7605_Starter_v6mod_e_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易Starter v6mod.使用指标 EMA Angle Zero. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Starter_v6mod.&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "16350",
+  "title": "多币种夜间剥头皮EA交易 - Night Scalper Multi",
+  "downloads": 9162,
+  "files": [
+   "src5/16350_NightScalper.mq5"
+  ],
+  "desc": "夜间剥头皮EA交易，在小范围时间内交易直到终端时间零点。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;多币种夜间剥头皮EA交易 - Night Scalper Multi&#x27; (&#x27;AM2&#x27;)EA, 2017.01.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "8212",
+  "title": "MACD模式- 头和肩。",
+  "downloads": 8980,
+  "files": [
+   "src4/8212_MacdPatternTraderv03.mq4"
+  ],
+  "desc": "交易策略在 MACD &quot;头和肩&quot;的模式中运行。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MACD模式- 头和肩。&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.06.26"
+ },
+ {
+  "plat": "mt4",
+  "id": "7643",
+  "title": "Anubis",
+  "downloads": 8797,
+  "files": [
+   "src4/7643_Anubis_www_forex-instruments_info.mq4"
+  ],
+  "desc": "该智能交易来自2006自动交易锦标赛。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Anubis&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.10"
+ },
+ {
+  "plat": "mt4",
+  "id": "7613",
+  "title": "MartingailExpert",
+  "downloads": 8555,
+  "files": [
+   "src4/7613_MartingailExpert.mq4"
+  ],
+  "desc": "本EA交易使用H4时段上的随机震荡指标值来建立仓位，之后会根据马丁格尔原则进行运作。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MartingailExpert&#x27; (&#x27;michei&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "1649",
+  "title": "使用神经网络计算布林带宽度",
+  "downloads": 8245,
+  "files": [
+   "src5/1649_rock-trader-neuro.mq5"
+  ],
+  "desc": "该 EA 以神经网络方法工作 - 在MQL5代码库免费下载MetaTrader 5的&#x27;使用神经网络计算布林带宽度&#x27; (&#x27;surubabs&#x27;)EA, 2014.02.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "7667",
+  "title": "DojiTrader",
+  "downloads": 7798,
+  "files": [
+   "src4/7667_Dojitrader623sep05t.mq4"
+  ],
+  "desc": "智能交易 Doji Trader. - 在MQL5代码库免费下载MetaTrader 4的&#x27;DojiTrader&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "8239",
+  "title": "Momo_trades",
+  "downloads": 7701,
+  "files": [
+   "src4/8239_Momo_Trades_V3.mq4"
+  ],
+  "desc": "创建智能交易的测试描述被公布在&quot;Kroufr&quot;。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Momo_trades&#x27; (&#x27;FAQ&#x27;)EA, 2008.12.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "7590",
+  "title": "Zs1",
+  "downloads": 7532,
+  "files": [
+   "src4/7590_Zs1_www_forex-instruments_info.mq4"
+  ],
+  "desc": "我开发的一个曾在论坛上讨论了多次的EA交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Zs1&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "17284",
+  "title": "RSI EA",
+  "downloads": 7422,
+  "files": [
+   "src5/17284_RSI_EA.mq5"
+  ],
+  "desc": "RSI EA - 根据由 iRSI (相对强弱指数，RSI)指标决定的超买/超卖区域而进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RSI EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "7475",
+  "title": "Lucky",
+  "downloads": 7376,
+  "files": [
+   "src4/7475_Lucky_acnl6p6j89zn91fa.mq4"
+  ],
+  "desc": "修改手数大小, 增加过滤, 您就能得到成功的一年. 只在2点点差下工作. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Lucky&#x27; (&#x27;Serg_ASV&#x27;)EA, 2016.03.31"
+ },
+ {
+  "plat": "mt5",
+  "id": "160",
+  "title": "Pipser",
+  "downloads": 7134,
+  "files": [
+   "src5/160_pipser.mq5"
+  ],
+  "desc": "单击交易. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Pipser&#x27; (&#x27;FoxRex&#x27;)EA, 2014.01.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "7648",
+  "title": "Alexav SpeedUp M1",
+  "downloads": 6962,
+  "files": [
+   "src4/7648_Alexav_speedup_m1.mq4"
+  ],
+  "desc": "智能交易 Alexav SpeedUp M1. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Alexav SpeedUp M1&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "42271",
+  "title": "黄金交易自动跟随，批量下单，批量修改止损",
+  "downloads": 6691,
+  "files": [
+   "src4/42271_BatchHH.mq4"
+  ],
+  "desc": "提供止损和止盈，仓位的配置，个人主要是用于30分钟图，跟着趋势批量下单 - 在MQL5代码库免费下载MetaTrader 4的&#x27;黄金交易自动跟随，批量下单，批量修改止损&#x27; (&#x27;cnhhhh&#x27;)EA, 2023.01.15"
+ },
+ {
+  "plat": "mt4",
+  "id": "8194",
+  "title": "MacdPatternTraderv02",
+  "downloads": 6463,
+  "files": [
+   "src4/8194_MacdPatternTraderv02.mq4"
+  ],
+  "desc": "MACD继续趋势的模式。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MacdPatternTraderv02&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.06.26"
+ },
+ {
+  "plat": "mt4",
+  "id": "13901",
+  "title": "波动行为",
+  "downloads": 6366,
+  "files": [
+   "src4/13901_volatile_action.mq4"
+  ],
+  "desc": "EA 背后的思路是基于脉冲波浪之中的突发波动。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;波动行为&#x27; (&#x27;Alexey_Zykov&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "7592",
+  "title": "Volume trader",
+  "downloads": 6189,
+  "files": [
+   "src4/7592_Volume_trader_v2_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Volume trader. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Volume trader&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "22304",
+  "title": "Support and Resistance Trader",
+  "downloads": 5958,
+  "files": [
+   "src5/22304_Technical_trader.mq5"
+  ],
+  "desc": "这个EA交易会扫描最近500个关闭的柱来寻找统一的收盘价区域来入场。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Support and Resistance Trader&#x27; (&#x27;QuantStrategies&#x27;)EA, 2018.12.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "7645",
+  "title": "Abovebelowma",
+  "downloads": 5910,
+  "files": [
+   "src4/7645_Abovebelowma_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Abovebelowma. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Abovebelowma&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "8174",
+  "title": "FullDump",
+  "downloads": 5814,
+  "files": [
+   "src4/8174_FullDamp.mq4"
+  ],
+  "desc": "以Full Dump系统为基础的智能交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;FullDump&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.06.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "7623",
+  "title": "OverHedgeV2",
+  "downloads": 5763,
+  "files": [
+   "src4/7623_Overhedgev2_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 OverHedgeV2. - 在MQL5代码库免费下载MetaTrader 4的&#x27;OverHedgeV2&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "7649",
+  "title": "AOCCI",
+  "downloads": 5658,
+  "files": [
+   "src4/7649_Aocci.mq4"
+  ],
+  "desc": "智能交易 AOCCI. - 在MQL5代码库免费下载MetaTrader 4的&#x27;AOCCI&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "7647",
+  "title": "Alexav D1 Profit GBPUSD",
+  "downloads": 5605,
+  "files": [
+   "src4/7647_Alexav_d1_profit_gbpusd.mq4"
+  ],
+  "desc": "智能交易 Alexav D1 Profit GBPUSD.你注意以智能交易名称测试的参量。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Alexav D1 Profit GBPUSD&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.08"
+ }
+]

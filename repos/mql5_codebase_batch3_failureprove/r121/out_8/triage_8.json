@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8929",
+  "plat": "mt4",
+  "title": "OpenTime",
+  "status": "不测",
+  "reason": "纯工具：按设定时刻开平仓，方向由用户手选（默认只卖），不是交易信号",
+  "func": null
+ },
+ {
+  "id": "8537",
+  "plat": "mt4",
+  "title": "从底层开始 - GBP100 开始的 RabbitM2",
+  "status": "测",
+  "reason": "H1 EMA40/80 定方向 + WPR(50) 穿出超买超卖 + CCI 过滤，唐奇安/趋势翻转出场",
+  "func": "X8537"
+ },
+ {
+  "id": "7605",
+  "plat": "mt4",
+  "title": "Starter_v6mod.",
+  "status": "测",
+  "reason": "Laguerre RSI 极值 + EMA 方向 + CCI + EMA34 角度进场，Laguerre 反向极值平仓",
+  "func": "X7605"
+ },
+ {
+  "id": "16350",
+  "plat": "mt5",
+  "title": "多币种夜间剥头皮EA交易 - Night Scalper Multi",
+  "status": "不测",
+  "reason": "多品种夜间剥头皮，止损止盈/布林参数/开始时间是按品种硬编码的优化表",
+  "func": null
+ },
+ {
+  "id": "8212",
+  "plat": "mt4",
+  "title": "MACD模式- 头和肩。",
+  "status": "测",
+  "reason": "MACD(5,13) 头肩形态状态机，止损止盈按前高低和逐段极值",
+  "func": "X8212"
+ },
+ {
+  "id": "7643",
+  "plat": "mt4",
+  "title": "Anubis",
+  "status": "测",
+  "reason": "H4 CCI 超买超卖 + M15 MACD 交叉，每边最多 2 单，保本和 MACD 拐头平仓",
+  "func": "X7643"
+ },
+ {
+  "id": "7613",
+  "plat": "mt4",
+  "title": "MartingailExpert",
+  "status": "不测",
+  "reason": "马丁格尔：逆势每 25 点加仓手数×1.6，整组止盈，加仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "1649",
+  "plat": "mt5",
+  "title": "使用神经网络计算布林带宽度",
+  "status": "不测",
+  "reason": "神经网络（固定权重感知器）",
+  "func": null
+ },
+ {
+  "id": "7667",
+  "plat": "mt4",
+  "title": "DojiTrader",
+  "status": "测",
+  "reason": "十字星后收盘突破其高低点进场，收回十字星区间平仓",
+  "func": "X7667"
+ },
+ {
+  "id": "8239",
+  "plat": "mt4",
+  "title": "Momo_trades",
+  "status": "测",
+  "reason": "MACD 单调穿零 + 价格离 EMA22 进场，固定止损、日终平仓",
+  "func": "X8239"
+ },
+ {
+  "id": "7590",
+  "plat": "mt4",
+  "title": "Zs1",
+  "status": "不测",
+  "reason": "开局双向锁仓、按价格分区加倍反向加仓、整体盈利平仓，靠对冲和加仓",
+  "func": null
+ },
+ {
+  "id": "17284",
+  "plat": "mt5",
+  "title": "RSI EA",
+  "status": "测",
+  "reason": "RSI(14) 穿 30/70 进场、反向穿越平仓，多空两本账",
+  "func": "X17284"
+ },
+ {
+  "id": "7475",
+  "plat": "mt4",
+  "title": "Lucky",
+  "status": "不测",
+  "reason": "tick 级剥头皮：每个 tick 价格跳 3 点就开反向单，盈利即平",
+  "func": null
+ },
+ {
+  "id": "160",
+  "plat": "mt5",
+  "title": "Pipser",
+  "status": "不测",
+  "reason": "手动按钮下单工具",
+  "func": null
+ },
+ {
+  "id": "7648",
+  "plat": "mt4",
+  "title": "Alexav SpeedUp M1",
+  "status": "测",
+  "reason": "上一根实体超过 10 点顺势开，固定止损止盈+移动止损，可叠加",
+  "func": "X7648"
+ },
+ {
+  "id": "42271",
+  "plat": "mt4",
+  "title": "黄金交易自动跟随，批量下单，批量修改止损",
+  "status": "不测",
+  "reason": "只给 XAUUSD 写（品种硬编码），挂止损单价格等于现价 MT4 会拒单，原意不清",
+  "func": null
+ },
+ {
+  "id": "8194",
+  "plat": "mt4",
+  "title": "MacdPatternTraderv02",
+  "status": "测",
+  "reason": "MACD(5,13) 穿零后回撤再转向的延续形态，止损止盈按前高低和逐段极值",
+  "func": "X8194"
+ },
+ {
+  "id": "13901",
+  "plat": "mt4",
+  "title": "波动行为",
+  "status": "测",
+  "reason": "H4 鳄鱼排列 + H1 波幅超过 3 倍 ATR 的突破 K 线，止损止盈按该根波幅",
+  "func": "X13901"
+ },
+ {
+  "id": "7592",
+  "plat": "mt4",
+  "title": "Volume trader",
+  "status": "不测",
+  "reason": "信号完全靠 tick 成交量比较，数据里没有成交量",
+  "func": null
+ },
+ {
+  "id": "22304",
+  "plat": "mt5",
+  "title": "Support and Resistance Trader",
+  "status": "测",
+  "reason": "500 根收盘价密集区当支撑阻力 + SMA25/30 方向，固定止损止盈",
+  "func": "X22304"
+ },
+ {
+  "id": "7645",
+  "plat": "mt4",
+  "title": "Abovebelowma",
+  "status": "测",
+  "reason": "开收盘相对典型价位置 + 典型价方向，一单反手",
+  "func": "X7645"
+ },
+ {
+  "id": "8174",
+  "plat": "mt4",
+  "title": "FullDump",
+  "status": "测",
+  "reason": "碰 BB3 倍轨 + RSI 极值后收回 BB2 倍轨进场，BB2 对侧轨平仓",
+  "func": "X8174"
+ },
+ {
+  "id": "7623",
+  "plat": "mt4",
+  "title": "OverHedgeV2",
+  "status": "不测",
+  "reason": "对冲网格：双向开单、按隧道宽度加倍加仓",
+  "func": null
+ },
+ {
+  "id": "7649",
+  "plat": "mt4",
+  "title": "AOCCI",
+  "status": "测",
+  "reason": "AO>0、CCI(55)≥0、价格在日枢轴上方刚同时满足 → 买（源码卖条件写错只会买）",
+  "func": "X7649"
+ },
+ {
+  "id": "7647",
+  "plat": "mt4",
+  "title": "Alexav D1 Profit GBPUSD",
+  "status": "测",
+  "reason": "日线 EMA6(高/低) 突破 + RSI10 + MACD 信号线状态机，ATR 止损止盈",
+  "func": "X7647"
+ }
+]

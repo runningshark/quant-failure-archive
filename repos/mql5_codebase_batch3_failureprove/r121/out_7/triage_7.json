@@ -1,0 +1,202 @@
+[
+ {
+  "id": "103",
+  "plat": "mt5",
+  "title": "简单均线 EA",
+  "status": "测",
+  "reason": "EMA17/EMA19 交叉、固定止损止盈、反向交叉反手",
+  "func": "X103"
+ },
+ {
+  "id": "8006",
+  "plat": "mt4",
+  "title": "VLT_TRADER",
+  "status": "测",
+  "reason": "振幅收缩（NR9 类）后在前根高低点外挂双向止损单，固定 10 点止损止盈",
+  "func": "X8006"
+ },
+ {
+  "id": "7612",
+  "plat": "mt4",
+  "title": "EURUSD breakout v0.30",
+  "status": "测",
+  "reason": "欧盘窄幅区间、美盘突破进场，每天多空各一次",
+  "func": "X7612"
+ },
+ {
+  "id": "8158",
+  "plat": "mt4",
+  "title": "HarVesteR",
+  "status": "测",
+  "reason": "MACD 回到零上+价格在均线上方进场，近 6 根极值止损、2R 平仓（半仓平当整单）",
+  "func": "X8158"
+ },
+ {
+  "id": "7690",
+  "plat": "mt4",
+  "title": "Get Rich or Die Trying GBP",
+  "status": "测",
+  "reason": "每天服务器 21 点按前 17 根阴阳线多寡逆势开单，止盈 40 止损 100 移动 30",
+  "func": "X7690"
+ },
+ {
+  "id": "8942",
+  "plat": "mt4",
+  "title": "ytg_Multi_Stoch",
+  "status": "测",
+  "reason": "多品种 EA 但各品种独立；Stoch(5,3,3) 超买超卖区交叉，规则清楚",
+  "func": "X8942"
+ },
+ {
+  "id": "8315",
+  "plat": "mt4",
+  "title": "х1",
+  "status": "不测",
+  "reason": "多空同时开单对冲、按账户盈利全平、手数递减加仓，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "18487",
+  "plat": "mt5",
+  "title": "多头与空头吞噬",
+  "status": "测",
+  "reason": "吞噬形态；源码 bug 使两种形态都开空且永不平仓，照字面测（每单持有 30 天）",
+  "func": "X18487"
+ },
+ {
+  "id": "8056",
+  "plat": "mt4",
+  "title": "TRAYLER+",
+  "status": "不测",
+  "reason": "纯工具：手动挂单划线辅助、分形移动止损，没有开仓信号",
+  "func": null
+ },
+ {
+  "id": "25698",
+  "plat": "mt4",
+  "title": "震荡头皮",
+  "status": "不测",
+  "reason": "M1 每秒定时器剥头皮，按金额平仓、平仓即反手加仓，tick 级且依赖账户金额",
+  "func": null
+ },
+ {
+  "id": "8177",
+  "plat": "mt4",
+  "title": "RndTrade",
+  "status": "不测",
+  "reason": "随机数决定方向开单",
+  "func": null
+ },
+ {
+  "id": "7662",
+  "plat": "mt4",
+  "title": "Channels",
+  "status": "测",
+  "reason": "EMA2 穿越 EMA220 包络线进场，只有 30 点移动止损",
+  "func": "X7662"
+ },
+ {
+  "id": "17992",
+  "plat": "mt5",
+  "title": "Bollinger",
+  "status": "测",
+  "reason": "布林(80,3) 触轨逆势开单，反向信号且浮盈时反手",
+  "func": "X17992"
+ },
+ {
+  "id": "7696",
+  "plat": "mt4",
+  "title": "Fractured Fractals",
+  "status": "不测",
+  "reason": "源码自己的删单条件让挂单每个 tick 被删又重挂、空单改止损参数错位会清零止损，字面行为依赖 tick 序列无法确定",
+  "func": null
+ },
+ {
+  "id": "8320",
+  "plat": "mt4",
+  "title": "EES 对冲 - 取交易的另一侧 - 当做空时买入, 当做多时卖出",
+  "status": "不测",
+  "reason": "工具：给其他 EA 或手动单开反向对冲单",
+  "func": null
+ },
+ {
+  "id": "7595",
+  "plat": "mt4",
+  "title": "UniversalMACrossEA",
+  "status": "测",
+  "reason": "EMA10/EMA80 交叉、止损止盈移动止损、反向交叉反手",
+  "func": "X7595"
+ },
+ {
+  "id": "15708",
+  "plat": "mt5",
+  "title": "组合套利",
+  "status": "不测",
+  "reason": "EURUSD/GBPUSD/EURGBP 合成价差 tick 级套利，多品种",
+  "func": null
+ },
+ {
+  "id": "7602",
+  "plat": "mt4",
+  "title": "Surefirething",
+  "status": "测",
+  "reason": "每天前日收盘±0.55 倍振幅挂双向限价单，23:59 全平（按 D1 理解）",
+  "func": "X7602"
+ },
+ {
+  "id": "726",
+  "plat": "mt5",
+  "title": "EQUILIBRIUM-2011",
+  "status": "不测",
+  "reason": "多品种 D'Alembert 加减仓、按货币敞口管理，加仓是策略本身",
+  "func": null
+ },
+ {
+  "id": "14181",
+  "plat": "mt4",
+  "title": "更新的Updated Nevalyashka",
+  "status": "测",
+  "reason": "始终持仓、平仓后反向再开（不倒翁），手数马丁忽略",
+  "func": "X14181"
+ },
+ {
+  "id": "7817",
+  "plat": "mt4",
+  "title": "MostasHaR15 Pivot",
+  "status": "测",
+  "reason": "日枢轴区间定止盈 + ADX/EMA/OsMA 过滤，规则清楚",
+  "func": "X7817"
+ },
+ {
+  "id": "7639",
+  "plat": "mt4",
+  "title": "3sma",
+  "status": "测",
+  "reason": "SMA9/14/29 排列进场、SMA9/14 交叉平仓",
+  "func": "X7639"
+ },
+ {
+  "id": "1862",
+  "plat": "mt5",
+  "title": "多货币对EA",
+  "status": "不测",
+  "reason": "布林带外逆势每根加仓、手数递增，净头寸平均成本，加仓是策略本身",
+  "func": null
+ },
+ {
+  "id": "1160",
+  "plat": "mt5",
+  "title": "20_200 expert_v4.2_AntS",
+  "status": "测",
+  "reason": "每天 14 点比较 Open[2] 与 Open[6] 开单，固定止损止盈，手数马丁忽略",
+  "func": "X1160"
+ },
+ {
+  "id": "7687",
+  "plat": "mt4",
+  "title": "GBP9AM",
+  "status": "测",
+  "reason": "伦敦 9 点双向止损挂单 OCO，18 点平仓",
+  "func": "X7687"
+ }
+]
