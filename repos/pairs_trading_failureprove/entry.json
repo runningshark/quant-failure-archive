@@ -1,0 +1,33 @@
+{
+ "study": "第五轮事先登记：配对交易",
+ "threshold_t": 3.2,
+ "registered": 3,
+ "failed": 3,
+ "cumulative_registered": 28,
+ "entries": [
+  {
+   "no": 35,
+   "id": "S1",
+   "name": "距离法配对交易",
+   "verdict": "失败",
+   "conclusion": "确认失败（零成本也不赚）",
+   "report": "reports/35_S1_distance_pairs.md"
+  },
+  {
+   "no": 36,
+   "id": "S2",
+   "name": "协整配对交易",
+   "verdict": "失败",
+   "conclusion": "确认失败（方向相反）",
+   "report": "reports/36_S2_cointegration_pairs.md"
+  },
+  {
+   "no": 37,
+   "id": "S3",
+   "name": "ETH/BTC 比值回归",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有信号）",
+   "report": "reports/37_S3_ethbtc_ratio.md"
+  }
+ ]
+}
