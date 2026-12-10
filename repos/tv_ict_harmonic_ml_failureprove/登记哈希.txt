@@ -1,0 +1,12 @@
+6ebc443ff9bac77d66d0fa156c77e1f3f6dbdf81e0ee2969f3b4930101b1d02c  事先登记_第四十三到四十六轮.md
+5dac7359cb3a3dfc82e5e9449bee686af00c611d7592baf6e3e1d81e840a5e15  signals.py（登记时，文件名当时是 signals43.py）
+013b8332035b1b1879c468cd3ebe6491533dee9b5b81e5e21095b1439656b100  specs.py（登记时，文件名当时是 specs43.py，里面引用的模块名也是 signals43）
+d9daed8cfdc6e0fd7dbdab118805bdda074da742854cdb253ba52302028abb92  pa_engine.py
+Sun Nov 29 03:22:28 UTC 2026
+
+登记之后：自检发现 S1 的一个窗口写成了 50 根（登记是 48 根），改正后的 signals.py：
+ece56cbd7db8930965128a571674abadaf4f3b83ecac85b33ea3d3f196b53876  signals.py
+公开时只把模块名 signals43 / specs43 改成了 signals / specs 的 specs.py：
+7b00e18283585898f90ebc64bc9564872875a5a991bd811f7237c9313e047ba5  specs.py
+登记文件没有改过：
+6ebc443ff9bac77d66d0fa156c77e1f3f6dbdf81e0ee2969f3b4930101b1d02c  事先登记_第四十三到四十六轮.md

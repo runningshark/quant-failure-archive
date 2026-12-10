@@ -1,0 +1,146 @@
+{
+ "I1": {
+  "n": 16199,
+  "long": 7908,
+  "short": 8291,
+  "train": 8998,
+  "test": 7201,
+  "segments": 80
+ },
+ "I2": {
+  "n": 16599,
+  "long": 8647,
+  "short": 7952,
+  "train": 9180,
+  "test": 7419,
+  "segments": 80
+ },
+ "I3": {
+  "n": 22276,
+  "long": 11152,
+  "short": 11124,
+  "train": 12049,
+  "test": 10227,
+  "segments": 80
+ },
+ "I4": {
+  "n": 20103,
+  "long": 10353,
+  "short": 9750,
+  "train": 11274,
+  "test": 8829,
+  "segments": 80
+ },
+ "I5": {
+  "n": 19993,
+  "long": 9996,
+  "short": 9997,
+  "train": 11381,
+  "test": 8612,
+  "segments": 80
+ },
+ "I6": {
+  "n": 16054,
+  "long": 8021,
+  "short": 8033,
+  "train": 9213,
+  "test": 6841,
+  "segments": 80
+ },
+ "S1": {
+  "n": 1097,
+  "long": 399,
+  "short": 698,
+  "train": 612,
+  "test": 485,
+  "segments": 2
+ },
+ "V1": {
+  "n": 10892,
+  "long": 5826,
+  "short": 5066,
+  "train": 6281,
+  "test": 4611,
+  "segments": 80
+ },
+ "V2": {
+  "n": 19066,
+  "long": 9444,
+  "short": 9622,
+  "train": 10822,
+  "test": 8244,
+  "segments": 80
+ },
+ "H1": {
+  "n": 742,
+  "long": 379,
+  "short": 363,
+  "train": 445,
+  "test": 297,
+  "segments": 75
+ },
+ "T1": {
+  "n": 23566,
+  "long": 11582,
+  "short": 11984,
+  "train": 13819,
+  "test": 9747,
+  "segments": 80
+ },
+ "W1": {
+  "n": 12415,
+  "long": 6035,
+  "short": 6380,
+  "train": 7075,
+  "test": 5340,
+  "segments": 80
+ },
+ "E1": {
+  "n": 2319,
+  "long": 1204,
+  "short": 1115,
+  "train": 1290,
+  "test": 1029,
+  "segments": 80
+ },
+ "R1": {
+  "n": 16710,
+  "long": 8354,
+  "short": 8356,
+  "train": 9023,
+  "test": 7687,
+  "segments": 80
+ },
+ "R2": {
+  "n": 25463,
+  "long": 12728,
+  "short": 12735,
+  "train": 13350,
+  "test": 12113,
+  "segments": 80
+ },
+ "M1": {
+  "n": 242635,
+  "long": 121656,
+  "short": 120979,
+  "train": 137605,
+  "test": 105030,
+  "segments": 80
+ },
+ "M2": {
+  "n": 71180,
+  "long": 35586,
+  "short": 35594,
+  "train": 40976,
+  "test": 30204,
+  "segments": 80
+ },
+ "N1": {
+  "n": 8455,
+  "long": 4356,
+  "short": 4099,
+  "train": 4875,
+  "test": 3580,
+  "segments": 80
+ }
+}
