@@ -365,6 +365,9 @@
 | 401 | 做空 · 同上，不含 BTC、ETH | **确认失败**（为负） | 月均 −2.4%（t = −0.51） | [short_top20_perps_hold_failureprove · r110](https://github.com/runningshark/short_top20_perps_hold_failureprove/tree/master/r110/) |
 | 405 | 区间触碰 · MQL5 文章 19459《基于波动率的突破交易系统》：每天 UTC 10:00–12:00 记区间，之后第一次碰高点做空、碰低点做多（代码实际是反着做），止损 1.5、止盈 2 倍区间宽度，BTC 永续 1 分钟线 2020-01 到 2026-11 | **确认失败**（为负） | 3,031 笔，每笔净 −0.12%（t = −2.46） | [mql5_range_fade_failureprove · r113](https://github.com/runningshark/mql5_range_fade_failureprove/tree/master/r113/) |
 | 406 | 区间触碰 · 同上，ETH 永续 | **确认失败**（为负） | 3,002 笔，每笔净 −0.11%（t = −2.25） | [mql5_range_fade_failureprove · r113](https://github.com/runningshark/mql5_range_fade_failureprove/tree/master/r113/) |
+| 407 | SMC · MQL5 文章 16340：顺趋势订单块回踩，且已从最近 20 根高点回撤 61.8% 才进场，止损区域外 0.2 ATR、止盈 2R，BTC/ETH/SOL/BNB/XRP/DOGE 永续 1 小时（1 分钟判先后）2020-01 到 2026-11 | **确认失败**（显著为负） | 5,827 笔，每笔净 −0.161R（t = −7.64） | [mql5_smc_ob_fvg_bos_failureprove · r117](https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove/tree/master/r117/) |
+| 408 | SMC · 同上，顺趋势公允价值缺口一形成就在中点挂限价单 | **确认失败**（显著为负） | 31,629 笔，每笔净 −0.231R（t = −20.36） | [mql5_smc_ob_fvg_bos_failureprove · r117](https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove/tree/master/r117/) |
+| 409 | SMC · 同上，收盘越过最近摆动高点（低点）就追，止损在最近摆动低点（高点）外 | **确认失败**（为负） | 24,088 笔，每笔净 −0.017R（t = −1.05） | [mql5_smc_ob_fvg_bos_failureprove · r117](https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove/tree/master/r117/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3332,6 +3335,22 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/mql5_range_fade_failureprove
 cd mql5_range_fade_failureprove
+py verify.py
+```
+
+### 407–409 · 第一百一十七轮事先登记的研究：MQL5 文章里的三个 SMC 做法
+
+来源是 MQL5 文章 16340。文章的 EA 去重写错（同一个突破可能每根 K 线都开一单）、订单块和缺口不失效、止损止盈是固定点数、回测只有两个月截图，所以不照搬代码，只把它比常见 SMC 多出来的三个做法套在标准 SMC 结构上测（摆动点左右各 3 根，订单块 = 破结构前最后一根反向 K 线，区域 120 根过期、收盘越过外沿作废）。六个币永续，2020-01 到 2026-11，1 小时信号、1 分钟判先后，止盈 2R，吃单每边 0.07%、挂单 0.02%。
+
+- **407 · 订单块 + 61.8% 回撤**：5,827 笔，每笔净 −0.161R（t = −7.64）。不扣成本 −0.001R，比不加这个条件的订单块回踩（+0.027R）还差。
+- **408 · 缺口中点挂单**：31,629 笔，每笔净 −0.231R（t = −20.36）。比随手进场好 +0.026R（t 2.74），但止损中位只有价格的 0.37%，每笔成本 0.25R。
+- **409 · 破结构就追**：24,088 笔，每笔净 −0.017R（t = −1.05）。止损远（中位 3.1%），不扣成本 +0.034R，和随手进场分不出来（t 0.82）。
+
+加 4 小时结构同向过滤，四种都没有变好。
+
+```bash
+git clone https://github.com/runningshark/mql5_smc_ob_fvg_bos_failureprove
+cd mql5_smc_ob_fvg_bos_failureprove
 py verify.py
 ```
 
