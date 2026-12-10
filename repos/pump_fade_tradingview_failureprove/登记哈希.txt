@@ -1,0 +1,5 @@
+5be413c594e8575a50d86c2f91ae32d3da938d789647e1322ecc53c2fdea3459  事先登记_第二十四轮.md
+d0f2c99dffc8ec320a14a91f04383a917eba43f5d11cdc6756c27ca93aa90984  events24.py
+73a70cebe13458960a7a4e3058cf3dd9b38ae60e7cf3f47dbb5db9665782a9b1  signals24.py
+18633e861f1fa83cf07d40425f14ec3379a15f32ca9d4ac6d9a4a848a11a0627  run24.py
+（selftest24.py 和研究时用的版本只差一行：去掉了指向本机第二十一轮代码目录的路径，这里直接用仓库里的 zoo21.py。）
