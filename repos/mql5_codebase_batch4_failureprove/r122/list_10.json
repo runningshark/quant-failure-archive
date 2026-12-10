@@ -1,0 +1,257 @@
+[
+ {
+  "plat": "mt4",
+  "id": "7863",
+  "title": "2_Otkat Sys v1.1",
+  "downloads": 5552,
+  "files": [
+   "src4/7863_2_Otkat_Sys_v1_1.mq4"
+  ],
+  "desc": "智能交易2_Otkat_Sys_v1.1。智能交易星期四到星期五的时间为0(МТ)小时，只有在扭转时开始交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;2_Otkat Sys v1.1&#x27; (&#x27;Scriptor&#x27;)EA, 2008.11.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "7610",
+  "title": "SimplePivot",
+  "downloads": 5469,
+  "files": [
+   "src4/7610_Simplepivot_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易SimplePivot. - 在MQL5代码库免费下载MetaTrader 4的&#x27;SimplePivot&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "53022",
+  "title": "Smart Trend Follower",
+  "downloads": 5339,
+  "files": [
+   "src5/53022_Smart_Trend_Follower.mq5"
+  ],
+  "desc": "该 EA 设计用于利用移动平均线和随机振荡指标发出的信号自动跟踪市场趋势。EA 利用移动平均线交叉检测买入和卖出信号，并利用随机指标确认趋势。此外，该 EA 还包括自动仓位管理功能，如设置止盈、止损和手数加倍，以提高在趋势市场中的交易效率。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Smart Trend Follower&#x27; (&#x27;SignalForex.id&#x27;)EA, 2025.06.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7695",
+  "title": "Gaps",
+  "downloads": 5244,
+  "files": [
+   "src4/7695_Gaps.mq4"
+  ],
+  "desc": "智能交易 Gaps. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Gaps&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "16849",
+  "title": "EMA CROSS",
+  "downloads": 5122,
+  "files": [
+   "src5/16849_EMA_CROSS.mq5"
+  ],
+  "desc": "两个 iMA 指标的交叉。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EMA CROSS&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "7616",
+  "title": "Russian20-hp1",
+  "downloads": 5010,
+  "files": [
+   "src4/7616_Russian20-hp1_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易Russian20-hp1. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Russian20-hp1&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.10"
+ },
+ {
+  "plat": "mt5",
+  "id": "14307",
+  "title": "情绪EA交易",
+  "downloads": 4901,
+  "files": [
+   "src5/14307_sentiment_ea.mq5"
+  ],
+  "desc": "利用市场开启时情绪变化进行交易的机器人. - 在MQL5代码库免费下载MetaTrader 5的&#x27;情绪EA交易&#x27; (&#x27;1987pavlov&#x27;)EA, 2016.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "147",
+  "title": "&quot;Night&quot; EA",
+  "downloads": 4824,
+  "files": [
+   "src5/147_night.mq5"
+  ],
+  "desc": "一款用于夜间交易的 EA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;&quot;Night&quot; EA&#x27; (&#x27;AM2&#x27;)EA, 2014.01.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "1480",
+  "title": "HawaiianTsunamiSurfer, 通过统计判断价格爆炸",
+  "downloads": 4809,
+  "files": [
+   "src5/1480_hawaiiantsunamisurfer.mq5"
+  ],
+  "desc": "该系统, 基于动量指标, 假设非常强的价格走势是决定因素。它就是骑上出现的海啸, 例如, 美国非农数据发布。HawaiianTsunamiSurfer 可与 AUDUSD, USDJPY 和 EURUSD 完美工作。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;HawaiianTsunamiSurfer, 通过统计判断价格爆炸&#x27; (&#x27;laplacianlab&#x27;)EA, 2014.02.10"
+ },
+ {
+  "plat": "mt4",
+  "id": "7671",
+  "title": "e.2.12 5 min",
+  "downloads": 4705,
+  "files": [
+   "src4/7671_E_2_12_5min.mq4"
+  ],
+  "desc": "智能交易 e.2.12 5 min. - 在MQL5代码库免费下载MetaTrader 4的&#x27;e.2.12 5 min&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.14"
+ },
+ {
+  "plat": "mt4",
+  "id": "7656",
+  "title": "Bago_EA",
+  "downloads": 4572,
+  "files": [
+   "src4/7656_Bago_ea.mq4"
+  ],
+  "desc": "智能交易Bago EA. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Bago_EA&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.12"
+ },
+ {
+  "plat": "mt5",
+  "id": "22823",
+  "title": "任意仓位锁仓",
+  "downloads": 4493,
+  "files": [
+   "src5/22823_Hedge_any_positions.mq5"
+  ],
+  "desc": "当达到N个点的利润时建立反向仓位 - 在MQL5代码库免费下载MetaTrader 5的&#x27;任意仓位锁仓&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "17021",
+  "title": "均线交叉",
+  "downloads": 4436,
+  "files": [
+   "src5/17021_MA_Cross.mq5"
+  ],
+  "desc": "基于两条均线交汇的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;均线交叉&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "7703",
+  "title": "E-Friday",
+  "downloads": 4398,
+  "files": [
+   "src4/7703_E-friday.mq4"
+  ],
+  "desc": "智能交易 E-Friday。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;E-Friday&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "18755",
+  "title": "Stop Loss Take Profit",
+  "downloads": 4342,
+  "files": [
+   "src5/18755_Stop_Loss_Take_Profit.mq5"
+  ],
+  "desc": "如果仓位以止损平仓，交易量就加倍，如果是由获利平仓，就使用最小交易量。OnTradeTransaction 是用于判断交易是由止损激发还是获利触发的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Stop Loss Take Profit&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt4",
+  "id": "7285",
+  "title": "Price_vs_Alpha",
+  "downloads": 4279,
+  "files": [
+   "src4/7285_Mc_valute_v7_final.mq4",
+   "src4/7285_Mc_valute_v8_final.mq4",
+   "src4/7285_price_vs_alpha_v0_6wf.mq4"
+  ],
+  "desc": "新版本的 Mc_valute_v8_final EA。它在盘整行情里工作得很好。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "7681",
+  "title": "FitFul 13",
+  "downloads": 4224,
+  "files": [
+   "src4/7681_Fitful_13.mq4"
+  ],
+  "desc": "智能交易 FitFul 13。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;FitFul 13&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "16783",
+  "title": "双均线交叉智能系统",
+  "downloads": 4112,
+  "files": [
+   "src5/16783_2MA_Bunny_Cross_Expert.mq5"
+  ],
+  "desc": "一款基于两条 iMA (移动平均线，MA) 均线的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;双均线交叉智能系统&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "8165",
+  "title": "gpfTCPivotStop",
+  "downloads": 3998,
+  "files": [
+   "src4/8165_gpfTCPivotStop.mq4"
+  ],
+  "desc": "根据轴点(Pivot)指标中每日阻力/支撑突破的交易系统. - 在MQL5代码库免费下载MetaTrader 4的&#x27;gpfTCPivotStop&#x27; (&#x27;George-on-Don&#x27;)EA, 2008.07.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "17015",
+  "title": "Elite eFibo 交易者",
+  "downloads": 3832,
+  "files": [
+   "src5/17015_Elite_eFibo_Trader.mq5"
+  ],
+  "desc": "具有恒定步长的网格。网格手数大小基于为斐波纳契级数。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Elite eFibo 交易者&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "7619",
+  "title": "Plan x",
+  "downloads": 3746,
+  "files": [
+   "src4/7619_Plan_x_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 plan x. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Plan x&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "7622",
+  "title": "Pedroxxmod",
+  "downloads": 3690,
+  "files": [
+   "src4/7622_Pedroxxmod_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Pedroxxmod. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Pedroxxmod&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "7651",
+  "title": "Avalanche_v1.0",
+  "downloads": 3649,
+  "files": [
+   "src4/7651_Avalanche_v1_2.mq4"
+  ],
+  "desc": "Avalanche_v1.0 EA交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Avalanche_v1.0&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "1054",
+  "title": "gpfTCPivotLimit",
+  "downloads": 3577,
+  "files": [
+   "src5/1054_gpftcpivotlimit.mq5"
+  ],
+  "desc": "该交易系统的操作基于在轴点指标的支撑/阻力位的反弹 - 在MQL5代码库免费下载MetaTrader 5的&#x27;gpfTCPivotLimit&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "8746",
+  "title": "阶梯策略",
+  "downloads": 3544,
+  "files": [
+   "src4/8746_Logical.mq4",
+   "src4/8746_Logical.mqh",
+   "src4/8746_Stairs.mq4",
+   "src4/8746_Trade.mq4"
+  ],
+  "desc": "使用了&quot;阶梯&quot;策略的多币种EA - 在MQL5代码库免费下载MetaTrader 4的&#x27;阶梯策略&#x27; (&#x27;TheXpert&#x27;)EA, 2016.03.29"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "1812",
+  "plat": "mt5",
+  "title": "基于指标 SAR e ADX e sma 100 的 EA",
+  "status": "测",
+  "reason": "收盘相对 SMA100、DI 方向、SAR 三者一致开仓，收盘穿 SAR 平仓",
+  "func": "X1812"
+ },
+ {
+  "id": "7654",
+  "plat": "mt4",
+  "title": "Arttrader_v1_5",
+  "status": "测",
+  "reason": "EMA11(开盘) 斜率 5–8 点时、H1 第 26 分钟后创本根新低买/新高卖，止损 50 止盈 25 加「聪明止损」，分钟级状态机",
+  "func": "X7654"
+ },
+ {
+  "id": "197",
+  "plat": "mt5",
+  "title": "ytg_ADX_V1",
+  "status": "测",
+  "reason": "ADX Wilder(28) 的 +DI/−DI 上穿 5 开仓，止损止盈各 50 点（合成数据上字面 0 笔，门槛参数保留）",
+  "func": "X197"
+ },
+ {
+  "id": "13802",
+  "plat": "mt4",
+  "title": "基于交通灯趋势策略的 EA",
+  "status": "测",
+  "reason": "四条均线「交通灯」排列 + 价格回到 SMA55/120 之间的两个记忆标记都满足就开仓，EMA5 穿 SMA55 平仓",
+  "func": "X13802"
+ },
+ {
+  "id": "7680",
+  "plat": "mt4",
+  "title": "Farhad",
+  "status": "测",
+  "reason": "MACD(开盘)/Stoch/SAR 翻转/动量 四个条件同时满足开仓，止盈 20、移动 15",
+  "func": "X7680"
+ },
+ {
+  "id": "7693",
+  "plat": "mt4",
+  "title": "FxDownloader  2006",
+  "status": "不测",
+  "reason": "按 tick 价格步长做二进制模式统计并在线自学习、学习结果存文件，类机器学习",
+  "func": null
+ },
+ {
+  "id": "7596",
+  "plat": "mt4",
+  "title": "Tunnelmethod",
+  "status": "测",
+  "reason": "EMA12 上穿 EMA169 买、下穿 EMA144 卖，止损 25 止盈 230，浮盈 20 后移动 35",
+  "func": "X7596"
+ },
+ {
+  "id": "13233",
+  "plat": "mt5",
+  "title": "针对 FORTS 市场的高频交易 Spreader",
+  "status": "不测",
+  "reason": "FORTS 盘口价差高频挂单做市，要订单簿，tick 级",
+  "func": null
+ },
+ {
+  "id": "22913",
+  "plat": "mt4",
+  "title": "剥头皮",
+  "status": "不测",
+  "reason": "卖出条件 close_2-close_2>0 永远不成立、平仓循环选的是历史单导致永远平不掉、止盈价低于进场价，原意无法确定",
+  "func": null
+ },
+ {
+  "id": "8217",
+  "plat": "mt4",
+  "title": "MultiIndicatorOptimizer",
+  "status": "测",
+  "reason": "H1 上 MACD/AO/OsMA/WPR/Stoch 五个信号加总定方向，多空两本账，止损止盈各 50",
+  "func": "X8217"
+ },
+ {
+  "id": "7877",
+  "plat": "mt4",
+  "title": "Probe",
+  "status": "测",
+  "reason": "H4 CCI(73) 穿 ±120 后挂 30 点外的止损单（回撤就跟着重挂），止损 95、保本 60、移动 110，反向交叉平仓反手",
+  "func": "X7877"
+ },
+ {
+  "id": "7661",
+  "plat": "mt4",
+  "title": "Bruno v1",
+  "status": "测",
+  "reason": "ADX/均线/Stoch/MACD/SAR 五重过滤只做多（M30），收盘跌破 SAR 平仓，止损 30",
+  "func": "X7661"
+ },
+ {
+  "id": "17568",
+  "plat": "mt5",
+  "title": "SupportResistTrade",
+  "status": "测",
+  "reason": "前 55 根高低点突破 + EMA500 定方向，阶梯止损；源码把 K 线下标当价格用，按原意改成价格（M1 改 M5）",
+  "func": "X17568"
+ },
+ {
+  "id": "7593",
+  "plat": "mt4",
+  "title": "Vlado",
+  "status": "测",
+  "reason": "WPR(100) 在 −50 上下翻转就反手，一直在市",
+  "func": "X7593"
+ },
+ {
+  "id": "20424",
+  "plat": "mt5",
+  "title": "Universal 1.64",
+  "status": "不测",
+  "reason": "通用挂单/拖尾工具，围着价格不停挂买入止损和卖出止损，没有行情信号",
+  "func": null
+ },
+ {
+  "id": "18710",
+  "plat": "mt5",
+  "title": "Get_Rich_or_Die_Trying_GBP",
+  "status": "测",
+  "reason": "服务器 21 点头 5 分钟按前 18 根 1 分钟线阴阳多少逆势开仓，止损 100、40 点平仓、移动 30",
+  "func": "X18710"
+ },
+ {
+  "id": "909",
+  "plat": "mt5",
+  "title": "三角对冲",
+  "status": "不测",
+  "reason": "多品种三角合成对冲的手动下单面板",
+  "func": null
+ },
+ {
+  "id": "1105",
+  "plat": "mt5",
+  "title": "e-TurboFx",
+  "status": "测",
+  "reason": "连续 3 根同色且实体递增的 K 线后逆势开仓，止损 70 止盈 120（5 位 ÷10）",
+  "func": "X1105"
+ },
+ {
+  "id": "7686",
+  "plat": "mt4",
+  "title": "FX10EA",
+  "status": "测",
+  "reason": "LWMA/SMA、Stoch 方向、RSI、MACD 四重条件 + 美东时段过滤，止损 20 止盈 50，条件失效平仓",
+  "func": "X7686"
+ },
+ {
+  "id": "56773",
+  "plat": "mt5",
+  "title": "BreakRevertPro EA Adaptive Trading Edge for Breakout Mean Reversion",
+  "status": "不测",
+  "reason": "把价格绝对值代入 Weibull/泊松/指数分布当概率，默认 lookback=1 趋势条件恒不成立，含验证用安全单，原意无法确定",
+  "func": null
+ },
+ {
+  "id": "7603",
+  "plat": "mt4",
+  "title": "Suffic369",
+  "status": "测",
+  "reason": "SMA3 穿 SMA5(高/低) 且开盘价在布林(156,1) 轨外开仓，反向信号平仓，止损 30 止盈 60 移动 30",
+  "func": "X7603"
+ },
+ {
+  "id": "1077",
+  "plat": "mt5",
+  "title": "up3x1",
+  "status": "测",
+  "reason": "三条右移 6 根的 SMA(24/60/120) 交叉排列开仓，止损 10 止盈 15 移动 10（5 位 ÷10）",
+  "func": "X1077"
+ },
+ {
+  "id": "53406",
+  "plat": "mt5",
+  "title": "simple mt5 trade copier",
+  "status": "不测",
+  "reason": "跨账户复制交易的工具，不是策略",
+  "func": null
+ },
+ {
+  "id": "17462",
+  "plat": "mt5",
+  "title": "Kijun Sen Robot",
+  "status": "不测",
+  "reason": "MT5 移植版止损止盈变量未赋值、止盈等于进场价下单被拒，参数按品种硬编码，逐 tick 穿越+限价单逻辑无法确定原意",
+  "func": null
+ },
+ {
+  "id": "16672",
+  "plat": "mt5",
+  "title": "多手数剥头皮EA交易",
+  "status": "不测",
+  "reason": "逆势每 25 点加仓最多 10 单、手数加倍，加仓网格就是策略本身",
+  "func": null
+ }
+]

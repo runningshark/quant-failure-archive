@@ -1,0 +1,202 @@
+[
+ {
+  "id": "7863",
+  "plat": "mt4",
+  "title": "2_Otkat Sys v1.1",
+  "status": "测",
+  "reason": "周五服务器 00:00 按过去 24 根 H1 涨跌反向开仓，固定止损止盈，22:46 平仓",
+  "func": "X7863"
+ },
+ {
+  "id": "7610",
+  "plat": "mt4",
+  "title": "SimplePivot",
+  "status": "测",
+  "reason": "开盘价相对上一根中点/最高定多空，方向变就反手，始终在场",
+  "func": "X7610"
+ },
+ {
+  "id": "53022",
+  "plat": "mt5",
+  "title": "Smart Trend Follower",
+  "status": "不测",
+  "reason": "逆势加仓网格：同向信号每隔 200 点再开一单、手数翻倍、按均价统一止盈且无止损，加仓马丁就是策略本身",
+  "func": null
+ },
+ {
+  "id": "7695",
+  "plat": "mt4",
+  "title": "Gaps",
+  "status": "不测",
+  "reason": "只做 M15 开盘跳空（开盘越过上一根最高/最低）回补，无止损；加密币 24 小时连续交易，分钟/15 分钟 K 线开盘就是上一根收盘，几乎不存在这种跳空",
+  "func": null
+ },
+ {
+  "id": "16849",
+  "plat": "mt5",
+  "title": "EMA CROSS",
+  "status": "测",
+  "reason": "EMA9/EMA45 交叉顺势开仓，止损止盈+移动止损（参数和方向都与已测 8394 不同）",
+  "func": "X16849"
+ },
+ {
+  "id": "7616",
+  "plat": "mt4",
+  "title": "Russian20-hp1",
+  "status": "测",
+  "reason": "M30 收盘>SMA20+动量>100+收盘上涨买入，止盈 20，动量反向平仓",
+  "func": "X7616"
+ },
+ {
+  "id": "14307",
+  "plat": "mt5",
+  "title": "情绪EA交易",
+  "status": "不测",
+  "reason": "靠交易所会话买卖挂单数量/金额（SYMBOL_SESSION_BUY_ORDERS 等）判断情绪，我们的数据没有",
+  "func": null
+ },
+ {
+  "id": "147",
+  "plat": "mt5",
+  "title": "\"Night\" EA",
+  "status": "测",
+  "reason": "夜间时段 M15 Stoch 超卖买超买卖，固定止损止盈",
+  "func": "X147"
+ },
+ {
+  "id": "1480",
+  "plat": "mt5",
+  "title": "HawaiianTsunamiSurfer, 通过统计判断价格爆炸",
+  "status": "不测",
+  "reason": "新 K 线第一笔 tick 比较 M1 未收盘价和上一根收盘（动量周期 1），专抓非农等新闻瞬间跳动，tick 级，1 分钟连续数据无法还原",
+  "func": null
+ },
+ {
+  "id": "7671",
+  "plat": "mt4",
+  "title": "e.2.12 5 min",
+  "status": "测",
+  "reason": "EMA144 包络线内在均线挂限价单，止损另一侧包络，止盈包络外 8 点，17 点撤单",
+  "func": "X7671"
+ },
+ {
+  "id": "7656",
+  "plat": "mt4",
+  "title": "Bago_EA",
+  "status": "不测",
+  "reason": "参数按品种（EURUSD/GBPUSD/USDCHF/AUDUSD）硬编码优化表，交叉计时器按 tick 计数含糊，且无持仓数限制",
+  "func": null
+ },
+ {
+  "id": "22823",
+  "plat": "mt5",
+  "title": "任意仓位锁仓",
+  "status": "不测",
+  "reason": "无进场信号，持仓盈利 N 点后开反向单锁仓、手数加倍，对冲锁仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "17021",
+  "plat": "mt5",
+  "title": "均线交叉",
+  "status": "不测",
+  "reason": "和已测的 mt4 8463（MA_cross_Method_PriceMode，SMA3/LWMA13 中价交叉）同一逻辑同参数的 MT5 移植，重复",
+  "func": null
+ },
+ {
+  "id": "7703",
+  "plat": "mt4",
+  "title": "E-Friday",
+  "status": "测",
+  "reason": "周五 07 点按周四日线阴阳反向开仓，止损+移动止损，19 点平仓",
+  "func": "X7703"
+ },
+ {
+  "id": "18755",
+  "plat": "mt5",
+  "title": "Stop Loss Take Profit",
+  "status": "不测",
+  "reason": "随机方向开仓、止损 1 点止盈 1 点，止损后手数加倍（马丁），没有交易信号",
+  "func": null
+ },
+ {
+  "id": "7285",
+  "plat": "mt4",
+  "title": "Price_vs_Alpha",
+  "status": "不测",
+  "reason": "Mc_valute v7/v8 逆势每 35 点加仓（0.1/0.2/0.3 手）统一管理，加仓是策略本身；price_vs_alpha 版 2000 多行过于复杂",
+  "func": null
+ },
+ {
+  "id": "7681",
+  "plat": "mt4",
+  "title": "FitFul 13",
+  "status": "测",
+  "reason": "上周周线枢轴各级，H1/M15 穿越级别后开仓，止损止盈在相邻级别，阶梯移动止损和定时平仓",
+  "func": "X7681"
+ },
+ {
+  "id": "16783",
+  "plat": "mt5",
+  "title": "双均线交叉智能系统",
+  "status": "测",
+  "reason": "SMA5/SMA20(右移3) 加权价交叉反手，始终在场（与已测 7638 3MA 版不同）",
+  "func": "X16783"
+ },
+ {
+  "id": "8165",
+  "plat": "mt4",
+  "title": "gpfTCPivotStop",
+  "status": "不测",
+  "reason": "源码和已测的 mt4 8060 gpfTCPivotStop 逐字相同，重复",
+  "func": null
+ },
+ {
+  "id": "17015",
+  "plat": "mt5",
+  "title": "Elite eFibo 交易者",
+  "status": "不测",
+  "reason": "固定步长挂单网格、手数按斐波那契数列递增、按金额整体止盈，网格就是策略本身（同已不测的 8014）",
+  "func": null
+ },
+ {
+  "id": "7619",
+  "plat": "mt4",
+  "title": "Plan x",
+  "status": "测",
+  "reason": "M15 相对当天 11:00 收盘突破 25/20 点开仓，止损 25 点+保本后阶梯移动（tsl 全局变量 bug 按原意修）",
+  "func": "X7619"
+ },
+ {
+  "id": "7622",
+  "plat": "mt4",
+  "title": "Pedroxxmod",
+  "status": "不测",
+  "reason": "逐 tick 偏离参考价 5 点反向开仓，并在价格每不利 1 点内连续加开同向单到 10 张，tick 级剥头皮+加仓",
+  "func": null
+ },
+ {
+  "id": "7651",
+  "plat": "mt4",
+  "title": "Avalanche_v1.0",
+  "status": "不测",
+  "reason": "Avalanche：多空同时开、按间隔层层挂单堆叠（toward/away 网格），网格对冲就是策略本身",
+  "func": null
+ },
+ {
+  "id": "1054",
+  "plat": "mt5",
+  "title": "gpfTCPivotLimit",
+  "status": "测",
+  "reason": "日枢轴 S2/R2 假突破回收进场，止损 S3/R3、止盈 R2/S2（TgtProfit=4，与已测 8068 参数和移动止损不同）",
+  "func": "X1054"
+ },
+ {
+  "id": "8746",
+  "plat": "mt4",
+  "title": "阶梯策略",
+  "status": "不测",
+  "reason": "Stairs：上下挂止损单、成交后继续按通道加挂并加手数，按总点数/多品种共同盈利平仓，网格加仓+多品种",
+  "func": null
+ }
+]

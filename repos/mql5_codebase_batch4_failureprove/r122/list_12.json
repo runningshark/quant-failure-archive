@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt4",
+  "id": "7856",
+  "title": "Graal-Crossmuvingi",
+  "downloads": 5502,
+  "files": [
+   "src4/7856_sGraal-CROSSmuvingi.mq4"
+  ],
+  "desc": "智能交易 Graal-Crossmuvingi.使用动量指标和 Ma指标. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Graal-Crossmuvingi&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "23201",
+  "title": "日交易 PAMXA",
+  "downloads": 5352,
+  "files": [
+   "src5/23201_Day_Trading_PAMXA.mq5"
+  ],
+  "desc": "该策略基于计算两个时间帧的两个指标：D1 时间帧上的 iAO（动量振荡器，AO）和 H1 时间帧上的 iStochastic（随即振荡器，Stoh）。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;日交易 PAMXA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "7823",
+  "title": "LBS V 1.0",
+  "downloads": 5328,
+  "files": [
+   "src4/7823_LBS_V12.mq4"
+  ],
+  "desc": "智能交易 LBS V 1.0. - 在MQL5代码库免费下载MetaTrader 4的&#x27;LBS V 1.0&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "8456",
+  "title": "open_close&amp;stochastic_strategy",
+  "downloads": 5156,
+  "files": [
+   "src4/8456_open_closefampbstochastic_strategy.mq4"
+  ],
+  "desc": "strategy tester.rar文件内测试数据。测试时间 29.09- 30.09，时间周期为 М1。遗憾的是没有按照策略运行。在需要平仓时没有平仓，从而造成了损失。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;open_close&amp;stochastic_strategy&#x27; (&#x27;zan&#x27;)EA, 2008.10.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "7872",
+  "title": "Nextbar",
+  "downloads": 5067,
+  "files": [
+   "src4/7872_nextbar.mq4"
+  ],
+  "desc": "智能交易 Nextbar. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Nextbar&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7714",
+  "title": "Two PerBar",
+  "downloads": 4970,
+  "files": [
+   "src4/7714_kea2twoperbar_ron_mt4_vtest01.mq4"
+  ],
+  "desc": "智能交易Two PerBar。一个更加简单质朴的版本。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Two PerBar&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "7601",
+  "title": "Sweet_Spot_Extreme",
+  "downloads": 4873,
+  "files": [
+   "src4/7601_Sweet_spot_extreme_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易Sweet Spot Extreme. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Sweet_Spot_Extreme&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "7710",
+  "title": "Breadandbutter2",
+  "downloads": 4814,
+  "files": [
+   "src4/7710_Breadandbutter2.mq4"
+  ],
+  "desc": "智能交易 breadandbutter2。在指标 ADX 和 MA上倾斜。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Breadandbutter2&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "19503",
+  "title": "Larry Conners RSI 2",
+  "downloads": 4768,
+  "files": [
+   "src5/19503_LarryConnersRSI2.mq5"
+  ],
+  "desc": "一个基于 Larry Conners RSI 2 策略的简单EA交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Larry Conners RSI 2&#x27; (&#x27;StantonR&#x27;)EA, 2018.02.27"
+ },
+ {
+  "plat": "mt4",
+  "id": "7663",
+  "title": "Contrarian trade MA",
+  "downloads": 4633,
+  "files": [
+   "src4/7663_Contrarian_trade_ma.mq4"
+  ],
+  "desc": "智能交易 Contrarian trade MA。在 MA上运行。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Contrarian trade MA&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "13859",
+  "title": "简单威廉姆斯",
+  "downloads": 4535,
+  "files": [
+   "src4/13859_bill_williams.mq4"
+  ],
+  "desc": "基于比尔·威廉姆斯 &quot;新交易维度&quot; 一书的 EA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;简单威廉姆斯&#x27; (&#x27;Alexey_Zykov&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "8441",
+  "title": "图表上的 Open_close EA",
+  "downloads": 4481,
+  "files": [
+   "src4/8441_open_close.mq4"
+  ],
+  "desc": "大家好. 我是不久之前开始开发EA交易的. 这是我的第一个EA. 如何才能进一步提高, 我在等待专家的建议. 还有我怎样在EA中使用AMA呢(iAMA)?我在2008年9月测试了这个策略. - 在MQL5代码库免费下载MetaTrader 4的&#x27;图表上的 Open_close EA&#x27; (&#x27;zan&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "1431",
+  "title": "MACDWaterlineCrossExpectator, MACD 指标体系的有效性",
+  "downloads": 4406,
+  "files": [
+   "src5/1431_macdwaterlinecrossexpectator.mq5"
+  ],
+  "desc": "这是经典交易系统, 当上穿水线时买, 下穿时则卖。该 EA 伴有资金管理系统, 有积极的数学期望。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACDWaterlineCrossExpectator, MACD 指标体系的有效性&#x27; (&#x27;laplacianlab&#x27;)EA, 2014.02.10"
+ },
+ {
+  "plat": "mt4",
+  "id": "7609",
+  "title": "SMC MaxMin at 1200",
+  "downloads": 4374,
+  "files": [
+   "src4/7609_Smc_hilo_v11_1_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易SMC MaxMin at 1200. - 在MQL5代码库免费下载MetaTrader 4的&#x27;SMC MaxMin at 1200&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "49272",
+  "title": "Simple Yet Effective Breakout Strategy",
+  "downloads": 4337,
+  "files": [
+   "src5/49272_BreakoutStrategy.mq5"
+  ],
+  "desc": "简单而有效的唐奇安通道突破策略。该策略经久不衰！ - 在MQL5代码库免费下载MetaTrader 5的&#x27;Simple Yet Effective Breakout Strategy&#x27; (&#x27;QuanDuong&#x27;)EA, 2025.11.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "11349",
+  "title": "YURAZ_CLOSEPRC_V3_1",
+  "downloads": 4232,
+  "files": [
+   "src5/11349_YURAZ_CLOSEPRC_V3_1.mq5"
+  ],
+  "desc": "一键平仓，或者在得到按照资金额比例计算的规定利润后，平掉所有持仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;YURAZ_CLOSEPRC_V3_1&#x27; (&#x27;YuraZ&#x27;)EA, 2015.02.06"
+ },
+ {
+  "plat": "mt4",
+  "id": "7684",
+  "title": "TDSGlobal 4hr",
+  "downloads": 4174,
+  "files": [
+   "src4/7684_Franks_4hour_limit_orders.mq4"
+  ],
+  "desc": "智能交易TDSGlobal 4hr. - 在MQL5代码库免费下载MetaTrader 4的&#x27;TDSGlobal 4hr&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "17263",
+  "title": "TrailingStop",
+  "downloads": 4070,
+  "files": [
+   "src5/17263_TrailingStop.mq5"
+  ],
+  "desc": "带有移动止损实现的EA交易实例， - 在MQL5代码库免费下载MetaTrader 5的&#x27;TrailingStop&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "19930",
+  "title": "TrailingTakeProfit",
+  "downloads": 3936,
+  "files": [
+   "src5/19930_TrailingTakeProfit.mq5"
+  ],
+  "desc": "这个EA交易不进行交易，它是设计用于对开启仓位进行简单的跟踪获利的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TrailingTakeProfit&#x27; (&#x27;Scriptor&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "281",
+  "title": "eKeyboardTrader",
+  "downloads": 3788,
+  "files": [
+   "src5/281_ekeyboardtrader.mq5"
+  ],
+  "desc": "本EA允许使用键盘进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;eKeyboardTrader&#x27; (&#x27;Integer&#x27;)EA, 2014.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "18704",
+  "title": "EURUSD breakout",
+  "downloads": 3698,
+  "files": [
+   "src5/18704_EURUSD_breakout.mq5"
+  ],
+  "desc": "本EA交易在两个交易时段中进行交易，从指定的时段开始时间开始交易i。止损。获利。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EURUSD breakout&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "18089",
+  "title": "Exp_TrailingStop",
+  "downloads": 3663,
+  "files": [
+   "src5/18089_Exp_TrailingStop.mq5"
+  ],
+  "desc": "本EA交易移动当前交易品种所有仓位的移动止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TrailingStop&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.06.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "1049",
+  "title": "TradeChannel",
+  "downloads": 3603,
+  "files": [
+   "src5/1049_tradechannel.mq5"
+  ],
+  "desc": "基于价格通道的 EA - 在MQL5代码库免费下载MetaTrader 5的&#x27;TradeChannel&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "21697",
+  "title": "XIT 三条移动平均交叉",
+  "downloads": 3565,
+  "files": [
+   "src5/21697_XIT_THREE_MA_CROSS.mq5"
+  ],
+  "desc": "三条移动平均的交叉，在开启订单之前还有MACD信号的确认。更新于 2018年8月30日： - 在MQL5代码库免费下载MetaTrader 5的&#x27;XIT 三条移动平均交叉&#x27; (&#x27;jeff10278&#x27;)EA, 2018.11.15"
+ },
+ {
+  "plat": "mt4",
+  "id": "58250",
+  "title": "Adjustable Moving Average EA",
+  "downloads": 3497,
+  "files": [
+   "src4/58250_Adjustable_MA.mq4"
+  ],
+  "desc": "该智能交易系统根据两条可调移动平均线的交叉情况开启交易。您可以完全自定义周期、类型（如 EMA、SMA）和方向（只做多、只做空或两者兼而有之）。它包括可选的止损、获利和跟踪止损设置。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Adjustable Moving Average EA&#x27; (&#x27;Ranuka&#x27;)EA, 2025.05.16"
+ }
+]

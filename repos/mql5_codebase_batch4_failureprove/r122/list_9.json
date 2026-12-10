@@ -1,0 +1,255 @@
+[
+ {
+  "plat": "mt5",
+  "id": "1812",
+  "title": "基于指标 SAR e ADX e sma 100 的 EA",
+  "downloads": 5573,
+  "files": [
+   "src5/1812_masaradx.mq5"
+  ],
+  "desc": "此 EA 基于 SMA, ADX 和 SAR 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;基于指标 SAR e ADX e sma 100 的 EA&#x27; (&#x27;Almaro&#x27;)EA, 2014.06.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "7654",
+  "title": "Arttrader_v1_5",
+  "downloads": 5476,
+  "files": [
+   "src4/7654_Arttrader_v1_5.mq4"
+  ],
+  "desc": "智能交易Arttrader v1_5. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Arttrader_v1_5&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.12"
+ },
+ {
+  "plat": "mt5",
+  "id": "197",
+  "title": "ytg_ADX_V1",
+  "downloads": 5341,
+  "files": [
+   "src5/197_ytg_adx_v1_en.mq5"
+  ],
+  "desc": "它利用 ADX 指标的数值进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ytg_ADX_V1&#x27; (&#x27;satop&#x27;)EA, 2014.01.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "13802",
+  "title": "基于交通灯趋势策略的 EA",
+  "downloads": 5275,
+  "files": [
+   "src4/13802_traffic_light_strategy.mq4",
+   "src4/13802_traffic_light_strategy_m00013-capsule.mq4"
+  ],
+  "desc": "基于带有彩色交通灯的移动均线趋势策略。编写此 EA 的目的 — 依据历史数据测试并摘选可操作参数。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;基于交通灯趋势策略的 EA&#x27; (&#x27;vicas&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "7680",
+  "title": "Farhad",
+  "downloads": 5154,
+  "files": [
+   "src4/7680_Farhad_hill_version_2.mq4"
+  ],
+  "desc": "Farhad EA 交易。它有许多设置。它也使用了指标: MACD, Stochastic, SAR, Momentum, MA. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Farhad&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "7693",
+  "title": "FxDownloader  2006",
+  "downloads": 5034,
+  "files": [
+   "src4/7693_Gselector.mq4"
+  ],
+  "desc": "智能交易FxDownloader 2006。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;FxDownloader  2006&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "7596",
+  "title": "Tunnelmethod",
+  "downloads": 4928,
+  "files": [
+   "src4/7596_Tunnelmethod_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易是在通道的方法上。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Tunnelmethod&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.02"
+ },
+ {
+  "plat": "mt5",
+  "id": "13233",
+  "title": "针对 FORTS 市场的高频交易 Spreader",
+  "downloads": 4872,
+  "files": [
+   "src5/13233_hftspreader4forts.mq5"
+  ],
+  "desc": "EA 在预定点差之内下单进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;针对 FORTS 市场的高频交易 Spreader&#x27; (&#x27;thejobber&#x27;)EA, 2015.09.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "22913",
+  "title": "剥头皮",
+  "downloads": 4812,
+  "files": [
+   "src4/22913_EA.mq4"
+  ],
+  "desc": "这是一个根据均线趋势为指引的剥头皮EA。提供参考学习，不建议用于实盘。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;剥头皮&#x27; (&#x27;Yangou&#x27;)EA, 2019.02.01"
+ },
+ {
+  "plat": "mt4",
+  "id": "8217",
+  "title": "MultiIndicatorOptimizer",
+  "downloads": 4722,
+  "files": [
+   "src4/8217_MultiIndicatorOptimizer.mq4"
+  ],
+  "desc": "智能交易使用 5个指标。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MultiIndicatorOptimizer&#x27; (&#x27;geopoint&#x27;)EA, 2008.07.02"
+ },
+ {
+  "plat": "mt4",
+  "id": "7877",
+  "title": "Probe",
+  "downloads": 4623,
+  "files": [
+   "src4/7877_UsdChf_new.mq4"
+  ],
+  "desc": "智能交易 Probe. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Probe&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7661",
+  "title": "Bruno v1",
+  "downloads": 4496,
+  "files": [
+   "src4/7661_Bruno_v1.mq4"
+  ],
+  "desc": "智能交易 Bruno v1. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Bruno v1&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "17568",
+  "title": "SupportResistTrade",
+  "downloads": 4474,
+  "files": [
+   "src5/17568_SupportResistTrade.mq5"
+  ],
+  "desc": "支撑/阻力水平，趋势的方向 - 看涨/看跌。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SupportResistTrade&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "7593",
+  "title": "Vlado",
+  "downloads": 4401,
+  "files": [
+   "src4/7593_Vlado_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Vlado. 在指标 Williams&#x27; Percent Range (%R)上的交易值. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Vlado&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "20424",
+  "title": "Universal 1.64",
+  "downloads": 4354,
+  "files": [
+   "src5/20424_Universal_1_64.mq5"
+  ],
+  "desc": "通用持仓尾随和挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Universal 1.64&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "18710",
+  "title": "Get_Rich_or_Die_Trying_GBP",
+  "downloads": 4315,
+  "files": [
+   "src5/18710_Get_Rich_or_Die_Trying_GBP.mq5"
+  ],
+  "desc": "在 PERIOD_M1 (M1) 上进行交易，计算上涨和下跌的烛形数量。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Get_Rich_or_Die_Trying_GBP&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "909",
+  "title": "三角对冲",
+  "downloads": 4232,
+  "files": [
+   "src5/909_spineditdouble.mqh",
+   "src5/909_symbolsynthesizer.mq5",
+   "src5/909_symbolsynthesizerdialog.mqh"
+  ],
+  "desc": "在 MetaTrader 5 中建立虚拟对冲仓位. - 在MQL5代码库免费下载MetaTrader 5的&#x27;三角对冲&#x27; (&#x27;alohafx&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "1105",
+  "title": "e-TurboFx",
+  "downloads": 4163,
+  "files": [
+   "src5/1105_e-turbofx.mq5"
+  ],
+  "desc": "该 EA 尝试 &quot;抓住&quot;强走势的反弹。使用蜡烛条分析 - 在MQL5代码库免费下载MetaTrader 5的&#x27;e-TurboFx&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "7686",
+  "title": "FX10EA",
+  "downloads": 4038,
+  "files": [
+   "src4/7686_Fx10ea.mq4"
+  ],
+  "desc": "智能交易 FX10EA. - 在MQL5代码库免费下载MetaTrader 4的&#x27;FX10EA&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "56773",
+  "title": "BreakRevertPro EA Adaptive Trading Edge for Breakout Mean Reversion",
+  "downloads": 3883,
+  "files": [
+   "src5/56773_BreakRevertPro.mq5"
+  ],
+  "desc": "BreakRevertPro EA 将突破和均值回归策略与自适应止损/止赢和多时间框架 ATR 跟踪止损相结合，可在波动市场中灵活交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BreakRevertPro EA Adaptive Trading Edge for Breakout Mean Reversion&#x27; (&#x27;seyyidsahin2834&#x27;)EA, 2025.06.10"
+ },
+ {
+  "plat": "mt4",
+  "id": "7603",
+  "title": "Suffic369",
+  "downloads": 3748,
+  "files": [
+   "src4/7603_Suffic369_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 suffic369. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Suffic369&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "1077",
+  "title": "up3x1",
+  "downloads": 3691,
+  "files": [
+   "src5/1077_up3x1.mq5"
+  ],
+  "desc": "该 EA 基于三条均线并使用止损或止盈退出。它在趋势反转结论之上设置入场点。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;up3x1&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "53406",
+  "title": "simple mt5 trade copier",
+  "downloads": 3655,
+  "files": [
+   "src5/53406_allanmaug_TRADECOPIER.mq5"
+  ],
+  "desc": "这是一个复印机模板 - 在MQL5代码库免费下载MetaTrader 5的&#x27;simple mt5 trade copier&#x27; (&#x27;mwesigwaallanmaurice123&#x27;)EA, 2025.08.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "17462",
+  "title": "Kijun Sen Robot",
+  "downloads": 3602,
+  "files": [
+   "src5/17462_Kijun_Sen_Robot.mq5"
+  ],
+  "desc": "智能交易系统使用如下指标: Ichimoku, MA, SAR。已优化的货币对: GBPUSD 和 EURUSD, M30 时间帧。在代码里提供了完整描述。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Kijun Sen Robot&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "16672",
+  "title": "多手数剥头皮EA交易",
+  "downloads": 3560,
+  "files": [
+   "src5/16672_Multi_Lot_Scalper.mq5"
+  ],
+  "desc": "多手数剥头皮 EA 交易，MetaTrader 5 版本. - 在MQL5代码库免费下载MetaTrader 5的&#x27;多手数剥头皮EA交易&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ }
+]

@@ -1,0 +1,255 @@
+[
+ {
+  "plat": "mt5",
+  "id": "21661",
+  "title": "智能系统 Ichimoku",
+  "downloads": 5521,
+  "files": [
+   "src5/21661_Expert_Ichimoku.mq5"
+  ],
+  "desc": "基于 iIchimoku（Ichimoku Kinko Hyo）指标的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;智能系统 Ichimoku&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.10.02"
+ },
+ {
+  "plat": "mt4",
+  "id": "7862",
+  "title": "1_Otkat Sys.",
+  "downloads": 5383,
+  "files": [
+   "src4/7862_1_Otkat_Sys.mq4"
+  ],
+  "desc": "智能交易1_Otkat_Sys。系统在0(МТ)小时，星期一和星期五不执行交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;1_Otkat Sys.&#x27; (&#x27;Scriptor&#x27;)EA, 2008.11.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "7631",
+  "title": "Multibreakout",
+  "downloads": 5334,
+  "files": [
+   "src4/7631_Multibreakout_v0y1s_1_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Multibreakout. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Multibreakout&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.09"
+ },
+ {
+  "plat": "mt4",
+  "id": "28337",
+  "title": "影线反转开仓Demo",
+  "downloads": 5180,
+  "files": [
+   "src4/28337_r_No_1.mq4"
+  ],
+  "desc": "根据K线中得长影线，进行反向操作 - 在MQL5代码库免费下载MetaTrader 4的&#x27;影线反转开仓Demo&#x27; (&#x27;BigBoyka&#x27;)EA, 2020.03.19"
+ },
+ {
+  "plat": "mt4",
+  "id": "7664",
+  "title": "Daydream01",
+  "downloads": 5082,
+  "files": [
+   "src4/7664_Daydream01.mq4"
+  ],
+  "desc": "智能交易Daydream01. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Daydream01&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "7674",
+  "title": "Elder",
+  "downloads": 5002,
+  "files": [
+   "src4/7674_Elder030aug05u.mq4"
+  ],
+  "desc": "智能交易 Elder。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Elder&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "17439",
+  "title": "SilverTrend v3",
+  "downloads": 4883,
+  "files": [
+   "src5/17439_SilverTrend_v3.mq5"
+  ],
+  "desc": "SilverTrend v3 - 交易基于柱线最高价, 最低价和收盘价的分析。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SilverTrend v3&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt4",
+  "id": "7615",
+  "title": "Semilong",
+  "downloads": 4819,
+  "files": [
+   "src4/7615_Semilong_www_forex-instruments_info.mq4"
+  ],
+  "desc": "本EA交易在Alpari讨论过。当价格在n1-n2个周期数内移动了p2个点之后，又反向在0-n1时间段移动了p1个点的时候建仓。根据获利或者止损平仓。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Semilong&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "22659",
+  "title": "Tunnel gen4",
+  "downloads": 4782,
+  "files": [
+   "src5/22659_Tunnel_gen4.mq5"
+  ],
+  "desc": "市场仓位的网格，马丁格尔。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Tunnel gen4&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "7642",
+  "title": "L3_H3_Expert",
+  "downloads": 4672,
+  "files": [
+   "src4/7642_Adeleteme_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 L3 H3 Expert. - 在MQL5代码库免费下载MetaTrader 4的&#x27;L3_H3_Expert&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.10"
+ },
+ {
+  "plat": "mt4",
+  "id": "7624",
+  "title": "NRTR_Revers",
+  "downloads": 4567,
+  "files": [
+   "src4/7624_Nrtr_revers_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易NRTR Revers. - 在MQL5代码库免费下载MetaTrader 4的&#x27;NRTR_Revers&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "49713",
+  "title": "Breakout Strategy with Prop Firm Helper Functions",
+  "downloads": 4487,
+  "files": [
+   "src5/49713_PropFirmHelper.mq5"
+  ],
+  "desc": "这是 &quot;简单而有效的突破策略 &quot;的更新。在这段代码中，我为道具公司的挑战添加了一些辅助函数。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Breakout Strategy with Prop Firm Helper Functions&#x27; (&#x27;QuanDuong&#x27;)EA, 2025.11.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "22145",
+  "title": "Previous Candle Breakdown 3",
+  "downloads": 4413,
+  "files": [
+   "src5/22145_Previous_Candle_Breakdown_3.mq5"
+  ],
+  "desc": "&quot;Previous Candle Breakdown&quot; EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Previous Candle Breakdown 3&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "7626",
+  "title": "Noah10pips2006",
+  "downloads": 4377,
+  "files": [
+   "src4/7626_Noah10pips2006_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易Noah10pips2006. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Noah10pips2006&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.10"
+ },
+ {
+  "plat": "mt4",
+  "id": "8105",
+  "title": "MA.S.R_Trading",
+  "downloads": 4338,
+  "files": [
+   "src4/8105_MA_S_R_Trading.mq4",
+   "src4/8105_MA_S_R_Trading_02.mq4"
+  ],
+  "desc": "以指标 MA 为基础的策略测试。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MA.S.R_Trading&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "17178",
+  "title": "10 点值 EURUSD",
+  "downloads": 4239,
+  "files": [
+   "src5/17178_10_pips_EURUSD.mq5"
+  ],
+  "desc": "当突破前一天的最高价和最低价时, 智能交易系统进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;10 点值 EURUSD&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "18671",
+  "title": "Expert_RSI_Stochastic_MA",
+  "downloads": 4215,
+  "files": [
+   "src5/18671_Expert_RSI_Stochastic_MA.mq5"
+  ],
+  "desc": "本EA交易使用了三个指标: MA(150), RSI(3) 中的水平 80 和 20, Stochastic(6, 3, 3) 中的水平 70 和 30. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Expert_RSI_Stochastic_MA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt4",
+  "id": "7597",
+  "title": "TTT",
+  "downloads": 4092,
+  "files": [
+   "src4/7597_Tttttt_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 TTT. - 在MQL5代码库免费下载MetaTrader 4的&#x27;TTT&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.02"
+ },
+ {
+  "plat": "mt4",
+  "id": "8479",
+  "title": "Swetten",
+  "downloads": 3980,
+  "files": [
+   "src4/8479_EURUSD.mq4",
+   "src4/8479_Swetten.mq4"
+  ],
+  "desc": "使用神经网络的EA (BP算法的神经网络). 有一些前期准备文件. 我已经上传它们了. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Swetten&#x27; (&#x27;Swetten&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "14992",
+  "title": "以布林带作为支撑和阻力线",
+  "downloads": 3830,
+  "files": [
+   "src5/14992_bb-automated.mq4"
+  ],
+  "desc": "使用布林带（Bollinger Bands）来设置止损买入和止损卖出挂单的实例。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;以布林带作为支撑和阻力线&#x27; (&#x27;soubra2003&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "19102",
+  "title": "这是一个跨平台 МТ45 EA 交易。",
+  "downloads": 3704,
+  "files": [
+   "src5/19102_MT45.mq4",
+   "src5/19102_MT45.mq5"
+  ],
+  "desc": "这个 МТ45 EA交易是基于马丁格尔策略的，它是设计用于同时支持 МetaТrader 4 和 МetaТrader 5 终端交易的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;这是一个跨平台 МТ45 EA 交易。&#x27; (&#x27;AM2&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "17773",
+  "title": "MACD",
+  "downloads": 3671,
+  "files": [
+   "src5/17773_MACD.mq5"
+  ],
+  "desc": "实现了 MACD 模式 &quot;趋势的继续&quot;。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACD&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "18229",
+  "title": "HTH Trader",
+  "downloads": 3633,
+  "files": [
+   "src5/18229_HTH_Trader.mq5"
+  ],
+  "desc": "对冲了对冲交易的 EA. - 在MQL5代码库免费下载MetaTrader 5的&#x27;HTH Trader&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.02.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "20636",
+  "title": "e_Breakeven_v4",
+  "downloads": 3567,
+  "files": [
+   "src5/20636_e_Breakeven_v4.mq5"
+  ],
+  "desc": "一款助理智能交易系统。 它将持仓调整至盈亏平衡点，然后启用尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;e_Breakeven_v4&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "20626",
+  "title": "EA 移动平均。",
+  "downloads": 3539,
+  "files": [
+   "src5/20626_EA_Moving_Average.mq5"
+  ],
+  "desc": "EA 基于来自标准发行版本 Moving Average.mq5。 使用 OnTradeTransaction 获取最后平仓的价格。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA 移动平均。&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ }
+]
