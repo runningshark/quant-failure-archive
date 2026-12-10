@@ -1,0 +1,50 @@
+{
+ "study": "第九轮事先登记：链上指标择时",
+ "threshold_t": 3.3,
+ "registered": 6,
+ "failed": 5,
+ "cumulative_registered": 45,
+ "data": "Coin Metrics Community Data, CC BY-NC 4.0, https://github.com/coinmetrics/data",
+ "entries": [
+  {
+   "no": 49,
+   "id": "O1",
+   "name": "MVRV 估值择时",
+   "verdict": "失败",
+   "conclusion": "确认失败（不显著，14 年只离场 3 次）",
+   "report": "reports/49_O1_mvrv_valuation.md"
+  },
+  {
+   "no": 50,
+   "id": "O2",
+   "name": "交易所余额下降",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有信号）",
+   "report": "reports/50_O2_exchange_balance.md"
+  },
+  {
+   "no": 51,
+   "id": "O3",
+   "name": "活跃地址上升",
+   "verdict": "失败",
+   "conclusion": "确认失败（2020 年以后失效）",
+   "report": "reports/51_O3_active_addresses.md"
+  },
+  {
+   "no": 52,
+   "id": "O4",
+   "name": "哈希率带",
+   "verdict": "失败",
+   "conclusion": "确认失败（没有信号）",
+   "report": "reports/52_O4_hash_ribbons.md"
+  },
+  {
+   "no": 53,
+   "id": "O5",
+   "name": "Puell 倍数",
+   "verdict": "失败",
+   "conclusion": "确认失败（顶部线再也没碰到，2020 年以后没有交易）",
+   "report": "reports/53_O5_puell_multiple.md"
+  }
+ ]
+}
