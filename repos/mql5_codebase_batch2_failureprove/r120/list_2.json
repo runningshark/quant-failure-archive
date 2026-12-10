@@ -1,0 +1,253 @@
+[
+ {
+  "plat": "mt4",
+  "id": "8995",
+  "title": "Fractal ZigZag Expert",
+  "downloads": 42196,
+  "files": [
+   "src4/8995_Fractal_ZigZag_Expert.mq4"
+  ],
+  "desc": "Fractal ZigZag Expert Advisors. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Fractal ZigZag Expert&#x27; (&#x27;Collector&#x27;)EA, 2006.08.02"
+ },
+ {
+  "plat": "mt4",
+  "id": "7718",
+  "title": "AK47_A1",
+  "downloads": 29463,
+  "files": [
+   "src4/7718_AK47_A1.mq4"
+  ],
+  "desc": "简单的EA交易，但是在2007年相当高效! - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8458",
+  "title": "The MasterMind 3 (Championship Edition)",
+  "downloads": 22951,
+  "files": [
+   "src4/8458_TheMasterMind3.mq4"
+  ],
+  "desc": "由于日志内的错误 &quot;supposedly&quot; 24k，该脚本没能够进入锦标赛。也许每年可以 : ) 目前为止没有发现任何错误。 &quot;The Grid&quot; 即将归来... - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8188",
+  "title": "MacdPatternTraderv01. &#x2B;300点/月",
+  "downloads": 21198,
+  "files": [
+   "src4/8188_MacdPatternTraderv01.mq4"
+  ],
+  "desc": "MACD FOREX4-小时时间图表策略。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MacdPatternTraderv01. &#x2B;300点/月&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.06.26"
+ },
+ {
+  "plat": "mt4",
+  "id": "7867",
+  "title": "MACDCCI",
+  "downloads": 19100,
+  "files": [
+   "src4/7867_DoubleUp.mq4"
+  ],
+  "desc": "简单 EA 在 EURUSD1Min 图表中运行良好。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MACDCCI&#x27; (&#x27;hmmlotfy&#x27;)EA, 2008.02.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "8104",
+  "title": "Hercules A.T.C. 2006 EA",
+  "downloads": 17324,
+  "files": [
+   "src4/8104_Hercules_v1_3_MAJORS.mq4"
+  ],
+  "desc": "具有高概率突破智能交易和有利风险比率。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Hercules A.T.C. 2006 EA&#x27; (&#x27;vdiddy38&#x27;)EA, 2008.06.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "8210",
+  "title": "Waddah Attar Win Expert",
+  "downloads": 16646,
+  "files": [
+   "src4/8210_Waddah_Attar_Win.mq4"
+  ],
+  "desc": "上升时卖出 &gt;&gt;&gt; 下降时买入 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Waddah Attar Win Expert&#x27; (&#x27;waddahattar&#x27;)EA, 2008.06.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "8225",
+  "title": "MacdPatternTraderv04. 双峰。从 200 - 1900。",
+  "downloads": 16262,
+  "files": [
+   "src4/8225_MacdPatternTraderv04cb.mq4"
+  ],
+  "desc": "完美地操作期货。高盈利性。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MacdPatternTraderv04. 双峰。从 200 - 1900。&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7263",
+  "title": "e-TurboFx",
+  "downloads": 15632,
+  "files": [
+   "src4/7263_e-TurboFx.mq4"
+  ],
+  "desc": "您看到三个连续的熊势柱吗?熊势 - 再见! - 在MQL5代码库免费下载MetaTrader 4的&#x27;e-TurboFx&#x27; (&#x27;RickD2&#x27;)EA, 2016.03.31"
+ },
+ {
+  "plat": "mt4",
+  "id": "8587",
+  "title": "MA Reverse",
+  "downloads": 15088,
+  "files": [
+   "src4/8587_MA_Reverse.mq4"
+  ],
+  "desc": "简单的智能交易。 显示 Bid 和反方向 MA之间的差距。风险很高，但也有自己的优点。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "7801",
+  "title": "True Scalper Profit Lock",
+  "downloads": 14668,
+  "files": [
+   "src4/7801_TrueScalperProfitLock.mq4"
+  ],
+  "desc": "智能交易True Scalper Profit Lock。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;True Scalper Profit Lock&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "8452",
+  "title": "智能交易 Robot_MACD_12.26.9",
+  "downloads": 14165,
+  "files": [
+   "src4/8452_Robot_MACD_12_26_9.mq4"
+  ],
+  "desc": "以指标 MACD为基础的智能交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;智能交易 Robot_MACD_12.26.9&#x27; (&#x27;satop&#x27;)EA, 2008.10.01"
+ },
+ {
+  "plat": "mt4",
+  "id": "8040",
+  "title": "移动平均数交易系统(Moving Average Trade System)",
+  "downloads": 13974,
+  "files": [
+   "src4/8040_4_SMA.mq4"
+  ],
+  "desc": "策略是以移动平均数为基础的 (移动平均数时间周期 5/20/40/60)。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;移动平均数交易系统(Moving Average Trade System)&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "8586",
+  "title": "A 系统: 2008年自动交易锦标赛修改版",
+  "downloads": 13869,
+  "files": [
+   "src4/8586_ACB1.mq4"
+  ],
+  "desc": "自动交易系统 - 在MQL5代码库免费下载MetaTrader 4的&#x27;A 系统: 2008年自动交易锦标赛修改版&#x27; (&#x27;Ais&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7712",
+  "title": "5_8 MACross",
+  "downloads": 13555,
+  "files": [
+   "src4/7712_5_8macrossv2.mq4"
+  ],
+  "desc": "5_8 MACross.使用指标MA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;5_8 MACross&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "123",
+  "title": "简单 EA,  基于简单均线和 ADX",
+  "downloads": 13266,
+  "files": [
+   "src5/123_simple_ma-adx_ea_en.mq5"
+  ],
+  "desc": "这个简单 EA,  使用简单均线和 ADX 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;简单 EA,  基于简单均线和 ADX&#x27; (&#x27;olowsam&#x27;)EA, 2014.01.23"
+ },
+ {
+  "plat": "mt4",
+  "id": "7704",
+  "title": "Disaster",
+  "downloads": 12828,
+  "files": [
+   "src4/7704_disaster.mq4"
+  ],
+  "desc": "来自2007年自动交易锦标赛的EA交易。当价格穿过周期数为590的移动平均线时进行买入/卖出。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Disaster&#x27; (&#x27;maxfade&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "8540",
+  "title": "Rabbit3   £100 start   Zero to Hero    Updated",
+  "downloads": 12253,
+  "files": [
+   "src4/8540_RabbitM3.mq4"
+  ],
+  "desc": "Rabbit 2更新了设置! - 在MQL5代码库免费下载MetaTrader 4的&#x27;Rabbit3   £100 start   Zero to Hero    Updated&#x27; (&#x27;tootrue&#x27;)EA, 2009.01.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "8930",
+  "title": "MultiHedg_1",
+  "downloads": 12101,
+  "files": [
+   "src4/8930_MultiHedg_1.mq4"
+  ],
+  "desc": "本多币种EA交易能够使用户及时在市场上建仓, 买入或者卖出. 也可以设置在一定时间内平仓, 选择币种, 或者选择利润亏损的百分率来关平仓. - 在MQL5代码库免费下载MetaTrader 4的&#x27;MultiHedg_1&#x27; (&#x27;satop&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8523",
+  "title": "HTH Trader",
+  "downloads": 11799,
+  "files": [
+   "src4/8523_HTH.mq4"
+  ],
+  "desc": "对冲的对冲交易者 EA - 在MQL5代码库免费下载MetaTrader 4的&#x27;HTH Trader&#x27; (&#x27;c0d31&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "1921",
+  "title": "移动平均(Moving Average)",
+  "downloads": 11299,
+  "files": [
+   "src5/1921_moving_average.mq5"
+  ],
+  "desc": "移动平均EA交易在价格与MA交叉时进行交易. - 在MQL5代码库免费下载MetaTrader 5的&#x27;移动平均(Moving Average)&#x27; (&#x27;MetaQuotes&#x27;)EA, 2014.02.12"
+ },
+ {
+  "plat": "mt4",
+  "id": "7102",
+  "title": "Swaper",
+  "downloads": 10999,
+  "files": [
+   "src4/7102_Swaper_1_1.mq4"
+  ],
+  "desc": "此 EA 可从正掉期率 &#x2B; 多货币套利战术中获利。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Swaper&#x27; (&#x27;Reshetov&#x27;)EA, 2016.04.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "8466",
+  "title": "Bill Willams. 混沌理论. 买入/卖出的&quot;杯托&quot;信号",
+  "downloads": 10771,
+  "files": [
+   "src4/8466_FT_BillWillams_AO.mq4"
+  ],
+  "desc": "根据&quot;杯托&quot;模式的信号. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Bill Willams. 混沌理论. 买入/卖出的&quot;杯托&quot;信号&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7994",
+  "title": "OzFx",
+  "downloads": 10352,
+  "files": [
+   "src4/7994_OzFx.mq4",
+   "src4/7994_OzFx1_02.mq4"
+  ],
+  "desc": "OzFx 系统能够获得100-800&#x2B;点的赢利。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;OzFx&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.09"
+ },
+ {
+  "plat": "mt4",
+  "id": "8305",
+  "title": "Vector",
+  "downloads": 10107,
+  "files": [
+   "src4/8305_ytmyrv93lgp9lwiq9w.mq4"
+  ],
+  "desc": "智能交易使用四种货币对运行。 - "
+ }
+]

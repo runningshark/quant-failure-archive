@@ -1,0 +1,253 @@
+[
+ {
+  "plat": "mt4",
+  "id": "8666",
+  "title": "一个使用抛物线和斐波那契线的优秀EA",
+  "downloads": 37555,
+  "files": [
+   "src4/8666_FT_0tk80i9uw4ep_Parabolic.mq4"
+  ],
+  "desc": "一个使用抛物线指标和斐波那契线的剥头皮EA. - 在MQL5代码库免费下载MetaTrader 4的&#x27;一个使用抛物线和斐波那契线的优秀EA&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "9975",
+  "title": "10 points 3",
+  "downloads": 28922,
+  "files": [
+   "src4/9975_10_points_3.mq4"
+  ],
+  "desc": "The Expert Adviser 10 points 3 uses the histogram of the standard indicator Moving Average Convergence/Divergence, MACD. - 在MQL5代码库免费下载MetaTrader 4的&#x27;10 points 3&#x27; (&#x27;Collector&#x27;)EA, 2006.10.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "8274",
+  "title": "MacdPatternTraderAll - 一款可盈利 EA。",
+  "downloads": 22173,
+  "files": [
+   "src4/8274_MacdPatternTraderAll.mq4"
+  ],
+  "desc": "在一款 EA 里实现 FOREX MACD 4H 所有形态的策略。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MacdPatternTraderAll - 一款可盈利 EA。&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "611",
+  "title": "cs2011",
+  "downloads": 20241,
+  "files": [
+   "src5/611_cs2011.mq5"
+  ],
+  "desc": "2011自动交易大赛冠军版本 - 在MQL5代码库免费下载MetaTrader 5的&#x27;cs2011&#x27; (&#x27;Xupypr&#x27;)EA, 2014.02.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "8216",
+  "title": "The Puncher 1:10 M15",
+  "downloads": 18937,
+  "files": [
+   "src4/8216_ThePuncher.mq4"
+  ],
+  "desc": "３个月内随机和RSI | 10K to 25.5K| 3 最大标准手 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "7286",
+  "title": "随机振荡交易",
+  "downloads": 17213,
+  "files": [
+   "src4/7286_rmkp_9yj4qp1gn8fucubyqnvb.mq4"
+  ],
+  "desc": "当随机振荡进入超买超买区域, 开首仓, 如果图表反转, 则操作一手。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8311",
+  "title": "Altarius_RSI&amp;Stoh",
+  "downloads": 16473,
+  "files": [
+   "src4/8311_AltariusRSIxampnSTOH.mq4"
+  ],
+  "desc": "我已经针对 EUR/USD M15 测试了这款 EA, 它使用随机振荡器和 RSI。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Altarius_RSI&amp;Stoh&#x27; (&#x27;Altarius&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8079",
+  "title": "Universal Investor",
+  "downloads": 16115,
+  "files": [
+   "src4/8079_Universal_Investor.mq4"
+  ],
+  "desc": "适用于长期交易的通用智能交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Universal Investor&#x27; (&#x27;Olek&#x27;)EA, 2008.05.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "8610",
+  "title": "21hour",
+  "downloads": 15560,
+  "files": [
+   "src4/8610_21hour.mq4"
+  ],
+  "desc": "在指定的时间内放置两个挂单交易。在其中一个运行后删除另外一个。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;21hour&#x27; (&#x27;zerkmax1&#x27;)EA, 2009.01.08"
+ },
+ {
+  "plat": "mt4",
+  "id": "7259",
+  "title": "MACD EA",
+  "downloads": 14979,
+  "files": [
+   "src4/7259_MACD_v1.mq4"
+  ],
+  "desc": "在此创建的 EA 与锦标赛中赢得首位的 EA 类似。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "7912",
+  "title": "up3x1_premium_v2M",
+  "downloads": 14534,
+  "files": [
+   "src4/7912_up3x1_Premium_2vM.mq4"
+  ],
+  "desc": "这个自动交易系统的目的在于是货币对eur/usd能够在一小时图表内运行 ，并且得到不错的结果。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;up3x1_premium_v2M&#x27; (&#x27;izhutov&#x27;)EA, 2008.05.16"
+ },
+ {
+  "plat": "mt4",
+  "id": "7876",
+  "title": "SilverTrend v3",
+  "downloads": 14162,
+  "files": [
+   "src4/7876_SilverTrendV3.mq4"
+  ],
+  "desc": "智能交易Silver Trend v3. 开始一笔交易。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;SilverTrend v3&#x27; (&#x27;Scriptor&#x27;)EA, 2008.02.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8097",
+  "title": "up3x1",
+  "downloads": 13972,
+  "files": [
+   "src4/8097_up3x1.mq4"
+  ],
+  "desc": "该智能交易使用货币对EUR/USD在小时图表上的好成绩。使用指标 MA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;up3x1&#x27; (&#x27;izhutov&#x27;)EA, 2008.06.01"
+ },
+ {
+  "plat": "mt4",
+  "id": "7881",
+  "title": "Kijun Sen 机器人 (KSRobot)",
+  "downloads": 13734,
+  "files": [
+   "src4/7881_KSRobot_1_5_h1_v1.mq4"
+  ],
+  "desc": "EA Kijun Sen 机器人。它使用以下指标: Ichimoku, MA, SAR。它针对以下货币对进行了优化: GBPUSD 和 EURUSD 的 M30 周期。您可以查看代码内的完整描述。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Kijun Sen 机器人 (KSRobot)&#x27; (&#x27;Scriptor&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8453",
+  "title": "SupportResistTrade",
+  "downloads": 13453,
+  "files": [
+   "src4/8453_SupportResistTrade.mq4"
+  ],
+  "desc": "根据支撑/阻力水平的突破进行交易. - 在MQL5代码库免费下载MetaTrader 4的&#x27;SupportResistTrade&#x27; (&#x27;Fduch&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8513",
+  "title": "RSI_Test",
+  "downloads": 13254,
+  "files": [
+   "src4/8513_RSI_Test.mq4",
+   "src4/8513_auto_optimization.mqh"
+  ],
+  "desc": "以指标 RSI为基础。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;RSI_Test&#x27; (&#x27;zerkmax1&#x27;)EA, 2008.10.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "8078",
+  "title": "et4 MTC v1",
+  "downloads": 12757,
+  "files": [
+   "src4/8078_et4_MTC_v1.mq4"
+  ],
+  "desc": "编写 МТС的通用模板。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;et4 MTC v1&#x27; (&#x27;goldenlion&#x27;)EA, 2008.05.28"
+ },
+ {
+  "plat": "mt4",
+  "id": "8001",
+  "title": "МТС &quot;MoneyRain&quot;",
+  "downloads": 12232,
+  "files": [
+   "src4/8001_MoneyRain.mq4"
+  ],
+  "desc": "在每笔盈利交易以后（如果在它之前有亏损交易），智能交易增加交易份额。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;МТС &quot;MoneyRain&quot;&#x27; (&#x27;Reshetov&#x27;)EA, 2008.05.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "919",
+  "title": "Jolly Roger EA 版",
+  "downloads": 12022,
+  "files": [
+   "src5/919_champion.mq5"
+  ],
+  "desc": "来自Pirat 提交到2011年自动交易锦标赛的EA交易. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Jolly Roger EA 版&#x27; (&#x27;AM2&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "8543",
+  "title": "Brakeout_Trader_v1.mq4",
+  "downloads": 11436,
+  "files": [
+   "src4/8543_BT_v4.mq4"
+  ],
+  "desc": "智能交易根据图表中关闭蜡烛柱的颜色水平开仓交易。 但是需要修订代码。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Brakeout_Trader_v1.mq4&#x27; (&#x27;sky&#x27;)EA, 2008.11.15"
+ },
+ {
+  "plat": "mt4",
+  "id": "8611",
+  "title": "Burg 推算器",
+  "downloads": 11234,
+  "files": [
+   "src4/8611_Burg_Extrapolator.mq4"
+  ],
+  "desc": "本EA使用了Burg的线性预测方法, 使用了我的 Extrapolator.mq4 指标. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Burg 推算器&#x27; (&#x27;gpwr&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7617",
+  "title": "RSI trader v0.15",
+  "downloads": 10928,
+  "files": [
+   "src4/7617_Rsi_trader_v0_10_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 RSI trader v0.15. Uses indicator RSI. - 在MQL5代码库免费下载MetaTrader 4的&#x27;RSI trader v0.15&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "7699",
+  "title": "FarhadCrab1",
+  "downloads": 10653,
+  "files": [
+   "src4/7699_Farhadcrab1.mq4"
+  ],
+  "desc": "FarhadCrab1 EA。它有许多设置。它也使用了大量的指标，它们中的一些: MA, Stochastic, Macd, RSI. - 在MQL5代码库免费下载MetaTrader 4的&#x27;FarhadCrab1&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "10247",
+  "title": "Contrarian trade MA",
+  "downloads": 10336,
+  "files": [
+   "src4/10247_Contrarian_trade_MA.mq4"
+  ],
+  "desc": "Contrarian trade using MA indicator And Trendfollow trade using Breakout system - "
+ },
+ {
+  "plat": "mt4",
+  "id": "7788",
+  "title": "Universal_1.64",
+  "downloads": 10020,
+  "files": [
+   "src4/7788_omzdwwi7739cyjayvs_1_65.mq4"
+  ],
+  "desc": "Universal_1.64 EA. 它有许多设置。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Universal_1.64&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ }
+]

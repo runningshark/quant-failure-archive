@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt4",
+  "id": "7653",
+  "title": "简单 FX",
+  "downloads": 34938,
+  "files": [
+   "src4/7653_simplefx2.mq4"
+  ],
+  "desc": "简单 FX 免费 EA 使用均线自动在外汇市场里进行交易。EA 带有用户手册和源代码。所有 EA 设置可以在任意时间修改。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;简单 FX&#x27; (&#x27;RobinHood&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8207",
+  "title": "The MasterMind",
+  "downloads": 25405,
+  "files": [
+   "src4/8207_TheMasterMind.mq4"
+  ],
+  "desc": "模拟账户... 三个月内$5000翻至$243K.需要继续编写代码。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8004",
+  "title": "TREND_alexcud v_2",
+  "downloads": 21995,
+  "files": [
+   "src4/8004_5matf.mq4"
+  ],
+  "desc": "智能交易以TREND_alexcud指标为基础 - 在MQL5代码库免费下载MetaTrader 4的&#x27;TREND_alexcud v_2&#x27; (&#x27;zotkindm1&#x27;)EA, 2008.04.27"
+ },
+ {
+  "plat": "mt4",
+  "id": "8465",
+  "title": "Bill Williams. 混沌理论. 市场的第一维度",
+  "downloads": 20154,
+  "files": [
+   "src4/8465_FT_BillWillams_Trader.mq4"
+  ],
+  "desc": "根据市场第一维度的EA. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Bill Williams. 混沌理论. 市场的第一维度&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "13960",
+  "title": "Expert_RSI_Stochastic_MA",
+  "downloads": 17823,
+  "files": [
+   "src4/13960_ea_rsi_stocho_ma.mq4"
+  ],
+  "desc": "此 EA 使用三款指标: MA(150), RSI(3) 级别为 80 和 20, 随机振荡(6, 3, 3) 级别为 70 和 30。开单方向基于 MA。入场取决于 RSI 和随机振荡。离场取决于随机振荡。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Expert_RSI_Stochastic_MA&#x27; (&#x27;cat7&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "18936",
+  "title": "简单的均线EA",
+  "downloads": 17183,
+  "files": [
+   "src4/18936_MAcross_1_1.mq4"
+  ],
+  "desc": "1组均线交叉判断方向；1组均线交叉进出场（顺方向做单） - 在MQL5代码库免费下载MetaTrader 4的&#x27;简单的均线EA&#x27; (&#x27;Gaven&#x27;)EA, 2017.08.21"
+ },
+ {
+  "plat": "mt4",
+  "id": "8247",
+  "title": "gazonkos",
+  "downloads": 16282,
+  "files": [
+   "src4/8247_gazonkos_expert.mq4"
+  ],
+  "desc": "名为 &quot;gazonkos&quot; 的 EA 产生较小的盈利, 但很频繁。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;gazonkos&#x27; (&#x27;autoforex&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8783",
+  "title": "ytg_2MA_4Level.",
+  "downloads": 15902,
+  "files": [
+   "src4/8783_ytg_2MA_4Level.mq4"
+  ],
+  "desc": "根据移动平均(МА)水平进行交易. - 在MQL5代码库免费下载MetaTrader 4的&#x27;ytg_2MA_4Level.&#x27; (&#x27;satop&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7464",
+  "title": "Lucky",
+  "downloads": 15202,
+  "files": [
+   "src4/7464_Lucky_code.mq4"
+  ],
+  "desc": "winwin2007的源代码 -  ATC 2007的优秀智能交易之一。 其价差只为2。 在获取最小盈利后会关闭，所以经纪公司在止损和赢利水平方面没有任何问题。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Lucky&#x27; (&#x27;Serg_ASV&#x27;)EA, 2008.06.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "8060",
+  "title": "gpfTCPivotStop",
+  "downloads": 14716,
+  "files": [
+   "src4/8060_gpfTCPivotStop.mq4"
+  ],
+  "desc": "It is realized by the Trade Sistem  on breakdown of day time levels which pay off on indicator Pivot - 在MQL5代码库免费下载MetaTrader 4的&#x27;gpfTCPivotStop&#x27; (&#x27;George-on-Don&#x27;)EA, 2006.01.18"
+ },
+ {
+  "plat": "mt4",
+  "id": "7105",
+  "title": "操盘手交易 v 7.51 MACD",
+  "downloads": 14221,
+  "files": [
+   "src4/7105_Dealers_Trade_v_7_74_MACD.mq4"
+  ],
+  "desc": "操盘手交易 v 7.51 MACD 是基于多手数剥头皮算法的 EA。该 EA 已经在实盘账户里反复测试过。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;操盘手交易 v 7.51 MACD&#x27; (&#x27;Caesar&#x27;)EA, 2016.04.25"
+ },
+ {
+  "plat": "mt4",
+  "id": "8700",
+  "title": "AIS1 Trading Robot",
+  "downloads": 14071,
+  "files": [
+   "src4/8700_AIS1.mq4"
+  ],
+  "desc": "Trading Robot - 在MQL5代码库免费下载MetaTrader 4的&#x27;AIS1 Trading Robot&#x27; (&#x27;Ais&#x27;)EA, 2009.04.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "9532",
+  "title": "TDSGlobal",
+  "downloads": 13972,
+  "files": [
+   "src4/9532_TDSGlobal_4.mq4"
+  ],
+  "desc": "The Expert Advisor TDSGlobal uses the indicators MACD, OsMA and WPR. - 在MQL5代码库免费下载MetaTrader 4的&#x27;TDSGlobal&#x27; (&#x27;Collector&#x27;)EA, 2006.09.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "8260",
+  "title": "模糊逻辑",
+  "downloads": 13657,
+  "files": [
+   "src4/8260_Fuzzy_logic.mq4"
+  ],
+  "desc": "一款在模糊逻辑基础上的决策制定 EA。在分类和等级结果开发期间, 使用了 A. Nedosekin (http://sedok.narod.ru/scoring_USA.html) 的素材。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;模糊逻辑&#x27; (&#x27;Bass&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "9643",
+  "title": "MARE5.1",
+  "downloads": 13446,
+  "files": [
+   "src4/9643_MARE5_1.mq4"
+  ],
+  "desc": "The Expert Adviser MARE5.1 is much simple and uses values of Simple Moving Average (SMA) on Close Price of  0, 2 and 5 bars. - 在MQL5代码库免费下载MetaTrader 4的&#x27;MARE5.1&#x27; (&#x27;Collector&#x27;)EA, 2006.09.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "214",
+  "title": "20/200 点 - 简单可盈利 EA",
+  "downloads": 12954,
+  "files": [
+   "src5/214_20_200_pips_mql5_v1.mq5"
+  ],
+  "desc": "它有简单的代码和交易规则。它没有使用任何马丁尔格资金管理策略。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;20/200 点 - 简单可盈利 EA&#x27; (&#x27;autoforex&#x27;)EA, 2014.01.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "8088",
+  "title": "ADX &amp; MA",
+  "downloads": 12650,
+  "files": [
+   "src4/8088_ADX_MA.mq4"
+  ],
+  "desc": "我们需要两个指标: ADX和MA - 在MQL5代码库免费下载MetaTrader 4的&#x27;ADX &amp; MA&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "7873",
+  "title": "Eugene",
+  "downloads": 12152,
+  "files": [
+   "src4/7873_Eugene.mq4"
+  ],
+  "desc": "使用前一天最大和最小。抱歉目前没有评论。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Eugene&#x27; (&#x27;Builder&#x27;)EA, 2008.11.07"
+ },
+ {
+  "plat": "mt4",
+  "id": "8249",
+  "title": "MACD 趋势继续形态的实现。完美结果。",
+  "downloads": 11896,
+  "files": [
+   "src4/8249_MacdPatternTraderv05cb.mq4"
+  ],
+  "desc": "趋势继续形态。根据 FOREX MACD H4 策略。http://www.unfx.ru/strategies_to_trade/strategies_134.php - 在MQL5代码库免费下载MetaTrader 4的&#x27;MACD 趋势继续形态的实现。完美结果。&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "2154",
+  "title": "MACD 样本",
+  "downloads": 11330,
+  "files": [
+   "src5/2154_macd_sample.mq5"
+  ],
+  "desc": "此 MACD 样本 EA 当 MACD 的主线与信号线交叉时进行交易。此 EA 是面向对象开发 EA 的例样。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACD 样本&#x27; (&#x27;MetaQuotes&#x27;)EA, 2014.06.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "244",
+  "title": "Grr-al",
+  "downloads": 11195,
+  "files": [
+   "src5/244_grr-al.mq5"
+  ],
+  "desc": "本EA仅当策略测试器使用“开盘价”或者“1分钟OHLC”模式才是盈利的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Grr-al&#x27; (&#x27;Vigor&#x27;)EA, 2014.02.06"
+ },
+ {
+  "plat": "mt4",
+  "id": "7669",
+  "title": "DoubleMA Crossover EA",
+  "downloads": 10915,
+  "files": [
+   "src4/7669_Doublema_breakout_ea.mq4"
+  ],
+  "desc": "智能交易DoubleMA Crossover EA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;DoubleMA Crossover EA&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.14"
+ },
+ {
+  "plat": "mt4",
+  "id": "8425",
+  "title": "CCI_MA. 智能交易使用不同寻常的 CCI 和 MA",
+  "downloads": 10486,
+  "files": [
+   "src4/8425_CCI_MA_v1_5.mq4"
+  ],
+  "desc": "智能交易以 ССI 和 МА为基础计算,在测试中显示较好的结果。 在优化、测试和代码调整中需要一定的辅助。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;CCI_MA. 智能交易使用不同寻常的 CCI 和 MA&#x27; (&#x27;n.g_&#x27;)EA, 2008.09.19"
+ },
+ {
+  "plat": "mt4",
+  "id": "7948",
+  "title": "在通道中交易",
+  "downloads": 10247,
+  "files": [
+   "src4/7948_TradeChannel.mq4"
+  ],
+  "desc": "使用价格通道(Price Channel)原则的交易系统已经实现. - 在MQL5代码库免费下载MetaTrader 4的&#x27;在通道中交易&#x27; (&#x27;George-on-Don&#x27;)EA, 2005.12.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "7606",
+  "title": "Steve Cartwright Trader Camel CCI MACD",
+  "downloads": 10016,
+  "files": [
+   "src4/7606_Smc_trader_camel_cci_macd1_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Steve Cartwright Trader Camel CCI MACD. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Steve Cartwright Trader Camel CCI MACD&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.04"
+ }
+]

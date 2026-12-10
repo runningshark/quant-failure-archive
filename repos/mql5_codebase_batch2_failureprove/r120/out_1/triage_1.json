@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8215",
+  "plat": "mt4",
+  "title": "The MasterMind 2 (Version2.0)",
+  "status": "测",
+  "reason": "Stoch(100)信号线+WPR(100)极值进场、反向信号平仓，规则清楚",
+  "func": "X8215"
+ },
+ {
+  "id": "8014",
+  "plat": "mt4",
+  "title": "精英 eFibo 操盘手",
+  "status": "不测",
+  "reason": "斐波那契手数逐级挂止损单加仓，加仓就是策略本身，没有独立进场信号",
+  "func": null
+ },
+ {
+  "id": "9790",
+  "plat": "mt4",
+  "title": "网格EA交易系统",
+  "status": "不测",
+  "reason": "网格：逆势每隔30点加仓、手数翻倍，整组止盈，去掉加仓就不是原策略",
+  "func": null
+ },
+ {
+  "id": "8068",
+  "plat": "mt4",
+  "title": "gpfTCPivotLimit",
+  "status": "测",
+  "reason": "日枢轴点 R1/S1 假突破回收进场，止损止盈在枢轴位，规则清楚",
+  "func": "X8068"
+ },
+ {
+  "id": "9110",
+  "plat": "mt4",
+  "title": "新的均线交易系统",
+  "status": "不测",
+  "reason": "均线交叉时同时开多空两单锁仓，平赚钱的一边再补开，靠对冲锁仓",
+  "func": null
+ },
+ {
+  "id": "8394",
+  "plat": "mt4",
+  "title": "EMA CROSS",
+  "status": "测",
+  "reason": "EMA5/EMA60 交叉（源码方向反向）+固定止损止盈",
+  "func": "X8394"
+ },
+ {
+  "id": "8779",
+  "plat": "mt4",
+  "title": "Gandalf_PRO",
+  "status": "测",
+  "reason": "Holt 双指数平滑预测值离现价超过15点进场，止盈设在预测值，多空两本账",
+  "func": "X8779"
+ },
+ {
+  "id": "8117",
+  "plat": "mt4",
+  "title": "\"Forex Profit\"系统",
+  "status": "测",
+  "reason": "EMA10/25/50+抛物线进场，固定止损止盈移动止损，EMA10拐头且有浮盈平仓",
+  "func": "X8117"
+ },
+ {
+  "id": "7635",
+  "plat": "mt4",
+  "title": "Autotrade",
+  "status": "不测",
+  "reason": "tick 级双向止损挂单剥头皮，出场按账户金额且依赖订单序号，逻辑含糊",
+  "func": null
+ },
+ {
+  "id": "8462",
+  "plat": "mt4",
+  "title": "SimpleTrade - high profit!",
+  "status": "测",
+  "reason": "每根开盘按 开盘>3根前开盘 定方向，持有一根",
+  "func": "X8462"
+ },
+ {
+  "id": "7262",
+  "plat": "mt4",
+  "title": "e-TurboFx",
+  "status": "测",
+  "reason": "三根同向且实体递增的K线后逆向进场，固定止损止盈",
+  "func": "X7262"
+ },
+ {
+  "id": "8223",
+  "plat": "mt4",
+  "title": "Pendulum 1_01",
+  "status": "不测",
+  "reason": "双向挂单+亏损方向手数逐级翻倍（2的n次方），马丁就是策略本身",
+  "func": null
+ },
+ {
+  "id": "8490",
+  "plat": "mt4",
+  "title": "Bull vs Medved",
+  "status": "测",
+  "reason": "H4 蜡烛组合挂限价单，止损止盈按前一根实体比例",
+  "func": "X8490"
+ },
+ {
+  "id": "13853",
+  "plat": "mt4",
+  "title": "虚拟尾随停止",
+  "status": "不测",
+  "reason": "纯工具：虚拟移动止损，不产生交易信号",
+  "func": null
+ },
+ {
+  "id": "8468",
+  "plat": "mt4",
+  "title": "与昨日趋势相反, 一天十个点",
+  "status": "测",
+  "reason": "每天服务器7点逆最近30小时走势开单，止损50止盈10；马丁手数忽略",
+  "func": "X8468"
+ },
+ {
+  "id": "7720",
+  "plat": "mt4",
+  "title": "AG",
+  "status": "不测",
+  "reason": "同向最多叠10单，平仓逻辑只在满10单时运行且只选第0单，原意无法确定",
+  "func": null
+ },
+ {
+  "id": "8607",
+  "plat": "mt4",
+  "title": "Backbone",
+  "status": "不测",
+  "reason": "同方向每根K线加仓到10单、全平后反手，加仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "7750",
+  "plat": "mt4",
+  "title": "MA2CCI",
+  "status": "测",
+  "reason": "SMA4/8 交叉+CCI(4)穿零进场、ATR止损、反向交叉平仓",
+  "func": "X7750"
+ },
+ {
+  "id": "8031",
+  "plat": "mt4",
+  "title": "短期趋势",
+  "status": "测",
+  "reason": "M15/H1 SMMA200 位置+Stoch 超买超卖交叉，固定止损止盈移动止损",
+  "func": "X8031"
+ },
+ {
+  "id": "9601",
+  "plat": "mt4",
+  "title": "MySystem",
+  "status": "测",
+  "reason": "Bulls/Bears 平均值进场，止损止盈出场（源码指标平仓代码写错实际不生效）",
+  "func": "X9601"
+ },
+ {
+  "id": "9086",
+  "plat": "mt4",
+  "title": "Pinball machine",
+  "status": "不测",
+  "reason": "随机数决定开单和止损止盈，没有规则可测",
+  "func": null
+ },
+ {
+  "id": "8959",
+  "plat": "mt4",
+  "title": "Elli",
+  "status": "测",
+  "reason": "H1 一目均衡排列+DI 跳升进场，固定止损止盈（ADX 由 M1 改 M5）",
+  "func": "X8959"
+ },
+ {
+  "id": "8324",
+  "plat": "mt4",
+  "title": "Sidus_v.1",
+  "status": "测",
+  "reason": "RSI(67)/RSI(97) 阈值进场，多空两本账固定止损止盈（均线差条件按恒成立）",
+  "func": "X8324"
+ },
+ {
+  "id": "7641",
+  "plat": "mt4",
+  "title": "Trade on qualified RSI",
+  "status": "测",
+  "reason": "RSI(28) 连续12根在55上/45下进场，按上一根收盘移动止损",
+  "func": "X7641"
+ },
+ {
+  "id": "138",
+  "plat": "mt5",
+  "title": "一款 EA, 基于 \"Puria 方法\" 外汇交易策略",
+  "status": "测",
+  "reason": "EMA5 与 LWMA75/85 位置+MACD 主线符号，多空交替，固定止损止盈",
+  "func": "X138"
+ }
+]

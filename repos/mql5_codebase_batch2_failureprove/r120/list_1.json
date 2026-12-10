@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt4",
+  "id": "8215",
+  "title": "The MasterMind 2 (Version2.0)",
+  "downloads": 46210,
+  "files": [
+   "src4/8215_TheMasterMind2.mq4"
+  ],
+  "desc": "3个月内10K翻至 666K， 60.04 赢利因素...好玩! 同时代码推高 3标准手。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8014",
+  "title": "精英 eFibo 操盘手",
+  "downloads": 30175,
+  "files": [
+   "src4/8014_Elite_eFibo_Trader_v2_1.mq4"
+  ],
+  "desc": "用于 MetaTrader 4 的菲波纳奇操盘手 EA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;精英 eFibo 操盘手&#x27; (&#x27;eesfx&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "9790",
+  "title": "网格EA交易系统",
+  "downloads": 23905,
+  "files": [
+   "src4/9790_fazfvbEA.mq4"
+  ],
+  "desc": "主要是采取均线的原理，来进行加仓交易 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8068",
+  "title": "gpfTCPivotLimit",
+  "downloads": 21508,
+  "files": [
+   "src4/8068_gpfTCPivotLimit.mq4"
+  ],
+  "desc": "It is realized by the Trading System on a release from intraday time levels, which pay off on indica - 在MQL5代码库免费下载MetaTrader 4的&#x27;gpfTCPivotLimit&#x27; (&#x27;George-on-Don&#x27;)EA, 2006.01.24"
+ },
+ {
+  "plat": "mt4",
+  "id": "9110",
+  "title": "新的均线交易系统",
+  "downloads": 19677,
+  "files": [
+   "src4/9110_j3rrbk6ha3w6vjk9k6s6f67f.mq4"
+  ],
+  "desc": "利用7和26均线交易的金叉和死叉开仓方式 - 在MQL5代码库免费下载MetaTrader 4的&#x27;新的均线交易系统&#x27; (&#x27;wangguangli&#x27;)EA, 2009.11.13"
+ },
+ {
+  "plat": "mt4",
+  "id": "8394",
+  "title": "EMA CROSS",
+  "downloads": 17723,
+  "files": [
+   "src4/8394_EMA_CROSS_2.mq4"
+  ],
+  "desc": "EMA_CROSS EA交易. - 在MQL5代码库免费下载MetaTrader 4的&#x27;EMA CROSS&#x27; (&#x27;Collector&#x27;)EA, 2008.09.11"
+ },
+ {
+  "plat": "mt4",
+  "id": "8779",
+  "title": "Gandalf_PRO",
+  "downloads": 17141,
+  "files": [
+   "src4/8779_Gandalf_PRO.mq4"
+  ],
+  "desc": "本EA在有趋势的市场上能够更好交易, 在EURUSD的 H4 和 D 时段. 基于市场上两个不同参数的指数平滑时间序列. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Gandalf_PRO&#x27; (&#x27;budimir&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "8117",
+  "title": "&quot;Forex Profit&quot;系统",
+  "downloads": 16279,
+  "files": [
+   "src4/8117_Forex_Profit_System.mq4"
+  ],
+  "desc": "使用指标 Parabolic SAR和 Exponential Moving Average。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;&quot;Forex Profit&quot;系统&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.09"
+ },
+ {
+  "plat": "mt4",
+  "id": "7635",
+  "title": "Autotrade",
+  "downloads": 15830,
+  "files": [
+   "src4/7635_523pp2v7zdw7qerbua_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 Autotrade. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Autotrade&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.09"
+ },
+ {
+  "plat": "mt4",
+  "id": "8462",
+  "title": "SimpleTrade - high profit!",
+  "downloads": 15136,
+  "files": [
+   "src4/8462_SimpleTrade.mq4"
+  ],
+  "desc": "简单的交易原理。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;SimpleTrade - high profit!&#x27; (&#x27;Fduch&#x27;)EA, 2008.10.06"
+ },
+ {
+  "plat": "mt4",
+  "id": "7262",
+  "title": "e-TurboFx",
+  "downloads": 14707,
+  "files": [
+   "src4/7262_e-TurboFx.mq4"
+  ],
+  "desc": "3次行情下跌并且连续延长柱？但棕熊，不是你！ - 在MQL5代码库免费下载MetaTrader 4的&#x27;e-TurboFx&#x27; (&#x27;RickD2&#x27;)EA, 2008.06.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "8223",
+  "title": "Pendulum 1_01",
+  "downloads": 14196,
+  "files": [
+   "src4/8223_Pendulum_1_01.mq4"
+  ],
+  "desc": "运行参量 - 放置买入和卖出两个挂单 (以存款额和从0.01到 0.07标准手杠杆最大增长为计数计算标准手数)考虑先前两天柱。 - "
+ },
+ {
+  "plat": "mt4",
+  "id": "8490",
+  "title": "Bull vs Medved",
+  "downloads": 14015,
+  "files": [
+   "src4/8490_Bull_vs_Medved.mq4"
+  ],
+  "desc": "智能交易在 H4图表中运行。使用货币对 GBPUSD放置挂单。 使用简单的蜡烛柱组合。每四小时应用一次，并且根据先前蜡烛柱决定SL和 TP之间的关系。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Bull vs Medved&#x27; (&#x27;Foxbat&#x27;)EA, 2008.10.28"
+ },
+ {
+  "plat": "mt4",
+  "id": "13853",
+  "title": "虚拟尾随停止",
+  "downloads": 13903,
+  "files": [
+   "src4/13853_virtual_trailing_stop.mq4"
+  ],
+  "desc": "虚拟尾随停止可以设置止损, 止盈并一路尾随订单, 而这些对于券商都不可见。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;虚拟尾随停止&#x27; (&#x27;cmillion&#x27;)EA, 2016.01.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "8468",
+  "title": "与昨日趋势相反, 一天十个点",
+  "downloads": 13617,
+  "files": [
+   "src4/8468_10pipsOnceADayOppositeLastNHourTrend.mq4"
+  ],
+  "desc": "是否可能一天赢10个点?本EA就是这样的尝试. - 在MQL5代码库免费下载MetaTrader 4的&#x27;与昨日趋势相反, 一天十个点&#x27; (&#x27;navodar&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7720",
+  "title": "AG",
+  "downloads": 13312,
+  "files": [
+   "src4/7720_AG.mq4"
+  ],
+  "desc": "我不是一个程序员，所以如果有错我很抱歉。这是我的第一个EA交易，请给它打分，并且看它是否可靠。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;AG&#x27; (&#x27;gatgen&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "8607",
+  "title": "Backbone",
+  "downloads": 12895,
+  "files": [
+   "src4/8607_Backbone.mq4"
+  ],
+  "desc": "本EA根据获利, 止损和跟踪止损水平, 基于交易方向的变化进行运作. 它演示了如何不使用任何指标, 数学模型和其他智慧来创建一个获利的交易系统 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Backbone&#x27; (&#x27;gpwr&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt4",
+  "id": "7750",
+  "title": "MA2CCI",
+  "downloads": 12643,
+  "files": [
+   "src4/7750_MA2CCI.mq4"
+  ],
+  "desc": "2MA和CCI交叉的交易系统范例 - 在MQL5代码库免费下载MetaTrader 4的&#x27;MA2CCI&#x27; (&#x27;George-on-Don&#x27;)EA, 2008.04.04"
+ },
+ {
+  "plat": "mt4",
+  "id": "8031",
+  "title": "短期趋势",
+  "downloads": 12119,
+  "files": [
+   "src4/8031_Get_trend.mq4"
+  ],
+  "desc": "使用短期趋势的交易策略 - 在MQL5代码库免费下载MetaTrader 4的&#x27;短期趋势&#x27; (&#x27;fortrader.ru&#x27;)EA, 2008.05.17"
+ },
+ {
+  "plat": "mt4",
+  "id": "9601",
+  "title": "MySystem",
+  "downloads": 11855,
+  "files": [
+   "src4/9601_MySystem.mq4"
+  ],
+  "desc": "Expert Advisors MySystem using indicators BullsPower and BearsPower. - 在MQL5代码库免费下载MetaTrader 4的&#x27;MySystem&#x27; (&#x27;Collector&#x27;)EA, 2006.09.22"
+ },
+ {
+  "plat": "mt4",
+  "id": "9086",
+  "title": "Pinball machine",
+  "downloads": 11301,
+  "files": [
+   "src4/9086_Pinball_machine.mq4"
+  ],
+  "desc": "Pinball machine - 在MQL5代码库免费下载MetaTrader 4的&#x27;Pinball machine&#x27; (&#x27;satop&#x27;)EA, 2009.08.05"
+ },
+ {
+  "plat": "mt4",
+  "id": "8959",
+  "title": "Elli",
+  "downloads": 11043,
+  "files": [
+   "src4/8959_Elli.mq4"
+  ],
+  "desc": "基于 Ichimoku, ADX 指标的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Elli&#x27; (&#x27;satop&#x27;)EA, 2016.03.14"
+ },
+ {
+  "plat": "mt4",
+  "id": "8324",
+  "title": "Sidus_v.1",
+  "downloads": 10885,
+  "files": [
+   "src4/8324_Sidus_v1.mq4"
+  ],
+  "desc": "本EA交易是以Sidus指标为基础开发的. 它在EURUSD H1上进行交易. 优化之后在历史上显示了优异的结果. 测试的报价数据来自 http://metaquotes.ru/ 和 &quot;Alpari&quot; DC. - "
+ },
+ {
+  "plat": "mt4",
+  "id": "7641",
+  "title": "Trade on qualified RSI",
+  "downloads": 10392,
+  "files": [
+   "src4/7641_5min_rsi_qual_01a_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易Trade on qualified RSI. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Trade on qualified RSI&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.10"
+ },
+ {
+  "plat": "mt5",
+  "id": "138",
+  "title": "一款 EA, 基于 &quot;Puria 方法&quot; 外汇交易策略",
+  "downloads": 10195,
+  "files": [
+   "src5/138_puria.mq5"
+  ],
+  "desc": "一款 EA, 基于 &quot;Puria 方法&quot; 外汇交易策略。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;一款 EA, 基于 &quot;Puria 方法&quot; 外汇交易策略&#x27; (&#x27;AM2&#x27;)EA, 2014.01.23"
+ }
+]
