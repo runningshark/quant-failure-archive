@@ -375,6 +375,19 @@
 | 414 | MQL5 代码库 EA · PROphet（下载 26,113）：前三根 5 分钟高低点加权组合 > 0、服务器 10–18 点开仓 19 点平，5 分钟，同上 | **确认失败**（显著为负） | 15,242 笔，每笔净 −0.11%（t = −4.36） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
 | 415 | MQL5 代码库 EA · ADX System（下载 23,449）：ADX 上升时 +DI/−DI 上穿 ADX，止损 30 点、止盈 100 点，同上 | **确认失败**（为负） | 4,594 笔，每笔净 −0.10%（t = −0.94） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
 | 416 | MQL5 代码库 EA · MA2CCI（下载 22,435）：SMA4/8 交叉且 CCI(4) 同时过零，止损 1 倍 ATR(4)，反向交叉平仓，同上 | **确认失败**（为负） | 4,976 笔，每笔净 −0.07%（t = −1.93） | [mql5_codebase_top_ea_failureprove · r118](https://github.com/runningshark/mql5_codebase_top_ea_failureprove/tree/master/r118/) |
+| 417 | MQL5 代码库 EA · RobotPowerM5（下载 39,013）：5 分钟 BullsPower+BearsPower 正负定多空，止损 45、止盈 150、移动 15 点，BTC/ETH/SOL/BNB/XRP/DOGE 永续 2020-01 到 2026-11，点数按 ATR 换算 | **确认失败**（为负） | 9,655 笔，每笔净 −0.17%（t = −2.59） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 418 | MQL5 代码库 EA · OpenTiks（35,926）：开盘价越过上一根最高且前几根高点、开盘价逐根同向，只有移动止损 30 点，同上 | **确认失败**（为负） | 1,728 笔，每笔净 −2.72%（t = −2.59） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 419 | MQL5 代码库 EA · CrossMA（28,506）：SMA4/SMA12 交叉，止损 1 倍 ATR(6)，反向交叉平仓，同上 | **确认失败**（显著为负） | 35,558 笔，每笔净 −0.11%（t = −5.43） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 420 | MQL5 代码库 EA · Stoch（25,100）：每天在前一日收盘 ±0.55 倍振幅挂反向限价单，止损 40、止盈 20 点，当天有效，同上 | **确认失败**（为负） | 12,607 笔，每笔净 −0.16%（t = −3.69） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 421 | MQL5 代码库 EA · MA Cross（23,821）：SMA3 与 LWMA13（中价）交叉反手，同上 | **确认失败**（显著为负） | 40,164 笔，每笔净 −0.11%（t = −4.75） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 422 | MQL5 代码库 EA · 布林带 EA（MT5，26,863）：30 分钟收回布林下轨且日线 DEMA20 连升做多（反之做空），反向穿轨平仓，同上 | **确认失败**（为负） | 5,614 笔，每笔净 −0.09%（t = −0.83） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 423 | MQL5 代码库 EA · 10 pips（21,791）：多空两边一直各开一单，止盈 10、止损 50、移动 50 点，同上 | **确认失败**（显著为负） | 60,866 笔，每笔净 −0.13%（t = −18.60） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 424 | MQL5 代码库 EA · EMA（20,868）：EMA5/EMA10（中价）交叉后顺新方向进场，止盈 5、止损 20 点，同上 | **确认失败**（显著为负） | 18,907 笔，每笔净 −0.12%（t = −11.35） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 425 | MQL5 代码库 EA · Universum 3.0（19,875）：DeMarker(10)>0.5 做多否则做空，止损止盈各 50 点，同上 | **确认失败**（不显著） | 5,540 笔，每笔净 +0.19%（t = 1.37） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 426 | MQL5 代码库 EA · SHE kanskigor（18,345）：每天 00:05 反着做前一天日线方向，止盈 35、止损 55 点，同上 | **确认失败**（为负） | 14,635 笔，每笔净 −0.11%（t = −1.39） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 427 | MQL5 代码库 EA · MACD signal（20,798）：MACD(9,15,8) 柱上穿小阈值做多（反之做空），止盈 10、移动 25 点，同上 | **确认失败**（显著为负） | 37,375 笔，每笔净 −0.12%（t = −9.68） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 428 | MQL5 代码库 EA · TrendCapture（17,046）：上笔赚同向、亏反向，抛物线方向一致且 ADX<20 才进，止损 50、止盈 180，浮盈 5 点保本，同上 | **确认失败**（为负） | 7,576 笔，每笔净 −0.10%（t = −2.40） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
+| 429 | MQL5 代码库 EA · JK BullP（16,957）：BullsPower(13) 回落且为正做空、为负做多，止损 20、止盈 500、移动 10 点，同上 | **确认失败**（显著为负） | 53,483 笔，每笔净 −0.20%（t = −16.77） | [mql5_codebase_batch1_failureprove · r119](https://github.com/runningshark/mql5_codebase_batch1_failureprove/tree/master/r119/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -3368,6 +3381,16 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/mql5_codebase_top_ea_failureprove
 cd mql5_codebase_top_ea_failureprove
+py verify.py
+```
+
+### 417–429 · 第一百一十九轮：MQL5 代码库全量翻查第 1 批
+
+把 MQL5 中文站 MT4、MT5 两边的 EA 全部 1,858 个抓下来，按代码特征分类，规则型的按下载次数排队一批批测。这一批是下载量前 60 名里能写成明确规则的 13 个，做法同 410–416。全部扣费后不显著为正：费前大多在 0 附近，扣掉手续费就是负的；胜率高的（10 pips 83%、OpenTiks 81%）都是小止盈大止损或没有止损。Universum 3.0 扣费后 +0.19% 但 t 只有 1.37，2023 年以后为负。
+
+```bash
+git clone https://github.com/runningshark/mql5_codebase_batch1_failureprove
+cd mql5_codebase_batch1_failureprove
 py verify.py
 ```
 
