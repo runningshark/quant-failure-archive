@@ -1,0 +1,84 @@
+{
+ "t0": "2026-11-27 15:00:00",
+ "top": {
+  "time": "2026-11-28 02:00:00",
+  "high": 0.05699
+ },
+ "last_close": 0.01666,
+ "signals": [
+  {
+   "signal": "S0 触发就空",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "D1 背离（任一指标）",
+   "first": null
+  },
+  {
+   "signal": "D2 背离（≥ 3 个）",
+   "first": null
+  },
+  {
+   "signal": "C1 Laguerre PPO 见顶柱",
+   "first": "2026-11-27 15:00:00",
+   "entry": 0.02736,
+   "hours_after_t0": 0,
+   "all_hits": [
+    "2026-11-27 15:00:00",
+    "2026-11-27 16:00:00",
+    "2026-11-27 17:00:00",
+    "2026-11-27 18:00:00",
+    "2026-11-27 19:00:00",
+    "2026-11-27 20:00:00",
+    "2026-11-27 21:00:00",
+    "2026-11-27 22:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 1.08296783625731,
+   "liquidated_1x": true,
+   "ret_to_now": -1.0
+  },
+  {
+   "signal": "C2 Laguerre PPO 见顶柱结束",
+   "first": null
+  },
+  {
+   "signal": "T1 Tops/Bottoms 红星",
+   "first": "2026-11-27 18:00:00",
+   "entry": 0.039,
+   "hours_after_t0": 3,
+   "all_hits": [
+    "2026-11-27 18:00:00"
+   ],
+   "max_high_after": 0.05699,
+   "worst_pct": 0.46128205128205124,
+   "liquidated_1x": false,
+   "ret_to_now": 0.5708205128205128
+  },
+  {
+   "signal": "A1 AlgoAlpha 反转",
+   "first": null
+  },
+  {
+   "signal": "R1 TechnicalLab 反转",
+   "first": null
+  },
+  {
+   "signal": "B1 AlgoAlpha 看跌反转",
+   "first": null
+  },
+  {
+   "signal": "B2 AlgoAlpha 看跌突破",
+   "first": null
+  }
+ ]
+}
