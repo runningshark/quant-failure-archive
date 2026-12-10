@@ -1,0 +1,58 @@
+{
+ "study": "第十一轮事先登记：支撑阻力和背离",
+ "threshold_t": 3.4,
+ "registered": 6,
+ "failed": 6,
+ "cumulative_registered": 57,
+ "data": "Binance Vision (data.binance.vision), CC BY-NC-SA 4.0",
+ "entries": [
+  {
+   "no": 60,
+   "id": "F1",
+   "name": "斐波那契 0.618 回撤",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/60_F1_fibonacci_618.md"
+  },
+  {
+   "no": 61,
+   "id": "F2",
+   "name": "整数关口",
+   "verdict": "失败",
+   "conclusion": "确认失败（比随手进场还差）",
+   "report": "reports/61_F2_round_numbers.md"
+  },
+  {
+   "no": 62,
+   "id": "F3",
+   "name": "枢轴点（S1、R1）",
+   "verdict": "失败",
+   "conclusion": "确认失败（和随手进场一样）",
+   "report": "reports/62_F3_pivot_points.md"
+  },
+  {
+   "no": 63,
+   "id": "F4",
+   "name": "VWAP 回踩",
+   "verdict": "失败",
+   "conclusion": "确认失败（2024 年起不比随手进场好）",
+   "report": "reports/63_F4_vwap_pullback.md"
+  },
+  {
+   "no": 64,
+   "id": "F5",
+   "name": "RSI 背离",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著，付不起成本）",
+   "report": "reports/64_F5_rsi_divergence.md"
+  },
+  {
+   "no": 65,
+   "id": "F6",
+   "name": "MACD 背离",
+   "verdict": "失败",
+   "conclusion": "确认失败（好一点但不显著，付不起成本）",
+   "report": "reports/65_F6_macd_divergence.md"
+  }
+ ]
+}
