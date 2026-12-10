@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8666",
+  "plat": "mt4",
+  "title": "一个使用抛物线和斐波那契线的优秀EA",
+  "status": "测",
+  "reason": "抛物线快慢线 + 斐波那契 50% 限价单，规则清楚，可按 1 分钟线模拟挂单",
+  "func": "X8666"
+ },
+ {
+  "id": "9975",
+  "plat": "mt4",
+  "title": "10 points 3",
+  "status": "不测",
+  "reason": "逆势每 15 点加一单、手数逐单翻倍（最多 12 单），马丁网格就是策略本身",
+  "func": null
+ },
+ {
+  "id": "8274",
+  "plat": "mt4",
+  "title": "MacdPatternTraderAll - 一款可盈利 EA。",
+  "status": "不测",
+  "reason": "六个 MACD 形态状态机，阈值是按欧元美元 H4 优化的绝对价格水平（0.0095 等），换品种无意义，且多形态同时开多单",
+  "func": null
+ },
+ {
+  "id": "611",
+  "plat": "mt5",
+  "title": "cs2011",
+  "status": "测",
+  "reason": "MACD(30,500,36) 过零/信号线拐头反手，规则清楚",
+  "func": "X611"
+ },
+ {
+  "id": "8216",
+  "plat": "mt4",
+  "title": "The Puncher 1:10 M15",
+  "status": "测",
+  "reason": "Stoch(100,3,3) 信号线和 RSI14 同时超买超卖进场、反向信号平仓，规则清楚",
+  "func": "X8216"
+ },
+ {
+  "id": "7286",
+  "plat": "mt4",
+  "title": "随机振荡交易",
+  "status": "不测",
+  "reason": "逆势每 7 点加仓且手数翻倍（最多 7 单），马丁网格就是策略本身",
+  "func": null
+ },
+ {
+  "id": "8311",
+  "plat": "mt4",
+  "title": "Altarius_RSI&Stoh",
+  "status": "测",
+  "reason": "两组随机指标进场、RSI3+随机指标平仓，规则清楚；亏损按保证金比例平仓需假设杠杆",
+  "func": "X8311"
+ },
+ {
+  "id": "8079",
+  "plat": "mt4",
+  "title": "Universal Investor",
+  "status": "测",
+  "reason": "EMA23 与 LWMA23 同向且相对位置进场、交叉平仓，规则清楚",
+  "func": "X8079"
+ },
+ {
+  "id": "8610",
+  "plat": "mt4",
+  "title": "21hour",
+  "status": "测",
+  "reason": "每天服务器 10:00 上下各挂 15 点突破单（OCO），22:00 平仓，规则清楚",
+  "func": "X8610"
+ },
+ {
+  "id": "7259",
+  "plat": "mt4",
+  "title": "MACD EA",
+  "status": "测",
+  "reason": "MACD(2300,4000,800) 交叉进出，止损 80、分批止盈点 70，规则清楚",
+  "func": "X7259"
+ },
+ {
+  "id": "7912",
+  "plat": "mt4",
+  "title": "up3x1_premium_v2M",
+  "status": "测",
+  "reason": "照源码进场条件恒为真（sma>Ask||sma<Ask||sma==Ask），等于每根新 K 线空仓就做多，止损 100 止盈 150",
+  "func": "X7912"
+ },
+ {
+  "id": "7876",
+  "plat": "mt4",
+  "title": "SilverTrend v3",
+  "status": "测",
+  "reason": "SilverTrend 方向翻转 + J_TPO 确认进场、反向平仓；源码把 OldSignal 赋值写反导致永不平仓，按原意修正后测",
+  "func": "X7876"
+ },
+ {
+  "id": "8097",
+  "plat": "mt4",
+  "title": "up3x1",
+  "status": "测",
+  "reason": "三条平移 6 根的 SMA(24/60/120) 交叉进场，止损 100 止盈 150，规则清楚",
+  "func": "X8097"
+ },
+ {
+  "id": "7881",
+  "plat": "mt4",
+  "title": "Kijun Sen 机器人 (KSRobot)",
+  "status": "不测",
+  "reason": "在当根 K 线内逐笔检测价格穿越 Kijun 线再挂 30 分钟限价单，属 tick 级逻辑，且参数按 GBPUSD/EURUSD 硬编码优化表",
+  "func": null
+ },
+ {
+  "id": "8453",
+  "plat": "mt4",
+  "title": "SupportResistTrade",
+  "status": "测",
+  "reason": "M1 上 55 根高低点突破 + EMA500 趋势过滤，止损放对侧，阶梯保本；M1 按规定改 M5",
+  "func": "X8453"
+ },
+ {
+  "id": "8513",
+  "plat": "mt4",
+  "title": "RSI_Test",
+  "status": "不测",
+  "reason": "核心是每天调用外部测试器 DLL 自动重新优化参数（auto_optimization.mqh），无法复现；固定默认参数也无止损",
+  "func": null
+ },
+ {
+  "id": "8078",
+  "plat": "mt4",
+  "title": "et4 MTC v1",
+  "status": "不测",
+  "reason": "空模板：开仓/平仓函数都直接 return 0，没有交易逻辑",
+  "func": null
+ },
+ {
+  "id": "8001",
+  "plat": "mt4",
+  "title": "МТС \"MoneyRain\"",
+  "status": "不测",
+  "reason": "与第 119 轮 F09 Universum 3.0（同一作者）规则完全相同：DeMarker(10)>0.5 买否则卖、止损止盈各 50，重复不再测",
+  "func": null
+ },
+ {
+  "id": "919",
+  "plat": "mt5",
+  "title": "Jolly Roger EA 版",
+  "status": "测",
+  "reason": "RSI14 超买超卖挂突破单，止损 50 止盈 150，浮盈即保本再跟踪 50 点；挂单按止损位 0 当市价进场",
+  "func": "X919"
+ },
+ {
+  "id": "8543",
+  "plat": "mt4",
+  "title": "Brakeout_Trader_v1.mq4",
+  "status": "不测",
+  "reason": "进场价位 AppPrice 需要手动输入（默认 0），靠手工价位",
+  "func": null
+ },
+ {
+  "id": "8611",
+  "plat": "mt4",
+  "title": "Burg 推算器",
+  "status": "不测",
+  "reason": "每根 K 线用 Burg 自回归模型拟合 200 根数据外推价格（模型预测类），且同向最多加到 5 单，留到后面",
+  "func": null
+ },
+ {
+  "id": "7617",
+  "plat": "mt4",
+  "title": "RSI trader v0.15",
+  "status": "测",
+  "reason": "价格 SMA9/LWMA45 与 RSI 的 SMA9/SMA45 同向进场、方向分歧平仓，规则清楚",
+  "func": "X7617"
+ },
+ {
+  "id": "7699",
+  "plat": "mt4",
+  "title": "FarhadCrab1",
+  "status": "不测",
+  "reason": "逐笔用当根最低/最高价比均线开单，按持仓秒数每 5 分钟再允许加一单，配 10 点止盈 8 点跟踪，逻辑混乱且属 tick 级剥头皮",
+  "func": null
+ },
+ {
+  "id": "10247",
+  "plat": "mt4",
+  "title": "Contrarian trade MA",
+  "status": "测",
+  "reason": "周线：每周一按前 4 周高低点突破或 MA7 与本周开盘比较开单，止损 300，持有 7 天平仓",
+  "func": "X10247"
+ },
+ {
+  "id": "7788",
+  "plat": "mt4",
+  "title": "Universal_1.64",
+  "status": "不测",
+  "reason": "通用下单/挂单管理工具（管理手动单、定时挂单、全局盈亏提醒），没有独立的信号策略",
+  "func": null
+ }
+]

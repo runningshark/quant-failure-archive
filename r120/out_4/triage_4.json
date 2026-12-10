@@ -1,0 +1,202 @@
+[
+ {
+  "id": "7653",
+  "plat": "mt4",
+  "title": "简单 FX",
+  "status": "测",
+  "reason": "均线状态翻转（SMA50/200 中价）进场、反向状态平仓并反手，规则明确",
+  "func": "X7653"
+ },
+ {
+  "id": "8207",
+  "plat": "mt4",
+  "title": "The MasterMind",
+  "status": "测",
+  "reason": "Stoch(100) 信号线极端 + WPR(100) 极端开仓、反向信号平仓反手，规则明确",
+  "func": "X8207"
+ },
+ {
+  "id": "8004",
+  "plat": "mt4",
+  "title": "TREND_alexcud v_2",
+  "status": "测",
+  "reason": "三周期均线方向+AC 投票，开仓明确；平仓条件永远达不到，只剩止盈 10 点",
+  "func": "X8004"
+ },
+ {
+  "id": "8465",
+  "plat": "mt4",
+  "title": "Bill Williams. 混沌理论. 市场的第一维度",
+  "status": "测",
+  "reason": "5 根分形突破 + 鳄鱼线过滤/平仓/移动止损，可逐根翻译",
+  "func": "X8465"
+ },
+ {
+  "id": "13960",
+  "plat": "mt4",
+  "title": "Expert_RSI_Stochastic_MA",
+  "status": "测",
+  "reason": "MA150 方向 + RSI3/Stoch 超买超卖进场，Stoch 管理出场，规则明确（多空两本账）",
+  "func": "X13960"
+ },
+ {
+  "id": "18936",
+  "plat": "mt4",
+  "title": "简单的均线EA",
+  "status": "测",
+  "reason": "EMA10/20 交叉顺 EMA50/60 方向，固定止损止盈；倍投只是手数，忽略",
+  "func": "X18936"
+ },
+ {
+  "id": "8247",
+  "plat": "mt4",
+  "title": "gazonkos",
+  "status": "测",
+  "reason": "大阳/大阴线后同一小时内回撤 16 点进场，状态机可用 1 分钟线还原",
+  "func": "X8247"
+ },
+ {
+  "id": "8783",
+  "plat": "mt4",
+  "title": "ytg_2MA_4Level.",
+  "status": "测",
+  "reason": "SMMA14 穿 SMMA180 及其 ±平移线即开仓，固定止损止盈",
+  "func": "X8783"
+ },
+ {
+  "id": "7464",
+  "plat": "mt4",
+  "title": "Lucky",
+  "status": "不测",
+  "reason": "tick 级剥头皮：相邻两笔报价差 3 点就逆向开单，可同时多单，见利就平",
+  "func": null
+ },
+ {
+  "id": "8060",
+  "plat": "mt4",
+  "title": "gpfTCPivotStop",
+  "status": "测",
+  "reason": "前一日枢轴点，每天 01:00 收盘穿越枢轴开仓，止损止盈 R1/S1",
+  "func": "X8060"
+ },
+ {
+  "id": "7105",
+  "plat": "mt4",
+  "title": "操盘手交易 v 7.51 MACD",
+  "status": "不测",
+  "reason": "逆势每 4 点加一单、手数×1.5、最多 5 单的网格马丁，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "8700",
+  "plat": "mt4",
+  "title": "AIS1 Trading Robot",
+  "status": "测",
+  "reason": "昨日中点方向 + 突破昨日高/低，止损对侧、止盈 0.8 倍振幅、H4 振幅移动止损",
+  "func": "X8700"
+ },
+ {
+  "id": "9532",
+  "plat": "mt4",
+  "title": "TDSGlobal",
+  "status": "测",
+  "reason": "日线 MACD 方向 + WPR 过滤，突破昨日高低的止损挂单，规则明确",
+  "func": "X9532"
+ },
+ {
+  "id": "8260",
+  "plat": "mt4",
+  "title": "模糊逻辑",
+  "status": "不测",
+  "reason": "模糊逻辑阈值按 EURUSD 绝对价位写死（Gator 10–40），止损归零 bug、权重与循环维数不一致，无法确定原意",
+  "func": null
+ },
+ {
+  "id": "9643",
+  "plat": "mt4",
+  "title": "MARE5.1",
+  "status": "测",
+  "reason": "M1 均线最近交叉 + 阴阳线，服务器 8–14 点，固定止损止盈（按 M5 测）",
+  "func": "X9643"
+ },
+ {
+  "id": "214",
+  "plat": "mt5",
+  "title": "20/200 点 - 简单可盈利 EA",
+  "status": "测",
+  "reason": "每天服务器 18 点比较 H1 开盘价 7 根前与 2 根前，反向开仓，固定止损止盈",
+  "func": "X214"
+ },
+ {
+  "id": "8088",
+  "plat": "mt4",
+  "title": "ADX &amp; MA",
+  "status": "测",
+  "reason": "收盘穿 SMMA21 且 ADX>16 开仓，反穿平仓，多空参数不同",
+  "func": "X8088"
+ },
+ {
+  "id": "7873",
+  "plat": "mt4",
+  "title": "Eugene",
+  "status": "测",
+  "reason": "前一根内包/高低点突破的 K 线内逻辑，可用 1 分钟线逐分钟还原",
+  "func": "X7873"
+ },
+ {
+  "id": "8249",
+  "plat": "mt4",
+  "title": "MACD 趋势继续形态的实现。完美结果。",
+  "status": "测",
+  "reason": "MACD(13,5) 绝对阈值的状态机（换算成点），每个信号都开单",
+  "func": "X8249"
+ },
+ {
+  "id": "2154",
+  "plat": "mt5",
+  "title": "MACD 样本",
+  "status": "测",
+  "reason": "MetaQuotes 官方 MACD 样本：MACD 交叉 + EMA26 方向，止盈+移动止损",
+  "func": "X2154"
+ },
+ {
+  "id": "244",
+  "plat": "mt5",
+  "title": "Grr-al",
+  "status": "不测",
+  "reason": "每秒计时器的 tick 级逻辑（K 线内偏离开盘 3 点逆向开单），作者注明只在测试器开盘价/1 分钟 OHLC 模式盈利，属利用测试器缺陷",
+  "func": null
+ },
+ {
+  "id": "7669",
+  "plat": "mt4",
+  "title": "DoubleMA Crossover EA",
+  "status": "测",
+  "reason": "SMA2/5 方向，服务器 11–16 点挂 45 点突破止损单，均线翻转平仓",
+  "func": "X7669"
+ },
+ {
+  "id": "8425",
+  "plat": "mt4",
+  "title": "CCI_MA. 智能交易使用不同寻常的 CCI 和 MA",
+  "status": "不测",
+  "reason": "iMAOnArray 用法有 bug（数组未设为序列、取 MA[90]/MA[89]），CCI 信号线含义无法确定",
+  "func": null
+ },
+ {
+  "id": "7948",
+  "plat": "mt4",
+  "title": "在通道中交易",
+  "status": "测",
+  "reason": "20 根价格通道 + 枢轴，逆势开单、通道等高平仓、移动止损",
+  "func": "X7948"
+ },
+ {
+  "id": "7606",
+  "plat": "mt4",
+  "title": "Steve Cartwright Trader Camel CCI MACD",
+  "status": "测",
+  "reason": "CCI20>100 + MACD 方向 + EMA34(高/低) 过滤开仓，MACD 交叉/CCI 平仓",
+  "func": "X7606"
+ }
+]

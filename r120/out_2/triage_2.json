@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8995",
+  "plat": "mt4",
+  "title": "Fractal ZigZag Expert",
+  "status": "测",
+  "reason": "分形折线状态机，规则清楚，固定止损止盈加移动止损",
+  "func": "X8995"
+ },
+ {
+  "id": "7718",
+  "plat": "mt4",
+  "title": "AK47_A1",
+  "status": "测",
+  "reason": "鳄鱼线+分形+DeMarker+WPR 过滤，规则清楚（r119 留到后面的那个）",
+  "func": "X7718"
+ },
+ {
+  "id": "8458",
+  "plat": "mt4",
+  "title": "The MasterMind 3 (Championship Edition)",
+  "status": "测",
+  "reason": "实际只是 WPR 26–30 同时到极值（开盘 5 分钟内创 30 根新高/新低）反手，逻辑简单",
+  "func": "X8458"
+ },
+ {
+  "id": "8188",
+  "plat": "mt4",
+  "title": "MacdPatternTraderv01. +300点/月",
+  "status": "测",
+  "reason": "MACD(5,13) 拐头形态，4 小时，止损止盈按前高前低算",
+  "func": "X8188"
+ },
+ {
+  "id": "7867",
+  "plat": "mt4",
+  "title": "MACDCCI",
+  "status": "测",
+  "reason": "CCI+MACD 信号独立，只是手数亏损后加倍，按 GUIDE 测信号不管手数",
+  "func": "X7867"
+ },
+ {
+  "id": "8104",
+  "plat": "mt4",
+  "title": "Hercules A.T.C. 2006 EA",
+  "status": "测",
+  "reason": "均线交叉后突破触发价并加 RSI、包络线过滤，规则清楚",
+  "func": "X8104"
+ },
+ {
+  "id": "8210",
+  "plat": "mt4",
+  "title": "Waddah Attar Win Expert",
+  "status": "不测",
+  "reason": "网格：上下每隔 120 点挂限价单逐级加仓，到总盈利才全平，去掉网格就没有策略",
+  "func": null
+ },
+ {
+  "id": "8225",
+  "plat": "mt4",
+  "title": "MacdPatternTraderv04. 双峰。从 200 - 1900。",
+  "status": "测",
+  "reason": "MACD 双顶形态；源码买入标记永远不会置位，只做空",
+  "func": "X8225"
+ },
+ {
+  "id": "7263",
+  "plat": "mt4",
+  "title": "e-TurboFx",
+  "status": "测",
+  "reason": "三根同向实体递增 K 线后逆势开单，固定止损止盈",
+  "func": "X7263"
+ },
+ {
+  "id": "8587",
+  "plat": "mt4",
+  "title": "MA Reverse",
+  "status": "不测",
+  "reason": "按 tick 计数（价格在均线一侧连续 150 个 tick）开单，tick 级逻辑无法用 K 线还原",
+  "func": null
+ },
+ {
+  "id": "7801",
+  "plat": "mt4",
+  "title": "True Scalper Profit Lock",
+  "status": "测",
+  "reason": "EMA3/EMA7+RSI(2)，止盈止损、保本和满 101 根反手都清楚",
+  "func": "X7801"
+ },
+ {
+  "id": "8452",
+  "plat": "mt4",
+  "title": "智能交易 Robot_MACD_12.26.9",
+  "status": "测",
+  "reason": "MACD 零轴下金叉买、零轴上死叉卖，反向交叉平仓",
+  "func": "X8452"
+ },
+ {
+  "id": "8040",
+  "plat": "mt4",
+  "title": "移动平均数交易系统(Moving Average Trade System)",
+  "status": "测",
+  "reason": "4 条中价 SMA 排列和交叉，30 分钟，规则清楚",
+  "func": "X8040"
+ },
+ {
+  "id": "8586",
+  "plat": "mt4",
+  "title": "A 系统: 2008年自动交易锦标赛修改版",
+  "status": "测",
+  "reason": "前一天日线突破，止损前日另一端、止盈 0.8 倍振幅，规则清楚",
+  "func": "X8586"
+ },
+ {
+  "id": "7712",
+  "plat": "mt4",
+  "title": "5_8 MACross",
+  "status": "测",
+  "reason": "EMA5/EMA8(开盘价) 交叉反手，固定止盈",
+  "func": "X7712"
+ },
+ {
+  "id": "123",
+  "plat": "mt5",
+  "title": "简单 EA,  基于简单均线和 ADX",
+  "status": "测",
+  "reason": "MQL5 入门示例：EMA8 方向+ADX>22+DI 方向",
+  "func": "X123"
+ },
+ {
+  "id": "7704",
+  "plat": "mt4",
+  "title": "Disaster",
+  "status": "测",
+  "reason": "1 分钟 SMA590 远离 20 点后在均线挂止损单，规则清楚",
+  "func": "X7704"
+ },
+ {
+  "id": "8540",
+  "plat": "mt4",
+  "title": "Rabbit3   £100 start   Zero to Hero    Updated",
+  "status": "测",
+  "reason": "WPR 穿越+CCI+EMA33/70 方向，Donchian 410 平仓",
+  "func": "X8540"
+ },
+ {
+  "id": "8930",
+  "plat": "mt4",
+  "title": "MultiHedg_1",
+  "status": "不测",
+  "reason": "多品种同时定时开仓的工具（按时间开平、按账户盈亏百分比平），不是信号策略",
+  "func": null
+ },
+ {
+  "id": "8523",
+  "plat": "mt4",
+  "title": "HTH Trader",
+  "status": "不测",
+  "reason": "四个货币对对冲组合，亏损时加倍补单，多品种套利类",
+  "func": null
+ },
+ {
+  "id": "1921",
+  "plat": "mt5",
+  "title": "移动平均(Moving Average)",
+  "status": "测",
+  "reason": "MetaQuotes 官方示例：K 线穿越右移 SMA12 开仓/平仓",
+  "func": "X1921"
+ },
+ {
+  "id": "7102",
+  "plat": "mt4",
+  "title": "Swaper",
+  "status": "不测",
+  "reason": "多币种正掉期套利，按公允价值逐步加减仓，靠掉期和库存管理，不是信号策略",
+  "func": null
+ },
+ {
+  "id": "8466",
+  "plat": "mt4",
+  "title": "Bill Willams. 混沌理论. 买入/卖出的\"杯托\"信号",
+  "status": "测",
+  "reason": "分形+AO 杯托+鳄鱼线平仓和跟踪止损，状态机清楚",
+  "func": "X8466"
+ },
+ {
+  "id": "7994",
+  "plat": "mt4",
+  "title": "OzFx",
+  "status": "测",
+  "reason": "随机指标+AC 过零，分批止盈按第一个止盈整单平",
+  "func": "X7994"
+ },
+ {
+  "id": "8305",
+  "plat": "mt4",
+  "title": "Vector",
+  "status": "不测",
+  "reason": "同时交易 EURUSD/GBPUSD/USDCHF/USDJPY 四个品种、用四个品种的均线合成美元方向，多品种",
+  "func": null
+ }
+]
