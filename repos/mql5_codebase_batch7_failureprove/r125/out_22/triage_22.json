@@ -1,0 +1,202 @@
+[
+ {
+  "id": "49343",
+  "plat": "mt5",
+  "title": "QuickTradeKeys123",
+  "status": "不测",
+  "reason": "键盘按 1/2/3 手动下单平仓的工具，没有交易规则",
+  "func": null
+ },
+ {
+  "id": "17163",
+  "plat": "mt5",
+  "title": "Pipsover",
+  "status": "不测",
+  "reason": "Chaikin 振荡器要用成交量，阈值 ±100/125 是绝对成交量，我们没有可比数据；持仓后第二笔是反向锁仓",
+  "func": null
+ },
+ {
+  "id": "54352",
+  "plat": "mt5",
+  "title": "Profit labels for closed trades (deals)",
+  "status": "不测",
+  "reason": "给已平仓交易画利润标签的工具，默认不下单（演示开单开关默认关）",
+  "func": null
+ },
+ {
+  "id": "20194",
+  "plat": "mt5",
+  "title": "趋势 RDS",
+  "status": "测",
+  "reason": "09–11 点每根新K线按最近3根低点抬高/高点降低开仓并平反向单，止损30止盈65；和mt4 8322同名但规则参数不同",
+  "func": "X20194"
+ },
+ {
+  "id": "19968",
+  "plat": "mt5",
+  "title": "投资系统 4.5",
+  "status": "测",
+  "reason": "H4 开盘空仓时按上一根H4阴阳开仓，止损240止盈40（H4点），马丁手数忽略",
+  "func": "X19968"
+ },
+ {
+  "id": "19046",
+  "plat": "mt5",
+  "title": "Burg Extrapolator",
+  "status": "测",
+  "reason": "Burg 自回归外推开盘价走势，预测涨跌≥160点开仓，止损180；平空段源码执行不到，照字面",
+  "func": "X19046"
+ },
+ {
+  "id": "19095",
+  "plat": "mt5",
+  "title": "Anubis",
+  "status": "测",
+  "reason": "H4 CCI超买超卖+M15 MACD交叉开仓，止损100、止盈2.9倍H4标准差、65点保本、信号平多；和mt4 7643细节不同",
+  "func": "X19095"
+ },
+ {
+  "id": "47664",
+  "plat": "mt5",
+  "title": "简单待处理订单时间",
+  "status": "测",
+  "reason": "每天15点现价±10点挂双向止损单、止损20点，16点全平全撤",
+  "func": "X47664"
+ },
+ {
+  "id": "18494",
+  "plat": "mt5",
+  "title": "EES 对冲",
+  "status": "不测",
+  "reason": "实用工具：跟踪手工或其它EA的持仓并开反向单（对冲），本身没有信号",
+  "func": null
+ },
+ {
+  "id": "17231",
+  "plat": "mt5",
+  "title": "gazonkos",
+  "status": "不测",
+  "reason": "和已测 mt4 8247 gazonkos 重复（MT5 移植，规则和默认参数一样）",
+  "func": null
+ },
+ {
+  "id": "19906",
+  "plat": "mt5",
+  "title": "Diff_TF_MA_EA",
+  "status": "测",
+  "reason": "H4 SMA10 与 H1 SMA40 交叉反手，无止损止盈",
+  "func": "X19906"
+ },
+ {
+  "id": "17744",
+  "plat": "mt5",
+  "title": "Pinball machine(乒乓球机)",
+  "status": "不测",
+  "reason": "随机方向开单、止损止盈也随机",
+  "func": null
+ },
+ {
+  "id": "48222",
+  "plat": "mt5",
+  "title": "根据每笔存款的风险计算手数的功能",
+  "status": "不测",
+  "reason": "按风险算手数的函数演示，买卖交替开单，没有信号",
+  "func": null
+ },
+ {
+  "id": "67011",
+  "plat": "mt5",
+  "title": "Professional Close All Positions Panel",
+  "status": "不测",
+  "reason": "手动平仓面板工具，没有交易逻辑",
+  "func": null
+ },
+ {
+  "id": "17510",
+  "plat": "mt5",
+  "title": "MA2CCI",
+  "status": "测",
+  "reason": "EMA10/37 交叉且 CCI39 过零开仓、止损max(ATR3,15点)、反向交叉平；和已测 MA2CCI 各版本参数指标不同",
+  "func": "X17510"
+ },
+ {
+  "id": "17423",
+  "plat": "mt5",
+  "title": "TDSGlobal",
+  "status": "测",
+  "reason": "D1 MACD(12,23)方向+WPR过滤在昨日高/低挂止损单，每小时移动止损10点；和mt4 9532参数不同",
+  "func": "X17423"
+ },
+ {
+  "id": "20815",
+  "plat": "mt5",
+  "title": "夜间横盘交易",
+  "status": "测",
+  "reason": "服务器0–1点三根H1窄幅区间下1/4买、上1/4卖，止盈50，移动15/5",
+  "func": "X20815"
+ },
+ {
+  "id": "18333",
+  "plat": "mt5",
+  "title": "Pipso",
+  "status": "测",
+  "reason": "36根H1通道碰上沿开空碰下沿开多（反手），止损4倍通道宽；时段照字面只在0–9点开仓",
+  "func": "X18333"
+ },
+ {
+  "id": "17136",
+  "plat": "mt5",
+  "title": "MacdPatternTraderAll",
+  "status": "测",
+  "reason": "6组MACD主线过零尖点开仓，止损止盈按近期极值，浮盈>5点且越过均线整单平（源码分批平）",
+  "func": "X17136"
+ },
+ {
+  "id": "20679",
+  "plat": "mt5",
+  "title": "Surefirething",
+  "status": "测",
+  "reason": "每根H1在上一根收±0.55振幅挂限价单、成交后撤其余挂单，止损止盈50、移动25/1、23:50全平；和mt4 7602规则参数不同",
+  "func": "X20679"
+ },
+ {
+  "id": "2415",
+  "plat": "mt5",
+  "title": "JK Synchro",
+  "status": "测",
+  "reason": "3–6点逐分钟按18根H1阴阳线多少逆势开仓（最多10笔、间隔9分钟），止损50止盈150移动15/5",
+  "func": "X2415"
+ },
+ {
+  "id": "74661",
+  "plat": "mt5",
+  "title": "Stochastic Protector",
+  "status": "不测",
+  "reason": "默认只按随机指标给已有持仓平仓的保护工具，不开仓（测试模式只是演示）",
+  "func": null
+ },
+ {
+  "id": "17116",
+  "plat": "mt5",
+  "title": "RideAlligator",
+  "status": "测",
+  "reason": "鳄鱼线唇线穿下颚线开仓，止损跟随下颚线、无止盈",
+  "func": "X17116"
+ },
+ {
+  "id": "20149",
+  "plat": "mt5",
+  "title": "Hans123_Trader",
+  "status": "测",
+  "reason": "6–9点每根H1在80根高低点挂双向止损单、成交后撤其余，止损止盈50、移动10/5",
+  "func": "X20149"
+ },
+ {
+  "id": "19543",
+  "plat": "mt5",
+  "title": "x1",
+  "status": "不测",
+  "reason": "同时开多空对冲仓、按账户盈利金额全平、手数递增/递减，对冲锁仓策略",
+  "func": null
+ }
+]

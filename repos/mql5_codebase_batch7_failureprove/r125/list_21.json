@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt5",
+  "id": "17022",
+  "title": "PROphet",
+  "downloads": 1818,
+  "files": [
+   "src5/17022_PROphet.mq5"
+  ],
+  "desc": "智能交易系统 PROphet 由两个独立的线性感知器组成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;PROphet&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "16949",
+  "title": "CrossMA",
+  "downloads": 1798,
+  "files": [
+   "src5/16949_CrossMA.mq5"
+  ],
+  "desc": "两条 iMA (MA) 的交汇。使用 iATR 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;CrossMA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17502",
+  "title": "模糊逻辑",
+  "downloads": 1773,
+  "files": [
+   "src5/17502_Fuzzy_logic.mq5"
+  ],
+  "desc": "根据五个指标 (Gator, WPR, AC, DeMarker 和 RSI) 的值进行评估。使用梯形隶属函数。在发送交易请求之前, 它会检查帐户的资金是否足够。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;模糊逻辑&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "18575",
+  "title": "N Candles v3",
+  "downloads": 1759,
+  "files": [
+   "src5/18575_N_Candles_v3.mq5"
+  ],
+  "desc": "本EA交易搜索连续N个相同方向的烛形，它会在连续上升的烛形时买入，而在下跌烛形时卖出。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;N Candles v3&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "62811",
+  "title": "Close All Orders",
+  "downloads": 1743,
+  "files": [
+   "src5/62811_Close_all_orders.mq5"
+  ],
+  "desc": "CloseAllOrders 是一款功能强大、用户友好的智能交易系统，旨在简化 MetaTrader 5 中的交易管理。通过直接在图表上显示的直观按钮界面，只需点击一下，您就可以立即关闭所有市场仓位和挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Close All Orders&#x27; (&#x27;WazaTrader&#x27;)EA, 2025.10.26"
+ },
+ {
+  "plat": "mt5",
+  "id": "19936",
+  "title": "Ambush",
+  "downloads": 1733,
+  "files": [
+   "src5/19936_Ambush.mq5"
+  ],
+  "desc": "这个 EA 交易使用止损买入和止损卖出订单在新闻和大的价格变化时进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Ambush&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt4",
+  "id": "26947",
+  "title": "VR Locker Lite - 基于正向锁的交易策略",
+  "downloads": 1719,
+  "files": [
+   "src4/26947_VR_Locker_Lite.mq4"
+  ],
+  "desc": "通过正向锁进行操作，交易机器人创建一个正向锁，交易者自行决定如何处理它。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;VR Locker Lite - 基于正向锁的交易策略&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.01.26"
+ },
+ {
+  "plat": "mt5",
+  "id": "48137",
+  "title": "指数测试仪",
+  "downloads": 1703,
+  "files": [
+   "src5/48137_Indices_Tester.mq5"
+  ],
+  "desc": "该 EA 只交易买入头寸，不使用最低价和最高价。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;指数测试仪&#x27; (&#x27;deinschanz&#x27;)EA, 2025.12.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "17288",
+  "title": "MA Reverse",
+  "downloads": 1680,
+  "files": [
+   "src5/17288_MA_Reverse.mq5"
+  ],
+  "desc": "根据移动平均进行交易，检查足够的资金。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MA Reverse&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "75002",
+  "title": "Aegis Quantum Lite",
+  "downloads": 1663,
+  "files": [
+   "src5/75002_Aegis_Quantum_Lite.mq5"
+  ],
+  "desc": "一款教育用途的MT5专家顾问，采用已收盘K线9/21指数移动平均线（EMA）对齐及14周期相对强弱指数（RSI）过滤策略，支持固定手数执行，并配有简洁的黑白金配色仪表盘。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Aegis Quantum Lite&#x27; (&#x27;ksbaba055ks&#x27;)EA, 2026.08.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "20132",
+  "title": "BHS 系统",
+  "downloads": 1654,
+  "files": [
+   "src5/20132_BHS_system.mq5"
+  ],
+  "desc": "EA 使用 BuyStop 和 SellStop 挂单进行交易，采用基于 &quot;舍入价格&quot; 的 iAMA (自适应移动平均，AMA) 指标。 持仓尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BHS 系统&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "21387",
+  "title": "Arttrader_v1_5",
+  "downloads": 1636,
+  "files": [
+   "src5/21387_Arttrader_v1_5.mq5"
+  ],
+  "desc": "EA 基于 iMA  (移动平均线，MA) 指标并分析最后六根柱线。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Arttrader_v1_5&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "22021",
+  "title": "Daydream",
+  "downloads": 1622,
+  "files": [
+   "src5/22021_Daydream.mq5"
+  ],
+  "desc": "分析柱线特定时间段的价格通道（iHighest，iLowest）。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Daydream&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "18886",
+  "title": "新随机数",
+  "downloads": 1567,
+  "files": [
+   "src5/18886_New_Random.mq5"
+  ],
+  "desc": "根据随机数生成器或者下面的序列来进行交易: 买入－卖出－买入或者卖出－买入－卖出. - 在MQL5代码库免费下载MetaTrader 5的&#x27;新随机数&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "18294",
+  "title": "cheduecoglioni",
+  "downloads": 1544,
+  "files": [
+   "src5/18294_cheduecoglioni.mq5"
+  ],
+  "desc": "该EA交易会等待获利或止损触发之后，再在相反方向上建立仓位。在发送交易请求之前它会检查是否有足够的资金。OnTradeTransaction. - 在MQL5代码库免费下载MetaTrader 5的&#x27;cheduecoglioni&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "71119",
+  "title": "ASQ FlowDesk One Click Execution Position Management Panel",
+  "downloads": 1537,
+  "files": [
+   "src5/71119_ASQ_FlowDesk.mq5"
+  ],
+  "desc": "ASQ FlowDesk 是一款适用于 MetaTrader 5 的精简版交易面板，提供一键式订单执行、按比例止盈退出、自适应追踪止损、自动盈亏平衡和实时分析仪表板等功能，所有功能均通过简洁的图表图形用户界面实现。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ASQ FlowDesk One Click Execution Position Management Panel&#x27; (&#x27;Robin2.0&#x27;)EA, 2026.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "17162",
+  "title": "WOC.0.1.2",
+  "downloads": 1526,
+  "files": [
+   "src5/17162_WOC_0_1_2.mq5"
+  ],
+  "desc": "智能交易系统搜索没有回滚的走势 (即时报价分析)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;WOC.0.1.2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "23086",
+  "title": "Executer AC",
+  "downloads": 1492,
+  "files": [
+   "src5/23086_Executer_AC.mq5"
+  ],
+  "desc": "基于 iAC 指标 (加速/减速，加速/减速振荡指标，AC) 的交易系统 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Executer AC&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "16782",
+  "title": "Exp_GStop",
+  "downloads": 1490,
+  "files": [
+   "src5/16782_Exp_GStop.mq5"
+  ],
+  "desc": "本EA交易在总亏损/利润超过预先定义的限制时会关闭所有仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_GStop&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "21348",
+  "title": "云交易 2",
+  "downloads": 1486,
+  "files": [
+   "src5/21348_cloudxs_trade_2.mq5"
+  ],
+  "desc": "同时利用分形和随机振荡器两个指标，或者只使用其中一个指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;云交易 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "20635",
+  "title": "TwoBarsComparison",
+  "downloads": 1464,
+  "files": [
+   "src5/20635_TwoBarsComparison.mq5"
+  ],
+  "desc": "EA 比较第零号和第二号柱线的开盘价。 它将持仓调整至盈亏平衡并/或启用尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TwoBarsComparison&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "17079",
+  "title": "Universum 3.0",
+  "downloads": 1406,
+  "files": [
+   "src5/17079_Universum_3_0.mq5"
+  ],
+  "desc": "若交易亏损则增加手数。入场信号基于 DeMarker 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Universum 3.0&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "77167",
+  "title": "PulseStrike Scalper - Statistical Burst Detection EA",
+  "downloads": 1372,
+  "files": [
+   "src5/77167_PulseStrike_Scalpernew_fix_6.mq5"
+  ],
+  "desc": "PulseStrike Scalper——统计式突发信号检测EA - 在MQL5代码库免费下载MetaTrader 5的&#x27;PulseStrike Scalper - Statistical Burst Detection EA&#x27; (&#x27;RanaAli878&#x27;)EA, 2026.10.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "17236",
+  "title": "Altarius RSI 随机震荡",
+  "downloads": 1346,
+  "files": [
+   "src5/17236_Altarius_RSI_Stohastic.mq5"
+  ],
+  "desc": "使用两个 iStochastic (随机震荡) 指标和一个 iRSI (RSI, 相对强弱指数). 根据对已平仓交易的分析来计算手数大小。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Altarius RSI 随机震荡&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "17910",
+  "title": "Exp_CloseAllPositionsByTime",
+  "downloads": 1339,
+  "files": [
+   "src5/17910_Exp_CloseAllPositionsByTime.mq5"
+  ],
+  "desc": "本EA交易在当前服务器时间超过了输入变量中指定的时间限制时，关闭账户中的所有仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CloseAllPositionsByTime&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.06.05"
+ }
+]

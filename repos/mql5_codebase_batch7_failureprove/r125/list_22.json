@@ -1,0 +1,254 @@
+[
+ {
+  "plat": "mt5",
+  "id": "49343",
+  "title": "QuickTradeKeys123",
+  "downloads": 1815,
+  "files": [
+   "src5/49343_QuickTradeKeys123.mq5"
+  ],
+  "desc": "QuickTradeKeys 123 是一款适用于 MetaTrader 5 的用户友好型智能交易系统（EA），交易者只需在键盘上按下数字 &quot;1 &quot;和 &quot;2&quot;，即可快速执行买入和卖出操作。按 &quot;3 &quot;则关闭所有未结头寸。该 EA 非常适合快速交易和测试目的，无需使用鼠标即可进行手动干预。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;QuickTradeKeys123&#x27; (&#x27;seyyidsahin2834&#x27;)EA, 2025.11.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "17163",
+  "title": "Pipsover",
+  "downloads": 1785,
+  "files": [
+   "src5/17163_Pipsover.mq5"
+  ],
+  "desc": "点值智能交易系统。它基于 iChaikin (Chaikin 振荡器) 和 iMA (移动均线, MA) 指标工作。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Pipsover&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "54352",
+  "title": "Profit labels for closed trades (deals)",
+  "downloads": 1767,
+  "files": [
+   "src5/54352_Profit_Labels.mq5"
+  ],
+  "desc": "在交易（平仓交易）上创建利润标签，这些标签也会显示在策略测试器中 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Profit labels for closed trades (deals)&#x27; (&#x27;phade&#x27;)EA, 2025.08.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "20194",
+  "title": "趋势 RDS",
+  "downloads": 1758,
+  "files": [
+   "src5/20194_Trend_RDS.mq5"
+  ],
+  "desc": "基于最后三根柱线检测趋势。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;趋势 RDS&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "19968",
+  "title": "投资系统 4.5",
+  "downloads": 1740,
+  "files": [
+   "src5/19968_Invest_System_4_5.mq5"
+  ],
+  "desc": "这个交易系统是基于账户余额和之前交易的结果来进行交易的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;投资系统 4.5&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "19046",
+  "title": "Burg Extrapolator",
+  "downloads": 1726,
+  "files": [
+   "src5/19046_Burg_Extrapolator.mq5"
+  ],
+  "desc": "本EA交易使用Burg的方法来进行线性预测。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Burg Extrapolator&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "19095",
+  "title": "Anubis",
+  "downloads": 1719,
+  "files": [
+   "src5/19095_Anubis.mq5"
+  ],
+  "desc": "本EA交易使用以下指标信号进行交易: iStdDev (两个指标), iMACD, iCCI, iATR. 把仓位移动到盈亏平衡点. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Anubis&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "47664",
+  "title": "简单待处理订单时间",
+  "downloads": 1697,
+  "files": [
+   "src5/47664_Simple_Pending_Orders_Time.mq5"
+  ],
+  "desc": "Expert Advisor 根据输入参数中指定的时间使用挂单买入止损和卖出止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;简单待处理订单时间&#x27; (&#x27;MrBrooklin&#x27;)EA, 2025.12.24"
+ },
+ {
+  "plat": "mt5",
+  "id": "18494",
+  "title": "EES 对冲",
+  "downloads": 1675,
+  "files": [
+   "src5/18494_EES_Hedger.mq5"
+  ],
+  "desc": "该实用工具跟踪手工或由另一个 EA 所开的当前品种持仓，并开一笔相反仓位。 在 OnTradeTransaction中 跟踪开仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EES 对冲&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "17231",
+  "title": "gazonkos",
+  "downloads": 1662,
+  "files": [
+   "src5/17231_gazonkos.mq5"
+  ],
+  "desc": "本EA交易搜索动量: iClose(t2)-iClose(t1). - 在MQL5代码库免费下载MetaTrader 5的&#x27;gazonkos&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "19906",
+  "title": "Diff_TF_MA_EA",
+  "downloads": 1648,
+  "files": [
+   "src5/19906_Diff_TF_MA_EA.mq5"
+  ],
+  "desc": "一个基于 Diff_TF_MA 指标的 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Diff_TF_MA_EA&#x27; (&#x27;Scriptor&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "17744",
+  "title": "Pinball machine(乒乓球机)",
+  "downloads": 1633,
+  "files": [
+   "src5/17744_Pinball_machine.mq5"
+  ],
+  "desc": "交易的方向是根据随机数生成器来选择的，止损和获利也是根据随机数生成器来选择的，根据可用保证金的风险百分比计算手数。代码包括了避免 &quot;资金不足&quot; 错误的保护。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Pinball machine(乒乓球机)&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "48222",
+  "title": "根据每笔存款的风险计算手数的功能",
+  "downloads": 1619,
+  "files": [
+   "src5/48222_Exp_get_vol.mq5"
+  ],
+  "desc": "该函数计算未结头寸的手数。交易的开仓价、止损价和每笔交易的风险（以保证金的百分比为单位）作为参数传入 - 在MQL5代码库免费下载MetaTrader 5的&#x27;根据每笔存款的风险计算手数的功能&#x27; (&#x27;TopSeller&#x27;)EA, 2025.12.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "67011",
+  "title": "Professional Close All Positions Panel",
+  "downloads": 1564,
+  "files": [
+   "src5/67011_OneClickCloseAll.mq5"
+  ],
+  "desc": "专业平仓面板，带 6 种智能过滤器。全部平仓、按类型平仓、按符号平仓或按盈亏平仓。实时损益显示。非常适合紧急退出和风险管理。包括安全确认。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Professional Close All Positions Panel&#x27; (&#x27;hezetrade&#x27;)EA, 2026.01.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "17510",
+  "title": "MA2CCI",
+  "downloads": 1544,
+  "files": [
+   "src5/17510_MA2CCI.mq5"
+  ],
+  "desc": "交易策略使用两条均线指标, 一个 ATR 和一个 CCI。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MA2CCI&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17423",
+  "title": "TDSGlobal",
+  "downloads": 1533,
+  "files": [
+   "src5/17423_TDSGlobal.mq5"
+  ],
+  "desc": "智能交易系统使用 MACD, OsMA 和 WPR 指标。智能交易系统配置在 D1 时间帧进行交易, 可操作品种为 USDCHF, GBPUSD, USDJPY 和 EURUSD - 在MQL5代码库免费下载MetaTrader 5的&#x27;TDSGlobal&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "20815",
+  "title": "夜间横盘交易",
+  "downloads": 1507,
+  "files": [
+   "src5/20815_Night_Flat_Trade.mq5"
+  ],
+  "desc": "EA 在最平静的时间工作 (从美国时段收盘之后至亚洲时段开盘之前)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;夜间横盘交易&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "18333",
+  "title": "Pipso",
+  "downloads": 1492,
+  "files": [
+   "src5/18333_Pipso.mq5"
+  ],
+  "desc": "本EA交易在指定的时间段进行交易，它会考虑到一定柱数之内的最高价和最低价，该EA交易还包括了避免“资金不足”错误的处理。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Pipso&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "17136",
+  "title": "MacdPatternTraderAll",
+  "downloads": 1489,
+  "files": [
+   "src5/17136_MacdPatternTraderAll.mq5",
+   "src5/17136_PartialClosing.mqh"
+  ],
+  "desc": "MacdPatternTraderAll - 用于 MetaTrader 5 的智能交易系统。&#xD;&#xA;&lt;75/80/92% &gt;六个 (iMACD, MACD, 移动均线聚合/离散) 指标和四个 (iMA, MA, 移动均线) 指标。当指标 MACD 穿越其信号线时进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MacdPatternTraderAll&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "20679",
+  "title": "Surefirething",
+  "downloads": 1486,
+  "files": [
+   "src5/20679_Surefirething_.mq5"
+  ],
+  "desc": "处理 Buy Limit 和 Sell Limit 挂单。 能够持仓尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Surefirething&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "2415",
+  "title": "JK Synchro",
+  "downloads": 1450,
+  "files": [
+   "src5/2415_JK_synchro.mq5"
+  ],
+  "desc": "无指标: 仅分析开盘价和收盘价。 输入参数: Stop Loss, Take Profit, 和 Trailing。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;JK Synchro&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "74661",
+  "title": "Stochastic Protector",
+  "downloads": 1404,
+  "files": [
+   "src5/74661_Stochastic_Protector.mq5"
+  ],
+  "desc": "该专家顾问监控随机震荡指标，并根据用户选定的条件自动平仓：指标线在超买区上方或超卖区下方发生交叉、进入超买/超卖区域，或退出这些区域。系统会根据盈利状态（亏损、盈利或两者兼有）对待平仓头寸进行筛选。 可选的“测试模式”可在%D线穿越中线（50）附近的可配置偏移水平时，触发基本入场信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Stochastic Protector&#x27; (&#x27;IsaacUriel1401&#x27;)EA, 2026.08.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "17116",
+  "title": "RideAlligator",
+  "downloads": 1371,
+  "files": [
+   "src5/17116_RideAlligator.mq5"
+  ],
+  "desc": "基于两个指标: iAlligator (鳄鱼) 进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RideAlligator&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "20149",
+  "title": "Hans123_Trader",
+  "downloads": 1344,
+  "files": [
+   "src5/20149_Hans123_Trader.mq5"
+  ],
+  "desc": "Buy Stop 和 Sell Stop 挂单。 EA 在指定的时间段内进行交易。 检测指定柱线范围内的最高和最低价格。 持仓尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Hans123_Trader&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "19543",
+  "title": "x1",
+  "downloads": 1332,
+  "files": [
+   "src5/19543_x1_lot_from_high_to_low.mq5",
+   "src5/19543_x1_lot_from_low_to_high.mq5"
+  ],
+  "desc": "同时打开互逆持仓。手数管理 - 在MQL5代码库免费下载MetaTrader 5的&#x27;x1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "19177",
+  "plat": "mt5",
+  "title": "Locker",
+  "status": "不测",
+  "reason": "锁仓 EA：亏损到一定比例就反向加仓锁仓、凑够盈利比例全平，靠对冲锁仓和加仓，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "20166",
+  "plat": "mt5",
+  "title": "Alexav SpeedUp M1",
+  "status": "不测",
+  "reason": "每根 M1 新 K 线实体 >100 点（换到 M5 约 29 倍 ATR）才同时开一多一空，默认参数几乎永不触发，而且是同时开反向单的对冲",
+  "func": null
+ },
+ {
+  "id": "18904",
+  "plat": "mt5",
+  "title": "反向交易",
+  "status": "不测",
+  "reason": "纯工具：别的单子平仓后按反方向再开一单（OnTradeTransaction），本身没有开仓信号",
+  "func": null
+ },
+ {
+  "id": "16760",
+  "plat": "mt5",
+  "title": "Exp_GTakeProfit",
+  "status": "不测",
+  "reason": "纯工具：账户总浮盈超过设定值就全平，没有开仓逻辑",
+  "func": null
+ },
+ {
+  "id": "16686",
+  "plat": "mt5",
+  "title": "DayTrading",
+  "status": "测",
+  "reason": "SAR+动量+MACD+随机组合信号，规则清楚；和已测 mt4 8544 同名但默认参数不同（移动 25/止盈 50 vs 15/20），照测",
+  "func": "X16686"
+ },
+ {
+  "id": "11637",
+  "plat": "mt5",
+  "title": "交易策略正面或反面 (Heads or Tails)",
+  "status": "不测",
+  "reason": "随机数决定买卖方向（MathRand()%2）",
+  "func": null
+ },
+ {
+  "id": "18739",
+  "plat": "mt5",
+  "title": "Multi Arbitration 1.000",
+  "status": "不测",
+  "reason": "按多空浮盈不断加最小手数、多空对冲平仓、账户盈利全平，是网格/对冲篮子",
+  "func": null
+ },
+ {
+  "id": "22142",
+  "plat": "mt5",
+  "title": "Rollback 系统",
+  "status": "测",
+  "reason": "每天服务器 0 点看过去 24 根的涨跌幅和回撤开仓，止损止盈固定，规则清楚",
+  "func": "X22142"
+ },
+ {
+  "id": "20501",
+  "plat": "mt5",
+  "title": "价格脉动",
+  "status": "不测",
+  "reason": "逐笔报价剥头皮：最近 15 个 tick 内价格走过 15 个点就开仓，tick 级逻辑",
+  "func": null
+ },
+ {
+  "id": "23027",
+  "plat": "mt5",
+  "title": "Pendulum",
+  "status": "不测",
+  "reason": "网格 + 亏损后加倍手数（×2、×4）反向开仓的马丁对冲，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "19467",
+  "plat": "mt5",
+  "title": "Billy 交易系统",
+  "status": "测",
+  "reason": "H1 连续 4 根高点和开盘价走低 + M5/M6 随机指标金叉 → 买，止盈 32 点，规则清楚",
+  "func": "X19467"
+ },
+ {
+  "id": "17561",
+  "plat": "mt5",
+  "title": "UmnickTrader",
+  "status": "测",
+  "reason": "按价格变动触发、亏损翻方向、止盈止损按最近 8 笔自适应，规则清楚，可以逐笔复现",
+  "func": "X17561"
+ },
+ {
+  "id": "17475",
+  "plat": "mt5",
+  "title": "E-Skoch-Open",
+  "status": "测",
+  "reason": "三根收盘价形态开仓，多空各一笔，止损止盈固定；亏损后手数 ×1.6 忽略",
+  "func": "X17475"
+ },
+ {
+  "id": "19341",
+  "plat": "mt5",
+  "title": "Disaster",
+  "status": "不测",
+  "reason": "每 180 秒逐笔追移 M1 上的止损挂单，成交后不查持仓继续挂、且挂单没修改过就没有止损止盈，属于秒级逻辑加无止损叠加",
+  "func": null
+ },
+ {
+  "id": "20847",
+  "plat": "mt5",
+  "title": "改编版移动平均线",
+  "status": "测",
+  "reason": "标准移动平均 EA 加了止损止盈（105/285），和已测的标准版 mt4 7927 / mt5 1921 规则不同，照测",
+  "func": "X20847"
+ },
+ {
+  "id": "22098",
+  "plat": "mt5",
+  "title": "Ketty",
+  "status": "测",
+  "reason": "每天早盘 2 根 H1 作通道，价格反向突破后在通道另一侧挂止损单，规则清楚",
+  "func": "X22098"
+ },
+ {
+  "id": "17274",
+  "plat": "mt5",
+  "title": "SimpleTrade",
+  "status": "测",
+  "reason": "开盘[0] 和 开盘[3] 比较决定方向，持有一根；和已测 mt4 8462 不同（MT4 平仓后同一根立刻反手，MT5 版平仓后这一根不开），照测",
+  "func": "X17274"
+ },
+ {
+  "id": "17038",
+  "plat": "mt5",
+  "title": "TREND_alexcud v_2",
+  "status": "测",
+  "reason": "三个周期 15 条均线方向 + 两个 AC 打分；和已测 mt4 8004 默认参数不同（MT5 版止损 20 止盈 30、OpenLevel=1），照测",
+  "func": "X17038"
+ },
+ {
+  "id": "23628",
+  "plat": "mt5",
+  "title": "后踢",
+  "status": "测",
+  "reason": "空仓时同时开一多一空、各自固定止损止盈，两笔都平才再开；两条腿可以精确逐笔模拟，照测",
+  "func": "X23628"
+ },
+ {
+  "id": "20397",
+  "plat": "mt5",
+  "title": "Hans123_Trader v2",
+  "status": "测",
+  "reason": "早盘在 80 根高低点挂突破止损单、一张成交就撤其余，带移动止损，规则清楚",
+  "func": "X20397"
+ },
+ {
+  "id": "75301",
+  "plat": "mt5",
+  "title": "Nikkei 225 Gap Continuation EA",
+  "status": "不测",
+  "reason": "专为日经 225 现货时段开盘跳空设计（东京现货时段、前一时段收盘、VWAP 要成交量），加密货币 24 小时连续交易没有对应的时段跳空",
+  "func": null
+ },
+ {
+  "id": "17269",
+  "plat": "mt5",
+  "title": "AIS1",
+  "status": "不测",
+  "reason": "和已测 mt4 8700 AIS1 重复（MT5 移植，D1 突破、H4 范围移动止损、默认参数和逻辑一样，只有手数计算不同）",
+  "func": null
+ },
+ {
+  "id": "23108",
+  "plat": "mt5",
+  "title": "E-Friday",
+  "status": "测",
+  "reason": "和已测 mt4 7703 e-Friday 规则完全不同（MT5 版周五禁止交易、5–10 点按当前 K 线颜色反向开、止损止盈 50），照测",
+  "func": "X23108"
+ },
+ {
+  "id": "16811",
+  "plat": "mt5",
+  "title": "Exp_TimesDirection",
+  "status": "不测",
+  "reason": "纯工具：在用户输入的固定日期时间开仓/平仓（默认 1970 年），没有信号",
+  "func": null
+ },
+ {
+  "id": "19977",
+  "plat": "mt5",
+  "title": "MACDSimpleReshetov",
+  "status": "测",
+  "reason": "MACD(11,13,10) 主线和信号线同号开仓、主线变号平仓，规则清楚",
+  "func": "X19977"
+ }
+]
