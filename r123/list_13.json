@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt4",
+  "id": "7591",
+  "title": "Wss_trader",
+  "downloads": 3496,
+  "files": [
+   "src4/7591_Wss_trader_www_forex-instruments_info.mq4"
+  ],
+  "desc": "Wss_trader EA交易。大家推荐把交易时间(trading hours)设为 7-17, 移动止损(trailing)设为 60, 网格(metrics) 设为 36，还有把回顾(look back)设为2个月。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Wss_trader&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt4",
+  "id": "8484",
+  "title": "10棒之前60棒内高低点为支撑压力位。",
+  "downloads": 3450,
+  "files": [
+   "src4/8484_hilow.mq4"
+  ],
+  "desc": "冲高不过空，冲低不过做多。30点止损。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;10棒之前60棒内高低点为支撑压力位。&#x27; (&#x27;zjbyh2002&#x27;)EA, 2008.10.14"
+ },
+ {
+  "plat": "mt4",
+  "id": "8926",
+  "title": "ytg_Parabolic_exp",
+  "downloads": 3396,
+  "files": [
+   "src4/8926_ytg_Parabolic_exp.mq4"
+  ],
+  "desc": "本EA交易基于SAR指标. 用于延迟保证. - 在MQL5代码库免费下载MetaTrader 4的&#x27;ytg_Parabolic_exp&#x27; (&#x27;satop&#x27;)EA, 2016.03.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "1053",
+  "title": "gpfTCPivotStop",
+  "downloads": 3379,
+  "files": [
+   "src5/1053_gpftcpivotstop.mq5"
+  ],
+  "desc": "该 EA 基于日线轴点支撑。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;gpfTCPivotStop&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "19218",
+  "title": "Nova",
+  "downloads": 3332,
+  "files": [
+   "src5/19218_Nova.mq5"
+  ],
+  "desc": "这个EA交易会检查最近10秒钟价格变化的方向，并根据变化来建立仓位。EA交易会设置止损和获利。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Nova&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "16877",
+  "title": "Simple FX",
+  "downloads": 3256,
+  "files": [
+   "src5/16877_Simple_FX.mq5"
+  ],
+  "desc": "本 EA 交易基于移动平均的交叉。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Simple FX&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "1075",
+  "title": "TrendCapture",
+  "downloads": 3189,
+  "files": [
+   "src5/1075_trendcapture.mq5"
+  ],
+  "desc": "该 EA 的操作基于 SAR 和 ADX 指标, 并根据交易结果选择允许交易的方向。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TrendCapture&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "1106",
+  "title": "GO",
+  "downloads": 3117,
+  "files": [
+   "src5/1106_go.mq5"
+  ],
+  "desc": "该 EA 分析四条均线: 开盘价, 最高价, 最低价, 收盘价。在它的基础上计算 GO 值, 并根据它的值开仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;GO&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "17741",
+  "title": "EMA",
+  "downloads": 3043,
+  "files": [
+   "src5/17741_EMA.mq5"
+  ],
+  "desc": "两条移动平均的交叉。获利和止损水平是虚拟的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EMA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "19603",
+  "title": "DojiTrader",
+  "downloads": 3009,
+  "files": [
+   "src5/19603_DojiTrader.mq5"
+  ],
+  "desc": "智能交易系统使用 &quot;日本十字星蜡烛条&quot; 形态进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;DojiTrader&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "18023",
+  "title": "N Сandles",
+  "downloads": 2977,
+  "files": [
+   "src5/18023_N_Candles.mq5"
+  ],
+  "desc": "本 EA 交易会搜索连续 N 个相同的烛形，如果烛形是上升的，它就买入，如果它们是下降的，EA就卖出。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;N Сandles&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.06.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "49448",
+  "title": "简单的三内图案_EA",
+  "downloads": 2947,
+  "files": [
+   "src5/49448_Simple_Three_Inside_Pattern_EA.mq5"
+  ],
+  "desc": "当价格形成 &quot;Three From Within &quot;形态时进行交易的简单智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;简单的三内图案_EA&#x27; (&#x27;MrBrooklin&#x27;)EA, 2025.11.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "1162",
+  "title": "Smatf",
+  "downloads": 2915,
+  "files": [
+   "src5/1162_smatf.mq5"
+  ],
+  "desc": "该 EA 分析三个不同时间帧的多条均线 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Smatf&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "17039",
+  "title": "10 点值",
+  "downloads": 2885,
+  "files": [
+   "src5/17039_10_pips.mq5"
+  ],
+  "desc": "点值 EA. 未使用指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;10 点值&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "21050",
+  "title": "成交量交易员",
+  "downloads": 2842,
+  "files": [
+   "src5/21050_Volume_trader.mq5"
+  ],
+  "desc": "基于柱线逐笔报价交易量的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;成交量交易员&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "17239",
+  "title": "2MA_4Level",
+  "downloads": 2811,
+  "files": [
+   "src5/17239_2MA_4Level.mq5"
+  ],
+  "desc": "本EA交易使用了两个 iMA (移动平均, MA) 指标的值. - 在MQL5代码库免费下载MetaTrader 5的&#x27;2MA_4Level&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "1076",
+  "title": "Universal_Investor",
+  "downloads": 2737,
+  "files": [
+   "src5/1076_universal_investor.mq5"
+  ],
+  "desc": "该 EA 的操作基于相同周期的 EMA 和 LWMA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Universal_Investor&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "60413",
+  "title": "EXSR",
+  "downloads": 2701,
+  "files": [
+   "src5/60413_EXSR.mq5"
+  ],
+  "desc": "EXSR.mq5：一款反趋势 MT5 EA，结合 RSI(14) 极值、布林带突破和反转烛台，捕捉反转信号，以固定的 SL/TP 对每个符号进行一次交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EXSR&#x27; (&#x27;kienasiy123&#x27;)EA, 2025.07.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "19378",
+  "title": "JS-Chaos",
+  "downloads": 2671,
+  "files": [
+   "src5/19378_JS-Chaos.mq5"
+  ],
+  "desc": "智能交易系统基于比尔·威廉姆斯的策略。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;JS-Chaos&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "22465",
+  "title": "每根柱线两笔",
+  "downloads": 2647,
+  "files": [
+   "src5/22465_Two_PerBar_.mq5"
+  ],
+  "desc": "同时开立两笔相反方向的仓位 - 在MQL5代码库免费下载MetaTrader 5的&#x27;每根柱线两笔&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.12.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "18219",
+  "title": "N Candles v2",
+  "downloads": 2591,
+  "files": [
+   "src5/18219_N_Candles_v2.mq5"
+  ],
+  "desc": "我们寻找连续 N 个相同的烛形。如果找到的烛形是上涨 - 我们就买入, 如果是下跌的 - 我们就卖出. - 在MQL5代码库免费下载MetaTrader 5的&#x27;N Candles v2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.02.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "75586",
+  "title": "GoldLondonBreakout",
+  "downloads": 2552,
+  "files": [
+   "src5/75586_GoldLondonBreakout.mq5"
+  ],
+  "desc": "在亚洲时段，对XAUUSD进行区间锁仓，随后为伦敦开盘设置一个OCO突破组合（买入止损/卖出止损），止损位基于ATR计算，仓位大小按风险百分比确定。不使用任何指标，不进行主观判断——区间是经过测算的，而非凭空猜测。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;GoldLondonBreakout&#x27; (&#x27;adeolu01&#x27;)EA, 2026.09.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "54127",
+  "title": "MarketPredictor",
+  "downloads": 2512,
+  "files": [
+   "src5/54127_MarketPredictor.mq5"
+  ],
+  "desc": "适用于 MetaTrader 5 的 MarketPredictor MarketPredictor 是适用于 MetaTrader 5 的创新型智能交易系统 (EA)，它利用正弦函数、快速傅立叶变换 (FFT)、sigmoid 函数和蒙特卡罗模拟等数学模型来分析和预测市场走势。本项目专为对技术和金融创新感兴趣的开发人员、数学爱好者和交易者设计。 欢迎直接在本主题中提出、讨论和实施代码创意。无论是新功能、改进建议还是策略，我们都欢迎您为进一步开发和优化 MarketPredictor 做出贡献。 我们也欢迎您添加我，私下澄清问题，在 GitHub 项目上进行合作，或直接向我发送您的反馈。让我们"
+ },
+ {
+  "plat": "mt5",
+  "id": "18576",
+  "title": "Intersection 2 iMA",
+  "downloads": 2494,
+  "files": [
+   "src5/18576_Intersection_2_iMA.mq5"
+  ],
+  "desc": "一个基于两个移动平均交叉的简单系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Intersection 2 iMA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "48139",
+  "title": "Indices Testing",
+  "downloads": 2474,
+  "files": [
+   "src5/48139_Indices_Tester.mq5"
+  ],
+  "desc": "该 EA 只交易买入头寸，不使用 SL 和 TP。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Indices Testing&#x27; (&#x27;deinschanz&#x27;)EA, 2025.12.14"
+ }
+]

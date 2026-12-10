@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt5",
+  "id": "21384",
+  "title": "CloseProfit v2",
+  "downloads": 3477,
+  "files": [
+   "src5/21384_CloseProfit_v2.mq5"
+  ],
+  "desc": "达到指定的盈亏时，平仓并移除挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;CloseProfit v2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "63916",
+  "title": "基于 WPR、布林带和 ATR 指标的简单专家顾问工具",
+  "downloads": 3427,
+  "files": [
+   "src5/63916_ExpWPRBB.mq5"
+  ],
+  "desc": "基于两个指标信号的简单策略：威廉百分比范围 (WPR) 和布林线 (BB)。只有当两个指标的信号一致时，才会开仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;基于 WPR、布林带和 ATR 指标的简单专家顾问工具&#x27; (&#x27;artmedia70&#x27;)EA, 2025.10.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "16967",
+  "title": "交易系统 MACD EURUSD 1 小时",
+  "downloads": 3383,
+  "files": [
+   "src5/16967_Expert_MACD_EURUSD_1_Hour.mq5"
+  ],
+  "desc": "基于 iMACD (MACD) 指标操作 - 在MQL5代码库免费下载MetaTrader 5的&#x27;交易系统 MACD EURUSD 1 小时&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "1048",
+  "title": "MA2CCI",
+  "downloads": 3356,
+  "files": [
+   "src5/1048_ma2cci.mq5"
+  ],
+  "desc": "该 EA 的操作基于两条 MA 和 CCI - 在MQL5代码库免费下载MetaTrader 5的&#x27;MA2CCI&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt4",
+  "id": "8164",
+  "title": "gpfTCPivotLimit",
+  "downloads": 3302,
+  "files": [
+   "src4/8164_gpfTCPivotLimit.mq4"
+  ],
+  "desc": "实现基于轴点指标计算的日内水平反弹的交易系统. - 在MQL5代码库免费下载MetaTrader 4的&#x27;gpfTCPivotLimit&#x27; (&#x27;George-on-Don&#x27;)EA, 2008.07.01"
+ },
+ {
+  "plat": "mt5",
+  "id": "1079",
+  "title": "up3x1_Krohabor_D",
+  "downloads": 3241,
+  "files": [
+   "src5/1079_up3x1_krohabor_d.mq5"
+  ],
+  "desc": "该 EA 基于三条均线并使用止损或止盈退出。它依趋势设置入场点。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;up3x1_Krohabor_D&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "20127",
+  "title": "Fractured Fractals",
+  "downloads": 3157,
+  "files": [
+   "src5/20127_Fractured_Fractals.mq5"
+  ],
+  "desc": "智能交易系统使用分形指标信号来放置挂单，并尾随设置持仓的止损位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Fractured Fractals&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "17246",
+  "title": "Autotrade",
+  "downloads": 3054,
+  "files": [
+   "src5/17246_Autotrade.mq5"
+  ],
+  "desc": "本EA交易使用指定的过期时间设置两个挂单 (止损买入和止损卖出)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Autotrade&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "22788",
+  "title": "Fluctuate",
+  "downloads": 3039,
+  "files": [
+   "src5/22788_Fluctuate.mq5"
+  ],
+  "desc": "基于摇摆的EA交易： EA交易设置在相反方向上的，增加手数的止损挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Fluctuate&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "22398",
+  "title": "High frequency volatility trader ( EURUSD H1 ONLY)",
+  "downloads": 2993,
+  "files": [
+   "src5/22398_Volatility_HFT_EA.mq5"
+  ],
+  "desc": "这个EA交易使用了柱收盘价之间的差和移动平均来侦测异常的行为，然后它会进行买入套利。这是一个原型，我将会在未来扩展它，现在用户可以输入买入的套利水平。在未来的开发中我计划在EA中构建一个神经网络来侦测和比较波动性水平。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;High frequency volatility trader ( EURUSD H1 ONLY)&#x27; (&#x27;QuantStrategies&#x27;)EA, 2018.12.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "17199",
+  "title": "固定风险资金",
+  "downloads": 2967,
+  "files": [
+   "src5/17199_Money_Fixed_Risk.mq5"
+  ],
+  "desc": "这是一个根据每次交易所承担风险来计算手数数值的实例。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;固定风险资金&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "16087",
+  "title": "SAR 交易系统",
+  "downloads": 2919,
+  "files": [
+   "src5/16087_sartrailingsystem.mq5"
+  ],
+  "desc": "SAR 交易系统展示了由Welles Wilder开发的停顿与反转(SAR)指标的运行。此EA交易检查是否存在建立的仓位并且使用抛物线加速来移动止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SAR 交易系统&#x27; (&#x27;oschenker&#x27;)EA, 2016.12.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "22274",
+  "title": "OHLC 随机振荡",
+  "downloads": 2895,
+  "files": [
+   "src5/22274_OHLC_Stochastic.mq5"
+  ],
+  "desc": "这个EA交易基于 iStochastic (随机振荡)指标和 OHLC 分析 - 在MQL5代码库免费下载MetaTrader 5的&#x27;OHLC 随机振荡&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "23090",
+  "title": "Open Close",
+  "downloads": 2876,
+  "files": [
+   "src5/23090_Open_Close.mq5"
+  ],
+  "desc": "另一个基于当前烛形高于或者低于之前烛形策略的版本 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Open Close&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "16995",
+  "title": "大师观念",
+  "downloads": 2818,
+  "files": [
+   "src5/16995_The_MasterMind.mq5"
+  ],
+  "desc": "智能交易系统使用 iStochastic (随机) 振荡器, iWPR (Larry Williams 的百分比范围) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;大师观念&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "19070",
+  "title": "根据时间挂单",
+  "downloads": 2772,
+  "files": [
+   "src5/19070_Pending_orders_by_time.mq5"
+  ],
+  "desc": "本 EA 交易在指定的时间设置止损买入和止损卖出挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;根据时间挂单&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "17762",
+  "title": "Elli",
+  "downloads": 2728,
+  "files": [
+   "src5/17762_Elli.mq5"
+  ],
+  "desc": "本EA交易根据 ADX Wilder 和 Ichimoku Kinko Hyo 指标进行交易，手数是根据保证金的风险百分比进行计算的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Elli&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "20353",
+  "title": "Bollinger Bands N positions v2",
+  "downloads": 2684,
+  "files": [
+   "src5/20353_Bollinger_Bands_N_positions_v2.mq5"
+  ],
+  "desc": "信号由 布林带指标 iBands 生成。 当收到信号时，相反的持仓平仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Bollinger Bands N positions v2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "16851",
+  "title": "Fibo iSAR",
+  "downloads": 2654,
+  "files": [
+   "src5/16851_Fibo_iSAR.mq5"
+  ],
+  "desc": "本EA交易使用了斐波那契水平线和 iSAR 指标 - 抛物线止损和保留系统。交易是通过限价买入和限价卖出订单来进行的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Fibo iSAR&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "70465",
+  "title": "VR Rsi Robot - 多时间框架交易策略",
+  "downloads": 2617,
+  "files": [
+   "src5/70465_VR_Rsi_Robot.mq5"
+  ],
+  "desc": "仅有两个时间框架 — H1 和 D1 — 同步工作，以过滤掉市场噪音，只捕捉RSI从超买和超卖区域发出的强力反转信号。没有随机入场，只有来自“老大哥”的明确方向确认。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;VR Rsi Robot - 多时间框架交易策略&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.03.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "16825",
+  "title": "Scalpel EA",
+  "downloads": 2578,
+  "files": [
+   "src5/16825_Scalpel_EA.mq5"
+  ],
+  "desc": "用于 MetaTrader 5 的剥头皮 EA 交易 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Scalpel EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "74582",
+  "title": "EA KCI Embeded Sniper",
+  "downloads": 2522,
+  "files": [
+   "src5/74582_KCI_Embeded_EA_Sniper_Ver_1.mq5"
+  ],
+  "desc": "KCI 嵌入式狙击手是一款专为高精度反转入场而设计的算法交易解决方案。与依赖外部指标（往往存在线程不同步和延迟问题）的传统专家顾问不同，该专家顾问搭载了完全嵌入式的动能压缩指数（KCI）引擎。&#xD;&#xA;通过将 KCI 的完整数学框架——包括速度商、动能位移、能量散布和相速度的计算——直接移植到 EA 的核心逻辑中，我们消除了“异步延迟”。 其结果是一款闪电般迅捷的“狙击”引擎，能够以微秒级精度验证市场耗竭（奇点）和动量极端值（威廉姆斯%R），且仅基于已完成的K线运行，从而确保零重绘性能。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA KCI Embeded "
+ },
+ {
+  "plat": "mt5",
+  "id": "17849",
+  "title": "在有效RSI上交易",
+  "downloads": 2506,
+  "files": [
+   "src5/17849_Trade_on_qualified_RSI.mq5"
+  ],
+  "desc": "一个基于RSI指标的交易策略，在建立仓位之前会检查是否有足够资金。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;在有效RSI上交易&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "62742",
+  "title": "Multi_Divergence_EA",
+  "downloads": 2484,
+  "files": [
+   "src5/62742_Multi_Divergence.mq5"
+  ],
+  "desc": "该 EA 通过等待用户定义数量的指标（如 3 个指标中的 2 个）同时出现背离来确定交易设置。这种多层确认方法可过滤市场噪音。 主要功能：三重确认引擎：高级过滤器：可选趋势过滤器（MA）和成交量过滤器，提供卓越的信号质量。 完全自定义：专业风险管理：使用固定手数或基于百分比的资金管理，并带有止损/止赢功能。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Multi_Divergence_EA&#x27; (&#x27;kienasiy123&#x27;)EA, 2025.09.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "17400",
+  "title": "移动均线交易系统",
+  "downloads": 2412,
+  "files": [
+   "src5/17400_Moving_Average_Trade_System.mq5"
+  ],
+  "desc": "基于周期为 5/20/40/60 的均线策略。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;移动均线交易系统&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ }
+]

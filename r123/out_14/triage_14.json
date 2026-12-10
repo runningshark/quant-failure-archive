@@ -1,0 +1,202 @@
+[
+ {
+  "id": "73958",
+  "plat": "mt5",
+  "title": "ADX Trend Pullback EA",
+  "status": "测",
+  "reason": "ADX>25 且上升、价格刚回调到 EMA20 半个 ATR 内，按 DI 方向开仓，止损 1.5ATR 止盈 3ATR",
+  "func": "X73958"
+ },
+ {
+  "id": "21440",
+  "plat": "mt5",
+  "title": "返回策略",
+  "status": "不测",
+  "reason": "每晚 21 点围着价格各挂 4 张限价单（网格），篮子总盈利/时间平仓，网格就是策略本身",
+  "func": null
+ },
+ {
+  "id": "17539",
+  "plat": "mt5",
+  "title": "订单护送",
+  "status": "不测",
+  "reason": "管理已有持仓的止损止盈曲线工具，本身不开仓",
+  "func": null
+ },
+ {
+  "id": "22778",
+  "plat": "mt5",
+  "title": "Alligator Simple v1.0",
+  "status": "测",
+  "reason": "鳄鱼三线多头/空头排列开仓，止损止盈各 100 点，新 K 线开盘时移动 5/5",
+  "func": "X22778"
+ },
+ {
+  "id": "60730",
+  "plat": "mt5",
+  "title": "Moving Average x Relative Strength Indicator EA",
+  "status": "测",
+  "reason": "上一根 RSI14<30 时价格升过 SMA14 买、RSI>70 时跌破 SMA14 卖，止损 100 止盈 300",
+  "func": "X60730"
+ },
+ {
+  "id": "17988",
+  "plat": "mt5",
+  "title": "Candle",
+  "status": "测",
+  "reason": "上一根阳线做多阴线做空、反向即反手，止盈 50、移动止损 30",
+  "func": "X17988"
+ },
+ {
+  "id": "1161",
+  "plat": "mt5",
+  "title": "Kloss",
+  "status": "测",
+  "reason": "CCI10、Stoch(5,3,3) 超买超卖加价格与典型价比较，反向信号反手，止损止盈各 55 点",
+  "func": "X1161"
+ },
+ {
+  "id": "19172",
+  "plat": "mt5",
+  "title": "Alligator",
+  "status": "测",
+  "reason": "鳄鱼三线排列开仓，止损 45 止盈 145，新 K 线开盘保本和移动止损（字面含快照 bug）",
+  "func": "X19172"
+ },
+ {
+  "id": "23223",
+  "plat": "mt5",
+  "title": "跳空 DM",
+  "status": "不测",
+  "reason": "默认无止损止盈、最多 15 单永不平仓；加密货币连续交易几乎没有开盘跳空",
+  "func": null
+ },
+ {
+  "id": "15890",
+  "plat": "mt5",
+  "title": "自动驾驶交易面板",
+  "status": "不测",
+  "reason": "库示例交易面板，自动交易默认关闭，逐 tick 用多周期未收盘 K 线投票",
+  "func": null
+ },
+ {
+  "id": "21983",
+  "plat": "mt5",
+  "title": "突破前根蜡烛 2",
+  "status": "不测",
+  "reason": "和 22145（Previous Candle Breakdown 3）重复，v3 只多一个最大手数限制",
+  "func": null
+ },
+ {
+  "id": "21457",
+  "plat": "mt5",
+  "title": "突破",
+  "status": "测",
+  "reason": "前一天高低 ±25 点挂突破止损单，止损止盈 50、移动 5/5，成交后重挂",
+  "func": "X21457"
+ },
+ {
+  "id": "58135",
+  "plat": "mt5",
+  "title": "夺宝奇兵均值回复 EA",
+  "status": "测",
+  "reason": "当前根创 200 根新低买/新高卖，止盈 200 根区间中点、止损对称",
+  "func": "X58135"
+ },
+ {
+  "id": "21939",
+  "plat": "mt5",
+  "title": "按照时间挂单 2",
+  "status": "测",
+  "reason": "服务器 11 点在价格 ±10 点挂双向止损单，止损 35 止盈 85 移动 5/5，23 点全平",
+  "func": "X21939"
+ },
+ {
+  "id": "69545",
+  "plat": "mt5",
+  "title": "VR Breakdown level - 基于突破前期高点或低点的交易策略",
+  "status": "测",
+  "reason": "碰到上一根最高买、碰到上一根最低卖，止损 20 止盈 40，多单并存",
+  "func": "X69545"
+ },
+ {
+  "id": "70796",
+  "plat": "mt5",
+  "title": "OHLCMTF Scalper EA - Multi-Timeframe Price Action",
+  "status": "测",
+  "reason": "H1/H4 和 M5/H1 两套：上一根创新高且高过大周期上一根最高，在该根最低挂买入限价，止损 1% 止盈 2%",
+  "func": "X70796"
+ },
+ {
+  "id": "17428",
+  "plat": "mt5",
+  "title": "MARE5.1",
+  "status": "测",
+  "reason": "M1→M5：SMA14/79 右移 4 的交叉加上一根阴阳线，服务器 2–3 点开仓，止损 55 止盈 35",
+  "func": "X17428"
+ },
+ {
+  "id": "7594",
+  "plat": "mt4",
+  "title": "Varmovavg_v0011",
+  "status": "不测",
+  "reason": "A/B 柱状态机加只算最近 100 根的自适应均线，开仓止损方向写反、空仓分支做反向单，原意难定",
+  "func": null
+ },
+ {
+  "id": "19916",
+  "plat": "mt5",
+  "title": "TimeEA",
+  "status": "测",
+  "reason": "服务器 01:00 买入、00:00 平仓的定时单",
+  "func": "X19916"
+ },
+ {
+  "id": "54611",
+  "plat": "mt5",
+  "title": "疫情交易者 1.0",
+  "status": "不测",
+  "reason": "1300 行，开仓和停手依赖账户日/周盈亏百分比、连亏次数、分批平仓，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "18251",
+  "plat": "mt5",
+  "title": "Vector",
+  "status": "不测",
+  "reason": "四个货币对同时交易、按篮子盈亏百分比平仓，多品种",
+  "func": null
+ },
+ {
+  "id": "17058",
+  "plat": "mt5",
+  "title": "BreakdownLevelDay",
+  "status": "测",
+  "reason": "服务器 07:32 在当天高低 ±6 点挂双向突破单（一张成交删另一张），止损 120 止盈 90",
+  "func": "X17058"
+ },
+ {
+  "id": "22875",
+  "plat": "mt5",
+  "title": "BITEX.ONE MarketMaker",
+  "status": "不测",
+  "reason": "交易所盘口做市机器人（按标记价挂限价单），要订单簿",
+  "func": null
+ },
+ {
+  "id": "22409",
+  "plat": "mt5",
+  "title": "Autotrader Momentum",
+  "status": "测",
+  "reason": "开盘价高于 15 根前收盘就平空并加开一张多单（反之），止损止盈 50、移动 5/5",
+  "func": "X22409"
+ },
+ {
+  "id": "15241",
+  "plat": "mt5",
+  "title": "面板-玩笑或者游戏系统",
+  "status": "不测",
+  "reason": "游戏面板，自动交易要手点按钮开启，信号逐 tick 用未收盘 M5 K 线投票",
+  "func": null
+ }
+]

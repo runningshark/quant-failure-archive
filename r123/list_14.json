@@ -1,0 +1,255 @@
+[
+ {
+  "plat": "mt5",
+  "id": "73958",
+  "title": "ADX Trend Pullback EA",
+  "downloads": 3484,
+  "files": [
+   "src5/73958_ADX_Trend_Pullback_EA.mq5"
+  ],
+  "desc": "该专家顾问将基于ADX的趋势强度过滤器与EMA回调入场技术相结合，并利用ATR进行动态止损和止盈设置。它专为交易单一品种而设计，每次仅持有一笔仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ADX Trend Pullback EA&#x27; (&#x27;WazaTrader&#x27;)EA, 2026.07.14"
+ },
+ {
+  "plat": "mt5",
+  "id": "21440",
+  "title": "返回策略",
+  "downloads": 3443,
+  "files": [
+   "src5/21440_Return_Strategy.mq5"
+  ],
+  "desc": "使用限价买入和限价卖出挂单。 挂单网格。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;返回策略&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "17539",
+  "title": "订单护送",
+  "downloads": 3390,
+  "files": [
+   "src5/17539_order_escort.mq5"
+  ],
+  "desc": "智能交易系统通过沿给定曲线移动止损位和止盈位来解决持仓问题。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;订单护送&#x27; (&#x27;aternion&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "22778",
+  "title": "Alligator Simple v1.0",
+  "downloads": 3366,
+  "files": [
+   "src5/22778_Alligator_Simple_v1_0.mq5"
+  ],
+  "desc": "这个EA交易使用了 iAlligator (鳄鱼，Alligator) 指标 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Alligator Simple v1.0&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "60730",
+  "title": "Moving Average x Relative Strength Indicator EA",
+  "downloads": 3321,
+  "files": [
+   "src5/60730_marsi_ea.mq5"
+  ],
+  "desc": "适用于 MQL5 的基于 RSI 和移动平均线的简单智能交易系统 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Moving Average x Relative Strength Indicator EA&#x27; (&#x27;ARAPROJA&#x27;)EA, 2025.07.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "17988",
+  "title": "Candle",
+  "downloads": 3246,
+  "files": [
+   "src5/17988_Candle.mq5"
+  ],
+  "desc": "根据前面的烛形进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Candle&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.06.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "1161",
+  "title": "Kloss",
+  "downloads": 3166,
+  "files": [
+   "src5/1161_kloss.mq5"
+  ],
+  "desc": "该 EA 使用的指标诸如均线, CCI, 随机摆动 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Kloss&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "19172",
+  "title": "Alligator",
+  "downloads": 3070,
+  "files": [
+   "src5/19172_Alligator.mq5"
+  ],
+  "desc": "一个基于鳄鱼指标的交易系统。如果有可能，EA交易会把仓位移动到盈亏平衡点，再启用追踪止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Alligator&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "23223",
+  "title": "跳空 DM",
+  "downloads": 3042,
+  "files": [
+   "src5/23223_Gap_DM.mq5"
+  ],
+  "desc": "智能交易系统等待柱线开盘时的跳空。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;跳空 DM&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "15890",
+  "title": "自动驾驶交易面板",
+  "downloads": 3004,
+  "files": [
+   "src5/15890_ClassRow.mqh",
+   "src5/15890_ClassUnit.mqh",
+   "src5/15890_ClassWin.mqh",
+   "src5/15890_Trade_panel_with_autopilot.mq5"
+  ],
+  "desc": "使用 MasterWindows 库创建交易面板的示例。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;自动驾驶交易面板&#x27; (&#x27;DC2008&#x27;)EA, 2016.12.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "21983",
+  "title": "突破前根蜡烛 2",
+  "downloads": 2971,
+  "files": [
+   "src5/21983_Previous_Candle_Breakdown_2.mq5"
+  ],
+  "desc": "&quot;突破前根蜡烛&quot; 智能交易系统 - 在MQL5代码库免费下载MetaTrader 5的&#x27;突破前根蜡烛 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "21457",
+  "title": "突破",
+  "downloads": 2927,
+  "files": [
+   "src5/21457_breakdown.mq5"
+  ],
+  "desc": "在新的交易日开始时，EA会 将突破买入 (Buy Stop) 和突破卖出 (Sell Stop) 挂单放置在前一天的高点和低点。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;突破&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "58135",
+  "title": "夺宝奇兵均值回复 EA",
+  "downloads": 2901,
+  "files": [
+   "src5/58135_MeanReversion.mq5"
+  ],
+  "desc": "这是一个简单的均值回复 EA - 在MQL5代码库免费下载MetaTrader 5的&#x27;夺宝奇兵均值回复 EA&#x27; (&#x27;yashar.seyyedin&#x27;)EA, 2025.05.13"
+ },
+ {
+  "plat": "mt5",
+  "id": "21939",
+  "title": "按照时间挂单 2",
+  "downloads": 2880,
+  "files": [
+   "src5/21939_Pending_orders_by_time_2.mq5"
+  ],
+  "desc": "智能交易系统在指定时间放置 Buy Stop 和 Sell Stop 挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;按照时间挂单 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "69545",
+  "title": "VR Breakdown level - 基于突破前期高点或低点的交易策略",
+  "downloads": 2834,
+  "files": [
+   "src5/69545_VR_Breakdown_level.mq5"
+  ],
+  "desc": "基于简单突破前期高点或低点的交易策略 - 在MQL5代码库免费下载MetaTrader 5的&#x27;VR Breakdown level - 基于突破前期高点或低点的交易策略&#x27; (&#x27;VOLDEMAR&#x27;)EA, 2026.02.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "70796",
+  "title": "OHLCMTF Scalper EA - Multi-Timeframe Price Action",
+  "downloads": 2782,
+  "files": [
+   "src5/70796_OHLCMTF_Scalper_MAIN.mq5"
+  ],
+  "desc": "严格的多时间框架价格行动智能交易系统，可同时根据不同时间框架内的精确 OHLC 条件进行交易。它具有挂单入场、角色反转和动态风险管理功能，无需使用任何滞后指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;OHLCMTF Scalper EA - Multi-Timeframe Price Action&#x27; (&#x27;KayruYuta&#x27;)EA, 2026.04.19"
+ },
+ {
+  "plat": "mt5",
+  "id": "17428",
+  "title": "MARE5.1",
+  "downloads": 2730,
+  "files": [
+   "src5/17428_MARE5_1.mq5"
+  ],
+  "desc": "MARE5.1 智能交易系统十分容易使用。它使用两条移动均线 (SMA) 位于 0 号, 2 号和 5 号柱线上的值。EA 配置工作于 M1 时间帧。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MARE5.1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt4",
+  "id": "7594",
+  "title": "Varmovavg_v0011",
+  "downloads": 2690,
+  "files": [
+   "src4/7594_Varmovavg_v0011_www_forex-instruments_info.mq4"
+  ],
+  "desc": "它使用了 VMA - ЕMA, 即自动根据市场波动性调整平滑百分数。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Varmovavg_v0011&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30"
+ },
+ {
+  "plat": "mt5",
+  "id": "19916",
+  "title": "TimeEA",
+  "downloads": 2670,
+  "files": [
+   "src5/19916_TimeEA.mq5"
+  ],
+  "desc": "一个简单的 EA 交易，会在 EA 参数中指定的时间开启指定类型的仓位。仓位在相应参数指定的时间关闭。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TimeEA&#x27; (&#x27;Scriptor&#x27;)EA, 2018.03.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "54611",
+  "title": "疫情交易者 1.0",
+  "downloads": 2628,
+  "files": [
+   "src5/54611_Ausbruch_Trader_1_0.mq5"
+  ],
+  "desc": "Breakout Trader 1.0 从区间内交易突破。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;疫情交易者 1.0&#x27; (&#x27;deinschanz&#x27;)EA, 2025.08.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "18251",
+  "title": "Vector",
+  "downloads": 2589,
+  "files": [
+   "src5/18251_Vector.mq5"
+  ],
+  "desc": "本 EA 交易应用于4种货币对, 包括 EURUSD, GBPUSD, USDCHF 和 USDJPY，它是基于四小时移动平均的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Vector&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.06.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "17058",
+  "title": "BreakdownLevelDay",
+  "downloads": 2526,
+  "files": [
+   "src5/17058_BreakdownLevelDay.mq5"
+  ],
+  "desc": "智能交易系统在日线突破时进行交易。它会放置 BuyStop 和 SellStop 挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BreakdownLevelDay&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "22875",
+  "title": "BITEX.ONE MarketMaker",
+  "downloads": 2508,
+  "files": [
+   "src5/22875_BITEX_ONE_MarketMaker.mq5"
+  ],
+  "desc": "这个市场标记机器人用于交易期货和交换加密货币合约 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BITEX.ONE MarketMaker&#x27; (&#x27;Johnyfol&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "22409",
+  "title": "Autotrader Momentum",
+  "downloads": 2486,
+  "files": [
+   "src5/22409_Autotrader_Momentum.mq5"
+  ],
+  "desc": "这个 EA 交易会比较收盘价 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Autotrader Momentum&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "15241",
+  "title": "面板-玩笑或者游戏系统",
+  "downloads": 2432,
+  "files": [
+   "src5/15241_panel-joke.mq5"
+  ],
+  "desc": "一个使用MasterWindows库创建游戏交易面板的实例。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;面板-玩笑或者游戏系统&#x27; (&#x27;DC2008&#x27;)EA, 2016.04.28"
+ }
+]

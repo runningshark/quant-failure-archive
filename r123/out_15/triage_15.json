@@ -1,0 +1,202 @@
+[
+ {
+  "id": "21384",
+  "plat": "mt5",
+  "title": "CloseProfit v2",
+  "status": "不测",
+  "reason": "纯工具：总盈亏达到设定值就平掉所有持仓并删挂单，没有开仓信号",
+  "func": null
+ },
+ {
+  "id": "63916",
+  "plat": "mt5",
+  "title": "基于 WPR、布林带和 ATR 指标的简单专家顾问工具",
+  "status": "测",
+  "reason": "WPR(32) 从超卖/超买拐头 + 开盘价在布林(58,2) 中轨±1σ 之外同向才开，止损 2.6×布林半宽、止盈 1.3×ATR64，同向只在更优价格加仓",
+  "func": "X63916"
+ },
+ {
+  "id": "16967",
+  "plat": "mt5",
+  "title": "交易系统 MACD EURUSD 1 小时",
+  "status": "测",
+  "reason": "MACD(5,15,3) 主线和信号线的 V 形反转且主线从 −2 点下方跳到 +2 点上方开仓，主线拐头平仓，移动止损 25",
+  "func": "X16967"
+ },
+ {
+  "id": "1048",
+  "plat": "mt5",
+  "title": "MA2CCI",
+  "status": "测",
+  "reason": "SMA4/SMA8 交叉且 CCI(4) 同根穿 0 开仓，止损 ATR4，均线反向交叉平仓",
+  "func": "X1048"
+ },
+ {
+  "id": "8164",
+  "plat": "mt4",
+  "title": "gpfTCPivotLimit",
+  "status": "测",
+  "reason": "前一日轴点 R1/S1 假突破收回时反向开仓，止损 R2/S2、止盈 S1/R1，H1 开盘移动止损 30",
+  "func": "X8164"
+ },
+ {
+  "id": "1079",
+  "plat": "mt5",
+  "title": "up3x1_Krohabor_D",
+  "status": "测",
+  "reason": "三条右移 6 根的 SMA(24/60/120) 顺势金叉/死叉开仓，止损 110、止盈 5、移动 10（5 位 ÷10）",
+  "func": "X1079"
+ },
+ {
+  "id": "20127",
+  "plat": "mt5",
+  "title": "Fractured Fractals",
+  "status": "测",
+  "reason": "上分形抬高时在最新上分形挂买入止损（下分形对称），止损放在对侧分形并逐根跟随分形移动",
+  "func": "X20127"
+ },
+ {
+  "id": "17246",
+  "plat": "mt5",
+  "title": "Autotrade",
+  "status": "不测",
+  "reason": "逐 tick 在价格两边 12 点不停挂止损单、按账户货币 2 美元浮盈平仓的剥头皮，没有行情信号",
+  "func": null
+ },
+ {
+  "id": "22788",
+  "plat": "mt5",
+  "title": "Fluctuate",
+  "status": "不测",
+  "reason": "反向挂加倍手数的止损单（手数系数 2、最多 9 单），马丁网格，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "22398",
+  "plat": "mt5",
+  "title": "High frequency volatility trader ( EURUSD H1 ONLY)",
+  "status": "不测",
+  "reason": "买单止盈设在 MA5，而开仓条件要求价格高于 MA5 15 点，止盈在买价下方、订单无效；保证金变量未初始化，原意不明",
+  "func": null
+ },
+ {
+  "id": "17199",
+  "plat": "mt5",
+  "title": "固定风险资金",
+  "status": "不测",
+  "reason": "按固定风险算手数的演示示例，没有交易信号",
+  "func": null
+ },
+ {
+  "id": "16087",
+  "plat": "mt5",
+  "title": "SAR 交易系统",
+  "status": "不测",
+  "reason": "空仓时按 rand() 随机方向开仓，只是演示 SAR 式移动止损，没有行情信号",
+  "func": null
+ },
+ {
+  "id": "22274",
+  "plat": "mt5",
+  "title": "OHLC 随机振荡",
+  "status": "测",
+  "reason": "H12 随机指标(5,3,3) 在 30 以下金叉买、70 以上死叉卖，反向信号平仓反手，移动止损 5 点，空仓有信号就立即重开",
+  "func": "X22274"
+ },
+ {
+  "id": "23090",
+  "plat": "mt5",
+  "title": "Open Close",
+  "status": "测",
+  "reason": "上一根开盘高于前一根而收盘低于前一根买（反之卖），开收都同向走就平仓",
+  "func": "X23090"
+ },
+ {
+  "id": "16995",
+  "plat": "mt5",
+  "title": "大师观念",
+  "status": "测",
+  "reason": "Stoch(100) 信号线 <3 且 WPR(100) < −99.9 买、>97 且 > −0.1 卖，反向信号平仓，止损 15 止盈 45",
+  "func": "X16995"
+ },
+ {
+  "id": "19070",
+  "plat": "mt5",
+  "title": "根据时间挂单",
+  "status": "测",
+  "reason": "服务器 9 点在价格 ±20 点挂双向止损单（止损 20），次日 2 点全部平仓删单",
+  "func": "X19070"
+ },
+ {
+  "id": "17762",
+  "plat": "mt5",
+  "title": "Elli",
+  "status": "不测",
+  "reason": "入场要 M1 上 +DI 一分钟内从 <6 跳到 >13 的逐 tick 信号，且 Chikou 在当前根取值含义不确定，宁可不测",
+  "func": null
+ },
+ {
+  "id": "20353",
+  "plat": "mt5",
+  "title": "Bollinger Bands N positions v2",
+  "status": "测",
+  "reason": "新 K 线开盘价突破布林(20,2) 上轨买、跌破下轨卖并平反向单，最多 2 单，止损 30 止盈 60，开盘移动止损 5",
+  "func": "X20353"
+ },
+ {
+  "id": "16851",
+  "plat": "mt5",
+  "title": "Fibo iSAR",
+  "status": "测",
+  "reason": "双 SAR 定方向，在摆动区间 50% 回撤挂限价单、止损区间外 30 点、止盈 161% 扩展，挂单 3 分钟重挂，移动止损 10",
+  "func": "X16851"
+ },
+ {
+  "id": "70465",
+  "plat": "mt5",
+  "title": "VR Rsi Robot - 多时间框架交易策略",
+  "status": "测",
+  "reason": "H1 RSI(12) 和 D1 RSI(18) 同时上升（≥20）买、同时下降（≤80）卖，信号反手，一直在市",
+  "func": "X70465"
+ },
+ {
+  "id": "16825",
+  "plat": "mt5",
+  "title": "Scalpel EA",
+  "status": "不测",
+  "reason": "剥头皮信号靠 M1 tick 成交量的涨跌统计，我们没有成交量数据，且是逐 tick 逻辑",
+  "func": null
+ },
+ {
+  "id": "74582",
+  "plat": "mt5",
+  "title": "EA KCI Embeded Sniper",
+  "status": "不测",
+  "reason": "KCI 的「能量下降」条件要用 tick 成交量，我们没有成交量数据",
+  "func": null
+ },
+ {
+  "id": "17849",
+  "plat": "mt5",
+  "title": "在有效RSI上交易",
+  "status": "测",
+  "reason": "RSI(28) 连续 7 根 ≥55 卖、≤45 买（逆势），止损 21，空单跟上一根收盘移动止损，止损后条件仍在立即重开",
+  "func": "X17849"
+ },
+ {
+  "id": "62742",
+  "plat": "mt5",
+  "title": "Multi_Divergence_EA",
+  "status": "不测",
+  "reason": "全局 Ask/Bid 被赋成枚举常量，点差检查永远不过，字面永不交易；默认开着成交量过滤，按原意修要猜多处",
+  "func": null
+ },
+ {
+  "id": "17400",
+  "plat": "mt5",
+  "title": "移动均线交易系统",
+  "status": "测",
+  "reason": "SMA(中价)5>20>40 且 SMA40 刚上穿 SMA60 买（镜像卖），每个信号都开，SMA40/60 反向平仓，止损止盈 50、开盘移动止损 11",
+  "func": "X17400"
+ }
+]

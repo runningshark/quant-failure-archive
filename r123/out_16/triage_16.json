@@ -1,0 +1,202 @@
+[
+ {
+  "id": "22820",
+  "plat": "mt5",
+  "title": "Doubler",
+  "status": "不测",
+  "reason": "同时开多空两单对冲，没有行情信号",
+  "func": null
+ },
+ {
+  "id": "16348",
+  "plat": "mt5",
+  "title": "智能的平摊工具 - Hello Smart",
+  "status": "不测",
+  "reason": "单方向逆势每隔 Step 加仓并放大手数、按总盈亏平仓，平摊加仓就是策略本身",
+  "func": null
+ },
+ {
+  "id": "63299",
+  "plat": "mt5",
+  "title": "HedgeCover EA",
+  "status": "不测",
+  "reason": "给其他策略的亏损单开反向对冲单的保护工具，自己不产生信号",
+  "func": null
+ },
+ {
+  "id": "1136",
+  "plat": "mt5",
+  "title": "Eugene",
+  "status": "测",
+  "reason": "内包线形态 + 突破上一根高低点，逐分钟判断，信号平仓",
+  "func": "X1136"
+ },
+ {
+  "id": "22933",
+  "plat": "mt5",
+  "title": "Bruno",
+  "status": "测",
+  "reason": "四个指标子信号投票，任一方向有信号就开新单并平反向单；手数放大忽略",
+  "func": "X22933"
+ },
+ {
+  "id": "57020",
+  "plat": "mt5",
+  "title": "MeanReversionTrendEA",
+  "status": "测",
+  "reason": "SMA20/50 交叉（字面是反向）或偏离 SMA50 超 2 倍 ATR 的均值回归，固定止损止盈",
+  "func": "X57020"
+ },
+ {
+  "id": "23155",
+  "plat": "mt5",
+  "title": "昨天今天",
+  "status": "测",
+  "reason": "价格突破昨日高/低点就顺势进场，固定止损止盈",
+  "func": "X23155"
+ },
+ {
+  "id": "51095",
+  "plat": "mt5",
+  "title": "辅助平仓工具",
+  "status": "不测",
+  "reason": "按账户总盈亏平仓的辅助工具，没有开仓信号",
+  "func": null
+ },
+ {
+  "id": "48961",
+  "plat": "mt5",
+  "title": "YY_Cross_2_Ma",
+  "status": "测",
+  "reason": "SMA72/150 交叉开仓，每次交叉都开，只有止盈",
+  "func": "X48961"
+ },
+ {
+  "id": "17425",
+  "plat": "mt5",
+  "title": "简单 MACD",
+  "status": "测",
+  "reason": "MACD 主线方向：上升开多平空、下降开空平多，每根都加开",
+  "func": "X17425"
+ },
+ {
+  "id": "22100",
+  "plat": "mt5",
+  "title": "Sprut",
+  "status": "不测",
+  "reason": "止损/限价挂单网格，手数按系数放大，网格就是策略本身",
+  "func": null
+ },
+ {
+  "id": "22674",
+  "plat": "mt5",
+  "title": "简化地开启止损挂单",
+  "status": "不测",
+  "reason": "手动按钮开挂单的面板工具",
+  "func": null
+ },
+ {
+  "id": "17833",
+  "plat": "mt5",
+  "title": "RSI trader v0.15",
+  "status": "测",
+  "reason": "均线和 RSI 均线同向开仓、方向矛盾时平仓",
+  "func": "X17833"
+ },
+ {
+  "id": "16932",
+  "plat": "mt5",
+  "title": "Frank Ud",
+  "status": "不测",
+  "reason": "双向开仓后逆势加倍手数补单的马丁",
+  "func": null
+ },
+ {
+  "id": "17766",
+  "plat": "mt5",
+  "title": "MultiHedg_1",
+  "status": "不测",
+  "reason": "多品种、按指定时间开固定方向仓位的定时工具，没有行情信号",
+  "func": null
+ },
+ {
+  "id": "19089",
+  "plat": "mt5",
+  "title": "OpenTime",
+  "status": "不测",
+  "reason": "按指定时间开平仓的工具，没有行情信号；默认开仓小时枚举值写错（18=48）",
+  "func": null
+ },
+ {
+  "id": "20779",
+  "plat": "mt5",
+  "title": "AIS2 交易机器人",
+  "status": "测",
+  "reason": "上一根 M15 收在中点上方且突破其最高价买入（下方对称卖），止损止盈按振幅倍数；移动止损代码执行不到",
+  "func": "X20779"
+ },
+ {
+  "id": "59001",
+  "plat": "mt5",
+  "title": "Risk Management EA Based on ATR Volatility",
+  "status": "测",
+  "reason": "源码把指标句柄当数值比较、字面不开仓，按原意修：SMA10>SMA20 做多、2 倍 ATR 止损",
+  "func": "X59001"
+ },
+ {
+  "id": "19119",
+  "plat": "mt5",
+  "title": "Multi Stochastic",
+  "status": "测",
+  "reason": "多品种但各品种独立，单品种测 Stoch(5,3,3) 超买超卖区交叉，固定止损止盈",
+  "func": "X19119"
+ },
+ {
+  "id": "48035",
+  "plat": "mt5",
+  "title": "简单价格",
+  "status": "不测",
+  "reason": "依赖图表可见 K 线数、现价恰好等于 60 根 M1 极值才开、5 点止盈无止损的 tick 级剥头皮，分钟线无法复现",
+  "func": null
+ },
+ {
+  "id": "49770",
+  "plat": "mt5",
+  "title": "外汇概率论智能交易系统",
+  "status": "不测",
+  "reason": "默认开关关闭不交易；打开后也没有任何平仓条件，原意无法确定",
+  "func": null
+ },
+ {
+  "id": "20497",
+  "plat": "mt5",
+  "title": "Small_Inside_Bar_Strategy",
+  "status": "测",
+  "reason": "小内包线形态，同向每个信号都开、反向信号平仓",
+  "func": "X20497"
+ },
+ {
+  "id": "17359",
+  "plat": "mt5",
+  "title": "Robot_MACD",
+  "status": "测",
+  "reason": "MACD 零轴下方金叉买、上方死叉卖，反向交叉平仓，大止盈",
+  "func": "X17359"
+ },
+ {
+  "id": "17506",
+  "plat": "mt5",
+  "title": "ADX & MA",
+  "status": "测",
+  "reason": "收盘穿越 SMMA15 且 ADX>16 开仓，收盘回到均线另一侧平仓，每根开盘移动止损",
+  "func": "X17506"
+ },
+ {
+  "id": "17210",
+  "plat": "mt5",
+  "title": "Forex Profit(外汇交易利润)",
+  "status": "测",
+  "reason": "EMA10 穿越 EMA50 + EMA25 + SAR 确认，小止损止盈，EMA10 拐头且有浮盈平仓",
+  "func": "X17210"
+ }
+]

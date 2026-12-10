@@ -1,0 +1,252 @@
+[
+ {
+  "plat": "mt5",
+  "id": "22820",
+  "title": "Doubler",
+  "downloads": 3469,
+  "files": [
+   "src5/22820_Doubler.mq5"
+  ],
+  "desc": "同时开启反向的仓位 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Doubler&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "16348",
+  "title": "智能的平摊工具 - Hello Smart",
+  "downloads": 3401,
+  "files": [
+   "src5/16348_HelloSmart.mq5"
+  ],
+  "desc": "本EA交易根据一种特别的算法来平摊亏损的仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;智能的平摊工具 - Hello Smart&#x27; (&#x27;AM2&#x27;)EA, 2017.01.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "63299",
+  "title": "HedgeCover EA",
+  "downloads": 3382,
+  "files": [
+   "src5/63299_HedgeCoverV1_04.mq5"
+  ],
+  "desc": "智能头寸保护，每个头寸一个对冲逻辑。具有魔数分离、冷却计时器和最大对冲限制功能。防止无限对冲循环。免费 MIT 许可。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;HedgeCover EA&#x27; (&#x27;Princethe&#x27;)EA, 2025.10.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "1136",
+  "title": "Eugene",
+  "downloads": 3335,
+  "files": [
+   "src5/1136_eugene.mq5"
+  ],
+  "desc": "该 EA 基于分析蜡烛条的最后四根柱线 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Eugene&#x27; (&#x27;Integer&#x27;)EA, 2014.02.05"
+ },
+ {
+  "plat": "mt5",
+  "id": "22933",
+  "title": "Bruno",
+  "downloads": 3275,
+  "files": [
+   "src5/22933_Bruno.mq5"
+  ],
+  "desc": "在一个EA交易中使用多种策略。当激活了两个或者多个策略时，仓位的手数会按照指数增加。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Bruno&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "57020",
+  "title": "MeanReversionTrendEA",
+  "downloads": 3222,
+  "files": [
+   "src5/57020_Mean_Reverse.mq5"
+  ],
+  "desc": "EA 根据趋势和均值回归信号自动交易，参数经过验证。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MeanReversionTrendEA&#x27; (&#x27;seyyidsahin2834&#x27;)EA, 2025.06.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "23155",
+  "title": "昨天今天",
+  "downloads": 3133,
+  "files": [
+   "src5/23155_Yesterday_Today.mq5"
+  ],
+  "desc": "基于昨天的 OHLC 与当日的数值分析进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;昨天今天&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21"
+ },
+ {
+  "plat": "mt5",
+  "id": "51095",
+  "title": "辅助平仓工具",
+  "downloads": 3046,
+  "files": [
+   "src5/51095_Auxiliary_closing_tool.mq5"
+  ],
+  "desc": "这是一个辅助止盈止损工具，它可以帮助你严格止损，动态止盈。已更新 - 在MQL5代码库免费下载MetaTrader 5的&#x27;辅助平仓工具&#x27; (&#x27;Yangou&#x27;)EA, 2024.07.28"
+ },
+ {
+  "plat": "mt5",
+  "id": "48961",
+  "title": "YY_Cross_2_Ma",
+  "downloads": 3016,
+  "files": [
+   "src5/48961_yy_cross_ma.mq5"
+  ],
+  "desc": "两条移动平均线交叉策略是金融市场最常见的交易策略之一。它的基础是使用两条移动平均线（通常是长期和短期移动平均线），并根据它们的交叉发出进场信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;YY_Cross_2_Ma&#x27; (&#x27;eurweb&#x27;)EA, 2025.11.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17425",
+  "title": "简单 MACD",
+  "downloads": 2987,
+  "files": [
+   "src5/17425_Simple_MACD.mq5"
+  ],
+  "desc": "仅在新柱线上交易。规则很简单: 如果 MAIN_LINE MACD (1) &gt; MAIN_LINE MACD (2) -&gt; 买入, 如果 MAIN_LINE MACD (1) &lt; MAIN_LINE MACD (2) -&gt; 卖出&quot;。当收到与开仓相反的信号时, 所有持仓平仓。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;简单 MACD&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "22100",
+  "title": "Sprut",
+  "downloads": 2964,
+  "files": [
+   "src5/22100_Sprut.mq5"
+  ],
+  "desc": "获利与止损挂单的网格 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Sprut&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08"
+ },
+ {
+  "plat": "mt5",
+  "id": "22674",
+  "title": "简化地开启止损挂单",
+  "downloads": 2916,
+  "files": [
+   "src5/22674_cm_panel.mq5"
+  ],
+  "desc": "简要描述 - 在MQL5代码库免费下载MetaTrader 5的&#x27;简化地开启止损挂单&#x27; (&#x27;cmillion&#x27;)EA, 2019.01.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "17833",
+  "title": "RSI trader v0.15",
+  "downloads": 2889,
+  "files": [
+   "src5/17833_RSI_trader_v0_15.mq5"
+  ],
+  "desc": "使用 MovingAverages.mqh 进行数值 (RSI) 的平均。两个 MA(移动平均) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RSI trader v0.15&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "16932",
+  "title": "Frank Ud",
+  "downloads": 2871,
+  "files": [
+   "src5/16932_Frank_Ud.mq5"
+  ],
+  "desc": "仅工作在对冲帐户。马丁, 马丁格尔。当亏损时手数翻倍。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Frank Ud&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "17766",
+  "title": "MultiHedg_1",
+  "downloads": 2816,
+  "files": [
+   "src5/17766_MultiHedg_1.mq5"
+  ],
+  "desc": "在用户指定的时间建立市场仓位的一个多币种 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MultiHedg_1&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03"
+ },
+ {
+  "plat": "mt5",
+  "id": "19089",
+  "title": "OpenTime",
+  "downloads": 2768,
+  "files": [
+   "src5/19089_OpenTime.mq5"
+  ],
+  "desc": "在指定的时间建立和关闭仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;OpenTime&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "20779",
+  "title": "AIS2 交易机器人",
+  "downloads": 2721,
+  "files": [
+   "src5/20779_AIS2_Trading_Robot.mq5"
+  ],
+  "desc": "一款自带由 OBJ_LABEL 对象形式构成的数据面板的自动交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;AIS2 交易机器人&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "59001",
+  "title": "Risk Management EA Based on ATR Volatility",
+  "downloads": 2683,
+  "files": [
+   "src5/59001_Risk_Management_EA_Based_on_ATR_Volatility.mq5"
+  ],
+  "desc": "该智能交易系统（EA）可根据市场波动情况，利用平均真实波动范围（ATR）指标自动调整仓位大小和止损水平，从而帮助交易者管理风险。EA 根据用户定义的风险百分比和当前 ATR 值计算每笔交易的最佳仓位大小，确保在所有市场条件下都能承受一致的风险。它还提供基于 ATR 的止损选项，以适应波动性，同时采用简单的移动平均交叉策略来开启买入交易。该 EA 无需复杂的交易逻辑，是寻求自动化风险管理的交易者的理想选择，它优先保护账户并简化了交易流程。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Risk Management EA Based on ATR Volatility&#x2"
+ },
+ {
+  "plat": "mt5",
+  "id": "19119",
+  "title": "Multi Stochastic",
+  "downloads": 2653,
+  "files": [
+   "src5/19119_Multi_Stochastic.mq5"
+  ],
+  "desc": "一个基于 iStochastic (随机振荡指标) 指标信号的多币种 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Multi Stochastic&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16"
+ },
+ {
+  "plat": "mt5",
+  "id": "48035",
+  "title": "简单价格",
+  "downloads": 2601,
+  "files": [
+   "src5/48035_Simple_Price_EA.mq5"
+  ],
+  "desc": "最简单的智能交易系统，分析给定数量条形图上的价格走势，并建立相应头寸。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;简单价格&#x27; (&#x27;MrBrooklin&#x27;)EA, 2025.12.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "49770",
+  "title": "外汇概率论智能交易系统",
+  "downloads": 2572,
+  "files": [
+   "src5/49770_QUANT_EA.mq5"
+  ],
+  "desc": "概率论顾问 - 在MQL5代码库免费下载MetaTrader 5的&#x27;外汇概率论智能交易系统&#x27; (&#x27;Koshtenko&#x27;)EA, 2025.11.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "20497",
+  "title": "Small_Inside_Bar_Strategy",
+  "downloads": 2514,
+  "files": [
+   "src5/20497_Small_Inside_Bar_Strategy.mq5"
+  ],
+  "desc": "Small_Inside_Bar_Strategy - 基于 Small_Inside_Bar 指标的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Small_Inside_Bar_Strategy&#x27; (&#x27;Scriptor&#x27;)EA, 2018.06.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "17359",
+  "title": "Robot_MACD",
+  "downloads": 2502,
+  "files": [
+   "src5/17359_Robot_MACD.mq5"
+  ],
+  "desc": "MACD 基础上的智能交易系统 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Robot_MACD&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17506",
+  "title": "ADX &amp; MA",
+  "downloads": 2483,
+  "files": [
+   "src5/17506_ADX_q_MA.mq5"
+  ],
+  "desc": "策略基于两个指标: ADX 和 MA, 以及第一根柱线的收盘价。此外, 在买入和卖出时使用不同的止盈位, 止损位和尾随位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;ADX &amp; MA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23"
+ },
+ {
+  "plat": "mt5",
+  "id": "17210",
+  "title": "Forex Profit(外汇交易利润)",
+  "downloads": 2405,
+  "files": [
+   "src5/17210_Forex_Profit.mq5"
+  ],
+  "desc": "本EA交易使用了抛物线 SAR 和三个 EMA (周期数分别为10，25和50). - 在MQL5代码库免费下载MetaTrader 5的&#x27;Forex Profit(外汇交易利润)&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21"
+ }
+]
