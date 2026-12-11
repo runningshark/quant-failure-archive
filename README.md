@@ -13,7 +13,7 @@
 | # | 策略 | 结论 | 关键数字 | 仓库 |
 |---|------|------|----------|------|
 | 01 | ETH 择时 · 遗传规划（GP） | **确认失败**（外部复核，不是原作者自评） | 样本外 **−5.3%**，最大回撤 **−58.4%** | [gp_eth_failureprove](repos/gp_eth_failureprove/) |
-| 02 | ETH 择时 · 1 小时（趋势 + 动量） | **确认失败**（且「参数寻优」是假的） | 全区间 **−85.5%**，回撤 **−90.5%**，612 笔；零成本仍 **−50.7%** | [eth_1h_failureprove](repos/eth_1h_failureprove/) |
+| 02 | ETH 择时 · 1 小时（趋势 + 动量） | **确认失败**（且「参数寻优」是假的；1d 分支亦为顺风） | 1h 全区间 **−85.5%**，回撤 **−90.5%**，612 笔；零成本仍 **−50.7%**。2026-11 复验 1d：计资金费后样本外 +228.7%，胜率 95.7% 那档 **−69.3%** | [eth_1h_failureprove](repos/eth_1h_failureprove/) |
 | 03 | 1 小时 · 超卖接多（带止损） | **确认失败**（零成本也亏） | 样本外 BTC **−51%** / ETH **−83%**；零成本 BTC 全期 **−64%** | [h1_dip_stop_failureprove](repos/h1_dip_stop_failureprove/) |
 | 04 | 1 小时 · 超卖接多（不止损） | **确认失败**（高胜率陷阱） | 胜率 89%–94%，样本外 BTC **−31%** / ETH **−56%**，单笔扛单 **−12.7%** | [h1_dip_nostop_failureprove](repos/h1_dip_nostop_failureprove/) |
 | 05 | 1 小时 · 反转（跌了就买） | **确认失败**（被手续费吃光） | 样本外 BTC **−65%** / ETH **−62%**；零成本 **+213%**，约 3,500 笔换手 | [h1_reversal_failureprove](repos/h1_reversal_failureprove/) |
