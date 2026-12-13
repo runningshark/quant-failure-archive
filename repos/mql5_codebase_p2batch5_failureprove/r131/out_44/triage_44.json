@@ -1,0 +1,226 @@
+[
+ {
+  "id": "15889",
+  "plat": "mt5",
+  "title": "Exp_Volume_Weighted_MA_Digit_System",
+  "status": "不测",
+  "reason": "Volume_Weighted_MA_Digit_System 用 tick volume 加权均线（VolumeType=VOLUME_TICK），要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "15165",
+  "plat": "mt5",
+  "title": "Exp_Laguerre",
+  "status": "测",
+  "reason": "ColorLaguerre（γ0.7，85/50/15）颜色 2→1 开多、1→2 开空，H1",
+  "func": "X15165"
+ },
+ {
+  "id": "14475",
+  "plat": "mt5",
+  "title": "Exp_iCCI_NR",
+  "status": "测",
+  "reason": "iCCI_NR（JJMA 平滑 CCI，±100）颜色进入 0/4 开仓，前一根颜色平反向（照字面），H8",
+  "func": "X14475"
+ },
+ {
+  "id": "15513",
+  "plat": "mt5",
+  "title": "Exp_XDPOCandle",
+  "status": "测",
+  "reason": "XDPOCandle（开/收各 SMA12→T3 平滑）颜色翻转开仓，H4；和已测 15294 XDPO_Histogram 指标不同",
+  "func": "X15513"
+ },
+ {
+  "id": "13798",
+  "plat": "mt5",
+  "title": "Exp_i-AMMA",
+  "status": "测",
+  "reason": "i-AMMA（25 期修正均线）斜率转折反手，H4",
+  "func": "X13798"
+ },
+ {
+  "id": "12560",
+  "plat": "mt5",
+  "title": "Exp_Leading",
+  "status": "测",
+  "reason": "Leading（Ehlers 领先指标）NetLead 与 EMA 交叉，H4",
+  "func": "X12560"
+ },
+ {
+  "id": "13214",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagTriX",
+  "status": "测",
+  "reason": "ColorZerolagTriX 快线（5 条 TRIX 加权）与慢线交叉，H4；和已测 13221 ZerolagTriXOSMA（OSMA 斜率）规则不同",
+  "func": "X13214"
+ },
+ {
+  "id": "15761",
+  "plat": "mt5",
+  "title": "Exp_Directed_Movement_Candle",
+  "status": "测",
+  "reason": "Directed_Movement_Candle（开/收 RSI14→SMA12→JJMA5）颜色翻转，H4",
+  "func": "X15761"
+ },
+ {
+  "id": "15801",
+  "plat": "mt5",
+  "title": "Exp_iDeMarkerSign",
+  "status": "测",
+  "reason": "iDeMarkerSign：DeMarker(14) 上穿 0.3 / 下穿 0.7 箭头开仓，H4",
+  "func": "X15801"
+ },
+ {
+  "id": "16371",
+  "plat": "mt5",
+  "title": "Exp_JSatl_Digit_System",
+  "status": "测",
+  "reason": "JSatl_Digit_System：收盘突破 2 根前的 JSATL(高/低) 取整通道，H4",
+  "func": "X16371"
+ },
+ {
+  "id": "12594",
+  "plat": "mt5",
+  "title": "Exp_NRatioSign",
+  "status": "测",
+  "reason": "NRatioSign（1% NRTR 距离比率）上穿 20 / 下穿 80 箭头，H4",
+  "func": "X12594"
+ },
+ {
+  "id": "18424",
+  "plat": "mt5",
+  "title": "Exp_ColorJFatl_Digit_Tm",
+  "status": "测",
+  "reason": "ColorJFatl_Digit 颜色翻转（H4），Tm：每天服务器 23:59 强制平仓",
+  "func": "X18424"
+ },
+ {
+  "id": "14064",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffDeMarkerTrendCycle",
+  "status": "测",
+  "reason": "ColorSchaffDeMarkerTrendCycle（DeMarker23−50 的 STC）进入 ±60 区开仓，H4",
+  "func": "X14064"
+ },
+ {
+  "id": "19344",
+  "plat": "mt5",
+  "title": "Exp_ColorJFatl_Digit_Duplex",
+  "status": "测",
+  "reason": "ColorJFatl_Digit 颜色翻转，多空两本账（Duplex），H4；和 18424（净额+每日平仓）及已测 21214/21361/21409 组合规则不同",
+  "func": "X19344"
+ },
+ {
+  "id": "15888",
+  "plat": "mt5",
+  "title": "Exp_JFatl_Digit_System",
+  "status": "测",
+  "reason": "JFatl_Digit_System：收盘突破 2 根前的 JFATL(高/低) 取整通道，H4",
+  "func": "X15888"
+ },
+ {
+  "id": "13526",
+  "plat": "mt5",
+  "title": "Exp_ColorXdinMA",
+  "status": "测",
+  "reason": "ColorXdinMA（2·SMA10−SMA20）斜率转折，H6",
+  "func": "X13526"
+ },
+ {
+  "id": "77009",
+  "plat": "mt5",
+  "title": "SuperTrend TV EA",
+  "status": "测",
+  "reason": "SuperTrendTV(10,3) 方向翻转反手，止损放在 SuperTrend 线上，无止盈，H1",
+  "func": "X77009"
+ },
+ {
+  "id": "14492",
+  "plat": "mt5",
+  "title": "Exp_Digital_CCI_Woodies",
+  "status": "测",
+  "reason": "Digital_CCI_Woodies（数字滤波 CCI 6/14）快线穿慢线，H6",
+  "func": "X14492"
+ },
+ {
+  "id": "14229",
+  "plat": "mt5",
+  "title": "Exp_JMACandleSign",
+  "status": "测",
+  "reason": "JMACandleSign：JMA(开) 与 JMA(收) 交叉箭头，H4",
+  "func": "X14229"
+ },
+ {
+  "id": "14452",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO_DeMarker",
+  "status": "测",
+  "reason": "ColorMETRO_DeMarker（DeMarker7 快慢阶梯线）交叉，H8；和已测 METRO 系列振荡器不同",
+  "func": "X14452"
+ },
+ {
+  "id": "13357",
+  "plat": "mt5",
+  "title": "Exp_ColorJMomentum",
+  "status": "测",
+  "reason": "ColorJMomentum（动量 8 → JJMA8）斜率转折，H8；iCustom 少传参数导致相位=1，照字面",
+  "func": "X13357"
+ },
+ {
+  "id": "13538",
+  "plat": "mt5",
+  "title": "Exp_CyclePeriod",
+  "status": "测",
+  "reason": "CyclePeriod（Ehlers 主导周期）斜率转折，H6",
+  "func": "X13538"
+ },
+ {
+  "id": "14890",
+  "plat": "mt5",
+  "title": "Exp_Extrem_N",
+  "status": "测",
+  "reason": "Extrem_N（9 根前高低点突破）只出现新高且前一根有新低开多，反之开空，H4",
+  "func": "X14890"
+ },
+ {
+  "id": "14112",
+  "plat": "mt5",
+  "title": "Exp_CHOWithFlat",
+  "status": "不测",
+  "reason": "CHO 是 Chaikin 振荡器，用 iAD（tick volume 的累积/派发线），要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "13535",
+  "plat": "mt5",
+  "title": "Exp_CronexCCI",
+  "status": "测",
+  "reason": "CronexCCI（CCI25 的 SMA14 / SMA25）交叉，H4",
+  "func": "X13535"
+ },
+ {
+  "id": "13850",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffJJRSXTrendCycle",
+  "status": "测",
+  "reason": "ColorSchaffJJRSXTrendCycle：STC 进入 ±60 区开仓，净额 H4；已测 22221 是 Duplex、H8、穿 0 开仓，规则不同",
+  "func": "X13850"
+ },
+ {
+  "id": "13533",
+  "plat": "mt5",
+  "title": "Exp_CoppockHist",
+  "status": "测",
+  "reason": "CoppockHist（ROC14+ROC11 再 SMA3）斜率转折，H8",
+  "func": "X13533"
+ },
+ {
+  "id": "14433",
+  "plat": "mt5",
+  "title": "Exp_ColorBearsGap",
+  "status": "测",
+  "reason": "ColorBearsGap（JJMA 平滑的 最高−SMA12(开) 与上一根 最高−SMA12(收) 之差）正负翻转，H8",
+  "func": "X14433"
+ }
+]

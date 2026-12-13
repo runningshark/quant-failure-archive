@@ -1,0 +1,202 @@
+[
+ {
+  "id": "10281",
+  "plat": "mt4",
+  "title": "Artificial Intellegence",
+  "status": "测",
+  "reason": "AC 四个滞后值的感知器（默认权重 35/27/−84/−7）定方向，一直在场；开盘时浮盈超 2 倍止损则反手或移止损，止损 85 点",
+  "func": "X10281"
+ },
+ {
+  "id": "8579",
+  "plat": "mt4",
+  "title": "Divergence Trader",
+  "status": "不测",
+  "reason": "核心出场是整篮浮盈达 75 美元全平（无止损止盈），且每根 K 线可再加一单；靠整篮浮盈平仓，去掉就不是原策略",
+  "func": null
+ },
+ {
+  "id": "8313",
+  "plat": "mt4",
+  "title": "移动均线仓位系统",
+  "status": "测",
+  "reason": "收盘穿 LWMA240 开仓、收盘回到另一侧平仓；默认开着的马丁模块（累计点数触发翻倍并全平）按关掉测",
+  "func": "X8313"
+ },
+ {
+  "id": "7650",
+  "plat": "mt4",
+  "title": "ArtificialIntelligence_Right",
+  "status": "不测",
+  "reason": "和 10281 重复：源码只差订单循环方向（同时只有一单，无影响），规则和默认参数相同",
+  "func": null
+ },
+ {
+  "id": "21515",
+  "plat": "mt5",
+  "title": "移动平均线交叉",
+  "status": "测",
+  "reason": "EMA13(移1)/EMA34(移3) 交叉 + Momentum 过滤，对冲账户每个信号一单，止损止盈 50、移动止损 5/5",
+  "func": "X21515"
+ },
+ {
+  "id": "7702",
+  "plat": "mt4",
+  "title": "EMA 6.12",
+  "status": "测",
+  "reason": "EMA6/12 交叉开仓、反向交叉平仓反手，移动止损 40",
+  "func": "X7702"
+ },
+ {
+  "id": "68704",
+  "plat": "mt5",
+  "title": "Price Action Intraday Trading - Expert for MT5",
+  "status": "测",
+  "reason": "Pin bar/吞没/内包线 + EMA20/50 趋势，服务器 2–20 点，止损 40 止盈 80、保本和移动止损，20 点平仓，日亏 3% 停",
+  "func": "X68704"
+ },
+ {
+  "id": "7672",
+  "plat": "mt4",
+  "title": "e-News-Lucky$",
+  "status": "测",
+  "reason": "每天 10:30 价格 ±20 点双向突破挂单（OCO、每根 H1 重挂），止损 15、移动止损 25/5，22:30 平仓；无新闻日历",
+  "func": "X7672"
+ },
+ {
+  "id": "7660",
+  "plat": "mt4",
+  "title": "BreakOut15",
+  "status": "测",
+  "reason": "M15 EMA10/80 定方向，7–16 点在当前价 ±35 点设虚拟突破价，触及开仓，止损 60、移动止损 45，反向平仓",
+  "func": "X7660"
+ },
+ {
+  "id": "20705",
+  "plat": "mt5",
+  "title": "RSI 布林带 EA",
+  "status": "测",
+  "reason": "M15 Trigger 1：M15/H1/H4 RSI 超买超卖 + 布林带宽/ATR/随机指标过滤，固定止损止盈；外汇绝对点数阈值按 ×P 换算",
+  "func": "X20705"
+ },
+ {
+  "id": "186",
+  "plat": "mt5",
+  "title": "ProMart",
+  "status": "测",
+  "reason": "MACD(5,20) 拐点 + MACD(10,15) 方向开仓，上一笔亏损则直接反向开仓；马丁加倍手数忽略",
+  "func": "X186"
+ },
+ {
+  "id": "23040",
+  "plat": "mt5",
+  "title": "Simple EA MA plus MACD",
+  "status": "测",
+  "reason": "MACD 穿零 + LWMA100 位置确定信号 K 线，价格突破其高/低点进场，止损止盈 50、移动止损 5/5",
+  "func": "X23040"
+ },
+ {
+  "id": "17357",
+  "plat": "mt5",
+  "title": "MQL5 向导 MACD 抛物线 SAR",
+  "status": "不测",
+  "reason": "MQL5 向导 EA，信号来自终端标准库 SignalMACD.mqh / SignalSAR.mqh，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "19945",
+  "plat": "mt5",
+  "title": "EMA 交叉竞争对冲",
+  "status": "测",
+  "reason": "EMA4/24 交叉、空仓才开，止损 140 止盈 120，开盘移动止损 30/1；4 张同向加码挂单按规则只测第一档",
+  "func": "X19945"
+ },
+ {
+  "id": "61921",
+  "plat": "mt5",
+  "title": "Seven strategies in One expert",
+  "status": "不测",
+  "reason": "七套子策略默认同时启用（合集，没有单一默认那套），默认开网格加仓；信号用外汇放大系数（如 AC×40000）和固定阈值比较，加密货币上无法换算",
+  "func": null
+ },
+ {
+  "id": "23250",
+  "plat": "mt5",
+  "title": "普里亚（Puria）方法",
+  "status": "测",
+  "reason": "Puria：SMMA69/74(高) 与 EMA19(开) 排列 + 开盘价 MACD 连续 9 值单调，止损 150、开盘移动止损 45/5、浮盈 100 平仓",
+  "func": "X23250"
+ },
+ {
+  "id": "23234",
+  "plat": "mt5",
+  "title": "BullsBearsEyes EA",
+  "status": "测",
+  "reason": "BullsBearsEyes 指标（源码在文件里，已翻）恰为 0 买、恰为 1 卖并反手，止损止盈 150、开盘移动止损 25/5",
+  "func": "X23234"
+ },
+ {
+  "id": "22653",
+  "plat": "mt5",
+  "title": "平滑平均",
+  "status": "测",
+  "reason": "价格出 SMA60(典型价，移3) ±60 点通道就平仓反手，一直在场但方向由行情决定",
+  "func": "X22653"
+ },
+ {
+  "id": "68951",
+  "plat": "mt5",
+  "title": "Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5",
+  "status": "测",
+  "reason": "H4 左右各 21 根的摆动高低点，M15 刺破后收回反向开仓，止损止盈各 10 点，可多单",
+  "func": "X68951"
+ },
+ {
+  "id": "16994",
+  "plat": "mt5",
+  "title": "布林带",
+  "status": "不测",
+  "reason": "tick 级剥头皮：逐 tick 用未收盘 K 线的布林带(4,2)，止盈 3 点、止损 20 点",
+  "func": null
+ },
+ {
+  "id": "22900",
+  "plat": "mt5",
+  "title": "Lego EA",
+  "status": "测",
+  "reason": "Lego 默认只开 MA 模块：SMA14/67(移1) 位置开仓、反向位置平仓（下一根再开），止损止盈 200；亏损加倍忽略",
+  "func": "X22900"
+ },
+ {
+  "id": "19150",
+  "plat": "mt5",
+  "title": "平缓通道",
+  "status": "不测",
+  "reason": "默认通道宽度 610–1860 pips（约 50–150 个 H1 ATR）字面几乎不可能出信号，原意是否按 5 位点无法确定；且 pb 未赋值导致卖出挂单永远不下",
+  "func": null
+ },
+ {
+  "id": "16682",
+  "plat": "mt5",
+  "title": "CyberiaTrader",
+  "status": "不测",
+  "reason": "CyberiaLogic 逐 tick 用未收盘 K 线(Close[0]−Open[0]) 和点差做统计、每 tick 重选建模周期，1600 行，无法确定收盘 K 线上的等价规则",
+  "func": null
+ },
+ {
+  "id": "19608",
+  "plat": "mt5",
+  "title": "SAR trading v2.0",
+  "status": "测",
+  "reason": "空仓即开：SAR<MA 或 收盘(2)<MA 买否则卖，止损止盈 50、移动止损 15/5",
+  "func": "X19608"
+ },
+ {
+  "id": "23632",
+  "plat": "mt5",
+  "title": "MA 趋势 2",
+  "status": "测",
+  "reason": "新 K 线开盘价在 LWMA12(移3) 上方买、下方卖，止损 50 止盈 140、开盘移动止损 15/5；每根加仓按单仓",
+  "func": "X23632"
+ }
+]

@@ -1,0 +1,387 @@
+[
+ {
+  "plat": "mt5",
+  "id": "15889",
+  "title": "Exp_Volume_Weighted_MA_Digit_System",
+  "downloads": 876,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15889_Exp_Volume_Weighted_MA_Digit_System.mq5",
+   "./mql5_src/src5/15889_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15889_Volume_Weighted_MA_Digit_System.mq5"
+  ],
+  "desc": "基于 Volume_Weighted_MA_Digit_System 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Volume_Weighted_MA_Digit_System&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.12.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "15165",
+  "title": "Exp_Laguerre",
+  "downloads": 873,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15165_ColorLaguerre.mq5",
+   "./mql5_src/src5/15165_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15165_exp_laguerre.mq5"
+  ],
+  "desc": "基于ColorLaguerre 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Laguerre&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.04.28"
+ },
+ {
+  "plat": "mt5",
+  "id": "14475",
+  "title": "Exp_iCCI_NR",
+  "downloads": 871,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14475_exp_icci_nr.mq5",
+   "./mql5_src/src5/14475_icci_nr.mq5",
+   "./mql5_src/src5/14475_smoothalgorithms.mqh",
+   "./mql5_src/src5/14475_tradealgorithms.mqh"
+  ],
+  "desc": "使用iCCI_NR 指标的交易系统. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_iCCI_NR&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "15513",
+  "title": "Exp_XDPOCandle",
+  "downloads": 867,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15513_Exp_XDPOCandle.mq5",
+   "./mql5_src/src5/15513_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/15513_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15513_XDPO.mq5",
+   "./mql5_src/src5/15513_XDPOCandle.mq5"
+  ],
+  "desc": "基于 XDPOCandle 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_XDPOCandle&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.07"
+ },
+ {
+  "plat": "mt5",
+  "id": "13798",
+  "title": "Exp_i-AMMA",
+  "downloads": 862,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13798_exp_i-amma.mq5",
+   "./mql5_src/src5/13798_i-amma.mq5",
+   "./mql5_src/src5/13798_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_i-AMMA EA 基于 i-AMMA 均线的方向反转。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_i-AMMA&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.11.04"
+ },
+ {
+  "plat": "mt5",
+  "id": "12560",
+  "title": "Exp_Leading",
+  "downloads": 859,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/12560_TradeAlgorithms.mqh",
+   "./mql5_src/src5/12560_exp_leading.mq5",
+   "./mql5_src/src5/12560_leading.mq5"
+  ],
+  "desc": "使用 Leading 指标的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Leading&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.04.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "13214",
+  "title": "Exp_ColorZerolagTriX",
+  "downloads": 857,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13214_colorzerolagtrix.mq5",
+   "./mql5_src/src5/13214_exp_colorzerolagtrix.mq5",
+   "./mql5_src/src5/13214_tradealgorithms.mqh"
+  ],
+  "desc": "当 ColorZerolagTriX 指标的云改变其颜色时，Exp_ColorZerolagTriX EA 入场。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorZerolagTriX&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.07.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "15761",
+  "title": "Exp_Directed_Movement_Candle",
+  "downloads": 852,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15761_Directed_Movement.mq5",
+   "./mql5_src/src5/15761_Directed_Movement_Candle.mq5",
+   "./mql5_src/src5/15761_Exp_Directed_Movement_Candle.mq5",
+   "./mql5_src/src5/15761_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/15761_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 Directed_Movement_Candle 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Directed_Movement_Candle&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "15801",
+  "title": "Exp_iDeMarkerSign",
+  "downloads": 846,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15801_Exp_iDeMarkerSign.mq5",
+   "./mql5_src/src5/15801_TradeAlgorithms.mqh",
+   "./mql5_src/src5/15801_iDeMarkerSign.mq5"
+  ],
+  "desc": "基于 iDeMarkerSign 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_iDeMarkerSign&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.07.27"
+ },
+ {
+  "plat": "mt5",
+  "id": "16371",
+  "title": "Exp_JSatl_Digit_System",
+  "downloads": 842,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/16371_Exp_JSatl_Digit_System.mq5",
+   "./mql5_src/src5/16371_JSatl_Digit_System.mq5",
+   "./mql5_src/src5/16371_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/16371_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 JSatl_Digit_System 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_JSatl_Digit_System&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.01.25"
+ },
+ {
+  "plat": "mt5",
+  "id": "12594",
+  "title": "Exp_NRatioSign",
+  "downloads": 838,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/12594_TradeAlgorithms.mqh",
+   "./mql5_src/src5/12594_exp_nratiosign.mq5",
+   "./mql5_src/src5/12594_nratiosign.mq5",
+   "./mql5_src/src5/12594_smoothalgorithms.mqh"
+  ],
+  "desc": "这款 Exp_NRatioSign EA 基于 NRatioSign 信号量指标生成的箭头信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_NRatioSign&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.04.17"
+ },
+ {
+  "plat": "mt5",
+  "id": "18424",
+  "title": "Exp_ColorJFatl_Digit_Tm",
+  "downloads": 829,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/18424_ColorJFatl_Digit.mq5",
+   "./mql5_src/src5/18424_Exp_ColorJFatl_Digit_Tm.mq5",
+   "./mql5_src/src5/18424_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/18424_TradeAlgorithms.mqh"
+  ],
+  "desc": "Exp_ColorJFatl_Digit_Tm EA交易是基于 ColorJFatl_Digit 指标信号的，并且它可以设置严格的交易时间段。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorJFatl_Digit_Tm&#x27; (&#x27;GODZILLA&#x27;)EA, 2017.08.18"
+ },
+ {
+  "plat": "mt5",
+  "id": "14064",
+  "title": "Exp_ColorSchaffDeMarkerTrendCycle",
+  "downloads": 824,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14064_colorschaffdemarkertrendcycle.mq5",
+   "./mql5_src/src5/14064_exp_colorschaffdemarkertrendcycle.mq5",
+   "./mql5_src/src5/14064_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_ColorSchaffJCCXTrendCycle EA 基于 ColorSchaffDeMarkerTrendCycle 振荡器相对于超买和超卖级别的位置变化。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorSchaffDeMarkerTrendCycle&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.11.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "19344",
+  "title": "Exp_ColorJFatl_Digit_Duplex",
+  "downloads": 816,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/19344_ColorJFatl_Digit.mq5",
+   "./mql5_src/src5/19344_Exp_ColorJFatl_Digit_Duplex.mq5",
+   "./mql5_src/src5/19344_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/19344_TradeAlgorithms.mqh"
+  ],
+  "desc": "两款相同的交易系统, 基于 ColorJFatl_Digit 移动方向进行多头和空头交易, 在一个智能交易系统中能够以不同的方式进行配置。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorJFatl_Digit_Duplex&#x27; (&#x27;GODZILLA&#x27;)EA, 2018.01.29"
+ },
+ {
+  "plat": "mt5",
+  "id": "15888",
+  "title": "Exp_JFatl_Digit_System",
+  "downloads": 812,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/15888_Exp_JFatl_Digit_System.mq5",
+   "./mql5_src/src5/15888_JFatl_Digit_System.mq5",
+   "./mql5_src/src5/15888_SmoothAlgorithms.mqh",
+   "./mql5_src/src5/15888_TradeAlgorithms.mqh"
+  ],
+  "desc": "基于 JFatl_Digit_System 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_JFatl_Digit_System&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.12.22"
+ },
+ {
+  "plat": "mt5",
+  "id": "13526",
+  "title": "Exp_ColorXdinMA",
+  "downloads": 808,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13526_colorxdinma.mq5",
+   "./mql5_src/src5/13526_exp_colorxdinma.mq5",
+   "./mql5_src/src5/13526_smoothalgorithms.mqh",
+   "./mql5_src/src5/13526_tradealgorithms.mqh"
+  ],
+  "desc": "基于ColorXdinMA 均线方向改变的 Exp_ColorXdinMA EA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorXdinMA&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.10.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "77009",
+  "title": "SuperTrend TV EA",
+  "downloads": 799,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/77009_SuperTrendEA.mq5",
+   "./mql5_src/src5/77009_SuperTrendTV.mq5"
+  ],
+  "desc": "一款通过iCustom仅在收盘K线时交易SuperTrend TV指标的专家顾问，随附审计报告，证明每笔交易均与信号匹配且未遗漏任何信号 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SuperTrend TV EA&#x27; (&#x27;Nikita9995&#x27;)EA, 2026.10.06"
+ },
+ {
+  "plat": "mt5",
+  "id": "14492",
+  "title": "Exp_Digital_CCI_Woodies",
+  "downloads": 795,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14492_digital_cci_woodies.mq5",
+   "./mql5_src/src5/14492_exp_digital_cci_woodies.mq5",
+   "./mql5_src/src5/14492_smoothalgorithms.mqh",
+   "./mql5_src/src5/14492_tradealgorithms.mqh"
+  ],
+  "desc": "使用 Digital_CCI_Woodies 指标的交易系统. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Digital_CCI_Woodies&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "14229",
+  "title": "Exp_JMACandleSign",
+  "downloads": 790,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14229_exp_jmacandlesign.mq5",
+   "./mql5_src/src5/14229_jma.mq5",
+   "./mql5_src/src5/14229_jmacandlesign.mq5",
+   "./mql5_src/src5/14229_tradealgorithms.mqh"
+  ],
+  "desc": "基于 JMACandleSign 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_JMACandleSign&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.12.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "14452",
+  "title": "Exp_ColorMETRO_DeMarker",
+  "downloads": 784,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14452_colormetro_demarker.mq5",
+   "./mql5_src/src5/14452_exp_colormetro_demarker.mq5",
+   "./mql5_src/src5/14452_tradealgorithms.mqh"
+  ],
+  "desc": "使用 ColorMETRO_DeMarker 指标的交易系统. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorMETRO_DeMarker&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.02.11"
+ },
+ {
+  "plat": "mt5",
+  "id": "13357",
+  "title": "Exp_ColorJMomentum",
+  "downloads": 776,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13357_colorjmomentum.mq5",
+   "./mql5_src/src5/13357_exp_colorjmomentum.mq5",
+   "./mql5_src/src5/13357_smoothalgorithms.mqh",
+   "./mql5_src/src5/13357_tradealgorithms.mqh"
+  ],
+  "desc": "基于 ColorJMomentum 直方条方向改变的 Exp_ColorJMomentum EA。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorJMomentum&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.09.24"
+ },
+ {
+  "plat": "mt5",
+  "id": "13538",
+  "title": "Exp_CyclePeriod",
+  "downloads": 771,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13538_CyclePeriod.mq5",
+   "./mql5_src/src5/13538_exp_cycleperiod.mq5",
+   "./mql5_src/src5/13538_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_CyclePeriod EA 基于 CyclePeriod 非归一化振荡器的方向反转。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CyclePeriod&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.10.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "14890",
+  "title": "Exp_Extrem_N",
+  "downloads": 752,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14890_exp_extrem_n.mq5",
+   "./mql5_src/src5/14890_extrem_n.mq5",
+   "./mql5_src/src5/14890_tradealgorithms.mqh"
+  ],
+  "desc": "基于 Extrem_N 指标信号的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Extrem_N&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.04.28"
+ },
+ {
+  "plat": "mt5",
+  "id": "14112",
+  "title": "Exp_CHOWithFlat",
+  "downloads": 749,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14112_cho.mq5",
+   "./mql5_src/src5/14112_chowithflat.mq5",
+   "./mql5_src/src5/14112_exp_chowithflat.mq5",
+   "./mql5_src/src5/14112_smoothalgorithms.mqh",
+   "./mql5_src/src5/14112_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_CHOWithFlat EA 基于 CHOWithFlat 指标的颜色变化。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CHOWithFlat&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.12.15"
+ },
+ {
+  "plat": "mt5",
+  "id": "13535",
+  "title": "Exp_CronexCCI",
+  "downloads": 742,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13535_cronexcci.mq5",
+   "./mql5_src/src5/13535_exp_cronexcci.mq5",
+   "./mql5_src/src5/13535_smoothalgorithms.mqh",
+   "./mql5_src/src5/13535_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_CronexCCI EA 的入场信号由 CronexCCI 振荡器中生成。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CronexCCI&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.10.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "13850",
+  "title": "Exp_ColorSchaffJJRSXTrendCycle",
+  "downloads": 731,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13850_colorschaffjjrsxtrendcycle.mq5",
+   "./mql5_src/src5/13850_exp_colorschaffjjrsxtrendcycle.mq5",
+   "./mql5_src/src5/13850_jjrsx.mq5",
+   "./mql5_src/src5/13850_smoothalgorithms.mqh",
+   "./mql5_src/src5/13850_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_ColorSchaffJJRSXTrendCycle EA 基于 ColorSchaffJJRSXTrendCycle 振荡器相对于超买和超卖级别的位置变化。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorSchaffJJRSXTrendCycle&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.11.20"
+ },
+ {
+  "plat": "mt5",
+  "id": "13533",
+  "title": "Exp_CoppockHist",
+  "downloads": 714,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/13533_coppockhist.mq5",
+   "./mql5_src/src5/13533_exp_coppockhist.mq5",
+   "./mql5_src/src5/13533_smoothalgorithms.mqh",
+   "./mql5_src/src5/13533_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_CoppockHist EA 基于 CoppockHist 振荡器的方向反转。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CoppockHist&#x27; (&#x27;GODZILLA&#x27;)EA, 2015.10.09"
+ },
+ {
+  "plat": "mt5",
+  "id": "14433",
+  "title": "Exp_ColorBearsGap",
+  "downloads": 705,
+  "cat": "要自定义指标",
+  "files": [
+   "./mql5_src/src5/14433_colorbears.mq5",
+   "./mql5_src/src5/14433_colorbearsgap.mq5",
+   "./mql5_src/src5/14433_exp_colorbearsgap.mq5",
+   "./mql5_src/src5/14433_smoothalgorithms.mqh",
+   "./mql5_src/src5/14433_tradealgorithms.mqh"
+  ],
+  "desc": "Exp_ColorBearsGap EA交易是基于ColorBearsGap 指标信号的. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorBearsGap&#x27; (&#x27;GODZILLA&#x27;)EA, 2016.02.18"
+ }
+]

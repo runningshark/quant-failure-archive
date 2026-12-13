@@ -1,0 +1,512 @@
+[
+ {
+  "plat": "mt4",
+  "id": "8366",
+  "title": "Straddle&amp;Trail",
+  "downloads": 18357,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src4/8366_Straddle_Trail.mq4"
+  ],
+  "desc": "智能交易Straddle&amp;Trail。代码中用英文做出了解释。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Straddle&amp;Trail&#x27; (&#x27;Scriptor&#x27;)EA, 2008.09.27",
+  "p3_reason": "新闻跨式挂单，但事件时间是输入参数（默认12:30），实为每日固定时刻的双向突破挂单，不需新闻日历",
+  "p3_rule": "每日事件时刻前30分钟起在现价±30点挂Buy Stop/Sell Stop（事件前持续调整），一边成交即删另一边；SL30/TP60点，保本+追踪15点；周期不限（按分钟时间）"
+ },
+ {
+  "plat": "mt4",
+  "id": "7636",
+  "title": "BollTrade",
+  "downloads": 13829,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src4/7636_rea4bolltrade_ron_mt4_v03c_www_forex-instruments_info.mq4"
+  ],
+  "desc": "智能交易 BollTrade. - 在MQL5代码库免费下载MetaTrader 4的&#x27;BollTrade&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.09",
+  "p3_reason": "单品种布林带突破反向，OneOrderOnly默认单仓，被误判为多品种",
+  "p3_rule": "BB(4,2,开盘价)：Close>上轨+3点卖、<下轨-3点买；浮盈3点平仓或浮亏20点止损(硬SL/TP各+10点)；图表周期"
+ },
+ {
+  "plat": "mt4",
+  "id": "7708",
+  "title": "Currencyprofits_01.1",
+  "downloads": 10905,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src4/7708_Currencyprofits_01_1.mq4"
+  ],
+  "desc": "智能交易 Currencyprofits 01.1 - 在MQL5代码库免费下载MetaTrader 4的&#x27;Currencyprofits_01.1&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.27",
+  "p3_reason": "均线方向+6根K线极值的简单信号，单仓",
+  "p3_rule": "EMA6>SMA12 且 Bid 触及前6根最低→买；EMA6<SMA12 且触及前6根最高→卖；多单在 Bid≥前6根最高时平、空单在≤前6根最低时平；SL50点；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "158",
+  "title": "Multik",
+  "downloads": 8293,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/158_multik.mq5"
+  ],
+  "desc": "多币种EA交易. - 在MQL5代码库免费下载MetaTrader 5的&#x27;Multik&#x27; (&#x27;AM2&#x27;)EA, 2014.01.24",
+  "p3_reason": "多品种只是同一套 SMA 逻辑分别跑在各品种上，单品种可独立运行",
+  "p3_rule": "SMA(50) 连续两根斜率>0→开空、连续两根<0→开多（逆势）；斜率>0 平多、<0 平空；新K线判断；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "23325",
+  "title": "MACD 清洁工",
+  "downloads": 7912,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/23325_MACD_Cleaner.mq5"
+  ],
+  "desc": "一款基于 iMACD（移动平均线收敛/发散，MACD）指标的智能交易系统 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACD 清洁工&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21",
+  "p3_reason": "D1 MACD 主线连续三根单调变化开仓，单仓反手",
+  "p3_rule": "D1 新柱：MACD(15,33,11) 主线连续 3 根下降→做多、连续 3 根上升→做空（反向持仓先平）；SL35/TP30 点"
+ },
+ {
+  "plat": "mt5",
+  "id": "19233",
+  "title": "MACD Stochastic",
+  "downloads": 7184,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/19233_MACD_Stochastic.mq5"
+  ],
+  "desc": "这个交易系统是基于 iMACD (移动平均汇总/分离指数, MACD) 和 iStochastic (随机振荡指标)。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACD Stochastic&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16",
+  "p3_reason": "MACD 零轴下金叉/零轴上死叉开仓，可选 Stochastic 过滤，同向最多 5 单",
+  "p3_rule": "当前周期：MACD(12,26,9) 主线在零下上穿信号线做多、零上下穿做空；仅在三个时段窗口内开仓；SL/TP 100 点、保本"
+ },
+ {
+  "plat": "mt5",
+  "id": "193",
+  "title": "五指标感知",
+  "downloads": 6378,
+  "cat": "神经网络/机器学习",
+  "files": [
+   "./mql5_src/src5/193_perceptron.mq5"
+  ],
+  "desc": "使用感知, 自动学习 - 在MQL5代码库免费下载MetaTrader 5的&#x27;五指标感知&#x27; (&#x27;jmhendrix1983&#x27;)EA, 2014.01.24",
+  "p3_reason": "5个内置指标(SMA5/9、RSI14、CCI14、MA、AO)各出±1投票，经两层权重加总定方向；权重在运行中按每笔盈亏自调(在线学习，无外部文件)",
+  "p3_rule": "无持仓时加权和>0买、<0卖(不能连续同向)，SL100/TP40点；每笔平仓后按盈亏±0.03调整权重；图表周期"
+ },
+ {
+  "plat": "mt4",
+  "id": "8092",
+  "title": "1H EUR_USD",
+  "downloads": 5900,
+  "cat": "不下单(工具/面板)",
+  "files": [
+   "./mql5_src/src4/8092_Alert_MACD_Slow.mq4"
+  ],
+  "desc": "本EA交易的目的是在建立得很好的趋势中寻找好的入场点. 本EA开发于一小时EUR_USD图表, 但是我相信在其他货币对上都有类似的概念, 所以也可以工作得很好. 对于回撤我感到很满意. - 在MQL5代码库免费下载MetaTrader 4的&#x27;1H EUR_USD&#x27; (&#x27;Alberto_jazz&#x27;)EA, 2008.05.04",
+  "p3_reason": "只发提醒不下单，但信号明确(MACD拐点+EMA20/65趋势+突破前高低)，可用输入里的TP/SL测",
+  "p3_rule": "H1 EURUSD：MACD(3,20,9)在零下拐头向上、EMA20>EMA65且Ask突破前1(或2)根高点买，空对称；TP30/SL20点、移动30点(原EA只报警)"
+ },
+ {
+  "plat": "mt5",
+  "id": "155",
+  "title": "MartGreg",
+  "downloads": 5262,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/155_martgreg_1.mq5",
+   "./mql5_src/src5/155_martingail.mqh",
+   "./mql5_src/src5/155_ontesterfunctions.mqh"
+  ],
+  "desc": "一个基于双MACD的EA交易, 它使用了对赌加倍(martingale)的资金管理系统. - 在MQL5代码库免费下载MetaTrader 5的&#x27;MartGreg&#x27; (&#x27;FoxRex&#x27;)EA, 2014.01.24",
+  "p3_reason": "双 MACD(中价) 形态开仓，单仓，马丁只是亏损后加手数",
+  "p3_rule": "当前周期新柱：MACD(5,20,3) 主线在上一根形成局部低点且 MACD(10,15,3) 上升做多，局部高点且下降做空；SL500/TP1500 点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1085",
+  "title": "发散交易",
+  "downloads": 4884,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1085_divergence_trader.mq5"
+  ],
+  "desc": "该 EA 操作基于两条均线的发散。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;发散交易&#x27; (&#x27;Integer&#x27;)EA, 2014.02.03",
+  "p3_reason": "单品种两条 MA 发散度信号（与 Divergence Trader 同），单仓或可选同向加仓",
+  "p3_rule": "当前周期新柱：MA7 与 MA88(开盘价) 差值的发散度在 [0.0011,0.0079] 做多、负区间做空；SL/TP 550 点，可选跟踪/保本"
+ },
+ {
+  "plat": "mt5",
+  "id": "23288",
+  "title": "Cidomo",
+  "downloads": 4421,
+  "cat": "不下单(工具/面板)",
+  "files": [
+   "./mql5_src/src5/23288_Cidomo.mq5"
+  ],
+  "desc": "智能交易系统使用突破买入 (Buy Stop) 和突破卖出 (Sell Stop) 挂单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Cidomo&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21",
+  "p3_reason": "H4 前 15 根高低点外挂突破 stop 单，单仓",
+  "p3_rule": "H4 新柱且无持仓/挂单：在 15 根 H4 最高价+3 点挂 Buy Stop、最低价-3 点挂 Sell Stop，一单成交后删另一单；SL/TP 50 点+跟踪；可选只在 9:58 附近挂单"
+ },
+ {
+  "plat": "mt5",
+  "id": "20010",
+  "title": "MACD EA",
+  "downloads": 4310,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20010_MACD_EA.mq5"
+  ],
+  "desc": "智能交易系统使用三个 iMA (移动平均，MA) 指标和一个 iMACD (移动平均收敛/发散，MACD) - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACD EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27",
+  "p3_reason": "MACD(120,260,90) 金叉/死叉开仓、反向交叉平仓，单仓",
+  "p3_rule": "当前周期新柱：MACD 主线在第 4 根到第 2 根之间上穿信号线做多、下穿做空；反向交叉平仓，盈利 70 点平半仓，SL80/TP500 点"
+ },
+ {
+  "plat": "mt5",
+  "id": "63569",
+  "title": "Martingale Pulse EA",
+  "downloads": 4140,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/63569_MartingalePulse.mq5"
+  ],
+  "desc": "SPLpulse 的 MP 是专为现代交易者设计的一款复杂且功能强大的智能交易系统。无论您是剥头皮交易者、趋势跟踪者还是反转交易者，SPLpulse 的 MP 都能将多种交易策略与机构级风险管理套件相结合，以适应您独特的交易风格。通过无与伦比的自定义和强大的自动化功能，掌控您的交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Martingale Pulse EA&#x27; (&#x27;spulse&#x27;)EA, 2025.10.09",
+  "p3_reason": "默认EMA交叉信号，单仓，马丁只是亏损后放大手数",
+  "p3_rule": "收盘价上穿EMA(15)开多、下穿开空，反向信号先平仓；SL 1000点、TP=2倍SL；交易时段01:00-23:00；每根新K线"
+ },
+ {
+  "plat": "mt5",
+  "id": "54612",
+  "title": "BollingerBandsEA",
+  "downloads": 3952,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/54612_BollingerBandsEA.mq5",
+   "./mql5_src/src5/54612_BollingerBandsEA_Ver3_0.mq5"
+  ],
+  "desc": "BollingerBandsEA 根据布林线进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BollingerBandsEA&#x27; (&#x27;deinschanz&#x27;)EA, 2025.08.11",
+  "p3_reason": "归类新闻是误判；布林带+日线MA，单品种",
+  "p3_rule": "收盘与当前价在布林(20,2)上轨之上且低于D1 SMA100、上轨距离足够大开空（下轨对称开多），并参考当日/昨日高低点；SL 100点、TP 2倍，可追踪；仅交易时段开盘后420分钟内"
+ },
+ {
+  "plat": "mt5",
+  "id": "62732",
+  "title": "EMA_RSI_RISK-EA",
+  "downloads": 3660,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/62732_EMA_RSI_RISK_EA.mq5"
+  ],
+  "desc": "适用于 MetaTrader 5 的智能交易系统，结合指数移动平均线 (EMA) 和相对强弱指数 (RSI) 生成交易信号。包括风险管理功能和交易时间过滤器。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EMA_RSI_RISK-EA&#x27; (&#x27;solyemam&#x27;)EA, 2025.09.19",
+  "p3_reason": "EMA12/26交叉+RSI确认，单仓，新闻标签误判(无日历)",
+  "p3_rule": "收盘K线EMA12上穿EMA26且RSI14>=55买，下穿且RSI<=45卖；无持仓才开；SL30/TP60点，保本+移动止损20点；交易时段与点差过滤；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "450",
+  "title": "Exp_TEMA",
+  "downloads": 3546,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/450_exp_tema.mq5"
+  ],
+  "desc": "使用三重指数移动平均技术指标的多币种趋势跟踪专家系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TEMA&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.20",
+  "p3_reason": "多品种只是同一 TEMA 逻辑分别跑在各品种上",
+  "p3_rule": "TEMA(15) 斜率由负转正→买、由正转负→卖；斜率>0平空、<0平多；SL1000/TP2000点；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "21495",
+  "title": "3sma",
+  "downloads": 3391,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/21495_3sma.mq5"
+  ],
+  "desc": "EA 基于三条 iMA (移动平均线，MA) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;3sma&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27",
+  "p3_reason": "三条 SMA 多头/空头排列开仓，单方向单仓",
+  "p3_rule": "逐 tick：MA9>MA14+10点 且 MA14>MA29+10点 做多，反之做空；MA9 回穿 MA14 半个间距平仓"
+ },
+ {
+  "plat": "mt5",
+  "id": "21733",
+  "title": "均线上下",
+  "downloads": 3306,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/21733_Above_Below_MA.mq5"
+  ],
+  "desc": "一款基于 iMA（移动平均线，MA）指标的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;均线上下&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.10.02",
+  "p3_reason": "EMA6(典型价)位置+斜率开仓，反向持仓先平，单仓",
+  "p3_rule": "逐 tick：本柱开盘价和 Ask 都在 EMA6 下方且 EMA 上升→平空做多；开盘价和 Bid 在 EMA 上方且 EMA 下降→平多做空；无 SL/TP"
+ },
+ {
+  "plat": "mt5",
+  "id": "17752",
+  "title": "DoubleMA Crossover EA",
+  "downloads": 3249,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/17752_DoubleMA_Crossover_EA.mq5"
+  ],
+  "desc": "跟踪止损，挂单。两个指标的信号 (移动平均, MA). 只在一天的某个时间段进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;DoubleMA Crossover EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.05.03",
+  "p3_reason": "双均线+突破挂单，单品种",
+  "p3_rule": "SMA(2)>SMA(5)时在现价上方45点挂BuyStop，反之挂SellStop；均线反向时删单/平仓；SL 25点；11-16点交易；任意周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "1424",
+  "title": "Exp_TrendEnvelopes",
+  "downloads": 3105,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1424_exp_trendenvelopes.mq5",
+   "./mql5_src/src5/1424_tradealgorithms.mqh",
+   "./mql5_src/src5/1424_trendenvelopes.mq5"
+  ],
+  "desc": "此自动交易系统，在 TrendEnvelopes 信号量，信号指标基础上绘制。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TrendEnvelopes&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.09",
+  "p3_reason": "TrendEnvelopes 指标(源码在 files)信号开仓/趋势反转平仓，单品种",
+  "p3_rule": "H4：指标出现向上信号点做多(平空)、向下信号点做空(平多)；趋势线反向时平仓；SL/TP 由参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "45595",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第六部分",
+  "downloads": 2989,
+  "cat": "神经网络/机器学习",
+  "files": [
+   "./mql5_src/src5/45595_AccountInfo.mq5",
+   "./mql5_src/src5/45595_AccountMonitor.mqh",
+   "./mql5_src/src5/45595_AccountPermissions.mq5",
+   "./mql5_src/src5/45595_AllPendingsOrderSend.mq5",
+   "./mql5_src/src5/45595_AppliedTo.mqh",
+   "./mql5_src/src5/45595_ArrayUtils.mqh",
+   "./mql5_src/src5/45595_AutoIndicator.mqh",
+   "./mql5_src/src5/45595_AutoPtr.mqh",
+   "./mql5_src/src5/45595_BandOsMA.mq5",
+   "./mql5_src/src5/45595_BandOsMApro.mq5",
+   "./mql5_src/src5/45595_BandOsMAprofile.mq5",
+   "./mql5_src/src5/45595_CRC32.mqh",
+   "./mql5_src/src5/45595_CalendarCache.mqh",
+   "./mql5_src/src5/45595_CalendarDefines.mqh",
+   "./mql5_src/src5/45595_CalendarFilter.mqh",
+   "./mql5_src/src5/45595_CalendarFilterCached.mqh",
+   "./mql5_src/src5/45595_ChartModeMonitor.mqh",
+   "./mql5_src/src5/45595_ChartModeMonitorFull.mqh",
+   "./mql5_src/src5/45595_ColorMix.mqh",
+   "./mql5_src/src5/45595_Comments.mqh",
+   "./mql5_src/src5/45595_ConverterT.mqh",
+   "./mql5_src/src5/45595_CrazyCarryTrade.mq5",
+   "./mql5_src/src5/45595_CustomOrder.mqh",
+   "./mql5_src/src5/45595_CustomOrderCheck.mq5",
+   "./mql5_src/src5/45595_CustomOrderSend.mq5",
+   "./mql5_src/src5/45595_CustomSymbolMonitor.mqh",
+   "./mql5_src/src5/45595_CustomTrade.mqh",
+   "./mql5_src/src5/45595_DBSQLite.mqh",
+   "./mql5_src/src5/45595_DateTime.mqh",
+   "./mql5_src/src5/45595_DealFilter.mqh",
+   "./mql5_src/src5/45595_DealMonitor.mqh",
+   "./mql5_src/src5/45595_Defines.mqh",
+   "./mql5_src/src5/45595_EnumToArray.mqh",
+   "./mql5_src/src5/45595_ExpertEvents.mq5",
+   "./mql5_src/src5/45595_FileHandle.mqh",
+   "./mql5_src/src5/45595_FileHolder.mqh",
+   "./mql5_src/src5/45595_FrameTransfer.mq5",
+   "./mql5_src/src5/45595_HTTPHeader.mqh",
+   "./mql5_src/src5/45595_HTTPRequest.mqh",
+   "./mql5_src/src5/45595_IS.mqh",
+   "./mql5_src/src5/45595_IndBufArray.mqh",
+   "./mql5_src/src5/45595_IndCommon.mqh",
+   "./mql5_src/src5/45595_LibHoughTransform.mq5",
+   "./mql5_src/src5/45595_LibHoughTransform.mqh",
+   "./mql5_src/src5/45595_LibRand.mq5",
+   "./mql5_src/src5/45595_LibRand.mqh",
+   "./mql5_src/src5/45595_LotMarginExposure.mqh",
+   "./mql5_src/src5/45595_LotMarginExposureTable.mq5",
+   "./mql5_src/src5/45595_MapArray.mqh",
+   "./mql5_src/src5/45595_MarginProfitMeter.mqh",
+   "./mql5_src/src5/45595_MarketBookAddRelease.mq5",
+   "./mql5_src/src5/45595_MarketBookDisplay.mq5",
+   "./mql5_src/src5/45595_MarketBookEvent.mq5",
+   "./mql5_src/src5/45595_MarketBookQuasiTicks.mq5",
+   "./mql5_src/src5/45595_MarketBookVolumeAlert.mq5",
+   "./mql5_src/src5/45595_MarketOrderSend.mq5",
+   "./mql5_src/src5/45595_MarketOrderSendMonitor.mq5",
+   "./mql5_src/src5/45595_MathCalc.mq5",
+   "./mql5_src/src5/45595_MatrixProcessor.mqh",
+   "./mql5_src/src5/45595_MqlError.mqh",
+   "./mql5_src/src5/45595_MqlParamBuilder.mqh",
+   "./mql5_src/src5/45595_MqlParamStringer.mqh",
+   "./mql5_src/src5/45595_MqlTradeSync.mqh",
+   "./mql5_src/src5/45595_MultiMartingale.mq5",
+   "./mql5_src/src5/45595_MultiSymbolMonitor.mqh",
+   "./mql5_src/src5/45595_MultiTimer.mqh",
+   "./mql5_src/src5/45595_OCO2.mq5",
+   "./mql5_src/src5/45595_ObjectMonitor.mqh",
+   "./mql5_src/src5/45595_Opt2Csv.mq5",
+   "./mql5_src/src5/45595_OptReader.mqh",
+   "./mql5_src/src5/45595_OrderFilter.mqh",
+   "./mql5_src/src5/45595_OrderMonitor.mqh",
+   "./mql5_src/src5/45595_OrderSendTransaction1.mq5",
+   "./mql5_src/src5/45595_OrderSendTransaction2.mq5",
+   "./mql5_src/src5/45595_OrderSendTransaction3.mq5",
+   "./mql5_src/src5/45595_OrderSnapshot.mq5",
+   "./mql5_src/src5/45595_OutputStream.mqh",
+   "./mql5_src/src5/45595_PNG.mqh",
+   "./mql5_src/src5/45595_PRTF.mqh",
+   "./mql5_src/src5/45595_PendingOrderDelete.mq5",
+   "./mql5_src/src5/45595_PendingOrderGrid1.mq5",
+   "./mql5_src/src5/45595_PendingOrderGrid2.mq5",
+   "./mql5_src/src5/45595_PendingOrderGrid3.mq5",
+   "./mql5_src/src5/45595_PendingOrderGrid4.mq5",
+   "./mql5_src/src5/45595_PendingOrderModify.mq5",
+   "./mql5_src/src5/45595_PendingOrderSend.mq5",
+   "./mql5_src/src5/45595_Periods.mqh",
+   "./mql5_src/src5/45595_Permissions.mqh",
+   "./mql5_src/src5/45595_PermutationGenerator.mqh",
+   "./mql5_src/src5/45595_PositionFilter.mqh",
+   "./mql5_src/src5/45595_PositionMonitor.mqh",
+   "./mql5_src/src5/45595_ProfitMeter.mq5",
+   "./mql5_src/src5/45595_QuickSortStructT.mqh",
+   "./mql5_src/src5/45595_QuickSortT.mqh",
+   "./mql5_src/src5/45595_QuickSortTm.mqh",
+   "./mql5_src/src5/45595_QuoteRefresh.mqh",
+   "./mql5_src/src5/45595_RSquared.mqh",
+   "./mql5_src/src5/45595_RTTI.mqh",
+   "./mql5_src/src5/45595_Reservoir.mqh",
+   "./mql5_src/src5/45595_SimpleArray.mqh",
+   "./mql5_src/src5/45595_StringBenchmark.mqh",
+   "./mql5_src/src5/45595_StringUtils.mqh",
+   "./mql5_src/src5/45595_StructPrint.mqh",
+   "./mql5_src/src5/45595_SymbolBidAskChart.mq5",
+   "./mql5_src/src5/45595_SymbolExists.mq5",
+   "./mql5_src/src5/45595_SymbolFilter.mqh",
+   "./mql5_src/src5/45595_SymbolFilterBookDepth.mq5",
+   "./mql5_src/src5/45595_SymbolFilterCurrency.mq5",
+   "./mql5_src/src5/45595_SymbolFilterCustom.mq5",
+   "./mql5_src/src5/45595_SymbolFilterDescription.mq5",
+   "./mql5_src/src5/45595_SymbolFilterExecMode.mq5",
+   "./mql5_src/src5/45595_SymbolFilterExpiration.mq5",
+   "./mql5_src/src5/45595_SymbolFilterMarginStats.mq5",
+   "./mql5_src/src5/45595_SymbolFilterSpread.mq5",
+   "./mql5_src/src5/45595_SymbolFilterSwap.mq5",
+   "./mql5_src/src5/45595_SymbolFilterTickValue.mq5",
+   "./mql5_src/src5/45595_SymbolFilterTradeMode.mq5",
+   "./mql5_src/src5/45595_SymbolFilterVolumes.mq5",
+   "./mql5_src/src5/45595_SymbolInfoTick.mq5",
+   "./mql5_src/src5/45595_SymbolInvisible.mq5",
+   "./mql5_src/src5/45595_SymbolList.mq5",
+   "./mql5_src/src5/45595_SymbolListSync.mq5",
+   "./mql5_src/src5/45595_SymbolMarginRate.mq5",
+   "./mql5_src/src5/45595_SymbolMonitor.mq5",
+   "./mql5_src/src5/45595_SymbolMonitor.mqh",
+   "./mql5_src/src5/45595_SymbolPermissions.mq5",
+   "./mql5_src/src5/45595_SymbolRemoveUnused.mq5",
+   "./mql5_src/src5/45595_SymbolStatsByPriceType.mq5",
+   "./mql5_src/src5/45595_SymbolTickSpy.mq5",
+   "./mql5_src/src5/45595_SyncBarsBySleep.mq5",
+   "./mql5_src/src5/45595_SyncBarsBySpy.mq5",
+   "./mql5_src/src5/45595_SyncBarsByTimer.mq5",
+   "./mql5_src/src5/45595_Tableau.mqh",
+   "./mql5_src/src5/45595_TickEnum.mqh",
+   "./mql5_src/src5/45595_TickFilter.mqh",
+   "./mql5_src/src5/45595_TickModel.mq5",
+   "./mql5_src/src5/45595_TickModel.mqh",
+   "./mql5_src/src5/45595_Timing.mqh",
+   "./mql5_src/src5/45595_TplFile.mqh",
+   "./mql5_src/src5/45595_TplFileFull.mqh",
+   "./mql5_src/src5/45595_TradeBaseMonitor.mqh",
+   "./mql5_src/src5/45595_TradeCache.mqh",
+   "./mql5_src/src5/45595_TradeClose.mq5",
+   "./mql5_src/src5/45595_TradeCloseBy.mq5",
+   "./mql5_src/src5/45595_TradeFilter.mqh",
+   "./mql5_src/src5/45595_TradeGuard.mqh",
+   "./mql5_src/src5/45595_TradeGuardExample.mq5",
+   "./mql5_src/src5/45595_TradeHistoryPrint.mq5",
+   "./mql5_src/src5/45595_TradeReport.mqh",
+   "./mql5_src/src5/45595_TradeReportWriter.mqh",
+   "./mql5_src/src5/45595_TradeRetcode.mqh",
+   "./mql5_src/src5/45595_TradeSnapshot.mq5",
+   "./mql5_src/src5/45595_TradeState.mqh",
+   "./mql5_src/src5/45595_TradeTransactionRelay.mq5",
+   "./mql5_src/src5/45595_TradeTransactions.mq5",
+   "./mql5_src/src5/45595_TradeUtils.mqh",
+   "./mql5_src/src5/45595_TrailingStop.mq5",
+   "./mql5_src/src5/45595_TrailingStop.mqh",
+   "./mql5_src/src5/45595_Tuples.mqh",
+   "./mql5_src/src5/45595_TypeName.mqh",
+   "./mql5_src/src5/45595_URL.mqh",
+   "./mql5_src/src5/45595_Uninit.mqh",
+   "./mql5_src/src5/45595_UnityMartingale.mq5",
+   "./mql5_src/src5/45595_UnityMartingaleDraft1.mq5",
+   "./mql5_src/src5/45595_UnityMartingaleDraft2.mq5",
+   "./mql5_src/src5/45595_UnityMartingaleDraft3.mq5",
+   "./mql5_src/src5/45595_UnityPercentEvent.mq5",
+   "./mql5_src/src5/45595_Warnings.mqh",
+   "./mql5_src/src5/45595_toyjson.mqh",
+   "./mql5_src/src5/45595_wsclient.mqh",
+   "./mql5_src/src5/45595_wsframe.mqh",
+   "./mql5_src/src5/45595_wsinterfaces.mqh",
+   "./mql5_src/src5/45595_wsmessage.mqh",
+   "./mql5_src/src5/45595_wsprotocol.mqh",
+   "./mql5_src/src5/45595_wstools.mqh",
+   "./mql5_src/src5/45595_wstransport.mqh"
+  ],
+  "desc": "在&quot;交易者的MQL5编程(MQL5 Programming for Traders)&quot;第六部分，我们将学习MQL5语言的一个关键组成部分 – 交易自动化。我们将首先介绍基本对象，如交易品种规格和交易账户设置。这些都是创建正常运行的EA交易的先决条件。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第六部分&#x27; (&#x27;MetaQuotes&#x27;)EA, 2023.12.15",
+  "p3_reason": "教材第六部分源码合集，其中 BandOsMA.mq5 是完整单品种信号 EA（只用 iOsMA/iBands/iMA 内置指标），其余为示例/工具/马丁示例",
+  "p3_rule": "BandOsMA，当前周期新柱：OsMA(12,26,9,典型价) 向下穿出自身布林带下轨(26,2)→做多方向，向上穿出上轨→做空方向；OsMA 回穿其 SMA10 时方向清零平仓；SL 1000 点+跟踪止损，单仓"
+ },
+ {
+  "plat": "mt5",
+  "id": "73680",
+  "title": "MSNR v5.31Plus AEU EA",
+  "downloads": 2877,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/73680_MSNR_v531Plus_AEU1.mq5"
+  ],
+  "desc": "MSNR v5.31Plus AEU EA 是一款基于 MetaTrader 5 的专家顾问，其设计融合了马来西亚 SNR 关键位、聪明钱反应逻辑、流动性扫盘、MISS、吞没形态确认、趋势线汇聚、QML、CRT 以及 DOL 目标投影等技术要素。&#xD;&#xA;该EA专为XAUUSD设计，在M5时间周期上表现最佳。它会扫描W1、D1、H4和H1等更高时间周期以构建重要的支撑和阻力区域，随后在执行时间周期上等待价格走势的确认。&#xA;主要功能：&#xA;- 马来西亚SNR实体位检测。&#xD;&#xA;- 高时间周期支撑与阻力扫描。&#xA;- 流动性扫描、MISS及吞没形态确认。&#xA;- 趋势线、QML、突破回测及CRT逻辑。&#xD;&#xA;- 多重信号汇聚系统。&#xD;&#xA;- 针对亚洲、欧洲和美国交易时段的时段过滤器。&#xD;&#xA;- 基于账户百分比的风险管理",
+  "p3_reason": "纯价格结构(多周期支撑阻力/扫单/FVG/区间突破)的确认计数系统，无日历(新闻标签误判)；但规则极复杂(252个参数)、同K线可多空各开",
+  "p3_rule": "XAUUSD M5：从W1/D1/H4/H1摆动高低点建SNR位，新M5 K线在价位附近满足10项确认中≥5项(白名单组合)开仓，另有趋势回撤/强趋势动量通道；SL放在位外(0.5-12美元)，TP取下一流动性位或≥5R"
+ },
+ {
+  "plat": "mt5",
+  "id": "68934",
+  "title": "SilviosEAbest26",
+  "downloads": 2800,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/68934_SilviosEAbest26.mq5"
+  ],
+  "desc": "SilviosEAbest26 是适用于 MetaTrader 5 的高精度智能交易系统，旨在利用动态价格通道和动量过滤器的复杂组合来交易市场反转。该系统在保持严格的风险管理协议的同时，还能获得稳定的收益。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SilviosEAbest26&#x27; (&#x27;silvio7933&#x27;)EA, 2026.03.08",
+  "p3_reason": "48 根高低点通道 + RSI 过滤的均值回归，单仓（注意源码把 MT5 iRSI 句柄当数值用，属 bug，按设计意图测）",
+  "p3_rule": "当前周期：无持仓时收盘价≤48根最低价+10点且 RSI14<40 做多；≥最高价-10点且 RSI>55 做空；SL25/TP75 点、5 点保本、15 点跟踪，RSI 反向提前平仓"
+ },
+ {
+  "plat": "mt5",
+  "id": "2159",
+  "title": "Exp_Digital_MACD",
+  "downloads": 2716,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/2159_digital_macd.mq5",
+   "./mql5_src/src5/2159_exp_digital_macd.mq5",
+   "./mql5_src/src5/2159_smoothalgorithms.mqh",
+   "./mql5_src/src5/2159_tradealgorithms.mqh"
+  ],
+  "desc": "交易系统采用 Digital_MACD 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_Digital_MACD&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.06.13",
+  "p3_reason": "Digital_MACD源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "p3_rule": "H4：默认MACDtwist模式，Digital MACD主线拐头向上（谷底）开多平空、拐头向下开空平多；可选穿零/信号线交叉模式；SL 1000、TP 2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1203",
+  "title": "Exp_MAMA",
+  "downloads": 2658,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1203_exp_mama.mq5",
+   "./mql5_src/src5/1203_mama_optim.mq5",
+   "./mql5_src/src5/1203_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_MAMA Expert 交易系统，依 MAMA 指标的均线交叉时产生的入场信号绘制。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_MAMA&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.08",
+  "p3_reason": "MAMA_Optim 指标源码在 files，单品种",
+  "p3_rule": "H4：MAMA 上穿 FAMA→买、下穿→卖，反向信号平仓；SL1000/TP2000点"
+ }
+]

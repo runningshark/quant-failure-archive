@@ -1,0 +1,330 @@
+[
+ {
+  "plat": "mt4",
+  "id": "10281",
+  "title": "Artificial Intellegence",
+  "downloads": 53513,
+  "cat": "神经网络/机器学习",
+  "files": [
+   "./mql5_src/src4/10281_ArtificialIntelligence.mq4"
+  ],
+  "desc": "Artificial Intellegence expert advisor - 在MQL5代码库免费下载MetaTrader 4的&#x27;Artificial Intellegence&#x27; (&#x27;Reshetov&#x27;)EA, 2007.07.05",
+  "p3_reason": "单层感知器固定权重(参数x1-x4可优化)对iAC做加权，无需外部训练文件，单仓",
+  "p3_rule": "新K线开盘时 perceptron=Σ(wi*AC[0,7,14,21])>0 买、<0 卖，SL=85点；持仓中价格离SL超2倍SL时若信号反向则反手(平旧开新)，否则移SL；图表周期(原作H1)"
+ },
+ {
+  "plat": "mt4",
+  "id": "8579",
+  "title": "Divergence Trader",
+  "downloads": 18253,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src4/8579_Divergence_Trader.mq4"
+  ],
+  "desc": "Divergence Trader Expert Advisor. - 在MQL5代码库免费下载MetaTrader 4的&#x27;Divergence Trader&#x27; (&#x27;Collector&#x27;)EA, 2006.07.19",
+  "p3_reason": "单品种两条 SMA 差值的“发散度”信号开仓，basket 平仓只是附加风控",
+  "p3_rule": "当前周期：diverge=(MAf-MAs)-((MAf-MAs)-(MAf1-MAs1)) 落在 [DVBuySell,DVStayOut] 做多、落在负区间做空；SL/TP/保本/跟踪止损平仓"
+ },
+ {
+  "plat": "mt4",
+  "id": "8313",
+  "title": "移动均线仓位系统",
+  "downloads": 13626,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src4/8313_MovingAveragePositionSystem.mq4"
+  ],
+  "desc": "在本期我们将查看名为移动均线仓位系统的策略, 由我们的论坛读者 Andrey 开发。策略仅使用一个指标, 且组合了资产管理系统。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;移动均线仓位系统&#x27; (&#x27;fortrader.ru&#x27;)EA, 2016.03.29",
+  "p3_reason": "MA穿越开仓，亏损后加倍手数但同时只持一单",
+  "p3_rule": "收盘价上穿LWMA(240)开多、下穿开空；收盘回到MA另一侧平仓；TP 1000点；任意周期"
+ },
+ {
+  "plat": "mt4",
+  "id": "7650",
+  "title": "ArtificialIntelligence_Right",
+  "downloads": 10812,
+  "cat": "神经网络/机器学习",
+  "files": [
+   "./mql5_src/src4/7650_ArtificialIntelligence_Right.mq4"
+  ],
+  "desc": "本EA交易使用了人工智能 - 一个单层的神经网络。使用了用于识别报价变化方向的 &quot;感知器&quot;。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;ArtificialIntelligence_Right&#x27; (&#x27;Scriptor&#x27;)EA, 2016.05.30",
+  "p3_reason": "单层感知器权重是输入参数(默认值写死)，信号为 iAC 四个滞后值的线性组合，无需外部模型",
+  "p3_rule": "当前周期新柱：p=Σ(wi-100)*AC(0/7/14/21)，p>0 做多 p<0 做空；止损 sl 点并跟踪，价格离止损超 2*sl 且信号反向时反手"
+ },
+ {
+  "plat": "mt5",
+  "id": "21515",
+  "title": "移动平均线交叉",
+  "downloads": 8048,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/21515_Crossing_Moving_Average.mq5"
+  ],
+  "desc": "EA 基于两条 iMA (移动平均线，MA) 和 动量 (Momentum) 滤波器的交叉。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;移动平均线交叉&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27",
+  "p3_reason": "EMA13/34 交叉 + Momentum 过滤，单仓",
+  "p3_rule": "当前周期新柱：EMA13(shift1) 上穿 EMA34(shift3) 且 Momentum-100>0.1 并上升做多，反之做空；反向信号平仓，SL/TP 50 点+跟踪"
+ },
+ {
+  "plat": "mt4",
+  "id": "7702",
+  "title": "EMA 6.12",
+  "downloads": 7705,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src4/7702_Ema_6_12.mq4"
+  ],
+  "desc": "智能交易EMA 6.12。使用指标 MA。 - 在MQL5代码库免费下载MetaTrader 4的&#x27;EMA 6.12&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.25",
+  "p3_reason": "EMA6/12交叉，品种/周期限制只是可选过滤",
+  "p3_rule": "EMA(6)上穿EMA(12)开多、下穿开空（上一根已收K线判定）；反向交叉平仓；TP 1000点、40点追踪止损；任意周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "68704",
+  "title": "Price Action Intraday Trading - Expert for MT5",
+  "downloads": 6800,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/68704_Daily_Price_Action_EA.mq5"
+  ],
+  "desc": "Price Action Day Trader 是一款功能强大的趋势跟踪型 MQL5 Expert Advisor，专为日内交易而设计。它专注于高概率的价格行为模式，如销棒形态、吞没蜡烛形态和内棒突破形态，同时通过双重移动平均趋势过滤器过滤交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Price Action Intraday Trading - Expert for MT5&#x27; (&#x27;l2carbon&#x27;)EA, 2026.03.02",
+  "p3_reason": "纯价格行为(Pin bar/吞没/内包线)+EMA20/50趋势，新闻标签为误判，无日历",
+  "p3_rule": "新K线、无持仓且2-20点内：上一根Pin bar/吞没/内包突破与EMA20/50趋势一致则开仓；SL40点、TP=2R，保本20点、移动止损30点，收盘时段外平仓；图表周期(日内)"
+ },
+ {
+  "plat": "mt4",
+  "id": "7672",
+  "title": "e-News-Lucky$",
+  "downloads": 6281,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src4/7672_E-news-lucky7.mq4"
+  ],
+  "desc": "智能交易 e-News-Lucky$. - 在MQL5代码库免费下载MetaTrader 4的&#x27;e-News-Lucky$&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.22",
+  "p3_reason": "归类新闻是误判；按固定时刻挂双向突破单，一单成交后另一单删除（OCO），不需要新闻日历",
+  "p3_rule": "每天10:30在现价上下各20点挂BuyStop/SellStop，SL 15点，成交后删除另一张；25点追踪止损；22:30删除未成交挂单并平仓；M1-M15均可"
+ },
+ {
+  "plat": "mt4",
+  "id": "7660",
+  "title": "BreakOut15",
+  "downloads": 5818,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src4/7660_Breakout15.mq4"
+  ],
+  "desc": "智能交易BreakOut15. - 在MQL5代码库免费下载MetaTrader 4的&#x27;BreakOut15&#x27; (&#x27;Scriptor&#x27;)EA, 2008.04.17",
+  "p3_reason": "M15 双均线趋势+突破确认，单仓",
+  "p3_rule": "M15，07-16点：EMA10>EMA80 时等价格较信号时再涨35点→市价买（反之卖）；均线反向时撤销/平仓；SL60点，多级追踪"
+ },
+ {
+  "plat": "mt5",
+  "id": "20705",
+  "title": "RSI 布林带 EA",
+  "downloads": 5222,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/20705_RSI_Bollinger_Bands_EA.mq5"
+  ],
+  "desc": "EA 判断超买 (OB) 和超卖 (OS) 区域，为其生成买卖信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RSI 布林带 EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20",
+  "p3_reason": "单品种多周期(M15/H1/H4)RSI+布林带宽+随机指标过滤，\"多品种\"是误判(只是多周期)；可多持仓但都是同向信号",
+  "p3_rule": "新M15 K线：H4布林带宽>84点、M15带宽<64点、ATR低于上限时，RSI(10)在M15/H1/H4同时处于设定低区且M15随机<26买，高区且随机>64卖；买TP150/SL70、卖TP70/SL35点，周五尾盘与非交易时段不开"
+ },
+ {
+  "plat": "mt5",
+  "id": "186",
+  "title": "ProMart",
+  "downloads": 4789,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/186_martingail.mqh",
+   "./mql5_src/src5/186_ontesterfunctions.mqh",
+   "./mql5_src/src5/186_promart.mq5"
+  ],
+  "desc": "增强版 MаrtGreg EA交易. - 在MQL5代码库免费下载MetaTrader 5的&#x27;ProMart&#x27; (&#x27;FoxRex&#x27;)EA, 2014.01.24",
+  "p3_reason": "MACD拐点开仓，亏损后加倍手数且同时只持一单；但亏损后会立即反手（拿不准）",
+  "p3_rule": "MACD(5,20,3,中价)主线形成谷底且MACD(10,15,3)主线上升开多，形成峰顶且下降开空；上一单亏损则下一单直接反方向；SL 500点、TP 1500点；每根新K线第一个tick判断"
+ },
+ {
+  "plat": "mt5",
+  "id": "23040",
+  "title": "Simple EA MA plus MACD",
+  "downloads": 4392,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/23040_Simple_EA_MA_plus_MACD.mq5"
+  ],
+  "desc": "简要描述 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Simple EA MA plus MACD&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27",
+  "p3_reason": "MA+MACD，单品种",
+  "p3_rule": "LWMA(100,加权价)低于最近两根高点且MACD主线上穿0记信号，之后收盘高于信号K线高点开多；反之开空；SL/TP各50点+追踪；任意周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "17357",
+  "title": "MQL5 向导 MACD 抛物线 SAR",
+  "downloads": 4279,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/17357_MQL5_Wizard_MACD_Parabolic_SAR.mq5"
+  ],
+  "desc": "在 MACD (移动均线收敛/发散) 信号和抛物线 SAR 趋势指标基础上, 使用 MQL5 向导创建的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 MACD 抛物线 SAR&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23",
+  "p3_reason": "MQL5向导EA：内置MACD+抛物线SAR信号加权投票，无马丁网格(标签误判)",
+  "p3_rule": "向导CSignalMACD(12,24,9)+CSignalSAR加权得分>=20开仓、>=100平仓，SL50/TP115点，挂单有效5根；固定手数；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "19945",
+  "title": "EMA 交叉竞争对冲",
+  "downloads": 4140,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/19945_EMA_Cross_Contest_Hedged.mq5"
+  ],
+  "desc": "一个基于三个指标的交易系统：两个iMAs (移动平均) 和 iMACD (移动平均汇总分离指标， MACD). - 在MQL5代码库免费下载MetaTrader 5的&#x27;EMA 交叉竞争对冲&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.03.16",
+  "p3_reason": "EMA 交叉信号；附带的4张同向分层止损单只是加码，按单仓只测信号",
+  "p3_rule": "EMA4 上穿 EMA24（上一根）→买（可选 MACD≥0），下穿→卖；无仓时才开；SL140/TP120点，追踪30点；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "61921",
+  "title": "Seven strategies in One expert",
+  "downloads": 3813,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/61921_MultiStrategyEA_v1_2.mq5"
+  ],
+  "desc": "专家名称为 &quot;MultiStrategyEA - 在MQL5代码库免费下载MetaTrader 5的&#x27;Seven strategies in One expert&#x27; (&#x27;pannik&#x27;)EA, 2025.08.25",
+  "p3_reason": "7个指标子策略各自独立，单品种；MFI 子策略需成交量不测，其余可分别测",
+  "p3_rule": "H1 新K线：AC/ADX/AO/DeMarker/FBB/MACD+Stoch 各按阈值交叉开仓（如 AO 下穿 -55 档买、上穿 +55 档卖），反向信号平仓，虚拟SL/TP；恢复手数默认关"
+ },
+ {
+  "plat": "mt5",
+  "id": "23250",
+  "title": "普里亚（Puria）方法",
+  "downloads": 3563,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/23250_Puria_method.mq5"
+  ],
+  "desc": "一款基于普里亚（Puria）方法的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;普里亚（Puria）方法&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21",
+  "p3_reason": "Puria方法：三条MA+MACD，单仓",
+  "p3_rule": "SMMA74(高)与EMA19(开)都高于SMMA69(高)、MACD(17,38)>0且最近8根持续上升开多；反之开空；反向信号平仓、SL 150点、追踪45点、浮盈100点平一半；任意周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "23234",
+  "title": "BullsBearsEyes EA",
+  "downloads": 3425,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/23234_BullsBearsEyes_EA.mq5",
+   "./mql5_src/src5/23234_bullsbearseyes.mq5"
+  ],
+  "desc": "智能交易系统基于自定义的 BullsBearsEyesindicator 指标 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BullsBearsEyes EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21",
+  "p3_reason": "BullsBearsEyes 指标(源码在 files，基于 iBullsPower/iBearsPower)状态翻转开仓，单仓反手",
+  "p3_rule": "当前周期新柱：指标 buffer0 第 1 根==0 做多、==1 做空（反向持仓先平）；仅 10-16 点；SL/TP 150 点+跟踪"
+ },
+ {
+  "plat": "mt5",
+  "id": "22653",
+  "title": "平滑平均",
+  "downloads": 3379,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/22653_Smoothing_Average.mq5"
+  ],
+  "desc": "这个EA交易基于 iMA (移动平均, MA) 指标,反转信号,手数可以是固定或者按照风险百分比设置。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;平滑平均&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04",
+  "p3_reason": "价格相对平移均线的偏离开平仓，单仓",
+  "p3_rule": "无持仓时按现价相对SMA(60,平移3,典型价)±60点的位置开仓；价格越过均线另一侧±60点时平仓；任意周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "68951",
+  "title": "Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5",
+  "downloads": 3272,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/68951_Sweep_H4-M15.mq5"
+  ],
+  "desc": "该智能交易系统（EA）旨在检测 H4 时间框架上的波段高点和低点，然后等待 M15 时间框架上的扫描（流动性抓取），以触发具有明确风险管理的买入/卖出交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5&#x27; (&#x27;OsmarSandovalEspinosa&#x27;)EA, 2026.04.22",
+  "p3_reason": "H4 摆动高低点由程序自算，M15 扫流动性反转",
+  "p3_rule": "H4 求 Range=21 的摆动高/低；M15 收盘：上影刺破摆动高点但收回其下→卖，下影刺破摆动低点收回→买；SL100点，RR1"
+ },
+ {
+  "plat": "mt5",
+  "id": "16994",
+  "title": "布林带",
+  "downloads": 3236,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/16994_Bollinger_Bands.mq5"
+  ],
+  "desc": "智能交易系统基于布林带指标进行交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;布林带&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07",
+  "p3_reason": "同 Blockbuster 布林带极短线反转，OneOrderOnly=true 单仓",
+  "p3_rule": "收盘价高于 BB(4,2) 上轨+3点→卖，低于下轨-3点→买；TP=3+10点、SL=20+10点；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "22900",
+  "title": "Lego EA",
+  "downloads": 3087,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/22900_Lego_EA.mq5"
+  ],
+  "desc": "这个EA交易组合了来自几个指标的信号。它也可以只使用某个指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Lego EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.27",
+  "p3_reason": "积木式EA：可选CCI/MA/Stoch/AC/DeMarker/AO组合开平仓，单仓，倍数只用于亏损后放大手数",
+  "p3_rule": "默认只开MA：上一根SMA14>SMA67(平移1)买、<卖；反向MA条件平仓；无持仓才开，SL/TP各200点；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "19150",
+  "title": "平缓通道",
+  "downloads": 2951,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/19150_Flat_Channel.mq5"
+  ],
+  "desc": "本EA交易在通道中进行交易，当找到平缓通道时或者当市场变缓时，EA交易会设置挂单等待通道的突破。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;平缓通道&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16",
+  "p3_reason": "StdDev 连续下降判定横盘后的通道突破挂单；亏损后4倍手数但单仓",
+  "p3_rule": "StdDev 连续下降的K线数≥阈值且通道宽在区间内：在通道高点挂Buy Stop、低点挂Sell Stop，TP=突破价±通道宽，SL=反向2倍通道宽，挂单限时；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "16682",
+  "title": "CyberiaTrader",
+  "downloads": 2839,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/16682_CyberiaTrader.mq5"
+  ],
+  "desc": "CyberiaTrader 是一个 MetaTrader 5 EA 交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;CyberiaTrader&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.06",
+  "p3_reason": "按 K 线收开差的统计“概率”决定方向（CyberiaLogic），全部用价格数据，单品种；MACD/MA/CCI 等过滤默认关闭",
+  "p3_rule": "当前周期：自动挑选统计周期 ValuePeriod，比较当前与前一段 (Close-Open) 方向得出买/卖决策，再用历史买卖成功概率均值×质量做方向许可；止损按统计幅度×StopLossIndex；逻辑复杂，复刻需逐函数照搬"
+ },
+ {
+  "plat": "mt5",
+  "id": "19608",
+  "title": "SAR trading v2.0",
+  "downloads": 2797,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/19608_SAR_trading_v2_0.mq5"
+  ],
+  "desc": "交易信号是基于两条趋势指标 iMA (移动均线, MA) 和 iSAR (抛物线 SAR) 的比较而生成的。EA 在零号柱线上工作, 只开一笔仓位。使用尾随停止。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SAR trading v2.0&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29",
+  "p3_reason": "SAR与SMA位置关系决定方向，同时只持一单，无加仓(标签误判)；条件写成\"或\"导致几乎总在场",
+  "p3_rule": "无持仓时：SAR<SMA18(平移2)或收盘<SMA则买，否则SAR>SMA或收盘>SMA则卖；SL/TP各50点+移动止损15点；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "23632",
+  "title": "MA 趋势 2",
+  "downloads": 2715,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/23632_MA_Trend_2.mq5"
+  ],
+  "desc": "iMA 指标（移动平均线，MA）交易系统。MA 趋势的发展。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MA 趋势 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2025.04.04",
+  "p3_reason": "价格相对均线的趋势跟随，可设只持一单",
+  "p3_rule": "新K线：Ask>MA[1]→买，Bid<MA[1]→卖（可反向、可只一单、可平反向）；SL50/TP140点，追踪；图表周期"
+ }
+]

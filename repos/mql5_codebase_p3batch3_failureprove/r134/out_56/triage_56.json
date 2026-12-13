@@ -1,0 +1,250 @@
+[
+ {
+  "id": "22122",
+  "plat": "mt5",
+  "title": "Tunnel 方法",
+  "status": "测",
+  "reason": "三条 SMA（160/80/20，后两条水平平移 1、2 根）：SMA20 上穿 SMA160 做多、下穿 SMA80 做空，止损止盈 50 点 + 5/5 点移动止损，单仓",
+  "func": "X22122"
+ },
+ {
+  "id": "1645",
+  "plat": "mt5",
+  "title": "Exp_QQECloud",
+  "status": "测",
+  "reason": "QQECloud（RSI14 → SMA5 平滑 + 跟踪线）M30：快线在跟踪线上方时只在服务器 08:00 开多、下方开空，反向平仓，23:59 强平",
+  "func": "X1645"
+ },
+ {
+  "id": "1366",
+  "plat": "mt5",
+  "title": "Exp_VininI_Trend_LRMA",
+  "status": "测",
+  "reason": "VininI_Trend_LRMA（10 条 SMA 投票 + JJMA）H4：上穿 +10 且 ChangeOfVolatility > 60 开多、下穿 −10 开空，越过阈值平反向仓",
+  "func": "X1366"
+ },
+ {
+  "id": "77094",
+  "plat": "mt5",
+  "title": "SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)",
+  "status": "测",
+  "reason": "自算摆动高低点（左右各 5 根）被刺破后收回 → 3 根内收盘突破刺破那根实体确认反向进场，止损 = 刺破极值 ± 0.1 ATR、止盈 2R，H1 EMA50 顺势过滤",
+  "func": "X77094"
+ },
+ {
+  "id": "19573",
+  "plat": "mt5",
+  "title": "Momo_trades",
+  "status": "测",
+  "reason": "MACD 主线连续上升并在第 8/7 根之间由负转正 + 第 6 根收盘高于 SMA22 5 点以上做多（空对称），止损 25 点、浮盈 10 点保本，日终平仓",
+  "func": "X19573"
+ },
+ {
+  "id": "1129",
+  "plat": "mt5",
+  "title": "Exp_MaRsi-Trigger",
+  "status": "测",
+  "reason": "EMA5/10 与 RSI3/13 两项打分之和由负转正开多、由正转负开空（EA 内用 iMA/iRSI 自算），反向平仓",
+  "func": "X1129"
+ },
+ {
+  "id": "1355",
+  "plat": "mt5",
+  "title": "Exp_ColorTrend_CF",
+  "status": "测",
+  "reason": "ColorTrend_CF（30 根内上涨/下跌幅度与连涨连跌累计之差）上线上穿下线开多、下穿开空，反向平仓",
+  "func": "X1355"
+ },
+ {
+  "id": "1232",
+  "plat": "mt5",
+  "title": "Exp_LinearRegSlopeV2",
+  "status": "测",
+  "reason": "ColorLinearRegSlope_V2（SMA12 的 12 根回归拟合值与触发线）触发线上穿开多、下穿开空，反向平仓",
+  "func": "X1232"
+ },
+ {
+  "id": "1069",
+  "plat": "mt5",
+  "title": "Exp_3rdGenerationXMA",
+  "status": "测",
+  "reason": "3rdGenXMA（EMA100 与 EMA50(EMA100) 的第三代均线，典型价）由降转升开多、由升转降开空，反向平仓",
+  "func": "X1069"
+ },
+ {
+  "id": "19334",
+  "plat": "mt5",
+  "title": "MAMACD",
+  "status": "测",
+  "reason": "EMA5 先跌到 LWMA85/75(最低价) 两者下方、再升到两者上方且 MACD(15,26)>0 或上升时做多（空对称），止损止盈各 15 点，多空各一本账",
+  "func": "X19334"
+ },
+ {
+  "id": "18785",
+  "plat": "mt5",
+  "title": "Exp_ColorFisher_m11",
+  "status": "测",
+  "reason": "ColorFisher_m11（Fisher 变换）进入 >+1.01 区开多、进入 <−1.01 区开空，越过 0 轴平反向仓",
+  "func": "X18785"
+ },
+ {
+  "id": "1141",
+  "plat": "mt5",
+  "title": "Exp_CMO",
+  "status": "测",
+  "reason": "CMO(14，基于 SMA14 的涨跌) 上穿 0 开多、下穿 0 开空，反向平仓",
+  "func": "X1141"
+ },
+ {
+  "id": "1235",
+  "plat": "mt5",
+  "title": "Exp_Extremum",
+  "status": "测",
+  "reason": "Extremum(20)：本根出现正值柱且上一根是负值柱开多、反之开空，有柱即平反向仓（m 的循环源码写错，照字面）",
+  "func": "X1235"
+ },
+ {
+  "id": "1305",
+  "plat": "mt5",
+  "title": "Exp_XRVI",
+  "status": "测",
+  "reason": "XRVI（RVI 的 JurX10 平滑）主线上穿信号线开多、下穿开空，反向平仓",
+  "func": "X1305"
+ },
+ {
+  "id": "1159",
+  "plat": "mt5",
+  "title": "Exp_2MoHLC",
+  "status": "测",
+  "reason": "2MoHLC（24/48 根 HL 中线云）Breakdown：收盘向上突破云开多、向下跌破开空，在云外平反向仓",
+  "func": "X1159"
+ },
+ {
+  "id": "19633",
+  "plat": "mt5",
+  "title": "JS_SISTEM_2",
+  "status": "测",
+  "reason": "EMA55>89>144 且差距 <28 点、OsMA>0、RVI44 主线>信号且信号 ≥0.04 → 平空开多（空对称），止损 35 止盈 40 点，按 M5 影线移动止损",
+  "func": "X19633"
+ },
+ {
+  "id": "2236",
+  "plat": "mt5",
+  "title": "Exp_FisherCGOscillator",
+  "status": "测",
+  "reason": "FisherCGOscillator(10) H8：主线上穿触发线（上一根的值）开多、下穿开空，反向平仓",
+  "func": "X2236"
+ },
+ {
+  "id": "21345",
+  "plat": "mt5",
+  "title": "AOCCI",
+  "status": "测",
+  "reason": "AO>0、CCI55≥0、价格在上一根典型价之上且上一根尚未全部满足时做多；卖出条件源码写成与买入相同 ⇒ 只做多；止损止盈 50 点 + 5/5 移动止损",
+  "func": "X21345"
+ },
+ {
+  "id": "1179",
+  "plat": "mt5",
+  "title": "Exp_Oracle",
+  "status": "测",
+  "reason": "Oracle(55，CCI 与 RSI 差的组合，会重画)的 8 根平均信号线由降转升开多、由升转降开空（按决策时刻重算），反向平仓",
+  "func": "X1179"
+ },
+ {
+  "id": "1151",
+  "plat": "mt5",
+  "title": "Exp_CoeffofLine_true",
+  "status": "测",
+  "reason": "CoeffofLine_true（中价与平移 3 根的 SMMA5 的 5 点回归比较）过零开仓，反向平仓",
+  "func": "X1151"
+ },
+ {
+  "id": "20591",
+  "plat": "mt5",
+  "title": "BSS 1_0",
+  "status": "测",
+  "reason": "逆势均线排列：EMA125−EMA25 和 EMA25−EMA5 都 ≥5 点（空头排列）做多并平空，多头排列做空并平多；无止损止盈",
+  "func": "X20591"
+ },
+ {
+  "id": "2220",
+  "plat": "mt5",
+  "title": "Exp_ColorJJRSX",
+  "status": "测",
+  "reason": "ColorJJRSX（JurX 版 RSX 再 JJMA）由降转升开多、由升转降开空，反向平仓",
+  "func": "X2220"
+ },
+ {
+  "id": "2398",
+  "plat": "mt5",
+  "title": "Exp_CronexDeMarker",
+  "status": "测",
+  "reason": "CronexDeMarker：DeMarker25 的 SMA14 快线上穿其 SMA25 慢线开多、下穿开空，反向平仓",
+  "func": "X2398"
+ },
+ {
+  "id": "19550",
+  "plat": "mt5",
+  "title": "Starter_v6mod",
+  "status": "测",
+  "reason": "Laguerre RSI <0.15、两条 EMA(中价)下行、CCI<0、EMA34 6 根跌幅 >3 点/根时做多（逆势，空对称），Laguerre >0.85 平多；止损 35 止盈 10 点；周五 18 点停开 20 点全平、当日亏损 3 次停手；同向加仓按单仓",
+  "func": "X19550"
+ },
+ {
+  "id": "19512",
+  "plat": "mt5",
+  "title": "BeerGodEA",
+  "status": "测",
+  "reason": "每根 H1 开盘后第 3 分钟：价格低于上一根 EMA60 和上一根收盘 → 平空做多，高于两者 → 平多做空；无止损止盈",
+  "func": "X19512"
+ },
+ {
+  "id": "17527",
+  "plat": "mt5",
+  "title": "Exp_IBS_RSI_CCI_v4",
+  "status": "测",
+  "reason": "IBS_RSI_CCI_v4（IBS/RSI/CCI 合成、±50 台阶跟随线与 25 根包络中线）主线上穿信号线开多、下穿开空，反向平仓",
+  "func": "X17527"
+ },
+ {
+  "id": "22087",
+  "plat": "mt5",
+  "title": "Sensitive",
+  "status": "测",
+  "reason": "新 K 线开盘：MACD 主线在 0 下方上穿信号线且 |主线| >0.3 点 → 平空开多（空对称），对冲账户每个信号各开一单，止损 35 止盈 75 点 + 5/5 移动止损",
+  "func": "X22087"
+ },
+ {
+  "id": "75473",
+  "plat": "mt5",
+  "title": "Relative Moving Average EA",
+  "status": "测",
+  "reason": "RMA 框架：106 根窗口里收盘价分位 f_w 在 0.1 以下/0.9 以上武装，分位跨档拐头进场；按收缩/扩张 regime、逆向移动 D_k、分位回归等规则平仓或反手，无止损止盈",
+  "func": "X75473"
+ },
+ {
+  "id": "21723",
+  "plat": "mt5",
+  "title": "Exp_ColorXPWMA_Digit_MMRec",
+  "status": "测",
+  "reason": "ColorXPWMA_Digit(PWMA14 + SMA5，按 10 点取整) 颜色转升开多、转降开空，反向颜色平仓，多空按 magic 分两本账；与已测 21794 同指标但 EA 是单周期 H1、iPeriod=14、止损止盈 100/200，不同",
+  "func": "X21723"
+ },
+ {
+  "id": "77535",
+  "plat": "mt5",
+  "title": "RegimeRouter — 基于每种策略胜率记录的趋势/区间分类器",
+  "status": "测",
+  "reason": "ADX14/Hurst(256)/一阶自相关(120) 三票：≥2 票趋势 → EMA12/34 同向且收盘突破前 20 根高低开仓（1.5/3 ATR，趋势单每根开盘 2 ATR 移动止损）；≥2 票区间 → 20 根 z 分数 ≤−2 买、≥2 卖（1.5/1.2 ATR）；每日 10 单、日亏 3% 停",
+  "func": "X77535"
+ },
+ {
+  "id": "78392",
+  "plat": "mt5",
+  "title": "纽约开盘K线基础",
+  "status": "测",
+  "reason": "服务器 16:30 那根 M5 K 线实体大于上下影线之和时按其方向开仓，止损 30 / 止盈 120 价格单位（价格 <5000 时按 价格/20000 缩放），19:00 强平，每天一笔；成交量过滤按关闭测",
+  "func": "X78392"
+ }
+]

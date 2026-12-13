@@ -1,0 +1,202 @@
+[
+ {
+  "id": "22573",
+  "plat": "mt5",
+  "title": "RNN",
+  "status": "测",
+  "reason": "Reshetov 概率网络：RSI9(开盘价) 三个时点按 8 个默认权重组合，空仓每根开盘按概率买/卖，SL=TP=100 点",
+  "func": "X22573"
+ },
+ {
+  "id": "20444",
+  "plat": "mt5",
+  "title": "唐奇安 (Donchain) 顺势交易",
+  "status": "测",
+  "reason": "H1 唐奇安(20，不含当根) 上轨抬升买/下轨下移卖，止损放对侧轨并跟随，24 小时最多开一次，逐分钟",
+  "func": "X20444"
+ },
+ {
+  "id": "11429",
+  "plat": "mt5",
+  "title": "Exp_SimpleBars",
+  "status": "测",
+  "reason": "H6 SimpleBars 颜色翻转开仓、颜色反向平仓，SL100/TP200 点",
+  "func": "X11429"
+ },
+ {
+  "id": "6981",
+  "plat": "mt5",
+  "title": "Exp_TrendMagic",
+  "status": "测",
+  "reason": "H4 TrendMagic 颜色（CCI50 中价正负）翻转开仓，SL100/TP200 点",
+  "func": "X6981"
+ },
+ {
+  "id": "17057",
+  "plat": "mt5",
+  "title": "BreakOut15",
+  "status": "测",
+  "reason": "M15 SMA10/80 + 开盘价突破 10 点进多，快<慢或周五 20 点平；源码空单函数首行 return，只做多；SL/TP50、移动 15",
+  "func": "X17057"
+ },
+ {
+  "id": "22353",
+  "plat": "mt5",
+  "title": "MA Envelopes",
+  "status": "测",
+  "reason": "H1 服务器 20–21 点在 EMA109 挂回调限价单，SL=对侧包络、TP=包络+8 点，22 点删单；三档只测第一档",
+  "func": "X22353"
+ },
+ {
+  "id": "23199",
+  "plat": "mt5",
+  "title": "jMaster RSI",
+  "status": "测",
+  "reason": "长短周期平滑 RSI（M15/M5，指标源码在文件里）+ H4 回归斜率过滤，反向条件平仓，默认无止损止盈",
+  "func": "X23199"
+ },
+ {
+  "id": "22718",
+  "plat": "mt5",
+  "title": "NRTR_Revers",
+  "status": "测",
+  "reason": "NRTR 状态翻转：空仓时按新方向开、持仓时只平；SL50/TP1000、移动 15；参数与已测 mt4 7624 不同",
+  "func": "X22718"
+ },
+ {
+  "id": "22647",
+  "plat": "mt5",
+  "title": "Starter",
+  "status": "不测",
+  "reason": "默认 MA_delta=0.001 绝对价，EURUSD 上要求 SMA120 每根变 10 点，永远不成立；换成点数后合成数据 0 笔（默认参数不出信号）",
+  "func": null
+ },
+ {
+  "id": "1448",
+  "plat": "mt5",
+  "title": "Exp_SuperWoodiesCCI",
+  "status": "测",
+  "reason": "H4 SuperWoodiesCCI 直方图（CCI50 典型价）过零开仓/反向平仓，SL100/TP200 点",
+  "func": "X1448"
+ },
+ {
+  "id": "22261",
+  "plat": "mt5",
+  "title": "freeman",
+  "status": "不测",
+  "reason": "买条件「价在上升 SMA30 上方 5 点」与「RSI25<25」互相矛盾，合成数据 0 笔；卖分支笔误(-11)永不触发，改回原意也同样矛盾",
+  "func": null
+ },
+ {
+  "id": "74840",
+  "plat": "mt5",
+  "title": "EA KCI N-Matrix engine",
+  "status": "不测",
+  "reason": "默认斜率门槛 500 points（约 4 个 H1 ATR/根）明显按黄金调参，外汇默认参数几乎不出信号；逐 tick 剥头皮设计",
+  "func": null
+ },
+ {
+  "id": "1524",
+  "plat": "mt5",
+  "title": "Exp_JMASlope",
+  "status": "测",
+  "reason": "H4 JMA(14) 斜率过零开仓（breakdown 模式），反向平仓，SL100/TP200 点",
+  "func": "X1524"
+ },
+ {
+  "id": "20827",
+  "plat": "mt5",
+  "title": "MACD 和 SAR",
+  "status": "测",
+  "reason": "H1 MACD 主线>信号线且信号线<0 且 SAR 在价下 → 平空开多，对称；同向加仓按单仓",
+  "func": "X20827"
+ },
+ {
+  "id": "1294",
+  "plat": "mt5",
+  "title": "Exp_ADX_Smoothed",
+  "status": "测",
+  "reason": "H4 ADX_Smoothed 的 +DI/−DI 交叉开仓、反向状态平仓，SL100/TP200 点",
+  "func": "X1294"
+ },
+ {
+  "id": "17227",
+  "plat": "mt5",
+  "title": "SendClose",
+  "status": "不测",
+  "reason": "支撑/阻力线只在启动时画一次、30 根后过期且不重画，字面只在开头交易；原意靠人手维护画线，无法确定",
+  "func": null
+ },
+ {
+  "id": "2277",
+  "plat": "mt5",
+  "title": "Exp_VolatilityPivot",
+  "status": "测",
+  "reason": "H4 VolatilityPivot（3×EMA10(ATR100) 止损线）翻转开仓、所在段反向平仓，SL100/TP200 点",
+  "func": "X2277"
+ },
+ {
+  "id": "20621",
+  "plat": "mt5",
+  "title": "UniversalMACrossEA",
+  "status": "测",
+  "reason": "H1 EMA10/80 交叉反手，SL100/TP200、移动 40 步长 5；与已测 mt4 7595 只差移动止损步长，照测",
+  "func": "X20621"
+ },
+ {
+  "id": "11415",
+  "plat": "mt5",
+  "title": "Exp_BvsB",
+  "status": "测",
+  "reason": "H4 BvsB（中价相对 SMA12）交叉开仓、反向状态平仓，SL100/TP200 点",
+  "func": "X11415"
+ },
+ {
+  "id": "73210",
+  "plat": "mt5",
+  "title": "V1N1 LONNY MT5",
+  "status": "不测",
+  "reason": "参数按品种硬编码优化表（EURUSD/BTCUSD 各一套），还有多周期同时挂单、伦敦夏令时会话、日盈亏限额",
+  "func": null
+ },
+ {
+  "id": "1223",
+  "plat": "mt5",
+  "title": "Exp_TrendValue",
+  "status": "测",
+  "reason": "H4 TrendValue（LWMA13 高低线 ± 1.5 ATR15）翻转开仓、所在段反向平仓，SL100/TP200 点",
+  "func": "X1223"
+ },
+ {
+  "id": "1158",
+  "plat": "mt5",
+  "title": "Exp_2pbIdealMA",
+  "status": "不测",
+  "reason": "和已测 16958 Exp_2pbIdealMA_ReOpen 指标、默认参数、信号、止损止盈相同，只少加仓（16958 测时已省略加仓），重复",
+  "func": null
+ },
+ {
+  "id": "1469",
+  "plat": "mt5",
+  "title": "Exp_ADX_Cross_Hull_Style",
+  "status": "测",
+  "reason": "H4 ADX_Cross_Hull_Style 箭头开仓，UltraXMA（11 条 JJMA 升降计数）方向平仓并禁止逆向开仓，SL100/TP200 点",
+  "func": "X1469"
+ },
+ {
+  "id": "1676",
+  "plat": "mt5",
+  "title": "Exp_MUV_NorDIFF_Cloud",
+  "status": "测",
+  "reason": "H4 MUV_NorDIFF_Cloud（SMA/EMA 版 XMUV 动量归一到 ±100）箭头开仓、最近箭头反向平仓，SL100/TP200 点",
+  "func": "X1676"
+ },
+ {
+  "id": "20637",
+  "plat": "mt5",
+  "title": "e-News-Lucky",
+  "status": "测",
+  "reason": "每天服务器 10:30 现价 ±20 点双向止损挂单，成交删另一张，SL50/TP150、移动 5，22:30 平仓；参数与已测 mt4 7672 不同",
+  "func": "X20637"
+ }
+]

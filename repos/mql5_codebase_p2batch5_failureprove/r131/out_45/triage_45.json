@@ -1,0 +1,226 @@
+[
+ {
+  "id": "12579",
+  "plat": "mt5",
+  "title": "Exp_FatlSatlOsma",
+  "status": "测",
+  "reason": "FatlSatlOsma（FATL39−SATL65）H12 拐点：由降转升开多、由升转降开空，SL100/TP200 点",
+  "func": "X12579"
+ },
+ {
+  "id": "12529",
+  "plat": "mt5",
+  "title": "Exp_RangeExpansionIndex",
+  "status": "测",
+  "reason": "REI(8) H8；Dn_Indicator_level 为 uint 的 bug 照字面：只剩 REI 从≥60 跌破 60 开空、≥60 平空，没有多单",
+  "func": "X12529"
+ },
+ {
+  "id": "21953",
+  "plat": "mt5",
+  "title": "Exp_XRSI_Histogram_Vol",
+  "status": "不测",
+  "reason": "XRSI_Histogram_Vol 要用 tick 成交量（RSI×成交量），GUIDE 规定要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "15188",
+  "plat": "mt5",
+  "title": "Exp_Candles_Smoothed",
+  "status": "测",
+  "reason": "Candles_Smoothed（LWMA30 平滑开/收）H1 颜色翻转开仓、当前颜色平反向；源码按保证金复利开仓，这里固定单位",
+  "func": "X15188"
+ },
+ {
+  "id": "14953",
+  "plat": "mt5",
+  "title": "Exp_WPR_Histogram",
+  "status": "测",
+  "reason": "WPR14 H4 进入 >−30 区开多、进入 <−70 区开空（顺势），反向区平仓",
+  "func": "X14953"
+ },
+ {
+  "id": "15581",
+  "plat": "mt5",
+  "title": "Exp_CCI_Woodies",
+  "status": "测",
+  "reason": "CCI Woodies：CCI6(中价) 上穿/下穿 CCI14(中价) H4 开仓，当前强弱平反向",
+  "func": "X15581"
+ },
+ {
+  "id": "15336",
+  "plat": "mt5",
+  "title": "Exp_AroonHornSign",
+  "status": "测",
+  "reason": "AroonHornSign(9) H4 趋势翻转箭头开仓，无箭头按最近箭头平反向",
+  "func": "X15336"
+ },
+ {
+  "id": "18434",
+  "plat": "mt5",
+  "title": "Exp_ColorXMUV_Tm",
+  "status": "测",
+  "reason": "ColorXMUV（SMA14 的 DeMark 价）H4 拐点开仓，服务器 23:59 强平",
+  "func": "X18434"
+ },
+ {
+  "id": "12549",
+  "plat": "mt5",
+  "title": "Exp_Modified_Optimum_Elliptic_Filter",
+  "status": "测",
+  "reason": "Ehlers Modified Optimum Elliptic Filter H4 拐点开仓",
+  "func": "X12549"
+ },
+ {
+  "id": "13554",
+  "plat": "mt5",
+  "title": "Exp_DigVariation",
+  "status": "测",
+  "reason": "DigVariation(12, SMA, dig_1) H8 拐点开仓",
+  "func": "X13554"
+ },
+ {
+  "id": "15996",
+  "plat": "mt5",
+  "title": "Exp_SMI_Correct",
+  "status": "测",
+  "reason": "SMI_Correct（EMA25+JJMA3）与 JJMA5 信号线 H4 交叉开仓",
+  "func": "X15996"
+ },
+ {
+  "id": "13603",
+  "plat": "mt5",
+  "title": "Exp_Ergodic_Ticks_Volume_Indicator",
+  "status": "不测",
+  "reason": "Ergodic_Ticks_Volume_Indicator 要用 tick 成交量，GUIDE 规定要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "13610",
+  "plat": "mt5",
+  "title": "Exp_Ergodic_Ticks_Volume_OSMA",
+  "status": "不测",
+  "reason": "Ergodic_Ticks_Volume_OSMA 要用 tick 成交量，GUIDE 规定要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "14952",
+  "plat": "mt5",
+  "title": "Exp_MFI_Histogram",
+  "status": "不测",
+  "reason": "MFI_Histogram 要用 MFI（成交量），GUIDE 规定要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "13464",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffRSITrendCycle",
+  "status": "测",
+  "reason": "Schaff Trend Cycle（RSI23−RSI50, Cycle 10）H4 进入 >60 开多、进入 <−60 开空",
+  "func": "X13464"
+ },
+ {
+  "id": "14392",
+  "plat": "mt5",
+  "title": "Exp_AnchoredMomentumCandle",
+  "status": "测",
+  "reason": "AnchoredMomentumCandle（EMA8/SMA8 动量蜡烛，源码 SmoothPeriod 没用上照字面）H4 颜色翻转开仓",
+  "func": "X14392"
+ },
+ {
+  "id": "14317",
+  "plat": "mt5",
+  "title": "Exp_ColorBulls",
+  "status": "测",
+  "reason": "ColorBulls（JJMA5 平滑的 H−SMA12）H8 颜色由降变升开多、由升变降开空",
+  "func": "X14317"
+ },
+ {
+  "id": "15322",
+  "plat": "mt5",
+  "title": "Exp_Bezier_StDev",
+  "status": "测",
+  "reason": "Bezier_StDev H4：斜率超过 2 倍标准差的点开仓，Bezier 反向平仓",
+  "func": "X15322"
+ },
+ {
+  "id": "13787",
+  "plat": "mt5",
+  "title": "Exp_iAnchMom",
+  "status": "测",
+  "reason": "iAnchMom（100·(EMA20/SMA34−1)）H8 拐点开仓（非严格）",
+  "func": "X13787"
+ },
+ {
+  "id": "14965",
+  "plat": "mt5",
+  "title": "Exp_MAOscillatorHist",
+  "status": "测",
+  "reason": "MAOscillatorHist（SMA13−SMA24）H4 拐点开仓",
+  "func": "X14965"
+ },
+ {
+  "id": "14136",
+  "plat": "mt5",
+  "title": "Exp_DigitalF-T01",
+  "status": "测",
+  "reason": "DigitalF-T01 H3：24 抽头 FIR 与「前日收盘±2.5 点」触发线交叉开仓",
+  "func": "X14136"
+ },
+ {
+  "id": "15618",
+  "plat": "mt5",
+  "title": "Exp_Q2MA",
+  "status": "测",
+  "reason": "Q2MA：T3(收,8) 与 T3(开,8) H4 交叉开仓",
+  "func": "X15618"
+ },
+ {
+  "id": "13944",
+  "plat": "mt5",
+  "title": "Exp_XDerivative",
+  "status": "测",
+  "reason": "XDerivative（JJMA7 平滑的 34 根加权价变化率）H4 拐点开仓",
+  "func": "X13944"
+ },
+ {
+  "id": "13239",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagRSIOSMA",
+  "status": "测",
+  "reason": "ColorZerolagRSIOSMA（五周期 RSI 加权 + 递推 OSMA，Factor 误用照字面）H4 拐点开仓",
+  "func": "X13239"
+ },
+ {
+  "id": "13463",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffMomentumTrendCycle",
+  "status": "测",
+  "reason": "Schaff Trend Cycle（Momentum23−Momentum50）H4 进入 >60 开多、进入 <−60 开空",
+  "func": "X13463"
+ },
+ {
+  "id": "13487",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffRVITrendCycle",
+  "status": "测",
+  "reason": "Schaff Trend Cycle（RVI23−RVI50）H4 进入 >60 开多、进入 <−60 开空",
+  "func": "X13487"
+ },
+ {
+  "id": "14434",
+  "plat": "mt5",
+  "title": "Exp_ColorBullsGap",
+  "status": "测",
+  "reason": "ColorBullsGap（JJMA 平滑的 H−SMA(开) 减上一根 H−SMA(收)）H8 正负翻转开仓；非纯跳空信号",
+  "func": "X14434"
+ },
+ {
+  "id": "13962",
+  "plat": "mt5",
+  "title": "Exp_XKRI_Histogram",
+  "status": "测",
+  "reason": "XKRI（JJMA7 平滑的 Kairi 20）H4 拐点开仓",
+  "func": "X13962"
+ }
+]

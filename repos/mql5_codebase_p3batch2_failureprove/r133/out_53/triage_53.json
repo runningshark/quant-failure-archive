@@ -1,0 +1,202 @@
+[
+ {
+  "id": "71460",
+  "plat": "mt5",
+  "title": "Easy Range Breakout EA - MT5",
+  "status": "不测",
+  "reason": "和已测 68764 源码相同（GUIDE 第 52 批补充：71460 与 68764 重复）",
+  "func": null
+ },
+ {
+  "id": "21032",
+  "plat": "mt5",
+  "title": "FullDump",
+  "status": "测",
+  "reason": "BB(20,2)+RSI14：近 6 根 RSI<30 且碰过下轨、开盘回到中轨上方买，止损近 6 根最低−10 点、止盈上轨+10 点、到上轨保本；空对称；字面「现价≤旧下轨」0 次成立，按原意改成该根价格碰轨",
+  "func": "X21032"
+ },
+ {
+  "id": "1392",
+  "plat": "mt5",
+  "title": "Exp_MultiTrend_Signal_KVN",
+  "status": "测",
+  "reason": "MultiTrend_Signal_KVN（ADX 自适应窗口的高低区间突破箭头）反向箭头开仓、反向平仓，H4，SL100/TP200 点",
+  "func": "X1392"
+ },
+ {
+  "id": "21759",
+  "plat": "mt5",
+  "title": "RSI_Expert",
+  "status": "测",
+  "reason": "RSI14 上穿 20 买、下穿 60 卖并平反向；TP60 点、移动止损 15/5 点，每个信号各一单",
+  "func": "X21759"
+ },
+ {
+  "id": "21616",
+  "plat": "mt5",
+  "title": "Freeman",
+  "status": "测",
+  "reason": "RSI15/20 + SMA5/9（shift 0/1 数组方向照字面反过来）超卖超买开仓，SL14×ATR5、TP2×ATR5（空单误用 14×），移动止损 5/5 点；多空各单仓，加仓省略",
+  "func": "X21616"
+ },
+ {
+  "id": "21679",
+  "plat": "mt5",
+  "title": "外汇 Fraus M1",
+  "status": "测",
+  "reason": "M1：WPR360 开盘值 <−99.9 买、>−0.1 卖并平反向，7–17 点，SL50/TP150、移动止损 1/1 点，每个信号各一单",
+  "func": "X21679"
+ },
+ {
+  "id": "21672",
+  "plat": "mt5",
+  "title": "1H EUR_USD",
+  "status": "测",
+  "reason": "MACD 零下拐头 + SMA10>SMA100 + 开盘价突破前一/前二根高点买（对称卖），SL/TP150、移动 5/5 点，每个信号各一单",
+  "func": "X21672"
+ },
+ {
+  "id": "1109",
+  "plat": "mt5",
+  "title": "Exp_BuySell",
+  "status": "测",
+  "reason": "BuySell 指标 = SMA14 斜率翻转：由降转升开多平空、由升转降开空平多，H4",
+  "func": "X1109"
+ },
+ {
+  "id": "23061",
+  "plat": "mt5",
+  "title": "FT CCI MA",
+  "status": "测",
+  "reason": "收盘与 LWMA200 位置 + CCI14 阈值开仓，SL/TP150 点，5–10 点全平；VOLUME_LIMIT 判断按不限处理",
+  "func": "X23061"
+ },
+ {
+  "id": "21852",
+  "plat": "mt5",
+  "title": "Russian20-hp1",
+  "status": "不测",
+  "reason": "开仓要求新 K 线第一笔 Close[0] > Close[1]（即开盘价高于上一根收盘 = 跳空），加密货币无跳空，属只靠开盘跳空的条件",
+  "func": null
+ },
+ {
+  "id": "1189",
+  "plat": "mt5",
+  "title": "Exp_JBrainSig1_UltraRSI",
+  "status": "测",
+  "reason": "Composition 模式：JBrainTrend1Sig 箭头 + UltraRSI 交叉互相确认开仓，两者都反向才平，H4",
+  "func": "X1189"
+ },
+ {
+  "id": "19951",
+  "plat": "mt5",
+  "title": "Trend Me Leave Me",
+  "status": "测",
+  "reason": "空仓时 SAR 方向 + ADX<20 开仓，止盈后同向、止损后换向，SL50/TP180、新 K 线保本 5 点",
+  "func": "X19951"
+ },
+ {
+  "id": "1216",
+  "plat": "mt5",
+  "title": "Exp_MA_Rounding_Channel",
+  "status": "测",
+  "reason": "MA_Rounding_Channel 通道（MaRound=500）收盘突破上/下轨开仓，H4",
+  "func": "X1216"
+ },
+ {
+  "id": "20493",
+  "plat": "mt5",
+  "title": "EMA_WMA v2",
+  "status": "测",
+  "reason": "开盘价 EMA28/LWMA8 交叉反手，SL/TP50 点；移动止损源码单位错永不生效",
+  "func": "X20493"
+ },
+ {
+  "id": "1188",
+  "plat": "mt5",
+  "title": "Exp_AdaptiveRenko",
+  "status": "测",
+  "reason": "AdaptiveRenko（ATR 砖块 NRTR）趋势线翻转开仓、反向平仓，H4",
+  "func": "X1188"
+ },
+ {
+  "id": "1068",
+  "plat": "mt5",
+  "title": "Exp_3Parabolic",
+  "status": "测",
+  "reason": "H6、H3 SAR 同向 + H1 SAR 刚翻转开仓，H1 SAR 反向平仓（H6/H3 平仓标志被清零不生效）",
+  "func": "X1068"
+ },
+ {
+  "id": "17706",
+  "plat": "mt5",
+  "title": "Ivan",
+  "status": "测",
+  "reason": "CCI100 穿 ±100 定全局方向开仓、穿回全平，止损放 SMMA36 并跟随、5 点保本；加仓（CCI13）和权益保护省略",
+  "func": "X17706"
+ },
+ {
+  "id": "1279",
+  "plat": "mt5",
+  "title": "Exp_AsimmetricStochNR",
+  "status": "测",
+  "reason": "AsimmetricStochNR 主线/信号线交叉（EA iCustom 参数错位照字面：Sens=80、窗口固定 12/5），H4",
+  "func": "X1279"
+ },
+ {
+  "id": "2183",
+  "plat": "mt5",
+  "title": "Exp_Slow-Stoch",
+  "status": "测",
+  "reason": "Slow-Stoch（JJMA 平滑随机）twist 拐头开仓、反向平仓，H4",
+  "func": "X2183"
+ },
+ {
+  "id": "1654",
+  "plat": "mt5",
+  "title": "Exp_F2a_AO",
+  "status": "测",
+  "reason": "H12 F2a_AO 箭头开仓（D1 上一根阴阳过滤）、反向箭头平仓",
+  "func": "X1654"
+ },
+ {
+  "id": "11214",
+  "plat": "mt5",
+  "title": "Exp_TSI_MACD",
+  "status": "测",
+  "reason": "TSI_MACD 主线/信号线交叉开仓平反向，H4",
+  "func": "X11214"
+ },
+ {
+  "id": "1071",
+  "plat": "mt5",
+  "title": "Exp_BBSqueeze",
+  "status": "测",
+  "reason": "BBSqueeze 回归柱状线正负翻转开仓、反向平仓，H4",
+  "func": "X1071"
+ },
+ {
+  "id": "18824",
+  "plat": "mt5",
+  "title": "Trade in Channel",
+  "status": "测",
+  "reason": "20 根价格通道上沿持平时碰上沿/在枢轴与上沿间开空（下沿对称开多），SL=通道外 ATR4，碰另一侧平仓，新 K 线移动止损 30 点",
+  "func": "X18824"
+ },
+ {
+  "id": "2288",
+  "plat": "mt5",
+  "title": "Exp_AFIRMA",
+  "status": "测",
+  "reason": "AFIRMA 的 ARMA 线（开盘时重算 shift1–3）拐头开仓、反向平仓，H4",
+  "func": "X2288"
+ },
+ {
+  "id": "1204",
+  "plat": "mt5",
+  "title": "Exp_ColorX2MA-Parabolic",
+  "status": "测",
+  "reason": "ColorX2MA-Parabolic（X2MA 上的 SAR）翻转箭头开仓、反向箭头平仓，H4",
+  "func": "X1204"
+ }
+]

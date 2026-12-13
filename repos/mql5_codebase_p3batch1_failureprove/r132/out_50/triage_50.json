@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8296",
+  "plat": "mt4",
+  "title": "Demark Lines EA",
+  "status": "测",
+  "reason": "DeMark lines 指标翻成函数：最近两个 TD 高/低点连趋势线，第一根有效突破的箭头（shift 1）开仓并反手，止损 30 点（4 张分批单按第一档）",
+  "func": "X8296"
+ },
+ {
+  "id": "165",
+  "plat": "mt5",
+  "title": "Dual Trix EA 交易",
+  "status": "测",
+  "reason": "TRIX(9,中价) 拐点、空仓才开，SL 50/TP 150 点；马丁只改手数，忽略",
+  "func": "X165"
+ },
+ {
+  "id": "8214",
+  "plat": "mt4",
+  "title": "Polish Layer Expert Advisor System Efficient  - at a glance: &quot;PLEASE&quot;",
+  "status": "测",
+  "reason": "M15：均线和 RSI 均线定趋势，Stoch/DeMarker/WPR 同时上穿开仓，单仓，TP 17 点、SL 7777 点",
+  "func": "X8214"
+ },
+ {
+  "id": "21511",
+  "plat": "mt5",
+  "title": "CCI 和马丁",
+  "status": "测",
+  "reason": "CCI(27) 拐头 + 三根 K 线形态，单仓，SL 20/TP 50 点 + 移动止损；马丁只改手数",
+  "func": "X21511"
+ },
+ {
+  "id": "18255",
+  "plat": "mt5",
+  "title": "RSI 和布林带",
+  "status": "测",
+  "reason": "RSI 上的布林带 + 分形挂突破止损单（RSI 越 30/70 删单），SAR 移动止损；H4（源码注释 set 文件）",
+  "func": "X18255"
+ },
+ {
+  "id": "22678",
+  "plat": "mt5",
+  "title": "ScalpWiz 9001",
+  "status": "测",
+  "reason": "布林带外 20 点后挂反向止损单（只测第一档 10 点），15 分钟过期，SL/TP 50 点 + 移动止损",
+  "func": "X22678"
+ },
+ {
+  "id": "19459",
+  "plat": "mt5",
+  "title": "布林带 RSI",
+  "status": "测",
+  "reason": "BB(140) 1.5 倍带逆势进场 + Stoch(20) 95/5 过滤，2.5 倍带平仓，多空各一单，SL/TP 200 点",
+  "func": "X19459"
+ },
+ {
+  "id": "1104",
+  "plat": "mt5",
+  "title": "ArtificialIntelligence",
+  "status": "测",
+  "reason": "AC 四点感知器（默认权重非零），每根开盘判断，85 点止损，盈利够大时反手或抬止损",
+  "func": "X1104"
+ },
+ {
+  "id": "53526",
+  "plat": "mt5",
+  "title": "SUPERMACBOT",
+  "status": "不测",
+  "reason": "OnInit 提前 return，信号模块和过滤器从未加入，EA 永远不开仓；且用标准库 Signal 模块（不在文件里）",
+  "func": null
+ },
+ {
+  "id": "13315",
+  "plat": "mt5",
+  "title": "Well Martin",
+  "status": "测",
+  "reason": "BB(84,1.8) 逆势 + ADX(40)<45 过滤，多空与上一单交替，SL 140/TP 120 点；马丁只改手数",
+  "func": "X13315"
+ },
+ {
+  "id": "22458",
+  "plat": "mt5",
+  "title": "RSI_Expert_v2.0",
+  "status": "测",
+  "reason": "RSI(21) 穿 30/70 + SMA50/200 方向，每个信号各开一笔，SL/TP 50 点（移动止损函数未被调用）",
+  "func": "X22458"
+ },
+ {
+  "id": "19546",
+  "plat": "mt5",
+  "title": "EMA 6.12",
+  "status": "测",
+  "reason": "SMA6/SMA54 开盘交叉，反向交叉平仓（不同根反手），TP 10 点 + 每根开盘移动止损 50 点",
+  "func": "X19546"
+ },
+ {
+  "id": "72527",
+  "plat": "mt5",
+  "title": "Prime Quantum AI —  借助人工智能进行交易（Anthropic Claude、OpenAI GPT、Google Gemini、DeepSeek、xAI Grok）。",
+  "status": "测",
+  "reason": "仅指标模式：ADX>25 + DI + 鳄鱼线排列，周一到周五 2–22 点，止损 100 点无止盈；新闻过滤按关",
+  "func": "X72527"
+ },
+ {
+  "id": "16918",
+  "plat": "mt5",
+  "title": "MACD Stochastic 2",
+  "status": "测",
+  "reason": "D1 MACD（含当天未完成）零下/零上拐头 + H1 Stoch 20/80，每根都开，SL/TP 50 点",
+  "func": "X16918"
+ },
+ {
+  "id": "20762",
+  "plat": "mt5",
+  "title": "马丁格尔 (Martingale)",
+  "status": "测",
+  "reason": "M6→M5：开盘价离 SMA12(加权价,右移3) 超过 5 点顺势开，单仓，SL/TP 50 点 + 每根开盘移动止损",
+  "func": "X20762"
+ },
+ {
+  "id": "23210",
+  "plat": "mt5",
+  "title": "MACD 无样品",
+  "status": "测",
+  "reason": "LWMA12 方向 + MACD 零下金叉/零上死叉反手，无止损止盈，每根开盘移动止损 25 点",
+  "func": "X23210"
+ },
+ {
+  "id": "22550",
+  "plat": "mt5",
+  "title": "三个指标",
+  "status": "测",
+  "reason": "M1→M5：开盘价、MACD 斜率、Stoch 信号线、RSI 四项同向反手，无止损止盈",
+  "func": "X22550"
+ },
+ {
+  "id": "22870",
+  "plat": "mt5",
+  "title": "Bago EA",
+  "status": "测",
+  "reason": "EMA5/12 交叉 + RSI 穿 50 + Vegas 隧道位置开仓，隧道分档止损；分批平仓按整单在第一档平",
+  "func": "X22870"
+ },
+ {
+  "id": "17386",
+  "plat": "mt5",
+  "title": "Trend_Catcher",
+  "status": "测",
+  "reason": "SAR 翻转 + EMA50/200 + EMA25 过滤，止损=到 SAR 距离(10–200 点)、TP=1×SL，反向信号平仓",
+  "func": "X17386"
+ },
+ {
+  "id": "21299",
+  "plat": "mt5",
+  "title": "自动 ADX",
+  "status": "测",
+  "reason": "ADX(14)/DI 趋势开仓、DI 反向或 ADX 转向平仓，SL/TP 50 点 + 移动止损",
+  "func": "X21299"
+ },
+ {
+  "id": "1456",
+  "plat": "mt5",
+  "title": "Exp_TMA",
+  "status": "测",
+  "reason": "Exp_TMA：H4 收盘突破 TMA(30)±30 点开仓并平反向，SL 100/TP 200 点",
+  "func": "X1456"
+ },
+ {
+  "id": "21878",
+  "plat": "mt5",
+  "title": "Gordago EA",
+  "status": "测",
+  "reason": "M3 工作周期：M12 MACD 零下拐头 + H1 Stoch 低位上升开多（对称开空），按单仓，移动止损",
+  "func": "X21878"
+ },
+ {
+  "id": "23139",
+  "plat": "mt5",
+  "title": "扁平通道",
+  "status": "测",
+  "reason": "平滑标准差连续下降判横盘，通道高低点挂突破止损单，止损止盈按通道高度，最多 5 单",
+  "func": "X23139"
+ },
+ {
+  "id": "914",
+  "plat": "mt5",
+  "title": "优化结果的实时可视化",
+  "status": "不测",
+  "reason": "和已测 1921（MetaQuotes Moving Average 样例）交易规则和默认参数相同，只多了优化帧可视化，重复",
+  "func": null
+ },
+ {
+  "id": "1640",
+  "plat": "mt5",
+  "title": "Exp_CandleTrend",
+  "status": "测",
+  "reason": "Exp_CandleTrend：H4 连续 3 根同色开仓并平反向，SL 100/TP 200 点",
+  "func": "X1640"
+ }
+]

@@ -1,0 +1,351 @@
+[
+ {
+  "plat": "mt5",
+  "id": "71467",
+  "title": "KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode",
+  "downloads": 2648,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/71467_KSQ_FVG_EA.mq5"
+  ],
+  "desc": "KSQ Fair Value Gap EA 自动交易机构 FVG 区域，内置制度检测功能，可过滤掉区间市场中的低质量设置。 策略 检测 3 条看涨和看跌 FVG 模式。在确认回撤进入区域时入场。每个 FVG 只触发一次。 REGIME 过滤器 EMA 趋势偏差、ADX 强度过滤器或两者结合。可配置更高的时间框架（M15-D1）。 SL 和 TP 均支持基于 ATR 或固定点模式，可独立设置。 手数大小 固定手数或基于风险百分比的手数--可从输入中切换。 交易管理 盈亏平衡止损、部分平仓和 ATR/点跟踪止损。 风险保护 每日和总跌幅止损开关。每个方向的最大交易上限。会话时间过滤器，尚未针对任何货币对进行优化 - 在MQL5代码库免费下载MetaTrader 5的&#x27;KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL",
+  "p3_reason": "FVG(三根K线缺口)回踩+EMA50/200与ADX趋势过滤，纯价格+内置指标，新闻标签误判",
+  "p3_rule": "新K线：前一根K线回踩到未回补的多头FVG区并收阳，且价>EMA50>EMA200、ADX>20(含H4偏向)买，空对称；SL=1.5ATR、TP=3ATR，半仓1R止盈、保本、ATR移动止损；每方向最多1单"
+ },
+ {
+  "plat": "mt5",
+  "id": "17156",
+  "title": "鳄鱼",
+  "downloads": 2582,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/17156_Alligator.mq5"
+  ],
+  "desc": "鳄鱼 - 用于 MetaTrader 5 的智能交易系统。交易基于两个指标: iAlligator (鳄鱼), iFractals (分形)。马丁格尔。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;鳄鱼&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.02.07",
+  "p3_reason": "入场由鳄鱼线张口(唇线与颚线距离)决定、可选分形过滤；默认附带10层间隔50点的1.3倍限价马丁梯子，但可用EnableMartingail=false关掉，按单仓只测鳄鱼信号",
+  "p3_rule": "鳄鱼(颚0/齿5/唇16，原参数)唇线>颚线+0.0005由否转是时买，颚>唇+0.0005时卖；单仓，SL/TP 80点+移动止损；关马丁梯子；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "21523",
+  "title": "独立交易",
+  "downloads": 2506,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/21523_Separate_trade.mq5"
+  ],
+  "desc": "将 iATR (平均真实范围，ATR) 和 iStdDev (标准偏差，StdDev) 指标与两条交叉的 iMA (移动平均线，MA) 分别配置，作为单独的买入和卖出信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;独立交易&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.08.27",
+  "p3_reason": "EMA14/65刚交叉(差<2点)且ATR、标准差低于阈值时开仓，默认最多1单，无加仓(标签误判)",
+  "p3_rule": "新K线：EMA14>EMA65且差<2点、ATR(26)<0.0016、StdDev(54)<0.0051买，反向卖；SL/TP各50点+移动止损；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "2164",
+  "title": "Exp_AltrTrend_Signal_v2_2",
+  "downloads": 2430,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/2164_altrtrend_signal_v2_2.mq5",
+   "./mql5_src/src5/2164_exp_altrtrend_signal_v2_2.mq5",
+   "./mql5_src/src5/2164_smoothalgorithms.mqh",
+   "./mql5_src/src5/2164_tradealgorithms.mqh"
+  ],
+  "desc": "一款使用 AltrTrend_Signal_v2_2 信号量指标的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_AltrTrend_Signal_v2_2&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.06.13",
+  "p3_reason": "AltrTrend_Signal_v2_2 指标(源码在 files)箭头信号开仓，单品种",
+  "p3_rule": "H1：指标出现买入箭头做多(平空)、卖出箭头做空(平多)；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "20886",
+  "title": "两条均线一条 RSI",
+  "downloads": 2370,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20886_Two_MA_one_RSI.mq5"
+  ],
+  "desc": "两条 iMA (移动均线, MA) 指标和一条 iRSI (相对强度指数, RSI)。 交易信号公式有许多设置和优化。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;两条均线一条 RSI&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25",
+  "p3_reason": "双均线交叉+RSI 过滤，可设最大持仓",
+  "p3_rule": "默认：快MA(10,shift3)上穿慢MA 且 RSI 高于上阈→买，下穿且低于下阈→卖；可平反向；SL/TP、追踪、可选总利润平仓；新K线；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "18222",
+  "title": "Breakthrough_BB",
+  "downloads": 2241,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/18222_Breakthrough_BB.mq5"
+  ],
+  "desc": "基于布林带和移动平均信号的EA交易。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Breakthrough_BB&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.02.27",
+  "p3_reason": "布林带突破+均线斜率开仓，回到中轨平仓，单仓，无加仓(标签误判)",
+  "p3_rule": "新K线：收盘(1)上破BB(28,1.6)上轨且4根前在上轨下、MA9(1)>MA9(4)买；空对称；收盘回到中轨另一侧平仓；无SL/TP；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "77691",
+  "title": "Gold Breakout EA for XAUUSD H4 &#x2B;90 Percent in a 2020 to 2026 Backtest",
+  "downloads": 2207,
+  "cat": "新闻",
+  "files": [
+   "./mql5_src/src5/77691_GoldBreakoutEA.mq5"
+  ],
+  "desc": "一款适用于黄金的“乌龟”式突破型EA。当H4K线在上升趋势中收盘价高于20根K线的高点时买入，止损设为2个ATR，目标价设为2R。 在XAUUSD上进行了2020年1月至2026年9月的回测：以10,000为本金、1%风险率，盈利9,029.72；盈利系数1.77；最大回撤11.38%；7年中6年盈利。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Gold Breakout EA for XAUUSD H4 &#x2B;90 Percent in a 2020 to 2026 Backtest&#x27; (&#x27;RanaAli878&#x27;)EA, 2026.10.26",
+  "p3_reason": "20根唐奇安通道突破+EMA200趋势过滤，单仓，新闻标签误判",
+  "p3_rule": "XAUUSD H4：收盘突破前20根最高(且前一根未突破)且收盘>EMA200买，跌破最低且<EMA200卖；SL=2ATR，ATR移动或N根高低点出场，周五截止平仓"
+ },
+ {
+  "plat": "mt5",
+  "id": "19469",
+  "title": "GreenTrade",
+  "downloads": 2184,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/19469_GreenTrade.mq5"
+  ],
+  "desc": "智能交易系统基于 iMA 和 iRSI 信号进行交易。比较四根柱线的 iMA 值。这些柱线的索引可以优化。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;GreenTrade&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.01.29",
+  "p3_reason": "均线连续上升+RSI 过滤，同向信号重复开仓",
+  "p3_rule": "新K线：MA67 连续4个点递增 且 RSI(57)>买入阈值→买；递减且 RSI<卖出阈值→卖；SL/TP、追踪；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "17489",
+  "title": "MQL5 向导 MA RSI",
+  "downloads": 2127,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/17489_MQL5_Wizard_MA_RSI.mq5"
+  ],
+  "desc": "&quot;MQL5 向导 MA RSI&quot; 智能交易系统使用 MQL5 向导生成, 基于趋势均线指标和 RSI (相对强度指数) 振荡器的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MQL5 向导 MA RSI&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.03.23",
+  "p3_reason": "MQL5向导EA：内置MA+RSI信号加权投票，固定手数，无马丁网格(标签误判)",
+  "p3_rule": "向导CSignalMA+CSignalRSI加权得分>=55开仓、>=100平仓，SL50点及TP按参数；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "22884",
+  "title": "LBS",
+  "downloads": 2050,
+  "cat": "不下单(工具/面板)",
+  "files": [
+   "./mql5_src/src5/22884_LBS.mq5"
+  ],
+  "desc": "操作止损挂单。这个EA交易使用了iATR (平均真实范围, ATR) 指标 - 在MQL5代码库免费下载MetaTrader 5的&#x27;LBS&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04",
+  "p3_reason": "归为工具是误判：按时间挂突破单",
+  "p3_rule": "10/11/12点无持仓时，在最近两根K线最高点挂BuyStop、最低点挂SellStop，SL 50点+追踪，成交后删除另一张"
+ },
+ {
+  "plat": "mt5",
+  "id": "19940",
+  "title": "SAR RSI MTS",
+  "downloads": 2031,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/19940_SAR_RSI_MTS.mq5"
+  ],
+  "desc": "基于两个指标的交易系统: iSAR (抛物线 SAR) 和 iRSI (相对强弱指数, RSI). 根据可用保证金的风险百分比计算手数。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SAR RSI MTS&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.03.16",
+  "p3_reason": "SAR+RSI 趋势信号，同向最多6张",
+  "p3_rule": "新K线：SAR 在收盘下方且上升、RSI>50 且上升→买；对称卖；SL10/TP40点，追踪；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "20752",
+  "title": "波带 2",
+  "downloads": 1982,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20752_Bands_2.mq5"
+  ],
+  "desc": "一套基于指标 iBands (布林带，BB) 的交易系统。 在指定的时间间隔 (从 XX 点钟到 Y 点钟) 放置 Buy Stop 和 Sell Stop。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;波带 2&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25",
+  "p3_reason": "布林带突破挂单（时段内在上轨/下轨外挂 buy stop/sell stop，3 档按 15 点递进，属顺势突破分批而非逆势网格）",
+  "p3_rule": "当前周期新柱，4-18 点且收盘在 BB(15,2) 内：在上轨、上轨+15、+30 点挂 Buy Stop，下轨对称挂 Sell Stop，到 HourEnd 过期；SL 在另一侧轨道(或 EMA15)，TP 21/34/55 点，跟踪 15 点；按单仓测只取第一档"
+ },
+ {
+  "plat": "mt5",
+  "id": "19166",
+  "title": "HarVesteR",
+  "downloads": 1954,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/19166_HarVesteR.mq5"
+  ],
+  "desc": "本 EA 交易使用了以下指标: 移动平均汇总/分离指标，MACD; 移动平均, MA; 平均方向移动指数，ADX。它会关闭一半的获利仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;HarVesteR&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.11.16",
+  "p3_reason": "MACD+双SMA+ADX 过滤的趋势回归信号，单向单仓",
+  "p3_rule": "收盘高于 SMA50 和 SMA2(参数)、MACD>0 且近6根 MACD 曾<0（可选 ADX 过滤）→买，SL=近N根最低；对称卖；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "22595",
+  "title": "成分 EA",
+  "downloads": 1907,
+  "cat": "不下单(工具/面板)",
+  "files": [
+   "./mql5_src/src5/22595_Constituents_EA.mq5"
+  ],
+  "desc": "在指定的钟点，智能交易系统分析前一根柱线的 OHLC 并设置挂单 - 在MQL5代码库免费下载MetaTrader 5的&#x27;成分 EA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.12.23",
+  "p3_reason": "指定钟点按前N根高低挂限价/止损单的区间策略（默认SL/TP为0需另设）",
+  "p3_rule": "每天 InpStartHour(10)点：取前3根K线高低，默认在低点挂 Buy Limit、高点挂 Sell Limit（或改为突破 Stop 单），当日有效；SL/TP 参数默认0"
+ },
+ {
+  "plat": "mt5",
+  "id": "1096",
+  "title": "Exp_XMACD",
+  "downloads": 1861,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/1096_colorxmacd.mq5",
+   "./mql5_src/src5/1096_exp_xmacd.mq5",
+   "./mql5_src/src5/1096_smoothalgorithms.mqh",
+   "./mql5_src/src5/1096_tradealgorithms.mqh",
+   "./mql5_src/src5/1096_xmacd.mq5"
+  ],
+  "desc": "交易系统的入场信号由 XMACD 通用柱状线中取得。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_XMACD&#x27; (&#x27;GODZILLA&#x27;)EA, 2013.11.12",
+  "p3_reason": "XMACD源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "p3_rule": "H4：默认MACDdisposition模式，XMACD(EMA12/26，信号SMA9)主线上穿信号线开多平空，下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "20877",
+  "title": "深度缩水均线",
+  "downloads": 1842,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20877_Deep_Drawdown_MA.mq5"
+  ],
+  "desc": "EA 在快速 iMA 和缓慢 iMA (移动平均，MA) 交叉时开仓。 它具有冲抵亏损的特性。 它捕获 OnTradeTransaction 中的仓位类型。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;深度缩水均线&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25",
+  "p3_reason": "均线交叉信号；默认 InpLosses=no 时亏损单不平、改设保本止盈并继续开新单（最多5张），按 InpLosses=yes 单仓测",
+  "p3_rule": "快MA(10,shift3) 上穿慢MA→买、下穿→卖；反向交叉平仓（InpLosses=yes）；新K线；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "1253",
+  "title": "Exp_GG-RSI-CCI",
+  "downloads": 1823,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/1253_exp_gg-rsi-cci.mq5",
+   "./mql5_src/src5/1253_gg-rsi-cci.mq5",
+   "./mql5_src/src5/1253_smoothalgorithms.mqh",
+   "./mql5_src/src5/1253_tradealgorithms.mqh"
+  ],
+  "desc": "交易系统采用 GG-RSI-CCI 信号指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_GG-RSI-CCI&#x27; (&#x27;GODZILLA&#x27;)EA, 2013.11.18",
+  "p3_reason": "GG-RSI-CCI 指标(源码在 files)状态翻转开仓",
+  "p3_rule": "H4：指标状态由 2(多) 变为非 2 时做多(平空)、由 0(空) 变为非 0 时做空(平多)，可选中性状态平仓；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "20492",
+  "title": "TrueSort_1100",
+  "downloads": 1817,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20492_TrueSort_1100.mq5"
+  ],
+  "desc": "智能交易系统等待 MA (10)，MA(20)，MA (50)，MA (100) 和 MA (200) 的曲线排列为一个在另一个之上 (或者一个在另一个之下) 的时刻。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;TrueSort_1100&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.11",
+  "p3_reason": "EMA10/20/50/100/200 完全多头/空头排列 + ADX>20 开仓，排列破坏平仓",
+  "p3_rule": "当前周期新柱：ADX24>20 且本柱与上柱 EMA10>20>50>100>200 做多，完全反向排列做空；任一顺序被破坏平仓；SL50/TP150 点+跟踪"
+ },
+ {
+  "plat": "mt5",
+  "id": "22138",
+  "title": "EA Close",
+  "downloads": 1796,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/22138_EA_Close.mq5"
+  ],
+  "desc": "这个 EA 交易是基于两个振荡指标的: iCCI (商品通道指数, CCI), iStochastic (随机振荡指标) 和一个趋势 iMA (移动平均, MA) 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA Close&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08",
+  "p3_reason": "CCI±120 + Stochastic 超买超卖 + K 线与 LWMA(1) 位置开仓，反手",
+  "p3_rule": "当前周期新柱：上一根 CCI14<-120 且 Stoch(5,3,3)<30 且开盘价高于加权价 LWMA1→平空做多；CCI>120、Stoch>70、收盘低于 LWMA1→平多做空；SL35/TP75 点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1459",
+  "title": "Exp_MBKAsctrend3",
+  "downloads": 1787,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1459_exp_mbkasctrend3.mq5",
+   "./mql5_src/src5/1459_mbkasctrend3.mq5",
+   "./mql5_src/src5/1459_tradealgorithms.mqh"
+  ],
+  "desc": "此自动交易系统，在 MBKAsctrend3 信号指标，信号量原理基础上绘制。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_MBKAsctrend3&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.09",
+  "p3_reason": "MBKAsctrend3 指标(源码在 files)箭头信号开仓",
+  "p3_rule": "H4：指标出现买入箭头做多(平空)、卖出箭头做空(平多)；无新信号时按最近一次反向箭头平仓；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "2035",
+  "title": "Exp_BlauTSStochastic",
+  "downloads": 1771,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/2035_blautsstochastic.mq5",
+   "./mql5_src/src5/2035_exp_blautsstochastic.mq5",
+   "./mql5_src/src5/2035_smoothalgorithms.mqh",
+   "./mql5_src/src5/2035_tradealgorithms.mqh"
+  ],
+  "desc": "使用BlauTSStochastic振荡器的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_BlauTSStochastic&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.02.18",
+  "p3_reason": "BlauTSStochastic 振荡器(源码在 files)开仓",
+  "p3_rule": "H4：默认直方图由负翻正做多、由正翻负做空（可选拐头/云层交叉模式）；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "20208",
+  "title": "SV v.4.2.5",
+  "downloads": 1759,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20208_SV_v_4_2_5.mq5"
+  ],
+  "desc": "智能交易系统每天开仓不超过一笔。 在指定的时间开仓。 它在一个区间内搜索最高和最低价格。 使用两条 iMA (移动均线，MA) 指标的数据。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SV v.4.2.5&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.04.27",
+  "p3_reason": "每天固定时刻按区间与均线关系开一单",
+  "p3_rule": "每天19:00后，用平移6根、长27根的区间最高/最低价与SMMA14/41(中价)比较：区间整体低于慢线且低点低于快线开多，区间整体高于慢线且高点高于快线开空；SL/TP各50点+追踪；每天最多一单"
+ },
+ {
+  "plat": "mt5",
+  "id": "11213",
+  "title": "Exp_HullTrend",
+  "downloads": 1748,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/11213_exp_hulltrend.mq5",
+   "./mql5_src/src5/11213_hulltrend.mq5",
+   "./mql5_src/src5/11213_smoothalgorithms.mqh",
+   "./mql5_src/src5/11213_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_HullTrend EA 基于趋势指标 HullTrend 的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_HullTrend&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.07.14",
+  "p3_reason": "HullTrend 指标(源码在 files)两线交叉开仓",
+  "p3_rule": "H4：Hull 主线上穿信号线做多(平空)、下穿做空(平多)；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "1363",
+  "title": "Exp_CorrectedAverage",
+  "downloads": 1735,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/1363_correctedaverage.mq5",
+   "./mql5_src/src5/1363_exp_correctedaverage.mq5",
+   "./mql5_src/src5/1363_smoothalgorithms.mqh",
+   "./mql5_src/src5/1363_tradealgorithms.mqh"
+  ],
+  "desc": "突破交易系统，使用 CorrectedAverage 移动均线。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_CorrectedAverage&#x27; (&#x27;GODZILLA&#x27;)EA, 2013.11.21",
+  "p3_reason": "CorrectedAverage源码在files，内部用iMA/iStdDev（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "p3_rule": "H4：收盘价上穿修正均线(SMA12)+300点开多平空，下穿-300点开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1296",
+  "title": "Exp_ColorNonLagDotMACD",
+  "downloads": 1717,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1296_colornonlagdotmacd.mq5",
+   "./mql5_src/src5/1296_exp_colornonlagdotmacd.mq5",
+   "./mql5_src/src5/1296_nonlagdot.mq5",
+   "./mql5_src/src5/1296_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_ColorNonLagDotMACD 自动交易系统，基于 ColorNonLagDotMACD 直方图中获取的信号基础上实现 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ColorNonLagDotMACD&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.09",
+  "p3_reason": "ColorNonLagDotMACD 指标(源码在 files)开仓",
+  "p3_rule": "H4：默认 MACD 过零（可选 MACD 拐头/信号线拐头/MACD 与信号线交叉）；SL/TP 参数"
+ }
+]
