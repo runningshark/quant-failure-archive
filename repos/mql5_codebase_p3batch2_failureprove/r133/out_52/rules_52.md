@@ -1,0 +1,51 @@
+# 第 52 批规则（list_52.json，25 个：21 个测 / 4 个不测）
+
+统一做法照 GUIDE.md：只用已收盘 K 线，第 j 根收盘出信号、第 j+1 根开盘进出场；1 点 = 该周期 ATR14 ÷ PTS（H1 ÷12、H4 ÷25，括号里是换算后的 ATR 倍数），ATR 取信号那根；服务器时间 UTC+2；止损止盈、移动止损在 1 分钟线上模拟，同一分钟都碰到算止损；最长持有 30 天。手数管理（固定手数、按保证金百分比、马丁倍数）一律不管。源码用 Period() / PERIOD_CURRENT 没写周期的一律 H1。barabashkakvn / Karputov 的 MT5 移植版都有 Digits 3/5 → ×10 的 m_adjusted_point，参数本来就是 4 位点；用 _Point 的 MT5 参数（Exp_ 系列的 1000/2000、71467 的 10 points、1363 的 Level 300）÷10 换成 4 位点。
+
+shift 的对应：只在新 K 线第一笔判断的，shift 1 → 第 j 根、shift 2 → j−1。新 K 线开盘就读 shift 0 的（19940、20492、20752、71467 的 ADX/HTF EMA）按「开盘那一刻本根 H=L=C=开盘价」精确算出那一根的值（`rsi_open`、`adx_open`、`ema_open`、`bands_open`、`psar_pre`），在第 k 根开盘直接执行（engine 的 K 口径）。
+
+移动止损（`sim_x`）：kind 1 = barabashkakvn 式逐 tick：价 − 开仓 > TS+Step 且 止损 < 价 − (TS+Step) → 止损 = 价 − TS（空单对称，止损为 0 也移），先查止损止盈再用本分钟最高/最低更新；kind 2 = 源码只在新 K 线调用 Trailing()，只在每根 K 线开盘那一分钟用开盘价做同样判断；kind 3 = 不要求浮盈：价 − TS − Step > 止损 → 止损 = 价 − TS（17156）。
+
+Exp_ 系列（2164、1096、1253、1459、2035、11213、1363、1296）照 TRADEALGO.md：净额单仓，信号取 SignalBar=1（第 j 根），j+1 开盘先平后开；同向有仓不再开；StopLoss_ 1000 / TakeProfit_ 2000 points ÷10 = 100 / 200 点（H4：4 / 8 ATR；H1：8.3 / 16.7 ATR）；MM=0.1+LOT 或 MM=−0.1 都是固定手数；预热按 EA 的 min_rates_total。箭头型 EA 本根没有箭头时往前找最近一个箭头、按其方向平反向仓（`arrow_close`）。
+
+同向重复开仓（源码每根满足条件就再开一张、只受最大持仓数限制）按 GUIDE 一律单仓；对冲账户里多空各自独立计数的（17156、20886）多空各一本账；不查同向持仓、每个信号自带止损止盈的（22138、20752）每个信号各一笔（overlap）。
+
+## 自定义指标（都翻在 funcs_52.py 里）
+- `altrtrend`（2164 AltrTrend_Signal_v2_2.mq5）：SSP = ceil(150 / ADX14(前一根))（MT5 ADX 口径），窗口 = 含本根往前 SSP 根；Res = (窗口最高 − 最低) × 30%；收盘 < 最低 + Res → trend = −1，收盘 > 最高 − Res → +1，否则沿用上一根的 trend；trend 由 −1 变 +1 且收盘 > 最高 − Res 那根标买箭头，反之卖箭头。源码的 trend 是 OnCalculate 里的局部变量，增量计算时第一根没有初始化；这里按全量一次计算（沿用上一根），这是唯一的近似。
+- `xmacd`（1096 XMACD.mq5，EA 传 EMA12/EMA26/信号 SMA9、Phase 100、收盘）：MACD = SM.xma(EMA,12) − SM.xma(EMA,26)（begin 0），信号线 = SM.xma(SMA, 9)(MACD)，begin = max(GetStartBars) = 0。
+- `gg_rsi_cci`（1253 GG-RSI-CCI.mq5）：RSI(8)、CCI(8) 都用收盘价（MT5 iCCI 用 Applied_Price=CLOSE，不是典型价），各做 SMMA14、SMMA20（series 模式 MaxBar = rates_total − 9 → 正序 begin = 8）。RSI 快 > 慢 且 CCI 快 > 慢 → 颜色 2；都 < → 0；否则 1。
+- `mbkasctrend3`（1459 MBKAsctrend3.mq5）：WPR9/33/77（MT5，+100 变成 0..100）按 1:3:1 加权；加权 > 70 且 WPR77 ≥ 55 → trend +1；加权 < 30 且 WPR77 ≤ 45 → −1；否则 0。oldtrend 只在 trend ≠ 0 时更新；oldtrend ≠ 0 且 trend 由 −1 变 +1 → 买箭头，反之卖箭头。
+- `blau_ts_stoch`（2035 BlauTSStochastic.mq5，EMA、5/20/5/3/3、Phase 15、收盘）：Stoch = 收盘 − 5 根最低，Range = 5 根最高 − 最低，各做三级 EMA（20 → 5 → 3，begin 5/5/5），直方图 = 200·xxxStoch/xxxRange − 100。（信号线源码用 XLength3 而不是 XLength4，都等于 3，本 EA 默认模式不用信号线。）
+- `hulltrend`（11213 HullTrend.mq5，LWMA、20、收盘）：hma = 2·LWMA10 − LWMA20；信号线 = LWMA4(hma)，begin = GetStartBars(LWMA,20) = 20。
+- `corrected_average`（1363 CorrectedAverage.mq5，SMA12、收盘）：起点（第 12 根）CA = SMA12；之后 v1 = StdDev12²（MT5 iStdDev，总体）、v2 = (CA[−1] − SMA12)²，k = 0（v2 < v1 或 v2 = 0）否则 1 − v1/v2，CA = CA[−1] + k·(SMA − CA[−1])。
+- `nonlagdot` / `color_nonlagdot_macd`（1296 NonLagDot.mq5 + ColorNonLagDotMACD.mq5；SMA、收盘、Filter 0、Deviation 0）：NonLagDot(L) 对 SMA(L) 做 Len = 5L − 1 抽头加权：t 从 0 起，t < 1 时步长 1/(L−2)，之后步长 7/(4L−1)；g = 1（t ≤ 0.5）否则 1/(3πt+1)，权 = g·cos(πt)；值 = Σ 权·SMA[往前 i 根] / Σ 权。MACD = NonLagDot(12) − NonLagDot(26)；信号线 = EMA9(MACD)（CMoving_Average，begin = 6×26 = 156）。
+- MT5 内置：`rsi_mt5`、`adx_mt5`（DI 与 ADX 都是 α=2/(n+1) 的 EMA）、`wpr_mt5`、`cci_mt5`、eng 的 bands/stoch/cci/atr；SAR 用 eng.psar 同一递推（`psar_pre` 另给出「本根反转检查之前」的值，即 MT5 在新 K 线开盘那一刻读到的 shift 0 SAR）。
+
+## 各 EA
+- **X71467 KSQ Fair Value Gap EA（mt5 71467，H1）**：每根新 K 线开盘：(1) 扫描最近 200 根（第三根 i 从 k−199 到 j）：多头 FVG = 低(i) > 高(i−2) 且缺口 ≥ 10 points（2025 年 MT5 → 1 点，0.083 ATR；用第 i 根的 P 保证每次重扫结果一致），区间 [高(i−2), 低(i)]；空头对称。按中间那根时间查重，不存在就加入；列表满 50 个先删最旧的（源码每根都重扫 200 根，被挤出去的旧 FVG 会以「未回补、未交易」状态重新加入，照字面）。(2) 回补：源码只在新 K 线第一笔用「当前未收盘那根」的最低/最高判断，这一刻 最低=最高=开盘价，所以多头 FVG 在 开盘价 ≤ 区间上沿 时记为已回补（空头：开盘价 ≥ 下沿）。(3) 进场（上一根 j）：未回补、未交易的多头 FVG，低(j) 在 [下沿 − 区间高度, 上沿] 内、阳线、收盘 ≥ 下沿，且多头环境 → 开多，该 FVG 标记已交易；每个方向最多 1 张（多空可同时各一张）。多头环境（REGIME_BOTH）：H4 EMA50/EMA200 取 shift 0（未收盘的 H4 用当前价——本根 H1 开盘价——更新一次），开盘价 > EMA50 > EMA200；且 H1 ADX14（MT5 口径，shift 0 = 开盘那一刻 H=L=C=开盘价）≥ 20 且 +DI > −DI。空头对称。止损 1.5 ATR14、止盈 3 ATR14（ATR 取 j），以实际开盘价为基准。持仓管理只在每根新 K 线开盘用开盘价做：保本（价 ≥ 开仓 + 1 ATR 且止损 < 开仓 → 止损 = 开仓 + 5 points = 0.5 点）；中点分批平仓（价 ≥ 开仓 + 1.5 ATR(进场时)）按 GUIDE 整单在这一开盘价平；ATR 移动止损（止损 = 价 − 1 ATR(上一根)，只上移）。日/总回撤停止（按账户资金）忽略；会话过滤默认关。
+- **X17156 Alligator（mt5 17156，H1，对冲账户）**：iAlligator(13,8,8,5,5,3,SMMA,加权价 (H+L+2C)/4)。源码逐 tick 读：颚 index 0、齿 index 5、唇 index 16（index 是画线位置，含右移），在第 k 根时分别 = SMMA13(k−8)、SMMA8(k−10)、SMMA5(k−19)，全是已收盘数据，每根 K 线内不变，所以等价于第 j 根收盘判断、j+1 开盘执行。状态 current_buy（初值 1）：唇 > 颚 + 0.0005 → 1；唇 + 0.0001 < 齿 → 0（后者覆盖）；current_sell：颚 > 唇 + 0.0005 → 1；颚 + 0.0001 < 齿 → 0。0.0005/0.0001 是外汇绝对价差，换成 5 点 / 1 点（0.42 / 0.083 ATR）。current 由 0 变 1 的那一根、且没有同向持仓 → 开仓（多空各一本账，可同时一多一空）。止损 80 点（6.7 ATR）；EnableMartingail 默认 true 时还挂 10 层 1.3 倍限价单并把止盈改成 80/1.3 点——按 GUIDE 关掉马丁梯子，关掉后止盈回到 InpTP = 80 点（6.7 ATR）。移动止损逐 tick、不要求浮盈：价 − 80 点 − 10 点 > 止损 → 止损 = 价 − 80 点（kind 3）。分形过滤、鳄鱼平仓默认关。
+- **X21523 Separate trade（mt5 21523，H1）**：新 K 线，shift 1：EMA14 > EMA65、ATR26 < 0.0016、StdDev54(SMA,收盘) < 0.0051 → 买；EMA14 < EMA65 且同样两个过滤 → 卖。0.0016 / 0.0051 是外汇绝对值，换成 16 点 / 51 点（ATR26 < 1.33×ATR14、StdDev < 4.25 ATR14）。「两条均线差 < 2 点」源码写成和输入值 2（价格单位，不是点）比较，外汇上恒成立，照字面视为恒真。源码允许持仓总数 ≤ 1 时再开（最多 2 张），按单仓。止损止盈各 50 点（4.2 ATR），移动止损 TS 5（0.42 ATR）/ Step 5 逐 tick（kind 1）。
+- **X2164 Exp_AltrTrend_Signal_v2_2（mt5 2164，H1：InpInd_Timeframe 默认 H1）**：指标见上。第 j 根买箭头 → 开多、平空；卖箭头 → 开空、平多；本根没箭头往前找最近一个箭头平反向仓。止损 100 点（8.3 ATR）、止盈 200 点（16.7 ATR）。
+- **X20886 Two MA one RSI（mt5 20886，H1，对冲账户）**：快线 SMA10 右移 3（第 j 根取 SMA10(j−3)），慢线 SMA20（源码 OnInit 里把慢线周期改成 2×快线 = 20，RSI 周期改成快线 = 10）。新 K 线，shift 1/2：快线由下穿上（j−1 快 < 慢，j 快 > 慢）且 RSI10(j) > 70 → 买；由上穿下且 RSI < 30 → 卖（MoreLess 开关默认值的组合就是这样）。每个方向最多 10 张，按 GUIDE 多空各自单仓。CloseOpposite 默认关。止损 50 点（4.2 ATR）、止盈 150 点（12.5 ATR），移动止损 TS 15（1.25 ATR）/ Step 5 逐 tick。「总浮盈 ≥ 100（账户货币）全部平仓」和账户资金/手数有关，忽略——见文末待核对。
+- **X18222 Breakthrough_BB（mt5 18222，H1）**：新 K 线：BB(28, 1.6, 收盘)、SMA9 取 shift 1。有持仓时：多单 收盘(j) < 中轨(j) → 平，空单 收盘 > 中轨 → 平，平仓后本根直接 return（不在同一根反手，rev=False）。空仓：收盘(j−3) < 上轨(j) 且 收盘(j) > 上轨(j) 且 SMA9(j) > SMA9(j−3) → 买；对称卖。无止损止盈。
+- **X77691 Gold Breakout EA（mt5 77691，H4：标题写 XAUUSD H4）**：新 K 线：收盘(j) > 前 20 根（j−20..j−1）最高 且 收盘(j−1) ≤ 再前 20 根（j−21..j−2）最高、且 收盘(j) ≥ EMA200(j) → 买。InpAllowShort 默认 false，只做多。止损 = 2×ATR20(j)，止盈 = 2R = 4×ATR20（默认 EXIT_FIXED，不移动）。单仓。交易时段检查（收盘前 15 分钟不开）对 24 小时市场无影响；周五平仓默认关。
+- **X19469 GreenTrade（mt5 19469，H1）**：SMMA67(中价) 取 shift 1、2、4、7（j、j−1、j−3、j−6）严格递增 且 RSI57(j) > 60 → 买；严格递减 且 RSI < 36 → 卖。源码最多 8 张同向重复开，按单仓。止损止盈各 300 点（25 ATR），移动止损 TS 12（1 ATR）/ Step 5，只在新 K 线开盘调用（kind 2）。
+- **X22884 LBS（mt5 22884，H1）**：服务器 10、11、12 点那根新 K 线开盘、没有持仓时，挂一对止损单：Buy Stop = max(高(j), 开盘价)，若离开盘价不足 10 点（freeze level 最小 10 点）则 = 开盘价 + 10 点（0.83 ATR）；Sell Stop = 低(j)（若低(j) > 开盘价则用开盘价——源码这里误写成 rates[0].high，开盘那一刻也等于开盘价），离开盘价不足 10 点则 = 开盘价 − 10 点。止损 = 挂单价 ∓ 50 点（4.2 ATR），无止盈，当天（服务器日）有效。旧挂单不删，所以 11、12 点会再叠加新的一对；任何一张成交 → 删掉全部挂单。成交在 1 分钟线上判断（同一分钟多空都碰到取离开盘价近的；跳空按开盘价成交），成交那一分钟只认止损。移动止损 TS 5（0.42 ATR）/ Step 15（1.25 ATR）逐 tick。
+- **X19940 SAR RSI MTS（mt5 19940，H1）**：新 K 线第一笔读 shift 0：SAR(0.05, 0.5) 当前值 = 本根开盘那一刻（只用到上一根及以前，未做本根反转检查），上一根 SAR、RSI14 的 shift 0 = 收盘价换成开盘价算的 RSI。SAR(j) < 开盘价 且 SAR(j) < SAR(当前) 且 RSI(当前) > 50 且 RSI(当前) > RSI(j) → 买；对称卖。源码总持仓 < 6 张就开，按单仓。止损 10 点（0.83 ATR）、止盈 40 点（3.3 ATR），移动止损 TS 15 / Step 5 只在新 K 线开盘（kind 2）。SAR 用 eng.psar 同一递推（MT4/MT5 起点处可能有差）。
+- **X20752 Bands 2（mt5 20752，H1，只测第一档）**：每根新 K 线开盘先删掉所有挂单；服务器 4–17 点、开盘价在 BB(15, 2.0) 的 shift 0（开盘那一刻：收盘换成开盘价）上下轨之间 → 在上轨挂 Buy Stop、下轨挂 Sell Stop（源码每边 3 档、间隔 15 点，按 GUIDE 只测第一档）。止损类型默认 sl_ma，源码里 sl_ma 实际用布林带：多单止损 = 下轨、空单止损 = 上轨；止盈 21 点（1.75 ATR）。挂单只在本根内有效（下一根开盘删除）；成交后删掉其余挂单。源码不查持仓（对冲账户），每次成交独立一笔（overlap）。成交在 1 分钟线上判断，同一分钟两边都碰到取离开盘价近的，成交那一分钟只认止损；移动止损 TS 15 / Step 5 逐 tick。
+- **X19166 HarVesteR（mt5 19166，H1）**：ADX 过滤默认关，源码这时 adx 留 0，然后 `adxbuy = adx > 60`（恒假）、`adxsell = adx < 60`（恒真）——照字面只会做空。卖：收盘(j) − 10 点 < SMA50(j) 且 < SMA100(j)、MACD(12,24) 主线(j) < 0 且近 6 根（j−5..j）主线最大值 > 0、收盘(j) > SMA100(j)（oksell）、没有空单 → 开空，止损 = 近 6 根（j−5..j）最高价，无止盈。分批平仓：收盘(第 q 根) < 开仓价 − 2×(止损 − 开仓价) → 下一根开盘平一半并把止损移到保本，按 GUIDE 整单在这里平。
+- **X1096 Exp_XMACD（mt5 1096，H4）**：Mode 默认 MACDdisposition：MACD(j) > 信号线(j) → 平空，且 MACD(j−1) ≤ 信号线(j−1) → 开多；对称。止损 100 点（4 ATR）、止盈 200 点（8 ATR）。
+- **X1253 Exp_GG-RSI-CCI（mt5 1253，H4）**：颜色(j) = 2 → 平空，且颜色(j−1) ≠ 2 → 开多；= 0 → 平多，且 (j−1) ≠ 0 → 开空；= 1 且 SignalMode 默认 MODE_FLAT → 多空都平。止损 100 / 止盈 200 点。
+- **X20492 TrueSort_1100（mt5 20492，H1）**：新 K 线第一笔读 shift 0 和 1：EMA10/20/50/100/200 的 shift 0 = 收盘换成本根开盘价算一次（`ema_open`），ADX24 的 shift 0 也按开盘那一刻算。ADX > 20 且 shift 0、shift 1 都是 EMA10 > 20 > 50 > 100 > 200 → 开多；完全反向 → 开空；shift 0 的顺序任一处被打破 → 平多（对称平空）。源码先开后平，满足开仓时反向仓也一定满足平仓，等于反手。源码每根都会再加一张，按单仓。止损 50 点（4.2 ATR）、止盈 150 点（12.5 ATR），移动止损 TS 5 / Step 1 只在新 K 线开盘（kind 2）。
+- **X22138 EA Close（mt5 22138，H1）**：新 K 线、shift 1：CCI14(典型价) < −120 且 Stoch(5,3,3) 主线 < 30 且 开盘(j) > LWMA1(加权价)(j)（= (H+L+2C)/4）→ 平空、开多；CCI > 120 且 主线 > 70 且 收盘(j) < 加权价(j) → 平多、开空。不查同向持仓（对冲账户），每个信号各一笔（overlap），各自止损 35 点（2.9 ATR）、止盈 75 点（6.25 ATR）。
+- **X1459 Exp_MBKAsctrend3（mt5 1459，H4）**：箭头型：买箭头 → 开多平空；卖箭头 → 开空平多；没箭头往前找最近的箭头平反向仓。止损 100 / 止盈 200 点。
+- **X2035 Exp_BlauTSStochastic（mt5 2035，H4）**：Mode 默认 twist（p3 写的 breakdown 不对）：直方图(j) > (j−1) → 平空，且 (j−1) < (j−2) → 开多；对称。止损 100 / 止盈 200 点。
+- **X11213 Exp_HullTrend（mt5 11213，H4）**：hma(j) > 信号线(j) → 平空，且 hma(j−1) ≤ 信号线(j−1) → 开多；对称。止损 100 / 止盈 200 点。
+- **X1363 Exp_CorrectedAverage（mt5 1363，H4）**：Level 300 points ÷10 = 30 点（1.2 ATR）。收盘(j) > CA(j) + 30 点 → 平空，且 收盘(j−1) ≤ CA(j−1) + 30 点 → 开多；收盘 < CA − 30 点 → 平多，且前一根 ≥ CA − 30 点 → 开空。止损 100 / 止盈 200 点。
+- **X1296 Exp_ColorNonLagDotMACD（mt5 1296，H4）**：Mode 默认 MACDdisposition：MACD(j) > 信号线(j) → 平空，且 (j−1) MACD ≤ 信号线 → 开多；对称。预热 336 根 H4（EA 的 min_rates_total）。止损 100 / 止盈 200 点。
+
+## 不测
+- 17489 MQL5 Wizard MA RSI：标准库 SignalMA.mqh / SignalRSI.mqh 不在文件里（GUIDE：终端自带的 Signal*.mqh 不测）。
+- 22595 Constituents EA：默认止损止盈都是 0，挂单成交后永不平仓（只能靠 30 天上限），每天还会再挂新单叠加持仓；另外源码用 3×点差当 freeze/stop level，点差为 0 时直接 return、一张也不挂。默认参数下不是可测的策略。
+- 20877 Deep Drawdown MA：默认 InpLosses=no 是「亏损单不平、改设保本止盈、继续开新单到 5 张」的摊平机制（策略核心）；改成 yes 后，源码空单的平仓条件写成和多单一样的 快 < 慢，空单开出后下一根就被平掉再开、多头阶段则一直拿着空单，等于几乎一直持空，没有有效信号。
+- 20208 SV v.4.2.5：「每天只交易一次」的判断写成 deal_type==BUY && deal_type==SELL（恒假），19:00 以后条件成立时每个 tick 都开一张新仓，直到按可用保证金 5% 算的手数小于最小手数为止——这是按保证金堆仓，既不能按单仓也不能按「每个信号一笔」近似；按原意（每天一单）修需要改源码，GUIDE 只允许在字面完全没交易时才修。

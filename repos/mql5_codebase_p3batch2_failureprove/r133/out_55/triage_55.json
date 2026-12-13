@@ -1,0 +1,202 @@
+[
+ {
+  "id": "22693",
+  "plat": "mt5",
+  "title": "Peceptron_Mult",
+  "status": "测",
+  "reason": "感知器权重是输入、默认 0/−80/−40/−60 不全为 0：AC 第 7/14/21 根加权和定方向，无仓开，SL40/TP95",
+  "func": "X22693"
+ },
+ {
+  "id": "1150",
+  "plat": "mt5",
+  "title": "T3MA(MTC)",
+  "status": "测",
+  "reason": "T3MA-ALARM（EMA19 的 EMA19）转向箭头开仓、反向箭头平仓，TP 30 点无止损",
+  "func": "X1150"
+ },
+ {
+  "id": "21976",
+  "plat": "mt5",
+  "title": "基础 CCI RSI",
+  "status": "测",
+  "reason": "RSI15 与 CCI12 连续两根超阈值顺势开仓，每信号独立一笔（对冲写法），SL125/TP60+移动止损",
+  "func": "X21976"
+ },
+ {
+  "id": "20680",
+  "plat": "mt5",
+  "title": "AlliHeik",
+  "status": "测",
+  "reason": "Heiken ashi 平滑振荡器（同 16764 的指标，EA 规则不同）val 过零开仓，SL/TP 50",
+  "func": "X20680"
+ },
+ {
+  "id": "18645",
+  "plat": "mt5",
+  "title": "Nevalyashka_BreakdownLevel",
+  "status": "测",
+  "reason": "08:00–09:59（H1 图）区间突破，止损后反手（加倍手数忽略）直到盈利，1 分钟线模拟",
+  "func": "X18645"
+ },
+ {
+  "id": "22662",
+  "plat": "mt5",
+  "title": "RSI RFTL EA",
+  "status": "测",
+  "reason": "RSI30 高低点趋势线突破 + RFTL 过滤（静态数组不清零照字面），RSI>70/<30 平仓",
+  "func": "X22662"
+ },
+ {
+  "id": "19781",
+  "plat": "mt5",
+  "title": "VR---ZVER v.2",
+  "status": "测",
+  "reason": "三 EMA + Stoch + RSI 共振，SL33/TP70、20 点保本、15 点移动止损；锁仓挂单按关掉测",
+  "func": "X19781"
+ },
+ {
+  "id": "1070",
+  "plat": "mt5",
+  "title": "Exp_BBands_Stop",
+  "status": "测",
+  "reason": "BBands_Stop_v1 趋势翻转开仓、反向趋势平仓（H4，100/200 点）",
+  "func": "X1070"
+ },
+ {
+  "id": "16886",
+  "plat": "mt5",
+  "title": "DoubleUp 建仓和平仓",
+  "status": "测",
+  "reason": "CCI8>230 且 MACD>2.3 点逆势卖（反之买），反向信号平仓；浮盈平仓代码因 bug 不执行，手数翻倍忽略",
+  "func": "X16886"
+ },
+ {
+  "id": "17390",
+  "plat": "mt5",
+  "title": "BollTrade",
+  "status": "测",
+  "reason": "布林(4,2,开盘价) 外 3 点逆势进，TP3/SL20（M30，tick 级改收盘判断）",
+  "func": "X17390"
+ },
+ {
+  "id": "50198",
+  "plat": "mt5",
+  "title": "Beginner Programming: Moving Average Crossover with and without Martingale functionality",
+  "status": "测",
+  "reason": "收盘穿 SMA50 开仓，SL/TP 15 点；测无马丁的 MovingAverage.mq5",
+  "func": "X50198"
+ },
+ {
+  "id": "21124",
+  "plat": "mt5",
+  "title": "区域 MACD",
+  "status": "测",
+  "reason": "60 根 MACD 正负面积比较定方向，每根新 K 线开一单（overlap），SL100/TP150+移动止损",
+  "func": "X21124"
+ },
+ {
+  "id": "1209",
+  "plat": "mt5",
+  "title": "Exp_Kolier_SuperTrend",
+  "status": "测",
+  "reason": "Kolier SuperTrend 翻转开仓、趋势线反向平仓（H4，100/200 点）",
+  "func": "X1209"
+ },
+ {
+  "id": "1443",
+  "plat": "mt5",
+  "title": "Exp_Beginner",
+  "status": "测",
+  "reason": "Beginner 箭头开仓、最近箭头方向平反向仓（H4，100/200 点）",
+  "func": "X1443"
+ },
+ {
+  "id": "11418",
+  "plat": "mt5",
+  "title": "Exp_KaufWMAcross",
+  "status": "测",
+  "reason": "AMA(9,2,30) 与 LWMA13 交叉箭头（买在 AMA 下穿）开仓（H6，100/200 点）",
+  "func": "X11418"
+ },
+ {
+  "id": "1190",
+  "plat": "mt5",
+  "title": "Exp_Candles_XSmoothed",
+  "status": "测",
+  "reason": "收盘突破 LWMA30 平滑 K 线高低 ±3 点开仓，最近突破方向平反向仓（H4）；和 15188 规则不同",
+  "func": "X1190"
+ },
+ {
+  "id": "21629",
+  "plat": "mt5",
+  "title": "Sidus",
+  "status": "测",
+  "reason": "源码括号错误字面 0 笔，按原意：RSI 穿 50 + 鳄鱼三线同向，SL=前根高低±3 点，TP75+移动止损",
+  "func": "X21629"
+ },
+ {
+  "id": "19578",
+  "plat": "mt5",
+  "title": "ma-shift Puria method",
+  "status": "测",
+  "reason": "EMA14/80 + MACD(11,102) 过零，多空各一单，SL45/TP75+移动止损（阈值单位 bug 按外汇字面）",
+  "func": "X19578"
+ },
+ {
+  "id": "1290",
+  "plat": "mt5",
+  "title": "Exp_3XMA_Ishimoku",
+  "status": "测",
+  "reason": "XMA1 穿越 XMA2/XMA3 云带开仓、回到另一侧平仓（H4，100/200 点）",
+  "func": "X1290"
+ },
+ {
+  "id": "1317",
+  "plat": "mt5",
+  "title": "Exp_MovingAverage_FN",
+  "status": "测",
+  "reason": "MovingAverage_FN（N44 FIR + JJMA12）转向开仓（H4，100/200 点）",
+  "func": "X1317"
+ },
+ {
+  "id": "22906",
+  "plat": "mt5",
+  "title": "GlamTrader",
+  "status": "测",
+  "reason": "LWMA14(右移1) vs 收盘 + Laguerre + AO 方向，无仓开，SL/TP 50 + 新 K 线移动止损",
+  "func": "X22906"
+ },
+ {
+  "id": "19541",
+  "plat": "mt5",
+  "title": "VR---ZVER",
+  "status": "测",
+  "reason": "VR---ZVER 旧版：同 19781 信号和保本，但无移动止损（默认参数不同，照测）；锁仓按关掉",
+  "func": "X19541"
+ },
+ {
+  "id": "1641",
+  "plat": "mt5",
+  "title": "Exp_FigurelliSeries",
+  "status": "测",
+  "reason": "FigurelliSeries（36 条 EMA 多空计数）每天 08:00 按符号开仓，反号或 23:59 平仓（M30）",
+  "func": "X1641"
+ },
+ {
+  "id": "22914",
+  "plat": "mt5",
+  "title": "Contrarian trade MA",
+  "status": "测",
+  "reason": "周一按上周 W1 LWMA7 与本周开盘价比较开仓，SL300 点，持仓满 7 天平仓",
+  "func": "X22914"
+ },
+ {
+  "id": "22314",
+  "plat": "mt5",
+  "title": "Little EA",
+  "status": "不测",
+  "reason": "同向最多叠加 15 单、无止损止盈，只在满 15 单时反向信号才平，核心是加仓/多空累积，压成单仓没有出场规则",
+  "func": null
+ }
+]

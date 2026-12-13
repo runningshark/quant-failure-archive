@@ -1,0 +1,242 @@
+[
+ {
+  "id": "1066",
+  "plat": "mt5",
+  "title": "Exp_AroonSignal",
+  "status": "测",
+  "reason": "AroonSignal(9) 箭头（最高价在当根且最低价在 8 根前、上一趋势为空 → 买箭头），反向箭头/最近箭头平仓，H4，SL100/TP200 点",
+  "func": "X1066"
+ },
+ {
+  "id": "21196",
+  "plat": "mt5",
+  "title": "Alexav D1 Profit GBPUSD",
+  "status": "测",
+  "reason": "D1：开在 EMA6(高) 下收在其上 + RSI10 在 60–80 + MACD(5,21) 条件买，空对称；SL 1.6ATR28，四单分批止盈按第一档 1ATR 整单；对冲每信号一笔",
+  "func": "X21196"
+ },
+ {
+  "id": "1596",
+  "plat": "mt5",
+  "title": "Exp_TrendContinuation",
+  "status": "测",
+  "reason": "TrendContinuation（环形 20 根涨跌累计，T3 平滑；源码把 XMethod=7 误当长度）两线交叉，H4",
+  "func": "X1596"
+ },
+ {
+  "id": "1095",
+  "plat": "mt5",
+  "title": "Exp_BinaryWave",
+  "status": "测",
+  "reason": "BinaryWave 7 指标投票 JJMA 平滑，穿 0 开仓（breakdown），H4",
+  "func": "X1095"
+ },
+ {
+  "id": "2158",
+  "plat": "mt5",
+  "title": "Exp_RSIOMA_V2",
+  "status": "测",
+  "reason": "RSIOMA_V2（EMA14 动量的 RSI）上穿 60 买、下穿 40 卖（breakdown），H4",
+  "func": "X2158"
+ },
+ {
+  "id": "21937",
+  "plat": "mt5",
+  "title": "ssb5_123",
+  "status": "测",
+  "reason": "H1 新 K 线开盘：开盘价、AO、MACD/OsMA(开盘价)、SMMA45、随机(25,12,56) 九个条件全多买、全空卖，反向全一致平仓反手，无止损止盈",
+  "func": "X21937"
+ },
+ {
+  "id": "20844",
+  "plat": "mt5",
+  "title": "Binario",
+  "status": "测",
+  "reason": "SMA144(高/低) 通道内时在上轨+25 点挂买入止损、下轨−25 点挂卖出止损，一侧成交删另一侧；TP50 点、移动止损 15/5 点；对冲",
+  "func": "X20844"
+ },
+ {
+  "id": "1426",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffTrendCycle",
+  "status": "测",
+  "reason": "ColorSchaffTrendCycle(EMA23/50, Cycle 10) 颜色：7 且前一根 ≥6 开多，<2 且前一根 ≥2 开空，H4",
+  "func": "X1426"
+ },
+ {
+  "id": "1384",
+  "plat": "mt5",
+  "title": "Exp_ColorXADX",
+  "status": "测",
+  "reason": "ColorXADX（T3 平滑 DI/ADX）+DI 上穿 −DI 且 ADX>30 买，反之卖，H4",
+  "func": "X1384"
+ },
+ {
+  "id": "2274",
+  "plat": "mt5",
+  "title": "Exp_XD-RangeSwitch",
+  "status": "测",
+  "reason": "XD-RangeSwitch(4) 区间突破线起点，默认 FalshDirect 逆向开仓，H4",
+  "func": "X2274"
+ },
+ {
+  "id": "1338",
+  "plat": "mt5",
+  "title": "Exp_ColorStochNR",
+  "status": "测",
+  "reason": "ColorStochNR(5,3,3) 主线相对信号线的颜色（OscDisposition），H4",
+  "func": "X1338"
+ },
+ {
+  "id": "19414",
+  "plat": "mt5",
+  "title": "RSI 橡皮",
+  "status": "测",
+  "reason": "H1 RSI14>50 且价格在昨日最低+40 点以内买（<50 且在昨日最高−40 点以内卖），SL50/TP150 点、浮盈 50 点保本；每方向当天的单未平不再开",
+  "func": "X19414"
+ },
+ {
+  "id": "18164",
+  "plat": "mt5",
+  "title": "Statistics(统计)",
+  "status": "测",
+  "reason": "每根 H1 开盘平旧开新：过去 10 天同一时刻 K 线（实体≥1 点）阳线实体和 > 阴线实体和买，反之卖；SL15 点；马丁 1.618 手数忽略",
+  "func": "X18164"
+ },
+ {
+  "id": "1234",
+  "plat": "mt5",
+  "title": "Exp_VortexIndicator",
+  "status": "测",
+  "reason": "VortexIndicator(14) VI+ 与 VI− 交叉，H4",
+  "func": "X1234"
+ },
+ {
+  "id": "17641",
+  "plat": "mt5",
+  "title": "Currencyprofits_01.1",
+  "status": "测",
+  "reason": "SMA32>SMA86 时价格碰前 6 根最低开多、碰前 6 根最高平多，空对称；SL170 点；逐分钟模拟碰价（源码 iHighest/iLowest 是自写的返回价格，不是 bug）",
+  "func": "X17641"
+ },
+ {
+  "id": "1245",
+  "plat": "mt5",
+  "title": "Exp_AnchoredMomentum",
+  "status": "测",
+  "reason": "AnchoredMomentum（100·(EMA8/SMA8−1)）上穿 0.025 买；开空条件照字面为当根和前一根都 ≤−0.025，H4",
+  "func": "X1245"
+ },
+ {
+  "id": "1295",
+  "plat": "mt5",
+  "title": "Exp_AML",
+  "status": "测",
+  "reason": "ColorAML 颜色转升开多、转降开空（指标同已测 22346 的 B 部分，但 EA 不同），H4",
+  "func": "X1295"
+ },
+ {
+  "id": "1167",
+  "plat": "mt5",
+  "title": "Exp_2pbIdealXOSMA",
+  "status": "测",
+  "reason": "2pbIdealXOSMA（IdealMA 快慢差再 JJMA9）斜率转折，H4；dS² 项按 4 位点换算保持外汇量纲",
+  "func": "X1167"
+ },
+ {
+  "id": "1238",
+  "plat": "mt5",
+  "title": "Exp_UltraWPR",
+  "status": "测",
+  "reason": "UltraWPR（WPR13 的 11 条 JJMA 计数）Bulls/Bears 交叉，H4",
+  "func": "X1238"
+ },
+ {
+  "id": "18663",
+  "plat": "mt5",
+  "title": "RabbitM2",
+  "status": "测",
+  "reason": "EMA40/80(H1) 定方向，M1 WPR50 穿 −20/−80 + CCI14(H1) 过滤入场；均线反转或破 100 根高低平仓；SL/TP50 点；按 M1 收盘判断",
+  "func": "X18663"
+ },
+ {
+  "id": "18776",
+  "plat": "mt5",
+  "title": "iCCI iMA",
+  "status": "测",
+  "reason": "H1 新 K 线开盘：CCI14(典型价) 上穿/下穿其 EMA15 开仓，CCI 回落过 ±100 或反穿平仓；SL50/TP40 点；对冲每信号一笔",
+  "func": "X18776"
+ },
+ {
+  "id": "22003",
+  "plat": "mt5",
+  "title": "Breadandbutter2",
+  "status": "测",
+  "reason": "H1 新 K 线开盘：ADX14 下降且 AMA(9,2,30) 上升买并平空，ADX 上升且 AMA 下降卖并平多；SL/TP50 点；对冲每信号一笔",
+  "func": "X22003"
+ },
+ {
+  "id": "2056",
+  "plat": "mt5",
+  "title": "Exp_BlauErgodic",
+  "status": "测",
+  "reason": "BlauErgodic（EMA20/5/3 三重平滑动量比）直方图拐头（twist），H4",
+  "func": "X2056"
+ },
+ {
+  "id": "2438",
+  "plat": "mt5",
+  "title": "Exp_JBrainTrend1Stop",
+  "status": "不测",
+  "reason": "和已测 16894 重复：JBrainTrend1Stop/JMA 指标源码相同（只差注释），EA 信号规则和默认参数相同，16894 已按省略加仓的单仓测过",
+  "func": null
+ },
+ {
+  "id": "77060",
+  "plat": "mt5",
+  "title": "SessionReopenEA",
+  "status": "测",
+  "reason": "纯时间规则：服务器 01:00 开多（跳过周一），持有 2 小时，SL = 2×前 480 根 H1 平均振幅；原为黄金 CME 重开",
+  "func": "X77060"
+ },
+ {
+  "id": "16952",
+  "plat": "mt5",
+  "title": "JS-MA-Day",
+  "status": "测",
+  "reason": "D1 SMA3(中价) 连两天下降且两天开盘都在 MA 下方时买（MA 上升且开在上方卖），H1 检查；SL50/TP300、移动止损 15/5 点，服务器 23 点全平",
+  "func": "X16952"
+ },
+ {
+  "id": "2014",
+  "plat": "mt5",
+  "title": "Exp_BlauSMStochastic",
+  "status": "测",
+  "reason": "BlauSMStochastic（5 根随机动量三重 EMA）直方图拐头（twist），H4",
+  "func": "X2014"
+ },
+ {
+  "id": "16109",
+  "plat": "mt5",
+  "title": "Exp_i-SpectrAnalysis_RVI",
+  "status": "测",
+  "reason": "i-SpectrAnalysis_RVI：RVI14 主线/信号线各做 129 根 DCT 低通（每根重算），两线交叉，H4",
+  "func": "X16109"
+ },
+ {
+  "id": "78293",
+  "plat": "mt5",
+  "title": "London Breakout EA：简单且透明/London Breakout 自动交易程序：简单且透明",
+  "status": "测",
+  "reason": "伦敦突破：服务器 0–7 点区间，7–11 点 H1 收盘破区间 ±1 点开仓，SL 区间对侧（超 3×ATR 当天放弃），TP 1.5R，20 点平仓，每天一单",
+  "func": "X78293"
+ },
+ {
+  "id": "76927",
+  "plat": "mt5",
+  "title": "Session Range Desk MT5",
+  "status": "测",
+  "reason": "01:15 取前 8 根 H1 高低为区间，宽度在 D1 ATR 的 0.1–0.4 倍才有效；H1 收盘突破开仓，SL 区间对侧，TP 2R、1R 保本，23 点平仓，每天一单",
+  "func": "X76927"
+ }
+]

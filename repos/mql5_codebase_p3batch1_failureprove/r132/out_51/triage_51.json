@@ -1,0 +1,202 @@
+[
+ {
+  "id": "8366",
+  "plat": "mt4",
+  "title": "Straddle&Trail",
+  "status": "测",
+  "reason": "每天服务器 12:00–12:30 起在现价±30 点挂双向止损单，字面上挂单全天每分钟跟随价格（只在 12:28–12:30 冻结），一张成交删另一张；SL30/TP60、5 点保本+15 点移动",
+  "func": "X8366"
+ },
+ {
+  "id": "7636",
+  "plat": "mt4",
+  "title": "BollTrade",
+  "status": "测",
+  "reason": "BB(4,2,开盘价) 收盘越过上/下轨 3 点反向开仓，单仓；浮盈 3 点平、浮亏 20 点平",
+  "func": "X7636"
+ },
+ {
+  "id": "7708",
+  "plat": "mt4",
+  "title": "Currencyprofits_01.1",
+  "status": "测",
+  "reason": "EMA6>SMA12 且收盘跌到前 6 根最低买，反之卖；碰前 6 根反向极值平仓，SL50 点",
+  "func": "X7708"
+ },
+ {
+  "id": "158",
+  "plat": "mt5",
+  "title": "Multik",
+  "status": "测",
+  "reason": "单品种 SMA50 连续两段斜率同向顺势开仓、斜率反向平仓（局部数组非时间序列，按字面下标）",
+  "func": "X158"
+ },
+ {
+  "id": "23325",
+  "plat": "mt5",
+  "title": "MACD 清洁工",
+  "status": "测",
+  "reason": "H1 图上看 D1 MACD(15,33,11) 主线连续 3 根下降做多/上升做空，反向先平；SL35/TP30 点",
+  "func": "X23325"
+ },
+ {
+  "id": "19233",
+  "plat": "mt5",
+  "title": "MACD Stochastic",
+  "status": "测",
+  "reason": "MACD 零下金叉买/零上死叉卖，只在三个服务器时段内开，最多同时 5 单；SL/TP 100 点",
+  "func": "X19233"
+ },
+ {
+  "id": "193",
+  "plat": "mt5",
+  "title": "五指标感知",
+  "status": "测",
+  "reason": "调权重函数从未被调用，权重恒为 1：五个指标投票总分定方向，多空必须交替；SL100/TP40 点",
+  "func": "X193"
+ },
+ {
+  "id": "8092",
+  "plat": "mt4",
+  "title": "1H EUR_USD",
+  "status": "不测",
+  "reason": "只发提醒不下单，TP/SL/移动止损输入在代码里没被使用，出场规则需要自己编",
+  "func": null
+ },
+ {
+  "id": "155",
+  "plat": "mt5",
+  "title": "MartGreg",
+  "status": "测",
+  "reason": "双 MACD(中价) 形态：MACD1 局部低点且 MACD2 上升做多，反之做空，新 K 线空仓才开；马丁手数忽略",
+  "func": "X155"
+ },
+ {
+  "id": "1085",
+  "plat": "mt5",
+  "title": "发散交易",
+  "status": "测",
+  "reason": "SMA7−SMA88(开盘) 落在 11–79 点区间做多、负区间做空（绝对价格阈值换成点数），SL/TP 55 点",
+  "func": "X1085"
+ },
+ {
+  "id": "23288",
+  "plat": "mt5",
+  "title": "Cidomo",
+  "status": "测",
+  "reason": "H4 前 15 根高低点外 3 点挂双向止损单，当日有效，一边成交删另一边；SL/TP 50 点、H4 开盘移动止损",
+  "func": "X23288"
+ },
+ {
+  "id": "20010",
+  "plat": "mt5",
+  "title": "MACD EA",
+  "status": "测",
+  "reason": "MACD(120,260,90) 开盘看 shift2/shift4 金叉死叉开仓、反向平仓；浮盈 70 点整单平，SL80/TP500 点",
+  "func": "X20010"
+ },
+ {
+  "id": "63569",
+  "plat": "mt5",
+  "title": "Martingale Pulse EA",
+  "status": "测",
+  "reason": "默认 EMA15 收盘穿越开仓，反向只平不反手，每天服务器 23:00 强平、周末不交易；马丁和资金风控忽略",
+  "func": "X63569"
+ },
+ {
+  "id": "54612",
+  "plat": "mt5",
+  "title": "BollingerBandsEA",
+  "status": "测",
+  "reason": "按 Ver3.0：收在布林带外的阴/阳线且价在 D1 SMA100 另一侧逆势开仓，止盈当日极值，30 分钟后浮亏平，按浮盈比例移动止损",
+  "func": "X54612"
+ },
+ {
+  "id": "62732",
+  "plat": "mt5",
+  "title": "EMA_RSI_RISK-EA",
+  "status": "测",
+  "reason": "EMA12/26 交叉 + RSI 确认，01–23 点开仓，SL30/TP60、15 点保本、20 点移动；字面交叉写反导致 0 笔，按原意修",
+  "func": "X62732"
+ },
+ {
+  "id": "450",
+  "plat": "mt5",
+  "title": "Exp_TEMA",
+  "status": "测",
+  "reason": "单品种 TEMA(15) 拐点开仓（静态数组非时间序列，按字面下标，平仓方向与原意相反），SL100/TP200 点",
+  "func": "X450"
+ },
+ {
+  "id": "21495",
+  "plat": "mt5",
+  "title": "3sma",
+  "status": "测",
+  "reason": "SMA9/14/29（位移 0/1/2）间距 10 点多头/空头排列开仓、MA9 回穿 MA14 半个间距平仓；与已测 7639 参数不同",
+  "func": "X21495"
+ },
+ {
+  "id": "21733",
+  "plat": "mt5",
+  "title": "均线上下",
+  "status": "测",
+  "reason": "开盘和收盘都在上升的 EMA6(典型价) 下方 → 平空做多，反之平多做空，无止损止盈",
+  "func": "X21733"
+ },
+ {
+  "id": "17752",
+  "plat": "mt5",
+  "title": "DoubleMA Crossover EA",
+  "status": "测",
+  "reason": "SMA2>SMA5 时在现价上 45 点挂 Buy Stop（反之 Sell Stop），SL25 点，11–16 点挂单，MA 反向删单平仓",
+  "func": "X17752"
+ },
+ {
+  "id": "1424",
+  "plat": "mt5",
+  "title": "Exp_TrendEnvelopes",
+  "status": "测",
+  "reason": "H4 TrendEnvelopes 信号点开仓、趋势线反向平仓（指标已翻译），SL100/TP200 点",
+  "func": "X1424"
+ },
+ {
+  "id": "45595",
+  "plat": "mt5",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第六部分",
+  "status": "测",
+  "reason": "合集只测 BandOsMA：OsMA 回到自身布林带内定方向、穿回 SMA10 清零，方向变就平仓/反手；100 点止损按开盘移动",
+  "func": "X45595"
+ },
+ {
+  "id": "73680",
+  "plat": "mt5",
+  "title": "MSNR v5.31Plus AEU EA",
+  "status": "不测",
+  "reason": "4600 行 252 个参数，距离按黄金美元价位硬编码，同一根可多空各开多单，规则无法可靠还原",
+  "func": null
+ },
+ {
+  "id": "68934",
+  "plat": "mt5",
+  "title": "SilviosEAbest26",
+  "status": "测",
+  "reason": "照字面：iRSI 句柄当 RSI 值，只做多；收盘接近 48 根低点买，SL25/TP75，5 点保本、15 点移动止损从开仓就生效",
+  "func": "X68934"
+ },
+ {
+  "id": "2159",
+  "plat": "mt5",
+  "title": "Exp_Digital_MACD",
+  "status": "测",
+  "reason": "H4 Digital_MACD（FIR 指标已翻译）MACDtwist：主线由降转升做多、由升转降做空，反向平仓，SL100/TP200 点",
+  "func": "X2159"
+ },
+ {
+  "id": "1203",
+  "plat": "mt5",
+  "title": "Exp_MAMA",
+  "status": "测",
+  "reason": "H4 MAMA_Optim（已翻译）MAMA 上穿 FAMA 做多、下穿做空，反向平仓，SL100/TP200 点",
+  "func": "X1203"
+ }
+]

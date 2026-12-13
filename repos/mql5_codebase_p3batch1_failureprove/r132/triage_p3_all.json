@@ -1,0 +1,5753 @@
+[
+ {
+  "id": "10281",
+  "plat": "mt4",
+  "title": "Artificial Intellegence",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "单层感知器固定权重(参数x1-x4可优化)对iAC做加权，无需外部训练文件，单仓",
+  "rule": "新K线开盘时 perceptron=Σ(wi*AC[0,7,14,21])>0 买、<0 卖，SL=85点；持仓中价格离SL超2倍SL时若信号反向则反手(平旧开新)，否则移SL；图表周期(原作H1)"
+ },
+ {
+  "id": "8296",
+  "plat": "mt4",
+  "title": "Demark Lines EA",
+  "cat": "靠图上画线",
+  "status": "可测",
+  "reason": "DeMark线指标源码在files里，买卖点由指标按TD高低点自动算(非人工画线)",
+  "rule": "指标buffer2/3出买/卖点(上一根收盘K线)即开仓、反向信号平仓；多组SL30-120/移动止损；图表周期"
+ },
+ {
+  "id": "14119",
+  "plat": "mt4",
+  "title": "尾随停止可以做到一切",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "只是对已有持仓做移动止损的工具，不自己开仓(OrderSend仅测试模式演示用)",
+  "rule": ""
+ },
+ {
+  "id": "8246",
+  "plat": "mt4",
+  "title": "CashMachine | 5 min | Hidden Stop Loss &amp; Hidden Take Profit thresholds || EURUSD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "DeMarker与随机指标同时穿越超买超卖开仓，单仓，无马丁网格",
+  "rule": "M5 EURUSD：DeMarker(14)上穿0.30且Stoch(5,3,3)上穿20买，DeMarker下穿0.70且Stoch下穿80卖；隐藏SL30/TP60点，盈利20/35/50点后分级上移止损"
+ },
+ {
+  "id": "7737",
+  "plat": "mt4",
+  "title": "EqualVolumeBars",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "生成等量/等幅K线离线图的工具，不下单且依赖tick量",
+  "rule": ""
+ },
+ {
+  "id": "7636",
+  "plat": "mt4",
+  "title": "BollTrade",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "单品种布林带突破反向，OneOrderOnly默认单仓，被误判为多品种",
+  "rule": "BB(4,2,开盘价)：Close>上轨+3点卖、<下轨-3点买；浮盈3点平仓或浮亏20点止损(硬SL/TP各+10点)；图表周期"
+ },
+ {
+  "id": "8589",
+  "plat": "mt4",
+  "title": "TicksInMySQL",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把报价写入MySQL的工具，需外部DLL，不下单",
+  "rule": ""
+ },
+ {
+  "id": "8214",
+  "plat": "mt4",
+  "title": "Polish Layer Expert Advisor System Efficient  - at a glance: &quot;PLEASE&quot;",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "多指标同时满足才开单，单仓(OrdersTotal==0)，固定TP，无加仓",
+  "rule": "价格SMA9/LWMA45与RSI(14)的SMA9/SMA45同向定趋势；多头时Stoch(5,3,3)上穿19且金叉、DeMarker上穿0.35、WPR上穿-81买，空头对称卖；TP17点、SL7777点(实际无止损)；图表周期"
+ },
+ {
+  "id": "7104",
+  "plat": "mt4",
+  "title": "操盘手交易 v 7.51 RIVOT",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "Dealers Trade系列，按Pips间距逆势加仓、手数乘1.5，整篮按盈利平仓，核心是网格加仓",
+  "rule": ""
+ },
+ {
+  "id": "21511",
+  "plat": "mt5",
+  "title": "CCI 和马丁",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI+K线形态开单，同时只持一单，马丁只是亏损后放大手数",
+  "rule": "CCI(27,典型价)前两根下降后当前回升且cci[1]<5、前两根阴线当前阳线收盘高于前一根开盘时买(空对称，cci[1]>-5)；SL20/TP50点+移动止损；图表周期"
+ },
+ {
+  "id": "8618",
+  "plat": "mt4",
+  "title": "MTrendLine 是参考趋势线挂单非常方便的自动调节器",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "按人手画的趋势线调整挂单价格的工具，不自己开仓",
+  "rule": ""
+ },
+ {
+  "id": "7700",
+  "plat": "mt4",
+  "title": "EMA Cross Contest Hedged",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "EMA4/24交叉+MACD信号线过滤开仓；附带在+6/+8/+9点同向挂3张止损单(短距离同向加码)，按单仓只测信号；新闻标签为误判",
+  "rule": "收盘K线EMA4上穿EMA24且MACD(4,24,12)信号线>=0买，反之卖；SL150/TP150点+移动止损40；图表周期"
+ },
+ {
+  "id": "1772",
+  "plat": "mt5",
+  "title": "Renko Line Break vs RSI EA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "开仓依赖iCustom(\"RenkoLineBreak\")，该指标源码不在files里",
+  "rule": ""
+ },
+ {
+  "id": "7698",
+  "plat": "mt4",
+  "title": "Firebird v0.60",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Firebird：价格偏离均线后每隔PipStep逆势再开一单(摊平)，核心是网格加仓",
+  "rule": ""
+ },
+ {
+  "id": "8635",
+  "plat": "mt4",
+  "title": "MultiNeyro",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "（复核改判）感知器默认权重全为 0，要先用优化器训出权重才交易，源码不自带训练",
+  "rule": "每小时算AO(H1)感知器、每4小时取AO(H4)斜率，BTS:感知器>0且H4 AO上升买、反之卖；SL/TP按参数，移动止损、信号反向平仓、周五22点平仓；默认权重全0需先优化"
+ },
+ {
+  "id": "68704",
+  "plat": "mt5",
+  "title": "Price Action Intraday Trading - Expert for MT5",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "纯价格行为(Pin bar/吞没/内包线)+EMA20/50趋势，新闻标签为误判，无日历",
+  "rule": "新K线、无持仓且2-20点内：上一根Pin bar/吞没/内包突破与EMA20/50趋势一致则开仓；SL40点、TP=2R，保本20点、移动止损30点，收盘时段外平仓；图表周期(日内)"
+ },
+ {
+  "id": "16027",
+  "plat": "mt5",
+  "title": "ZZ Fibo Trader",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "开仓依赖iCustom(\"Market\\\\ZigZag Fibo…\")市场版指标，源码不在files里",
+  "rule": ""
+ },
+ {
+  "id": "193",
+  "plat": "mt5",
+  "title": "五指标感知",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "5个内置指标(SMA5/9、RSI14、CCI14、MA、AO)各出±1投票，经两层权重加总定方向；权重在运行中按每笔盈亏自调(在线学习，无外部文件)",
+  "rule": "无持仓时加权和>0买、<0卖(不能连续同向)，SL100/TP40点；每笔平仓后按盈亏±0.03调整权重；图表周期"
+ },
+ {
+  "id": "2026",
+  "plat": "mt5",
+  "title": "CoensioTrader1V06",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "需要wininet.dll外部DLL(版权/联网校验)，且为多品种并行框架",
+  "rule": ""
+ },
+ {
+  "id": "8092",
+  "plat": "mt4",
+  "title": "1H EUR_USD",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "只发提醒不下单，但信号明确(MACD拐点+EMA20/65趋势+突破前高低)，可用输入里的TP/SL测",
+  "rule": "H1 EURUSD：MACD(3,20,9)在零下拐头向上、EMA20>EMA65且Ask突破前1(或2)根高点买，空对称；TP30/SL20点、移动30点(原EA只报警)"
+ },
+ {
+  "id": "23220",
+  "plat": "mt5",
+  "title": "金粉",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "（复核改判）感知器默认权重全为 0，要先用优化器训出权重才交易，源码不自带训练",
+  "rule": "新K线：Σwi*(价格-LWMA20加权价)在0、20、40、60根处；结果<0开买、>0开卖(先平反向单)，=0时平掉盈利单；SL150点+移动止损；默认权重全为0需优化；图表周期"
+ },
+ {
+  "id": "7744",
+  "plat": "mt4",
+  "title": "IsConnected",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "记录终端联网状态到文件的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "53526",
+  "plat": "mt5",
+  "title": "SUPERMACBOT",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MQL5向导EA：MACD+两条MA内置信号加权投票，均线移动止损，固定手数，无马丁网格",
+  "rule": "向导CSignalMACD(12,24,9)+CSignalMA(12)+CSignalMA(26)加权得分>=10开仓、反向>=10平仓，SL1000/TP5500点，按MA12移动止损；图表周期"
+ },
+ {
+  "id": "20705",
+  "plat": "mt5",
+  "title": "RSI 布林带 EA",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "单品种多周期(M15/H1/H4)RSI+布林带宽+随机指标过滤，\"多品种\"是误判(只是多周期)；可多持仓但都是同向信号",
+  "rule": "新M15 K线：H4布林带宽>84点、M15带宽<64点、ATR低于上限时，RSI(10)在M15/H1/H4同时处于设定低区且M15随机<26买，高区且随机>64卖；买TP150/SL70、卖TP70/SL35点，周五尾盘与非交易时段不开"
+ },
+ {
+  "id": "45590",
+  "plat": "mt5",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第一部分",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "《MQL5 Programming for Traders》书中示例代码合集(交易类库/日历/网络等)，没有带行情信号的交易EA",
+  "rule": ""
+ },
+ {
+  "id": "19637",
+  "plat": "mt5",
+  "title": "用于少量存款的马丁",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "无持仓按15根K线方向开首单，之后逆势每隔Step点按1.7倍加仓、整篮盈利平仓，核心是马丁网格",
+  "rule": ""
+ },
+ {
+  "id": "52105",
+  "plat": "mt5",
+  "title": "QuickTrend Scalper",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只画箭头不下单，没有平仓规则，且RSI把指标句柄当数值用(信号本身是错的)",
+  "rule": ""
+ },
+ {
+  "id": "73622",
+  "plat": "mt5",
+  "title": "Quantum XAUUSD Silver Trader",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "（复核改判）信号含 MathRand 随机项（随机成分不测，同前两阶段口径）",
+  "rule": "M15：20根对数收益均值/标准差的绝对值>=0.35时，加权分>0.65买、<-0.65卖(主导项为快慢MA差)，SL=ATR*倍数、TP=ATR*TPtoSL，移动止损，最少间隔若干根K线；建议InpUseState=false、不加载权重文件"
+ },
+ {
+  "id": "51014",
+  "plat": "mt5",
+  "title": "Arbitrage Triangle EURGBP-EURUSD-GBPUSD",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "EURUSD/GBPUSD/EURGBP三角套利，必须三品种同时交易",
+  "rule": ""
+ },
+ {
+  "id": "20304",
+  "plat": "mt5",
+  "title": "EA 停止订单",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "在现价上下按固定间距挂多层Buy/Sell Stop、手数递增，整体盈利平仓，核心是网格",
+  "rule": ""
+ },
+ {
+  "id": "17357",
+  "plat": "mt5",
+  "title": "MQL5 向导 MACD 抛物线 SAR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MQL5向导EA：内置MACD+抛物线SAR信号加权投票，无马丁网格(标签误判)",
+  "rule": "向导CSignalMACD(12,24,9)+CSignalSAR加权得分>=20开仓、>=100平仓，SL50/TP115点，挂单有效5根；固定手数；图表周期"
+ },
+ {
+  "id": "8583",
+  "plat": "mt4",
+  "title": "一个例子: 手数计算",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只是演示按风险算手数的函数，不下单",
+  "rule": ""
+ },
+ {
+  "id": "72527",
+  "plat": "mt5",
+  "title": "Prime Quantum AI —  借助人工智能进行交易（Anthropic Claude、OpenAI GPT、Google Gemini、DeepSeek、xAI Grok）。",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "默认\"仅指标\"模式不调用AI接口：ADX+鳄鱼线排列定方向，单仓，马丁默认关；需关掉新闻过滤(默认开，用经济日历)并选固定SL/TP",
+  "rule": "M15：上一根ADX>阈值且+DI>-DI且鳄鱼线唇>齿>颚买，反向卖；无持仓才开；SL/TP用固定30/60点模式，移动止损、分批止盈、周五平仓；InpUseNewsFilter=false"
+ },
+ {
+  "id": "16918",
+  "plat": "mt5",
+  "title": "MACD Stochastic 2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD零下拐头+随机超卖开仓，固定SL/TP，无加仓(标签误判)",
+  "rule": "新K线：MACD连续3根<0且当前拐头向上、Stoch<20买；MACD连续3根>0且拐头向下、Stoch>80卖；SL/TP各50点，可选移动止损；图表周期"
+ },
+ {
+  "id": "1598",
+  "plat": "mt5",
+  "title": "最窄范围信号 EA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "开仓依赖iCustom(\"NarrowestRangeSignal\")，指标源码不在files里",
+  "rule": ""
+ },
+ {
+  "id": "57272",
+  "plat": "mt5",
+  "title": "三角套利",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "三角套利，必须多品种同时下单",
+  "rule": ""
+ },
+ {
+  "id": "14940",
+  "plat": "mt5",
+  "title": "多币种EA交易",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "多币种同时持仓，盈利加码、亏损翻向、整体按账户盈亏平仓，没有行情信号",
+  "rule": ""
+ },
+ {
+  "id": "62732",
+  "plat": "mt5",
+  "title": "EMA_RSI_RISK-EA",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "EMA12/26交叉+RSI确认，单仓，新闻标签误判(无日历)",
+  "rule": "收盘K线EMA12上穿EMA26且RSI14>=55买，下穿且RSI<=45卖；无持仓才开；SL30/TP60点，保本+移动止损20点；交易时段与点差过滤；图表周期"
+ },
+ {
+  "id": "19364",
+  "plat": "mt5",
+  "title": "Jims 平仓",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "一键平仓工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "23210",
+  "plat": "mt5",
+  "title": "MACD 无样品",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD金叉死叉+LWMA方向开仓，每方向只持一单，反向信号先平再开(标签误判)",
+  "rule": "新K线：LWMA12(加权价)上升且MACD(12,26,9)在零下金叉(MACD绝对值>Level)买，LWMA下降且零上死叉卖；反向信号平仓反手；移动止损25点，默认无SL/TP；图表周期"
+ },
+ {
+  "id": "328",
+  "plat": "mt5",
+  "title": "在 MQL5 中使用 Iterated Function Systems (IFS - 迭代函数系统) 创建分形",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "画IFS分形图的演示程序，不交易",
+  "rule": ""
+ },
+ {
+  "id": "17438",
+  "plat": "mt5",
+  "title": "新马丁",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "多空同时开仓对冲，均线交叉时对亏损方按1.6倍加仓，核心是对冲马丁",
+  "rule": ""
+ },
+ {
+  "id": "19544",
+  "plat": "mt5",
+  "title": "外汇货币力度",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "计算货币强弱指数并显示的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "19442",
+  "plat": "mt5",
+  "title": "VR 翻转",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "开仓方向只由上一单盈亏决定(盈利同向、亏损反手加倍)，首单固定方向，没有行情信号",
+  "rule": ""
+ },
+ {
+  "id": "19514",
+  "plat": "mt5",
+  "title": "霹雳马丁",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "每根新K线同时开多开空、SL=TP=89点，亏损加倍，没有行情信号",
+  "rule": ""
+ },
+ {
+  "id": "17386",
+  "plat": "mt5",
+  "title": "Trend_Catcher",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "SAR翻转+EMA50/200趋势+EMA25过滤开仓，单仓，马丁只是亏损后放大风险比例",
+  "rule": "价格上穿SAR(0.004,0.2)且EMA50>EMA200且Ask>EMA25买，反之卖；无持仓且本K线未平过仓才开；SL=到SAR距离(10-200点)、TP=1×SL，反向信号平仓，保本/移动止损；图表周期"
+ },
+ {
+  "id": "1370",
+  "plat": "mt5",
+  "title": "Schnick [支持矢量机器学习工具测试期 - 演示]",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "支持向量机演示，用随机生成的虚构数据，需外部svMachineTool库，OnTick为空不交易",
+  "rule": ""
+ },
+ {
+  "id": "45593",
+  "plat": "mt5",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 书中的源代码。第四部分",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "《MQL5 Programming for Traders》书中语言基础示例代码合集，没有交易EA",
+  "rule": ""
+ },
+ {
+  "id": "22900",
+  "plat": "mt5",
+  "title": "Lego EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "积木式EA：可选CCI/MA/Stoch/AC/DeMarker/AO组合开平仓，单仓，倍数只用于亏损后放大手数",
+  "rule": "默认只开MA：上一根SMA14>SMA67(平移1)买、<卖；反向MA条件平仓；无持仓才开，SL/TP各200点；图表周期"
+ },
+ {
+  "id": "21499",
+  "plat": "mt5",
+  "title": "一款均线 EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "单均线回踩开仓，多空各最多一单，无加仓(标签误判)",
+  "rule": "当前K线开盘在EMA44(平移4)上方14点外、最低价回踩到EMA与EMA+14点之间买；空对称(3点)；SL100/TP50点；图表周期"
+ },
+ {
+  "id": "870",
+  "plat": "mt5",
+  "title": "EA 示范 LibCustomChart 应用",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "自定义图表库演示，只打印新K线，需外部ex5库，不交易",
+  "rule": ""
+ },
+ {
+  "id": "18862",
+  "plat": "mt5",
+  "title": "AutoSLTP",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按品种给已有持仓自动设/移动SL TP的工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "16899",
+  "plat": "mt5",
+  "title": "Expert NEWS",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "不看行情，始终在现价上下10点同时挂买/卖止损单并每5分钟跟价，多空可同时成交，没有行情信号",
+  "rule": ""
+ },
+ {
+  "id": "73680",
+  "plat": "mt5",
+  "title": "MSNR v5.31Plus AEU EA",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "纯价格结构(多周期支撑阻力/扫单/FVG/区间突破)的确认计数系统，无日历(新闻标签误判)；但规则极复杂(252个参数)、同K线可多空各开",
+  "rule": "XAUUSD M5：从W1/D1/H4/H1摆动高低点建SNR位，新M5 K线在价位附近满足10项确认中≥5项(白名单组合)开仓，另有趋势回撤/强趋势动量通道；SL放在位外(0.5-12美元)，TP取下一流动性位或≥5R"
+ },
+ {
+  "id": "19533",
+  "plat": "mt5",
+  "title": "eaBreakeven",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保本止损工具，只改已有持仓的SL，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "19608",
+  "plat": "mt5",
+  "title": "SAR trading v2.0",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "SAR与SMA位置关系决定方向，同时只持一单，无加仓(标签误判)；条件写成\"或\"导致几乎总在场",
+  "rule": "无持仓时：SAR<SMA18(平移2)或收盘<SMA则买，否则SAR>SMA或收盘>SMA则卖；SL/TP各50点+移动止损15点；图表周期"
+ },
+ {
+  "id": "914",
+  "plat": "mt5",
+  "title": "优化结果的实时可视化",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "就是MetaQuotes官方Moving Average样例EA(加优化帧可视化)，tick_volume只用来判断新K线，可换成时间判断",
+  "rule": "上一根K线开在SMA下、收在SMA上买，反之卖；持仓时反向穿越平仓；单仓，亏损后减仓(手数不管)；图表周期"
+ },
+ {
+  "id": "16762",
+  "plat": "mt5",
+  "title": "MTC Сombo",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "Reshetov MTC Combo：基础系统=SMA(2)斜率，外加3个固定权重感知器(权重为输入参数，需优化)按pass组合，单仓",
+  "rule": "新K线无持仓时：按pass选择感知器(Σw·开盘价差)或SMA2斜率定方向，>0买否则卖；各分支独立SL/TP(默认50点)；图表周期"
+ },
+ {
+  "id": "71467",
+  "plat": "mt5",
+  "title": "KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "FVG(三根K线缺口)回踩+EMA50/200与ADX趋势过滤，纯价格+内置指标，新闻标签误判",
+  "rule": "新K线：前一根K线回踩到未回补的多头FVG区并收阳，且价>EMA50>EMA200、ADX>20(含H4偏向)买，空对称；SL=1.5ATR、TP=3ATR，半仓1R止盈、保本、ATR移动止损；每方向最多1单"
+ },
+ {
+  "id": "22573",
+  "plat": "mt5",
+  "title": "RNN",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Reshetov RNN：RSI在0/p/2p三个时点的概率组合，8个固定权重(输入参数)，无外部文件，单仓",
+  "rule": "新K线无持仓：由RSI(9)在三个时点算出做空概率，>0.5卖、否则买；SL=TP=100点；图表周期"
+ },
+ {
+  "id": "17156",
+  "plat": "mt5",
+  "title": "鳄鱼",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "入场由鳄鱼线张口(唇线与颚线距离)决定、可选分形过滤；默认附带10层间隔50点的1.3倍限价马丁梯子，但可用EnableMartingail=false关掉，按单仓只测鳄鱼信号",
+  "rule": "鳄鱼(颚0/齿5/唇16，原参数)唇线>颚线+0.0005由否转是时买，颚>唇+0.0005时卖；单仓，SL/TP 80点+移动止损；关马丁梯子；图表周期"
+ },
+ {
+  "id": "22834",
+  "plat": "mt5",
+  "title": "MA MACD 仓位平均",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "首单由MA+MACD决定，但亏损30点后按系数逆势加仓摊平、多空同时出现则全平，核心是加仓摊平",
+  "rule": ""
+ },
+ {
+  "id": "21523",
+  "plat": "mt5",
+  "title": "独立交易",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA14/65刚交叉(差<2点)且ATR、标准差低于阈值时开仓，默认最多1单，无加仓(标签误判)",
+  "rule": "新K线：EMA14>EMA65且差<2点、ATR(26)<0.0016、StdDev(54)<0.0051买，反向卖；SL/TP各50点+移动止损；图表周期"
+ },
+ {
+  "id": "62920",
+  "plat": "mt5",
+  "title": "Manual Scalping With Keyboard",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "键盘/按钮手动下单面板，开仓靠人手",
+  "rule": ""
+ },
+ {
+  "id": "1408",
+  "plat": "mt5",
+  "title": "Exp_CandleStop_Trailing",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "只按CandleStop指标给已有持仓移动止损，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "55064",
+  "plat": "mt5",
+  "title": "Forex news events reaction EA: An mql5 calendar introduction.",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "按经济日历(CPI/PPI/利率决议)在事件前挂双向止损单，依赖新闻日历",
+  "rule": ""
+ },
+ {
+  "id": "15412",
+  "plat": "mt5",
+  "title": "多货币交易面板或博彩系统",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "多货币手动交易面板，开仓靠人手点击",
+  "rule": ""
+ },
+ {
+  "id": "19598",
+  "plat": "mt5",
+  "title": "Dealers Trade v 7.91 ZeroLag MACD",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Dealers Trade系列：按ZeroLag MACD方向逆势每隔一定间距加仓、手数按倍数放大，整体保护性平仓，核心是网格加仓",
+  "rule": ""
+ },
+ {
+  "id": "56409",
+  "plat": "mt5",
+  "title": "Multiple EA Tracking with a Magic Number Based Profit and Loss Live Dashboard in MQL5",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按魔术号统计各EA盈亏的看板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "20836",
+  "plat": "mt5",
+  "title": "抛硬币",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "开仓方向由MathRand抛硬币决定，没有行情信号",
+  "rule": ""
+ },
+ {
+  "id": "18222",
+  "plat": "mt5",
+  "title": "Breakthrough_BB",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "布林带突破+均线斜率开仓，回到中轨平仓，单仓，无加仓(标签误判)",
+  "rule": "新K线：收盘(1)上破BB(28,1.6)上轨且4根前在上轨下、MA9(1)>MA9(4)买；空对称；收盘回到中轨另一侧平仓；无SL/TP；图表周期"
+ },
+ {
+  "id": "21679",
+  "plat": "mt5",
+  "title": "外汇 Fraus M1",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "WPR极值开仓，反向信号可平对冲方向，同向信号可重复开(按单仓测信号)，无马丁网格(标签误判)",
+  "rule": "M1：新K线WPR<-99.9买、>-0.1卖(可平反向单)；SL50/TP150点+1点移动止损；时间过滤"
+ },
+ {
+  "id": "77691",
+  "plat": "mt5",
+  "title": "Gold Breakout EA for XAUUSD H4 &#x2B;90 Percent in a 2020 to 2026 Backtest",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "20根唐奇安通道突破+EMA200趋势过滤，单仓，新闻标签误判",
+  "rule": "XAUUSD H4：收盘突破前20根最高(且前一根未突破)且收盘>EMA200买，跌破最低且<EMA200卖；SL=2ATR，ATR移动或N根高低点出场，周五截止平仓"
+ },
+ {
+  "id": "23199",
+  "plat": "mt5",
+  "title": "jMaster RSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "长/短两个周期的平滑RSI(指标源码在files里)+H4线性回归通道斜率过滤，单仓，马丁标签只是资金管理",
+  "rule": "新K线无持仓：H4回归斜率>阈值时，长周期平滑RSI>买阈值且上升、短周期RSI<阈值且回升买，反之卖；反向条件平仓；SL/TP按点数或高低点；移动止损"
+ },
+ {
+  "id": "52148",
+  "plat": "mt5",
+  "title": "Neurotest",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "神经网络在测试器每个tick用随机初始权重现场训练，输入含tick_volume，且归一化写错(价格输入恒为0)，输出实际取决于随机初值",
+  "rule": ""
+ },
+ {
+  "id": "17489",
+  "plat": "mt5",
+  "title": "MQL5 向导 MA RSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MQL5向导EA：内置MA+RSI信号加权投票，固定手数，无马丁网格(标签误判)",
+  "rule": "向导CSignalMA+CSignalRSI加权得分>=55开仓、>=100平仓，SL50点及TP按参数；图表周期"
+ },
+ {
+  "id": "1543",
+  "plat": "mt5",
+  "title": "Exp_ToCloseLoss",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "账户亏损达上限时平掉所有品种持仓的风控工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "16886",
+  "plat": "mt5",
+  "title": "DoubleUp 建仓和平仓",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI与MACD同时极值时逆势开仓，单仓反手，亏损后手数翻倍但同时只持一单",
+  "rule": "CCI(8)>230且MACD(13,33)主线×1e6>230卖(先平多)，CCI<-230且MACD<-230买；浮盈超120点平仓；无SL；图表周期"
+ },
+ {
+  "id": "16396",
+  "plat": "mt5",
+  "title": "TralingLine",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按人手拖动的图上线统一平仓的工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "1189",
+  "plat": "mt5",
+  "title": "Exp_JBrainSig1_UltraRSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：JBrainTrend1Sig箭头与UltraRSI交叉组合，所需指标(JMA、JBrainTrend1Sig、UltraRSI、平滑库)源码都在files里，单仓，马丁标签只是MM参数",
+  "rule": "H4：Composition模式下JBrainTrend1Sig出上箭头且UltraRSI多头，或UltraRSI金叉且JBrain多头时买，空对称；两指标都反向时平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "19951",
+  "plat": "mt5",
+  "title": "Trend Me Leave Me",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "SAR方向+ADX<20开仓，允许方向由上一单是止盈还是止损决定(状态机)，单仓",
+  "rule": "新K线无持仓：允许做多时SAR<收盘且ADX(14)<20买，允许做空时SAR>收盘且ADX<20卖；上单止盈则换向、止损则同向；SL50/TP180点+保本；图表周期"
+ },
+ {
+  "id": "14927",
+  "plat": "mt4",
+  "title": "DD Report EA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "回撤报告工具，OnTick为空不交易",
+  "rule": ""
+ },
+ {
+  "id": "59714",
+  "plat": "mt5",
+  "title": "风险管理和机器人技术的日常偏差",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "OnTick为空，不交易",
+  "rule": ""
+ },
+ {
+  "id": "1209",
+  "plat": "mt5",
+  "title": "Exp_Kolier_SuperTrend",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：Kolier SuperTrend指标(源码在files里，不用成交量)翻转开仓，单品种单仓，\"多品种\"为误判",
+  "rule": "指标周期(默认H4)SuperTrend(ATR周期/倍数)出上翻信号买、下翻卖，反向趋势平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "74894",
+  "plat": "mt5",
+  "title": "SuperTrend_Amarnath_Kondiyan_Mohan",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "（复核改判）每根同向加仓、只按整篮浮盈浮亏平仓，换成单仓出场就不是原策略",
+  "rule": "新K线：当前周期SuperTrend多头且H4也多头则买，空头对称；单仓测试时SuperTrend翻转平仓反手；图表周期"
+ },
+ {
+  "id": "1443",
+  "plat": "mt5",
+  "title": "Exp_Beginner",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：Beginner箭头指标(源码在files里，纯价格)出信号开仓，单仓，\"多品种\"为误判",
+  "rule": "H4：Beginner指标上箭头买(平空)、下箭头卖(平多)；SL1000/TP2000点"
+ },
+ {
+  "id": "1294",
+  "plat": "mt5",
+  "title": "Exp_ADX_Smoothed",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：ADX_Smoothed(源码在files里)的+DI/-DI交叉，单仓，\"多品种\"为误判",
+  "rule": "H4：平滑+DI上穿-DI买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "17227",
+  "plat": "mt5",
+  "title": "SendClose",
+  "cat": "靠图上画线",
+  "status": "可测",
+  "reason": "程序按分形自动画支撑/阻力趋势线(非人手画)，价格触线开仓、触平仓线平仓，单仓；线只在不存在时画一次且需线段覆盖当前K线才判定，实现需按原意改成射线",
+  "rule": "以最近两个上分形连阻力线，价格碰到时卖；以两个下分形连支撑线，碰到时买；阻力线上方/支撑线下方15点的平仓线被触及时全平；最多1单，无SL/TP；图表周期"
+ },
+ {
+  "id": "17706",
+  "plat": "mt5",
+  "title": "Ivan",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI(100)穿越±阈值定全局方向开仓，CCI(13)回调时同向加仓(只在价格优于上一单时)，属同向信号加仓，按单仓测",
+  "rule": "CCI100上穿+阈值买、下穿-阈值卖；CCI100从极值回落穿回±100时全平；SL放在MA36，MA移动止损；权益达倍数时全平；图表周期"
+ },
+ {
+  "id": "1279",
+  "plat": "mt5",
+  "title": "Exp_AsimmetricStochNR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：非对称随机指标(源码在files里)主线/信号线交叉，单仓，马丁标签只是MM参数",
+  "rule": "H4：AsimmetricStochNR(5/12,7,3)主线上穿信号线买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2183",
+  "plat": "mt5",
+  "title": "Exp_Slow-Stoch",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：Slow-Stoch(源码在files里)拐头/穿50/云交叉三种模式，单仓",
+  "rule": "H4：默认twist模式，平滑随机线由降转升买、由升转降卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1290",
+  "plat": "mt5",
+  "title": "Exp_3XMA_Ishimoku",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：3XMA_Ishimoku(及其调用的XMA_Ishimoku，源码都在files里)均线穿越一目云带，单仓",
+  "rule": "H4：XMA上穿3条一目中值线的上沿买、下穿下沿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "73210",
+  "plat": "mt5",
+  "title": "V1N1 LONNY MT5",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "多品种列表但每个品种独立判断，可只填一个品种运行；PSAR翻转+MACD+随机过滤，挂单在前一个SAR翻转点，无马丁网格",
+  "rule": "各周期新K线：SAR由上翻到下(收盘上穿SAR)且MACD>信号线且Stoch不超买时，在最近SAR高点挂买入止损单、SL在SAR低点(空对称)；要求亚盘区间占ADR一定比例、上根K线振幅>ATR；日盈亏上限与收盘前平仓"
+ },
+ {
+  "id": "20708",
+  "plat": "mt5",
+  "title": "NeuroNirvamanEA",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "（复核改判）感知器默认权重全为 0，要先用优化器训出权重才交易，源码不自带训练",
+  "rule": "新K线无持仓：按pass选感知器，Laguerre+DI偏离0.5±距离、SilverTrend方向加权，>0买<0卖；各分支SL/TP(默认SL50/TP100点)；默认权重为0需优化"
+ },
+ {
+  "id": "22906",
+  "plat": "mt5",
+  "title": "GlamTrader",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "均线+Laguerre(源码在files里)+AO三条件开仓，单仓，无马丁网格(标签误判)",
+  "rule": "新K线无持仓：MA>收盘且Laguerre>0.15且AO上升买；MA<收盘且Laguerre<0.75且AO下降卖；SL/TP各50点+移动止损；图表周期"
+ },
+ {
+  "id": "12942",
+  "plat": "mt5",
+  "title": "MD5 Cloud Decryptor",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "用MQL5云网络暴力破解MD5的演示，与交易无关",
+  "rule": ""
+ },
+ {
+  "id": "18824",
+  "plat": "mt5",
+  "title": "Trade in Channel",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "价格通道(前N根最高/最低+枢轴)逆势开仓、通道另一边平仓，单仓，马丁标签只是按亏损次数减仓；但MQL5移植版把iHighest返回的K线序号当价格用(bug)，需按原意实现",
+  "rule": "新K线无持仓：通道上沿(N根最高价)未变且价格触及上沿或收盘在枢轴与上沿之间时卖，SL=上沿+ATR(4)；下沿对称买；触及另一侧通道边平仓+移动止损；图表周期"
+ },
+ {
+  "id": "64995",
+  "plat": "mt5",
+  "title": "Indicator loader for strategy testing",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "在测试器里加载指标显示的工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "22914",
+  "plat": "mt5",
+  "title": "Contrarian trade MA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "周一按W1价格与均线位置开仓，单仓持一周，无加仓(标签误判)",
+  "rule": "每周一无持仓：最近4根周线最高价<上周收盘或W1 MA(7)[1]>本周开盘则买，反之(最低价>上周收盘或MA<开盘)卖；SL300点，持仓满7天平仓"
+ },
+ {
+  "id": "1204",
+  "plat": "mt5",
+  "title": "Exp_ColorX2MA-Parabolic",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：ColorX2MA-Parabolic(源码在files里)出点开仓，单仓",
+  "rule": "H4：指标出上点买、下点卖，最近一次反向点出现即平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2314",
+  "plat": "mt5",
+  "title": "Exp_HighsLowsSignal",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：HighsLowsSignal(源码在files里，连续N根高低点抬升/下降)出箭头，单仓，\"多品种\"为误判",
+  "rule": "H4：连续3根更高高点/低点出上箭头买，连续3根更低出下箭头卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1066",
+  "plat": "mt5",
+  "title": "Exp_AroonSignal",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：AroonSignal(源码在files里)出箭头，单仓，\"多品种\"为误判",
+  "rule": "H4：Aroon(9)上线越过85且下线低于15出上箭头买，反之卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "21196",
+  "plat": "mt5",
+  "title": "Alexav D1 Profit GBPUSD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "收盘上穿MA+RSI区间+MACD条件开仓，同一信号一次开4单不同TP(分批止盈)，非网格",
+  "rule": "GBPUSD D1：上一根K线开在MA6下、收在MA6上，RSI(10)在上区间内，且MACD前值<0或增幅够大时买；SL=1.6ATR(28)，4单TP分别为1/1.5/2/2.5ATR；空对称"
+ },
+ {
+  "id": "71120",
+  "plat": "mt5",
+  "title": "ASQ RiskGuard Professional Risk Management EA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "账户回撤/风险保护工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "1596",
+  "plat": "mt5",
+  "title": "Exp_TrendContinuation",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：TrendContinuation(源码在files里)多空线交叉，单仓",
+  "rule": "H4：TrendContinuation(20,T3)多头线上穿空头线买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1414",
+  "plat": "mt5",
+  "title": "Exp_StepSto_v1",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：StepSto_v1(源码在files里，基于ATR的阶梯随机)快慢线交叉+50分界，单仓，\"多品种\"为误判",
+  "rule": "H4：慢线>50时快线上穿慢线买，慢线<50时下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "19573",
+  "plat": "mt5",
+  "title": "Momo_trades",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD主线由负转正且前后各递增的形态+收盘偏离EMA开仓，单仓，无加仓(标签误判)",
+  "rule": "新K线无持仓：MACD主线连续上升并在第5/6根之间由负转正，且收盘高于EMA一定距离买，空对称；SL25点，可选移动止损，日终(周五21点)平仓；图表周期"
+ },
+ {
+  "id": "1129",
+  "plat": "mt5",
+  "title": "Exp_MaRsi-Trigger",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：MaRsi-Trigger(EMA5/10与RSI3/13比较打分)，全用内置iMA/iRSI，单仓，\"多品种\"为误判",
+  "rule": "H4：(EMA5>EMA10)+(RSI3>RSI13)得分由负转正买、由正转负卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "21937",
+  "plat": "mt5",
+  "title": "ssb5_123",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "9个内置指标条件(开盘价比较、AO、MACD、OsMA、SMMA、随机)全部一致才开仓，反向全一致时平仓，单仓",
+  "rule": "新K线：当前开盘<前开盘、AO>0且上升、MACD(47,95,74)多头、OsMA、SMMA45、随机等全为多头时买，全空头卖；反向信号平仓，无SL/TP；图表周期"
+ },
+ {
+  "id": "1268",
+  "plat": "mt5",
+  "title": "Exp_XMA_Ishimoku_Channel",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：XMA_Ichimoku_Channel(源码在files里)通道突破，单仓",
+  "rule": "H4：收盘上穿通道上轨买、下穿下轨卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2156",
+  "plat": "mt5",
+  "title": "Exp_T3_TRIX",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：T3_TRIX(源码在files里)柱线拐头/过零/云交叉，单仓",
+  "rule": "H4：默认twist模式，TRIX柱由降转升买、由升转降卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "19545",
+  "plat": "mt5",
+  "title": "FORTS 货币力度",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "FORTS货币强弱指数计算显示工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "19334",
+  "plat": "mt5",
+  "title": "MAMACD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA5相对LWMA85/75的位置翻转+MACD确认，每方向一单，无加仓(标签误判)",
+  "rule": "新K线：MA5先在MA85与MA75下方、之后升到两者上方且MACD>0或上升时买；空对称；SL15点、TP按参数；图表周期"
+ },
+ {
+  "id": "17692",
+  "plat": "mt5",
+  "title": "Exp_IBS_RSI_CCI_v4_X2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：两个周期的IBS_RSI_CCI_v4(源码含HTF版都在files里)，H8定趋势、H1交叉入场，单仓",
+  "rule": "H8指标主线>信号线为多头趋势，H1主线上穿信号线买(空对称)，H8趋势反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1215",
+  "plat": "mt5",
+  "title": "Exp_ZPF",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "ZPF指标计算要用tick成交量(VolumeType=VOLUME_TICK)",
+  "rule": ""
+ },
+ {
+  "id": "20610",
+  "plat": "mt5",
+  "title": "VR---移动",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "价格离MA一定距离开首单后，每再走50点同向加一单(可乘倍数)、多空可同时持有并按均价设TP，核心是网格对冲",
+  "rule": ""
+ },
+ {
+  "id": "19414",
+  "plat": "mt5",
+  "title": "RSI 橡皮",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI(14)在50上下定方向，每方向每天最多开一单，固定SL与3倍TP，无马丁网格(标签误判)",
+  "rule": "每tick：上一根RSI>50且当天未开过多单、且前一日最低价-10点不高于SL位时买(SL50点、TP150点)；<50卖对称；浮盈超SL距离移保本；图表周期"
+ },
+ {
+  "id": "18164",
+  "plat": "mt5",
+  "title": "Statistics(统计)",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "按过去10天同一时刻K线的阴阳实体合计决定方向(日内时段季节性)，每根K线平旧开新，单仓",
+  "rule": "每根新K线先平掉持仓，再统计过去10天同一时分K线(实体≥10点)的阳线点数和与阴线点数和，阳>阴买、阴>阳卖；SL15点；图表周期(日内)"
+ },
+ {
+  "id": "1234",
+  "plat": "mt5",
+  "title": "Exp_VortexIndicator",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：Vortex指标(源码在files里，只用ATR与高低价)VI+/VI-交叉，单仓，\"多品种\"为误判",
+  "rule": "H4：VI+(14)上穿VI-买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1335",
+  "plat": "mt5",
+  "title": "Exp_OsHMA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：OsHMA(快慢HMA差，源码在files里)拐头/过零，单仓",
+  "rule": "H4：默认twist，OsHMA(13,26)由降转升买、由升转降卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1102",
+  "plat": "mt5",
+  "title": "Exp_BullsBears",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "BullsBears指标按tick成交量计算(每跳幅度=高低差/成交量)，需要成交量",
+  "rule": ""
+ },
+ {
+  "id": "2236",
+  "plat": "mt5",
+  "title": "Exp_FisherCGOscillator",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：Fisher CG振荡器(源码在files里)与信号线交叉，单仓，\"多品种\"为误判",
+  "rule": "H8：FisherCG(10)上穿信号线买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "21345",
+  "plat": "mt5",
+  "title": "AOCCI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "AO+CCI过零+日枢轴开仓，单仓；但卖出条件被写成与买入相同(bug)，实际只会做多",
+  "rule": "D1枢轴：AO>0且CCI≥0且Ask>枢轴，且前一根AO<0或CCI≤0或H1收盘<枢轴时买；跳空过大时不开；SL/TP各50点+移动止损；图表周期"
+ },
+ {
+  "id": "51877",
+  "plat": "mt5",
+  "title": "Max trade volume checker for your trading account",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "最大可开手数查询面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "18056",
+  "plat": "mt5",
+  "title": "EXP_MAX_LOT",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "显示最大可开手数的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "1987",
+  "plat": "mt5",
+  "title": "Exp_BlauErgodicMDI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：BlauErgodicMDI(源码在files里)柱线拐头/过零/云交叉，单仓",
+  "rule": "H4：默认twist，柱线由降转升买、由升转降卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "18663",
+  "plat": "mt5",
+  "title": "RabbitM2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA40/80定方向、WPR(50)穿越-20/-80+CCI过滤入场，最多1单，均线反转平仓，盈利大时才加手数(反马丁，手数不管)",
+  "rule": "EMA40<EMA80时只做空：WPR下穿-20且CCI>101卖；EMA40>EMA80时只做多：WPR上穿-80且CCI<99买；均线方向反转平仓；SL/TP各50点；图表周期"
+ },
+ {
+  "id": "2009",
+  "plat": "mt5",
+  "title": "Exp_BlauTStochI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：BlauTStochI(源码在files里)拐头/过零，单仓",
+  "rule": "H4：默认twist，指标由降转升买、由升转降卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "17987",
+  "plat": "mt5",
+  "title": "ListPositions",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "列出当前持仓的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "21962",
+  "plat": "mt5",
+  "title": "VR---BUCH",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "两条SMA方向+价格位置开仓，反向信号平仓，单仓，无加仓(标签误判)",
+  "rule": "SMA33(加权价,平移3)>SMA90(平移1)且收盘>快线买；快<慢且收盘<快线卖；持仓时出现反向条件平仓；无SL/TP；图表周期"
+ },
+ {
+  "id": "2407",
+  "plat": "mt5",
+  "title": "Exp_CronexChaikin",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "CronexChaikin基于Chaikin振荡器(iChaikin，用tick成交量)，需要成交量",
+  "rule": ""
+ },
+ {
+  "id": "2398",
+  "plat": "mt5",
+  "title": "Exp_CronexDeMarker",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：CronexDeMarker(DeMarker双平滑，源码在files里)快慢线交叉，单仓",
+  "rule": "H4：DeMarker(25)的快线(14)上穿慢线(25)买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "19550",
+  "plat": "mt5",
+  "title": "Starter_v6mod",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Laguerre RSI(源码在files里)超卖/超买+两条MA下行/上行+CCI符号+EMAAngle斜率过滤开仓；可在间距外同向再开(信号驱动的同向加仓)，按单仓测；EMAAngle指标源码emaangle.mq5在files里",
+  "rule": "Laguerre RSI<下限、两条MA都在下降、CCI<0且EMA角度为看多时买(注意原逻辑是逆势)，空对称；SL35/TP10点；周五18点后不开、20点全平；每日止损次数上限"
+ },
+ {
+  "id": "56126",
+  "plat": "mt5",
+  "title": "带信息面板和支持的 RiskManager",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "风险计算信息面板，OnTick为空不下单",
+  "rule": ""
+ },
+ {
+  "id": "49615",
+  "plat": "mt5",
+  "title": "Get Nth Closed Trade from the end in MT5",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "读取倒数第N笔已平仓交易的示例，不下单",
+  "rule": ""
+ },
+ {
+  "id": "62784",
+  "plat": "mt5",
+  "title": "Spread lister - current, min, max",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "各品种点差统计列表工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "43436",
+  "plat": "mt5",
+  "title": "EA实用框架",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "EA框架模板，LongOpen/ShortOpen直接返回false，没有实际开仓信号",
+  "rule": ""
+ },
+ {
+  "id": "77236",
+  "plat": "mt5",
+  "title": "GDS Renko Bollinger 4-Mode Demo EA",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "（复核改判）Renko 砖块要用 tick 自建、砖块为绝对价格（同前两阶段口径）",
+  "rule": "每种模式：砖大小与BB参数各自设定，连续N块同向砖突破上轨(或回到带内/穿中轨/收口后突破)开仓，固定价格距离TP/SL(如突破模式TP24/SL42)、最长持有时间、冷却期；各模式最多一单，可分别单独测"
+ },
+ {
+  "id": "17527",
+  "plat": "mt5",
+  "title": "Exp_IBS_RSI_CCI_v4",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：IBS_RSI_CCI_v4(源码在files里，IBS+RSI+CCI合成)主线/信号线交叉，单仓",
+  "rule": "H4：主线上穿信号线买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "70383",
+  "plat": "mt5",
+  "title": "ExMachina Telegram Bridge",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把交易事件推送到Telegram的桥接工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "16952",
+  "plat": "mt5",
+  "title": "JS-MA-Day",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "D1均线与日开盘价关系开仓，默认单仓(加仓开关默认关)，日内定时平仓，无马丁(标签误判)",
+  "rule": "D1 MA连续两根下降且两天开盘都在MA下方时买(默认非反向)；MA上升且开盘在MA上方时卖；SL/TP按参数+移动止损，23点平仓；按图表周期检查"
+ },
+ {
+  "id": "78308",
+  "plat": "mt5",
+  "title": "Gold  MT5 Fractal Breakout EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "分形摆动高低点外挂突破止损单，单仓(有持仓不再挂)，无马丁网格(标签误判)",
+  "rule": "XAUUSD：每15分钟找最近左右各5根的分形高/低点，在高点-0.10%挂买入止损、低点+0.10%挂卖出止损(15小时过期)；SL=2%、TP=1%，0.2%触发移动止损、保本与回撤保护；交易时段过滤"
+ },
+ {
+  "id": "18046",
+  "plat": "mt5",
+  "title": "SaveTicks",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保存tick数据到文件的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "2014",
+  "plat": "mt5",
+  "title": "Exp_BlauSMStochastic",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：BlauSMStochastic(源码在files里)拐头/过零/云交叉，单仓",
+  "rule": "H4：默认twist，柱线由降转升买、由升转降卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "16109",
+  "plat": "mt5",
+  "title": "Exp_i-SpectrAnalysis_RVI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：i-SpectrAnalysis_RVI(RVI的FFT频谱平滑，源码和dt_FFT.mqh都在files里)两线交叉，单仓",
+  "rule": "H4：RVI(14)频谱平滑后两线上穿买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2423",
+  "plat": "mt5",
+  "title": "Exp_BlauHLM",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GODZILLA Exp系列：BlauHLM(源码在files里)拐头/过零/云交叉，单仓",
+  "rule": "H4：默认twist，柱线由降转升买、由升转降卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "66620",
+  "plat": "mt4",
+  "title": "手动批量下单EA面板3.05（精简代码-修复：极限版函数里有索引错位， 有些地方止损止盈判断不完整， 有些地方只改单边时逻辑写错， 函数版本太多，后期很难维护等问题）",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "手动批量下单面板，开仓靠按钮",
+  "rule": ""
+ },
+ {
+  "id": "39008",
+  "plat": "mt5",
+  "title": "EA每日工作时间区间MT5 MT4通过用",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "EA工作时间段判断的代码片段，不下单",
+  "rule": ""
+ },
+ {
+  "id": "75745",
+  "plat": "mt5",
+  "title": "Quantora Risk Calculator MT5 - Professional Trade Risk and Reward Calculator",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "风险回报计算面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "34432",
+  "plat": "mt4",
+  "title": "Multi currency transaction program architecture design",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "多品种程序架构模板，没有交易逻辑",
+  "rule": ""
+ },
+ {
+  "id": "76927",
+  "plat": "mt5",
+  "title": "Session Range Desk MT5",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "开盘区间突破：时段开始时取前8根K线高低为区间，ATR过滤后收盘突破开仓，每天最多一单，无马丁网格(标签误判)",
+  "rule": "每天01:15起取前8根K线最高/最低为区间，区间宽度在D1 ATR(14)的0.1-0.4倍内才有效；收盘上破区间高点买、SL在区间低点，下破对称；TP=2R，1R保本，2R平一半，23:00收盘平仓；图表周期"
+ },
+ {
+  "id": "78327",
+  "plat": "mt5",
+  "title": "GDS Renko 交易管理器 — MetaTrader 5",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "按Renko砖给已有(手动)持仓做保本/移动止损的管理器，默认只监控，不自己产生开仓信号",
+  "rule": ""
+ },
+ {
+  "id": "78799",
+  "plat": "mt5",
+  "title": "Basket Pair Closer",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按篮子/货币对平仓的工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "75818",
+  "plat": "mt5",
+  "title": "Trade Adjustment Panel",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "手动调整持仓SL/TP的面板，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "78079",
+  "plat": "mt5",
+  "title": "Session Reality Auditor",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "统计各交易时段活跃度的审计工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "79017",
+  "plat": "mt5",
+  "title": "Trade Manager Utility",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "给已有持仓加保护和移动止损的管理工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "78141",
+  "plat": "mt5",
+  "title": "投资组合配置规划工具——预算到仓位仪表盘和 CSV 文件",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "投资组合预算配置规划面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "76934",
+  "plat": "mt5",
+  "title": "Position Peak Logger - how far your trades actually travelled, in R",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "记录持仓最大浮盈浮亏(R倍数)的日志工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "78920",
+  "plat": "mt5",
+  "title": "Daily Loss Guard",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "日亏损上限保护工具，触发后平仓，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "78414",
+  "plat": "mt4",
+  "title": "一款基于天眼指标的自动化交易系统",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "开仓信号来自读取图上\"天眼\"指标画出的文字对象(做多/卖空)，该指标源码不在files里，EA本身只用MA72做过滤",
+  "rule": ""
+ },
+ {
+  "id": "7917",
+  "plat": "mt4",
+  "title": "自动交易系统 \"合集\"",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "默认权重下感知器输出为0，退化为CCI符号开仓；感知器权重是优化器参数、无外部模型（拿不准）",
+  "rule": "每根新K线无持仓时：CCI(10,开盘价)>0开多，否则开空；固定SL/TP各50点；任意周期（作者用H1）。pass=2~4时加入4项开盘价差的线性感知器过滤，权重需优化"
+ },
+ {
+  "id": "8492",
+  "plat": "mt4",
+  "title": "Ilan1.4",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Ilan：按PipStep间距逆向加仓、手数按指数放大、整篮按均价止盈，核心是马丁网格",
+  "rule": ""
+ },
+ {
+  "id": "8499",
+  "plat": "mt4",
+  "title": "MTS Neural network plus MACD",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "默认pass=4时Supervisor恒返回0、默认权重也使感知器为0，永不开仓；需优化器训练权重，源码不自带训练",
+  "rule": ""
+ },
+ {
+  "id": "7777",
+  "plat": "mt4",
+  "title": "替克收集 TickSave",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把tick写进csv的数据收集工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "8379",
+  "plat": "mt4",
+  "title": "背离交易者",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "（复核改判）原策略按整篮浮盈平仓，换成单仓出场就不是原策略（同前两阶段口径）",
+  "rule": "div=(SMA7-SMA88)-(其一阶差分)，用开盘价；0.0011<=div<=0.0079开多，-0.0079<=div<=-0.0011开空；原EA按整篮浮盈75美元/浮亏9999美元平仓，单仓测时需换成固定止盈或反向信号平仓"
+ },
+ {
+  "id": "8313",
+  "plat": "mt4",
+  "title": "移动均线仓位系统",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MA穿越开仓，亏损后加倍手数但同时只持一单",
+  "rule": "收盘价上穿LWMA(240)开多、下穿开空；收盘回到MA另一侧平仓；TP 1000点；任意周期"
+ },
+ {
+  "id": "7998",
+  "plat": "mt4",
+  "title": "_Fibo_Pivot_multiVal",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "在多个斐波那契枢轴区间同时挂多空止损单，按层级挂单、多空同时持有，属网格式挂单；且多品种循环",
+  "rule": ""
+ },
+ {
+  "id": "14302",
+  "plat": "mt4",
+  "title": "抛硬币",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "抛硬币：MathRand随机决定方向，加马丁",
+  "rule": ""
+ },
+ {
+  "id": "12220",
+  "plat": "mt5",
+  "title": "Ilan 1.6 Dynamic HT",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Ilan 1.6：按动态间距逆向加仓的马丁网格，整篮平仓",
+  "rule": ""
+ },
+ {
+  "id": "35583",
+  "plat": "mt4",
+  "title": "MT4持仓助手 辅助性EA 订单半自动管理 大量快捷键",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "手动快捷键持仓助手，靠人工下单/画线，没有自动开仓信号",
+  "rule": ""
+ },
+ {
+  "id": "8601",
+  "plat": "mt4",
+  "title": "JimsCloseOrders",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "一键平仓工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "8402",
+  "plat": "mt4",
+  "title": "risk",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "手数/风险计算示例，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "7702",
+  "plat": "mt4",
+  "title": "EMA 6.12",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "EMA6/12交叉，品种/周期限制只是可选过滤",
+  "rule": "EMA(6)上穿EMA(12)开多、下穿开空（上一根已收K线判定）；反向交叉平仓；TP 1000点、40点追踪止损；任意周期"
+ },
+ {
+  "id": "48251",
+  "plat": "mt5",
+  "title": "KA-Gold Bot MT5",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "归类为新闻是误判，实为Keltner通道+EMA突破，单品种",
+  "rule": "上一根收盘>Keltner上轨(EMA50±平均K线振幅)且>EMA200且EMA10上穿上轨开多，反之开空；SL/TP各500点、追踪止损300/100；2:30-21:00时间过滤；原为XAUUSD，任意周期"
+ },
+ {
+  "id": "17122",
+  "plat": "mt5",
+  "title": "愤怒小鸟 (剥头皮)",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Angry Bird：Ilan式按价格间距逆向加仓、手数指数放大的马丁网格",
+  "rule": ""
+ },
+ {
+  "id": "1229",
+  "plat": "mt5",
+  "title": "支持向量机学习交易者",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "需要外部库svMachineTool.ex5（#import），并用tick成交量的iForce",
+  "rule": ""
+ },
+ {
+  "id": "59371",
+  "plat": "mt5",
+  "title": "AutoCloseOnProfitLoss Expert - Automatically Close All Positions on Profit/Loss",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按盈亏目标自动平仓工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "7672",
+  "plat": "mt4",
+  "title": "e-News-Lucky$",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "归类新闻是误判；按固定时刻挂双向突破单，一单成交后另一单删除（OCO），不需要新闻日历",
+  "rule": "每天10:30在现价上下各20点挂BuyStop/SellStop，SL 15点，成交后删除另一张；25点追踪止损；22:30删除未成交挂单并平仓；M1-M15均可"
+ },
+ {
+  "id": "14300",
+  "plat": "mt5",
+  "title": "Exp_breakeven_trailing_SL",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保本/追踪止损工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "14206",
+  "plat": "mt4",
+  "title": "尾随级别",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "交易用户手画的趋势线/水平线及箭头标记，线不是程序自动画的",
+  "rule": ""
+ },
+ {
+  "id": "16898",
+  "plat": "mt5",
+  "title": "VR---SETKA---3",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "VR-SETKA-3：按距离逆向加仓、马丁加倍的网格",
+  "rule": ""
+ },
+ {
+  "id": "8585",
+  "plat": "mt4",
+  "title": "Tick counter",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "tick计数示例，不交易",
+  "rule": ""
+ },
+ {
+  "id": "1606",
+  "plat": "mt5",
+  "title": "AscTrend Expert Advisor",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "iCustom调用Asctrend、NRTR_color_line、TrendStrength_v2，源码不在files里",
+  "rule": ""
+ },
+ {
+  "id": "8176",
+  "plat": "mt4",
+  "title": "Need a Top_Bottom fishing addition..",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "iCustom调用Heiken_Ashi_Smoothed和AMA，源码不在files里",
+  "rule": ""
+ },
+ {
+  "id": "22854",
+  "plat": "mt5",
+  "title": "MA MACD 仓位平均 v2",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "核心是亏损每隔30点按2倍手数加仓摊平（Position averaging），属按价格间距加仓的马丁",
+  "rule": ""
+ },
+ {
+  "id": "186",
+  "plat": "mt5",
+  "title": "ProMart",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD拐点开仓，亏损后加倍手数且同时只持一单；但亏损后会立即反手（拿不准）",
+  "rule": "MACD(5,20,3,中价)主线形成谷底且MACD(10,15,3)主线上升开多，形成峰顶且下降开空；上一单亏损则下一单直接反方向；SL 500点、TP 1500点；每根新K线第一个tick判断"
+ },
+ {
+  "id": "22458",
+  "plat": "mt5",
+  "title": "RSI_Expert_v2.0",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI+双均线，马丁只是亏损后手数加倍",
+  "rule": "RSI(21)上穿30且SMA50>SMA200开多；RSI下穿70且SMA50<SMA200开空；SL/TP各50点、追踪5点；每根新K线；任意周期"
+ },
+ {
+  "id": "8609",
+  "plat": "mt4",
+  "title": "实例: 矩阵处理",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "矩阵处理代码示例，不交易",
+  "rule": ""
+ },
+ {
+  "id": "23040",
+  "plat": "mt5",
+  "title": "Simple EA MA plus MACD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MA+MACD，单品种",
+  "rule": "LWMA(100,加权价)低于最近两根高点且MACD主线上穿0记信号，之后收盘高于信号K线高点开多；反之开空；SL/TP各50点+追踪；任意周期"
+ },
+ {
+  "id": "19546",
+  "plat": "mt5",
+  "title": "EMA 6.12",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "SMA6/54交叉，单仓",
+  "rule": "SMA(6)上穿SMA(54)开多、下穿开空，反向交叉先平仓；TP 10点、追踪止损50点；任意周期"
+ },
+ {
+  "id": "8812",
+  "plat": "mt4",
+  "title": "AIS4 Trade Machine",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "AIS4 Trade Machine是手动交易机，开仓指令来自用户/全局变量",
+  "rule": ""
+ },
+ {
+  "id": "61119",
+  "plat": "mt5",
+  "title": "Auto Tp",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "自动设置止盈止损工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "63569",
+  "plat": "mt5",
+  "title": "Martingale Pulse EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "默认EMA交叉信号，单仓，马丁只是亏损后放大手数",
+  "rule": "收盘价上穿EMA(15)开多、下穿开空，反向信号先平仓；SL 1000点、TP=2倍SL；交易时段01:00-23:00；每根新K线"
+ },
+ {
+  "id": "8582",
+  "plat": "mt4",
+  "title": "一个例子: 手数调整",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "手数调整代码示例，不交易",
+  "rule": ""
+ },
+ {
+  "id": "54612",
+  "plat": "mt5",
+  "title": "BollingerBandsEA",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "归类新闻是误判；布林带+日线MA，单品种",
+  "rule": "收盘与当前价在布林(20,2)上轨之上且低于D1 SMA100、上轨距离足够大开空（下轨对称开多），并参考当日/昨日高低点；SL 100点、TP 2倍，可追踪；仅交易时段开盘后420分钟内"
+ },
+ {
+  "id": "11350",
+  "plat": "mt5",
+  "title": "通道尾随",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "通道追踪止损工具，只修改已有持仓的止损，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "22703",
+  "plat": "mt5",
+  "title": "Extreme EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI+双EMA，同向最多3仓按单仓测",
+  "rule": "慢EMA75(M15)上升、快EMA15上升且CCI(12,M30)<-50开多；反之且CCI>50开空；慢均线转向时平仓；周期M15/M30"
+ },
+ {
+  "id": "820",
+  "plat": "mt5",
+  "title": "询价 出价 即时价",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把报价写入csv的数据工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "23250",
+  "plat": "mt5",
+  "title": "普里亚（Puria）方法",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Puria方法：三条MA+MACD，单仓",
+  "rule": "SMMA74(高)与EMA19(开)都高于SMMA69(高)、MACD(17,38)>0且最近8根持续上升开多；反之开空；反向信号平仓、SL 150点、追踪45点、浮盈100点平一半；任意周期"
+ },
+ {
+  "id": "162",
+  "plat": "mt5",
+  "title": "TicksFile",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保存tick/订单信息到文件的工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "78",
+  "plat": "mt5",
+  "title": "LoongClock",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "时钟显示示例，不交易",
+  "rule": ""
+ },
+ {
+  "id": "45596",
+  "plat": "mt5",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第七部分",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "这是MQL5编程书的示例合集；其中BandOsMA系列EA有明确行情信号且只用内置指标（拿不准：合集不是单一策略）",
+  "rule": "BandOsMA：OsMA(12,26,9)下穿其布林(26,2)下轨开多、上穿上轨开空；OsMA反穿其SMA(10)时信号清零/平仓；SL 1000点+追踪；任意周期"
+ },
+ {
+  "id": "22653",
+  "plat": "mt5",
+  "title": "平滑平均",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "价格相对平移均线的偏离开平仓，单仓",
+  "rule": "无持仓时按现价相对SMA(60,平移3,典型价)±60点的位置开仓；价格越过均线另一侧±60点时平仓；任意周期"
+ },
+ {
+  "id": "58361",
+  "plat": "mt5",
+  "title": "ICT_conceptsEA by Emil",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "ICT银弹/2022模型，全部按价格程序化计算，归类新闻是误判",
+  "rule": "10:00-11:00窗口内：H1 SMA200方向定偏向，价格扫过近120根高/低点后出现结构突破(MSS)和FVG，价格回到FVG内开仓；SL按ATR、TP1/2/3=1/2/3R分批平仓、保本+追踪；M1-M15"
+ },
+ {
+  "id": "52043",
+  "plat": "mt5",
+  "title": "2-Pair Correlation EA",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "BTCUSD/ETHUSD两品种价差对冲交易，核心依赖两个品种",
+  "rule": ""
+ },
+ {
+  "id": "17752",
+  "plat": "mt5",
+  "title": "DoubleMA Crossover EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "双均线+突破挂单，单品种",
+  "rule": "SMA(2)>SMA(5)时在现价上方45点挂BuyStop，反之挂SellStop；均线反向时删单/平仓；SL 25点；11-16点交易；任意周期"
+ },
+ {
+  "id": "52152",
+  "plat": "mt5",
+  "title": "AdaptiveTrader Pro EA",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "只交易图表品种；新闻函数是空壳恒返回false；参数优化函数是空壳",
+  "rule": "RSI(14,M5)<30且价格>SMA20(M5)且>SMA50(H1)开多；RSI>70且价格低于两条均线开空；SL/TP=ATR(14,M5)×1，追踪止损；M5"
+ },
+ {
+  "id": "62713",
+  "plat": "mt5",
+  "title": "Tarantella",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Tarantella：斐波那契间距网格+对冲，入场还要成交量过滤",
+  "rule": ""
+ },
+ {
+  "id": "17476",
+  "plat": "mt5",
+  "title": "e-Smart_Trailing",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "追踪止损工具，只改已有持仓止损",
+  "rule": ""
+ },
+ {
+  "id": "1456",
+  "plat": "mt5",
+  "title": "Exp_TMA",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "TMA指标源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：收盘价从TMA(30)+300点以内上穿到其上方开多并平空，下穿TMA-300点开空并平多；SL 1000点、TP 2000点；按已收K线(SignalBar=1)"
+ },
+ {
+  "id": "62684",
+  "plat": "mt5",
+  "title": "BotCilento",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "BotCilento：网格加仓系统（固定/ATR间距逐层加仓、整网格按利润平仓），且用iVolume",
+  "rule": ""
+ },
+ {
+  "id": "23029",
+  "plat": "mt5",
+  "title": "BADX",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ADX+布林带，单仓",
+  "rule": "ADX(30)<20且Ask低于布林(10,1.5)下轨开多；Bid高于上轨开空；SL/TP各50点+追踪；无持仓时每根新K线判断"
+ },
+ {
+  "id": "21878",
+  "plat": "mt5",
+  "title": "Gordago EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD+随机指标，单品种",
+  "rule": "M12 MACD主线在0下方拐头向上且H1随机%K<37并上升开多；MACD在0上方拐头向下且%K>96并下降开空；多SL40/TP70、空SL10/TP40，追踪；工作周期M3"
+ },
+ {
+  "id": "1016",
+  "plat": "mt5",
+  "title": "Exp_ATR_Trailing",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "ATR追踪止损工具，只移动已有持仓止损，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "11468",
+  "plat": "mt5",
+  "title": "均线世界",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "向导生成的双LWMA交叉信号，单仓",
+  "rule": "LWMA(12)与LWMA(25)交叉开仓（阈值20）；EMA(92)追踪止损；SL 95点、TP 670点；任意周期"
+ },
+ {
+  "id": "22024",
+  "plat": "mt5",
+  "title": "JS MA SAR Trades",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "（复核改判）要用终端自带 Examples\\ZigZag，源码不在文件里（同前两阶段口径）",
+  "rule": "19-22点内：ZigZag最近低点抬高且收盘>SAR且SMMA55>SMMA120开多；高点降低且收盘<SAR且快线<慢线开空；收盘越过SAR反向平仓；SL/TP各50点"
+ },
+ {
+  "id": "2159",
+  "plat": "mt5",
+  "title": "Exp_Digital_MACD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Digital_MACD源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：默认MACDtwist模式，Digital MACD主线拐头向上（谷底）开多平空、拐头向下开空平多；可选穿零/信号线交叉模式；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1640",
+  "plat": "mt5",
+  "title": "Exp_CandleTrend",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "纯K线形态，不需要指标（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：最近3根已收K线全部收阳开多并平空，全部收阴开空并平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "71460",
+  "plat": "mt5",
+  "title": "Easy Range Breakout EA - MT5",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "时间区间突破，单品种",
+  "rule": "以01:00-06:00区间高低点为界，M15收盘突破上沿开多（SL=区间下沿，TP=上沿+区间高度），跌破下沿开空；22:00平仓；每天一次"
+ },
+ {
+  "id": "22693",
+  "plat": "mt5",
+  "title": "Peceptron_Mult",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "每个品种独立运行，单品种可测；感知器权重为输入参数，默认值不为0，无外部模型（拿不准）",
+  "rule": "对AC(加速振荡)在第0/7/14/21根的值做线性加权（默认权重0,-80,-40,-60），结果>0开多、<0开空，无持仓时开；SL 40点、TP 95点；原EA同时跑EURUSD/GBPJPY/AUDNZD，单测一个即可"
+ },
+ {
+  "id": "20444",
+  "plat": "mt5",
+  "title": "唐奇安 (Donchain) 顺势交易",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "唐奇安通道突破，指标源码在files",
+  "rule": "H1唐奇安(20)上轨抬升时开多、下轨下移时开空；用通道对侧轨道做追踪止损；24小时内只开一单"
+ },
+ {
+  "id": "1150",
+  "plat": "mt5",
+  "title": "T3MA(MTC)",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "T3MA方向翻转信号，指标源码在files",
+  "rule": "EMA(19)的EMA方向由下转上开多、由上转下开空，反向信号平仓；TP 300点；按已收K线；任意周期"
+ },
+ {
+  "id": "21411",
+  "plat": "mt5",
+  "title": "OverHedgeV2",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "OverHedge：多空双向开仓对冲、按通道宽度和指数手数加仓，整体按利润目标平仓",
+  "rule": ""
+ },
+ {
+  "id": "63244",
+  "plat": "mt5",
+  "title": "简单网格",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "简单网格：按固定间距上下挂多层止损/限价单",
+  "rule": ""
+ },
+ {
+  "id": "21976",
+  "plat": "mt5",
+  "title": "基础 CCI RSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI+CCI动量，同向重复开仓按单仓测",
+  "rule": "最近两根已收K线RSI(15)>75且CCI(12)>80开多；RSI<30且CCI<-95开空；SL 125点、TP 60点、追踪；任意周期"
+ },
+ {
+  "id": "21759",
+  "plat": "mt5",
+  "title": "RSI_Expert",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI穿越，单品种",
+  "rule": "RSI(14)上穿20开多、下穿60开空；TP 60点、追踪15点；任意周期"
+ },
+ {
+  "id": "20680",
+  "plat": "mt5",
+  "title": "AlliHeik",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Heiken Ashi平滑振荡器交叉，指标源码在files（文件名空格写成下划线）",
+  "rule": "HA平滑振荡器信号线交叉向上开多、向下开空，可选反向平仓；SL/TP各50点；任意周期"
+ },
+ {
+  "id": "21616",
+  "plat": "mt5",
+  "title": "Freeman",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI+MA，加仓需再次出现同向信号且间隔10点，亏损后手数×1.61，按单仓测",
+  "rule": "RSI(15/20)从34下方回升、H1 RSI<70/68且SMA5/9上升开多，反之开空；SL=14×ATR(5)、TP=2×ATR；可选H1 SMA20趋势过滤"
+ },
+ {
+  "id": "293",
+  "plat": "mt5",
+  "title": "EA 资源演示",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "资源/按钮界面演示，不交易",
+  "rule": ""
+ },
+ {
+  "id": "9016",
+  "plat": "mt4",
+  "title": "账户状态web发布系统",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把账户状态发布到网页的工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "289",
+  "plat": "mt5",
+  "title": "演示 交易程序中创建 OBJ_BITMAP_LABEL",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "OBJ_BITMAP_LABEL按钮演示，不交易",
+  "rule": ""
+ },
+ {
+  "id": "54456",
+  "plat": "mt5",
+  "title": "Perfect Trailing StopLoss",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "追踪止损代码片段，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "20880",
+  "plat": "mt5",
+  "title": "根据净值的百分比平仓",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "净值达到比例时全部平仓的工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "19781",
+  "plat": "mt5",
+  "title": "VR---ZVER v.2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "三EMA+随机+RSI共振信号；默认开仓同时挂反向3倍锁仓止损单（InpLock），关掉锁仓后为单仓信号（拿不准）",
+  "rule": "EMA3>EMA5>EMA7且随机(42,5,7)%K<40向上且RSI(14)<40开多，反之开空；SL 50点、TP 70点、保本20点、追踪15点；每根新K线"
+ },
+ {
+  "id": "20201",
+  "plat": "mt5",
+  "title": "Parabolic_TrailingStop",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "抛物线SAR追踪止损工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "23061",
+  "plat": "mt5",
+  "title": "FT CCI MA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI+LWMA，单品种",
+  "rule": "收盘>LWMA(200,加权价)且CCI(14)<-100开多，收盘<MA且CCI<-200也开多；收盘<MA且CCI>100开空，收盘>MA且CCI>200也开空；SL/TP各150点；10点至次日5点交易"
+ },
+ {
+  "id": "22006",
+  "plat": "mt5",
+  "title": "NeuroNirvamanEA 2",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "默认pass=4时Supervisor恒返回0，永不开仓；感知器权重需优化器训练，源码不自带训练",
+  "rule": ""
+ },
+ {
+  "id": "22884",
+  "plat": "mt5",
+  "title": "LBS",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "归为工具是误判：按时间挂突破单",
+  "rule": "10/11/12点无持仓时，在最近两根K线最高点挂BuyStop、最低点挂SellStop，SL 50点+追踪，成交后删除另一张"
+ },
+ {
+  "id": "17390",
+  "plat": "mt5",
+  "title": "BollTrade",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "布林带反转，单仓",
+  "rule": "收盘高于布林(4,2,开盘价)上轨+3点开空，低于下轨-3点开多；TP 3点、SL 20点；M30及以上"
+ },
+ {
+  "id": "22261",
+  "plat": "mt5",
+  "title": "freeman",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MA斜率+RSI过滤，同向按间距加仓需同时有信号，按单仓测",
+  "rule": "SMA(30,中价,平移1)上升且价格高于MA 5点以上、RSI(25)<25开多；MA下降且RSI>65开空（源码笔误-11导致双过滤时空单不触发）；SL=3×ATR(9)、TP=2×ATR"
+ },
+ {
+  "id": "20781",
+  "plat": "mt5",
+  "title": "Lock",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Lock：同时开多空锁仓，按指数手数加仓，按净值平仓",
+  "rule": ""
+ },
+ {
+  "id": "21124",
+  "plat": "mt5",
+  "title": "区域 MACD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD面积，单仓",
+  "rule": "统计最近60根MACD主线在0上/下的面积，正面积大于负面积开多，反之开空；SL 100点、TP 150点、追踪；任意周期"
+ },
+ {
+  "id": "59651",
+  "plat": "mt5",
+  "title": "Basket Manager EA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "篮子管理工具，只按规则平仓，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "1225",
+  "plat": "mt5",
+  "title": "Exp_MACD_Xtr",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "MACD_Xtr指标用tick成交量/真实成交量计算（VolumeType=VOLUME_TICK）",
+  "rule": ""
+ },
+ {
+  "id": "17528",
+  "plat": "mt5",
+  "title": "EA 最后 24 小时的最高价和最低价",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "取过去24小时高低价的代码示例，不交易",
+  "rule": ""
+ },
+ {
+  "id": "1096",
+  "plat": "mt5",
+  "title": "Exp_XMACD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "XMACD源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：默认MACDdisposition模式，XMACD(EMA12/26，信号SMA9)主线上穿信号线开多平空，下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "11418",
+  "plat": "mt5",
+  "title": "Exp_KaufWMAcross",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "KaufWMAcross源码在files，内部只用iAMA/iMA/iATR（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H6：AMA(9,2,30)与LWMA(13)交叉出箭头，上箭头开多平空，下箭头开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1190",
+  "plat": "mt5",
+  "title": "Exp_Candles_XSmoothed",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Candles_Smoothed源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：收盘价高于平滑K线(LWMA30)最高价+30点开多平空，低于平滑最低价-30点开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "2277",
+  "plat": "mt5",
+  "title": "Exp_VolatilityPivot",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "VolatilityPivot源码在files，缺的SmoothAlgorithms.mqh只用来算ATR的EMA，可自行实现（拿不准）（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：ATR(100)的EMA(10)×3做跟踪止损线，价格翻到线上方出买入箭头开多平空，翻到下方开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "20621",
+  "plat": "mt5",
+  "title": "UniversalMACrossEA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "双EMA交叉止损反手",
+  "rule": "EMA(10)与EMA(80)交叉开仓，反向交叉平仓并反手；SL 100点、TP 200点、追踪40点；可选时段；任意周期"
+ },
+ {
+  "id": "1287",
+  "plat": "mt5",
+  "title": "StopLevelCounter",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "盈亏点位计算器，不交易",
+  "rule": ""
+ },
+ {
+  "id": "20222",
+  "plat": "mt5",
+  "title": "改善",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "每次信号同时在本品种和USDCHF同向开仓做对冲，只按两品种合计浮盈50平仓，核心依赖第二个品种（拿不准）",
+  "rule": ""
+ },
+ {
+  "id": "11408",
+  "plat": "mt5",
+  "title": "SignalsDemo",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "交易信号订阅管理面板，不交易",
+  "rule": ""
+ },
+ {
+  "id": "11214",
+  "plat": "mt5",
+  "title": "Exp_TSI_MACD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "TSI_MACD源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：TSI_MACD主线上穿信号线开多平空，下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "20208",
+  "plat": "mt5",
+  "title": "SV v.4.2.5",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "每天固定时刻按区间与均线关系开一单",
+  "rule": "每天19:00后，用平移6根、长27根的区间最高/最低价与SMMA14/41(中价)比较：区间整体低于慢线且低点低于快线开多，区间整体高于慢线且高点高于快线开空；SL/TP各50点+追踪；每天最多一单"
+ },
+ {
+  "id": "1158",
+  "plat": "mt5",
+  "title": "Exp_2pbIdealMA",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "2pbIdeal1MA/3MA源码都在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：2pbIdeal1MA(10,10)与2pbIdeal3MA交叉，1MA上穿3MA开多平空，下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1469",
+  "plat": "mt5",
+  "title": "Exp_ADX_Cross_Hull_Style",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ADX_Cross_Hull_Style和UltraXMA源码都在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：ADX(14)的+DI/-DI按Hull方式交叉出箭头，上箭头开多、下箭头开空；UltraXMA方向作为平仓/禁止开仓过滤；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1363",
+  "plat": "mt5",
+  "title": "Exp_CorrectedAverage",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CorrectedAverage源码在files，内部用iMA/iStdDev（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：收盘价上穿修正均线(SMA12)+300点开多平空，下穿-300点开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "17417",
+  "plat": "mt5",
+  "title": "FORTS 的时间同步",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "FORTS服务器时间同步工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "20637",
+  "plat": "mt5",
+  "title": "e-News-Lucky",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "归为工具是误判：固定时刻双向突破挂单（OCO），不需要新闻日历",
+  "rule": "每天10:30在现价上下各20点挂BuyStop/SellStop，一张成交后删另一张；SL 50点、TP 150点、追踪；22:30删单并平仓"
+ },
+ {
+  "id": "19655",
+  "plat": "mt5",
+  "title": "GalacticExplosion",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "价格在MA200一侧时每根K线不断加仓（最多8单后按间距再加），只按整篮浮盈平仓，属加仓网格",
+  "rule": ""
+ },
+ {
+  "id": "1645",
+  "plat": "mt5",
+  "title": "Exp_QQECloud",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "QQECloud源码在files，内部用iRSI（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "M30：QQE快线在慢线之上时只在08:00开多、之下时只在08:00开空；23:59后平仓；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1366",
+  "plat": "mt5",
+  "title": "Exp_VininI_Trend_LRMA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "VininI_Trend_LRMA和ChangeOfVolatility源码都在files（只是OnCalculate签名里有成交量参数，未使用）（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：默认BREAKDOWN模式，VininI趋势指标上穿上阈值开多平空、下穿下阈值开空平多；主EA另加ChangeOfVolatility>阈值过滤；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1389",
+  "plat": "mt5",
+  "title": "Exp_EF_distance",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EF_distance和Flat-Trend源码都在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：EF_distance线拐头向上开多平空、拐头向下开空平多，并要求Flat-Trend波动率过滤>=阈值；SL 1000、TP 2000点"
+ },
+ {
+  "id": "21639",
+  "plat": "mt5",
+  "title": "Dematus",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "DeMarker信号后价格逆向50点再按2倍手数加仓摊平，按净值追踪整篮平仓，核心是马丁加仓（拿不准）",
+  "rule": ""
+ },
+ {
+  "id": "17147",
+  "plat": "mt5",
+  "title": "跨越&尾随",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "新闻时刻是用户填的固定时间，不读日历；按固定时刻双向挂单，成交后删另一张（拿不准：原意是新闻跨式）",
+  "rule": "每天事件时间(默认12:30)前30分钟在现价上下30点挂BuyStop/SellStop，一张成交删另一张；SL 30点、TP 60点、5点保本、追踪15点"
+ },
+ {
+  "id": "1073",
+  "plat": "mt5",
+  "title": "Exp_Bezier",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "Bezier源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：Bezier(8,0.5,加权价)曲线拐头向上开多平空、拐头向下开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1140",
+  "plat": "mt5",
+  "title": "Exp_CenterOfGravity",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CenterOfGravity源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：重心振荡器(10,平滑3)颜色由跌转涨（主线上穿信号线）开多平空，反之开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "56324",
+  "plat": "mt5",
+  "title": "Download all ticks of a symbol's history",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "下载全部历史tick的工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "20844",
+  "plat": "mt5",
+  "title": "Binario",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "均线通道突破挂单，两侧挂单但止损互斥，不属于网格",
+  "rule": "收盘在SMA144(高)与SMA144(低)通道内时，在上轨+25点挂BuyStop（SL=下轨）、下轨-25点挂SellStop（SL=上轨）；TP 50点、追踪15点"
+ },
+ {
+  "id": "1426",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffTrendCycle",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorSchaffTrendCycle源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：Schaff趋势周期(23/50,周期10)颜色从高位区离开/进入（颜色码>6变<=6开多、<2变>=2开空）；SL 1000、TP 2000点"
+ },
+ {
+  "id": "22016",
+  "plat": "mt5",
+  "title": "MySystem",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "多空力量均值，单仓",
+  "rule": "(BullsPower(5)+BearsPower(5))/2 在0下方回升开多、在0上方回落开空；SL 15点、TP 95点；无持仓时开"
+ },
+ {
+  "id": "1097",
+  "plat": "mt5",
+  "title": "Exp_Arrows_Curves",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "Arrows_Curves源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：Arrows_Curves(SSP20)价格通道突破出买/卖箭头开仓，对侧止损箭头或反向箭头平仓；SL 1000、TP 2000点"
+ },
+ {
+  "id": "2274",
+  "plat": "mt5",
+  "title": "Exp_XD-RangeSwitch",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "XD-RangeSwitch源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：XD-RangeSwitch(N=4)趋势翻转箭头开仓并平反向单；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1103",
+  "plat": "mt5",
+  "title": "Exp_BullsBearsEyes",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorBullsBearsEyes源码在files，内部用iBullsPower/iBearsPower（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：BullsBearsEyes(13,gamma0.6)进入75以上强多区开多、跌入25以下强空区开空，并平反向单；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1141",
+  "plat": "mt5",
+  "title": "Exp_CMO",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "CMO源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：Chande动量振荡(14)上穿0开多平空、下穿0开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1235",
+  "plat": "mt5",
+  "title": "Exp_Extremum",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "Extremum源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：Extremum(20)指标出现由底部转顶部/顶部转底部的极值信号开仓并平反向单；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1305",
+  "plat": "mt5",
+  "title": "Exp_XRVI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "XRVI源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：平滑RVI(10)主线上穿信号线开多平空、下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1159",
+  "plat": "mt5",
+  "title": "Exp_2MoHLC",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "2MoHLC源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：默认Breakdown模式，收盘价向上突破2MoHLC(24/48)云带开多平空、向下跌破开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "17641",
+  "plat": "mt5",
+  "title": "Currencyprofits_01.1",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "双SMA趋势+回调入场，单仓；源码把iLowest/iHighest返回的K线序号当价格比较，是bug（拿不准按原意测）",
+  "rule": "SMA32>SMA86且价格回到最近6根最低点开多，价格到最近6根最高点平多；反之开空；SL 170点"
+ },
+ {
+  "id": "1933",
+  "plat": "mt5",
+  "title": "Exp_BlauCMI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BlauCMI源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：Blau CMI(20,5,3)线拐头向上开多平空、拐头向下开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "20545",
+  "plat": "mt5",
+  "title": "Momentum-M15",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "动量+均线，单仓",
+  "rule": "动量(23,开盘价)<100-0.2且上收盘与本开盘都在SMMA(26,低价,平移8)下方并动量连续下降6根开多；反之开空；动量反转或收盘穿MA平仓；跳空后暂停；M15"
+ },
+ {
+  "id": "1954",
+  "plat": "mt5",
+  "title": "Exp_BlauCSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BlauCSI源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：默认twist模式，Blau CSI拐头向上开多平空、拐头向下开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1179",
+  "plat": "mt5",
+  "title": "Exp_Oracle",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "Oracle源码在files，内部用iRSI/iCCI（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：默认twist模式，Oracle(55,平滑8)信号线拐头向上开多平空、拐头向下开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1256",
+  "plat": "mt5",
+  "title": "Exp_UltraFatl",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "UltraFatl源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：UltraFatl多空计数颜色由空翻多开多平空、由多翻空开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "2171",
+  "plat": "mt5",
+  "title": "Exp_BW-wiseMan-1",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "BW-wiseMan-1源码在files，内部用iAlligator/iATR（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H1：比尔·威廉斯第一智者（背离K线+鳄鱼线）出箭头开仓并平反向单（默认retrogradely=true逆向使用箭头）；SL 1000、TP 2000点"
+ },
+ {
+  "id": "1255",
+  "plat": "mt5",
+  "title": "Exp_DSSBressert",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "DSSBressert源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：DSS Bressert双平滑随机(8,13)主线上穿信号线开多平空、下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "50353",
+  "plat": "mt5",
+  "title": "Screenshots with keyboard key press",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按键截图工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "49018",
+  "plat": "mt5",
+  "title": "Simple Code for Detect  A  \"New Bar or New Candle \" Received",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "新K线检测代码片段，不交易",
+  "rule": ""
+ },
+ {
+  "id": "52166",
+  "plat": "mt5",
+  "title": "Market Watch Panel Utility",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "市场报价面板工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "22003",
+  "plat": "mt5",
+  "title": "Breadandbutter2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ADX+AMA",
+  "rule": "ADX(14)下降且AMA(9,2,30)上升开多；ADX上升且AMA下降开空；SL/TP各50点；每根新K线"
+ },
+ {
+  "id": "2396",
+  "plat": "mt5",
+  "title": "Exp_CronexAC",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CronexAC源码在files，内部用iAC（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H8：Cronex AC(14,25)主线上穿信号线开多平空、下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "2306",
+  "plat": "mt5",
+  "title": "Exp_ColorTSI-Oscillator",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorTSI-Oscillator源码在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H4：TSI振荡(12,12)上穿其触发线开多平空、下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "19981",
+  "plat": "mt5",
+  "title": "Pipsover 2",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "用iChaikin（Chaikin振荡器基于成交量），且持仓后反向加开对冲单",
+  "rule": ""
+ },
+ {
+  "id": "22033",
+  "plat": "mt5",
+  "title": "FT_CCI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI极值，单品种",
+  "rule": "CCI(14)<-210开多、>210开空，开仓前平反向单；SL/TP各50点；每根新K线"
+ },
+ {
+  "id": "16830",
+  "plat": "mt5",
+  "title": "Exp_TralingStop",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "固定距离追踪止损工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "19394",
+  "plat": "mt5",
+  "title": "N 秒 N 点",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "持仓N秒且盈利N点即平仓的管理工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "77060",
+  "plat": "mt5",
+  "title": "SessionReopenEA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "纯时间入场（黄金CME休市后重开），单品种",
+  "rule": "服务器时间01:00-01:10开多（跳过周一），持有2小时平仓；SL=2×过去480根H1平均振幅；一天一单；原为XAUUSD"
+ },
+ {
+  "id": "45391",
+  "plat": "mt5",
+  "title": "KYjiaoyi",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "无止损，同向信号每根K线加仓且亏损时双倍加仓，多空可并存，只按整篮浮盈88平仓；且循环多个品种平仓",
+  "rule": ""
+ },
+ {
+  "id": "47225",
+  "plat": "mt5",
+  "title": "使用ONNX模型识别手写数字的示例",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "ONNX识别手写数字示例，不交易",
+  "rule": ""
+ },
+ {
+  "id": "22087",
+  "plat": "mt5",
+  "title": "Sensitive",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD交叉，单品种",
+  "rule": "MACD主线在0下方上穿信号线且|主线|>3点开多，在0上方下穿开空，开仓前平反向单；SL 35点、TP 75点、追踪"
+ },
+ {
+  "id": "2419",
+  "plat": "mt5",
+  "title": "Exp_XPVT",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "XPVT是价量趋势指标，需要tick成交量",
+  "rule": ""
+ },
+ {
+  "id": "8121",
+  "plat": "mt4",
+  "title": "TicksInMySQL",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把tick写进MySQL的工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "11256",
+  "plat": "mt5",
+  "title": "Exp_TSI_DeMarker",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "TSI_DeMarker源码在files，内部用iDeMarker（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "rule": "H8：DeMarker(25)的TSI主线上穿信号线开多平空、下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "id": "75686",
+  "plat": "mt5",
+  "title": "Risk Position Size Calculator",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "风险仓位计算器，只计算不下单",
+  "rule": ""
+ },
+ {
+  "id": "78293",
+  "plat": "mt5",
+  "title": "London Breakout EA：简单且透明/London Breakout 自动交易程序：简单且透明",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "伦敦突破，单品种",
+  "rule": "以0-7点亚洲区间高低点为界，7-11点间收盘高于上沿+10点开多、低于下沿-10点开空，SL=区间对侧（不超过3×ATR(H1)），TP=1.5R；20点平仓；每天一次"
+ },
+ {
+  "id": "74807",
+  "plat": "mt5",
+  "title": "T5Copier - MT 5 client to client Local trade copier",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "本地跟单复制器，开仓来自主账户socket消息，不是行情信号",
+  "rule": ""
+ },
+ {
+  "id": "75877",
+  "plat": "mt5",
+  "title": "Trend Execution Planner - Regime and Risk Panel",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只读的趋势/风险规划面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "75749",
+  "plat": "mt5",
+  "title": "Quantora Spread Monitor MT5 -  Professional Live Spread Monitoring Tool",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "点差监控面板，不交易",
+  "rule": ""
+ },
+ {
+  "id": "77918",
+  "plat": "mt5",
+  "title": "WaveMaster Pro EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "SAR翻转止损反手",
+  "rule": "收盘>SAR(0.02,0.2)持多、<SAR持空，翻转时平仓反手；可选SL/TP；2-22点交易；任意周期"
+ },
+ {
+  "id": "77128",
+  "plat": "mt5",
+  "title": "GDS Renko Replay Trainer",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "Renko回放手动练习工具，无自动开仓",
+  "rule": ""
+ },
+ {
+  "id": "76437",
+  "plat": "mt5",
+  "title": "PropFirm Equity Protector - 机构风险管理器（开源）",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "自营账户权益保护工具，只减仓/平仓",
+  "rule": ""
+ },
+ {
+  "id": "77662",
+  "plat": "mt5",
+  "title": "Trade Reporter Lite - Telegram trade notifications",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把开平仓推送到Telegram的通知工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "77710",
+  "plat": "mt5",
+  "title": "PropGuard 1.02 - account risk manager for prop firm accounts",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "账户风控工具，只平仓不开仓",
+  "rule": ""
+ },
+ {
+  "id": "76288",
+  "plat": "mt5",
+  "title": "Server Clock and Daily Reset Hour",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "服务器时钟/每日重置时间面板，不交易",
+  "rule": ""
+ },
+ {
+  "id": "77350",
+  "plat": "mt5",
+  "title": "Prop-Firm Equity Guard - daily and max drawdown protection (FTMO-style)",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "自营账户回撤保护工具，只平仓",
+  "rule": ""
+ },
+ {
+  "id": "78137",
+  "plat": "mt5",
+  "title": "Margin Risk Simulator",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保证金/强平价模拟器，不交易",
+  "rule": ""
+ },
+ {
+  "id": "78411",
+  "plat": "mt5",
+  "title": "USDX Trader EA - Trade the US Dollar Index even if your broker does not include the USDX among their symbols.",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "合成美元指数篮子，按多个美元货币对组合交易，核心是多品种",
+  "rule": ""
+ },
+ {
+  "id": "78748",
+  "plat": "mt5",
+  "title": "Order Watchdog - alerts on unknown magic, duplicates, no SL, stop outs (read-only)",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "只读监控报警工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "78689",
+  "plat": "mt5",
+  "title": "Spread Monitor",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "点差监控面板，不交易",
+  "rule": ""
+ },
+ {
+  "id": "7066",
+  "plat": "mt4",
+  "title": "TrendMeLeaveMe",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "挂单价格取自用户手画的趋势线（按名称找图上对象），线需人工画",
+  "rule": ""
+ },
+ {
+  "id": "19540",
+  "plat": "mt5",
+  "title": "显示点值",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "信息显示面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "8366",
+  "plat": "mt4",
+  "title": "Straddle&Trail",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "新闻跨式挂单，但事件时间是输入参数（默认12:30），实为每日固定时刻的双向突破挂单，不需新闻日历",
+  "rule": "每日事件时刻前30分钟起在现价±30点挂Buy Stop/Sell Stop（事件前持续调整），一边成交即删另一边；SL30/TP60点，保本+追踪15点；周期不限（按分钟时间）"
+ },
+ {
+  "id": "9185",
+  "plat": "mt4",
+  "title": "交易模拟器",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "交易模拟器，靠人工点击/画线手动开仓",
+  "rule": ""
+ },
+ {
+  "id": "165",
+  "plat": "mt5",
+  "title": "Dual Trix EA 交易",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "TRIX 拐点信号，亏损后加倍手数但同时只持一单",
+  "rule": "每根新K线若无持仓：TRIX(9,中价) 在bar2形成低点(bar3>bar2<bar1)且慢TRIX上升→买；对称为卖；SL500点/TP1500点；图表周期"
+ },
+ {
+  "id": "8659",
+  "plat": "mt4",
+  "title": "FXTticksCollector",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "tick 数据采集工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "8102",
+  "plat": "mt4",
+  "title": "Currency Loader",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "历史数据导出工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "7708",
+  "plat": "mt4",
+  "title": "Currencyprofits_01.1",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "均线方向+6根K线极值的简单信号，单仓",
+  "rule": "EMA6>SMA12 且 Bid 触及前6根最低→买；EMA6<SMA12 且触及前6根最高→卖；多单在 Bid≥前6根最高时平、空单在≤前6根最低时平；SL50点；图表周期"
+ },
+ {
+  "id": "1288",
+  "plat": "mt5",
+  "title": "JPAlonso-modoki",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "向导式 Envelopes 信号（自带 mqh），单仓",
+  "rule": "Envelopes(SMA200,0.35%)：价格≤下轨或位于中轨与上轨之间→买；≥上轨或位于下轨与中轨之间→卖；有仓不再开；SL77/TP127（向导点位），图表周期"
+ },
+ {
+  "id": "8564",
+  "plat": "mt4",
+  "title": "ExpertClor_v01",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只管理已有订单的平仓工具，且依赖不在 files 的 iCustom StopATR_auto",
+  "rule": ""
+ },
+ {
+  "id": "158",
+  "plat": "mt5",
+  "title": "Multik",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "多品种只是同一套 SMA 逻辑分别跑在各品种上，单品种可独立运行",
+  "rule": "SMA(50) 连续两根斜率>0→开空、连续两根<0→开多（逆势）；斜率>0 平多、<0 平空；新K线判断；图表周期"
+ },
+ {
+  "id": "18255",
+  "plat": "mt5",
+  "title": "RSI 和布林带",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI 上叠加布林带+分形的挂单信号，单方向一张挂单",
+  "rule": "RSI(8) 上算 BB(14,1)：RSI>上轨且收盘<上分形→在上分形+15点挂Buy Stop，RSI<30 删单；对称卖；SL135/TP50点，SAR 追踪；新K线"
+ },
+ {
+  "id": "22827",
+  "plat": "mt5",
+  "title": "关闭所有仓位",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "达到利润即全平的工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "22678",
+  "plat": "mt5",
+  "title": "ScalpWiz 9001",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "布林带突破后按4个距离挂同向止损单（同一信号的分层），无对冲/无整篮平仓；只测第一层",
+  "rule": "收盘价高于BB(20,2)上轨≥20点→在 Bid-10点挂Sell Stop（原EA另在12/15/20点各挂一张）；对称买；SL50/TP50点，追踪，挂单15分钟过期；图表周期"
+ },
+ {
+  "id": "7347",
+  "plat": "mt4",
+  "title": "Cronex DeMarker",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只是指标（DeMarker 双均线），不是 EA",
+  "rule": ""
+ },
+ {
+  "id": "71776",
+  "plat": "mt5",
+  "title": "XANDER Grid XAUUSD",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "XAUUSD 网格：按 390 点间距加倍加仓、按均价整篮止盈",
+  "rule": ""
+ },
+ {
+  "id": "19459",
+  "plat": "mt5",
+  "title": "布林带 RSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "三组布林带区间的逆势入场+随机指标过滤，单仓",
+  "rule": "BB(140) 不同偏差三条带：价格上穿带区间中间位→卖、下穿→买（默认需 Stoch(20)>95/<5 过滤）；在对侧带位或SL/TP200点平仓；图表周期"
+ },
+ {
+  "id": "7659",
+  "plat": "mt4",
+  "title": "Blockbuster EA",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "布林带极短线反转，默认 OneOrderOnly=true 单仓；按账户余额放大手数不影响信号",
+  "rule": "收盘价高于 BB(4,2,开盘价)上轨+3点→卖，低于下轨-3点→买；TP=3+10点、SL=20+10点；图表周期"
+ },
+ {
+  "id": "7754",
+  "plat": "mt4",
+  "title": "Equivolume Bars Builder",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "等量K线生成工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "7660",
+  "plat": "mt4",
+  "title": "BreakOut15",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "M15 双均线趋势+突破确认，单仓",
+  "rule": "M15，07-16点：EMA10>EMA80 时等价格较信号时再涨35点→市价买（反之卖）；均线反向时撤销/平仓；SL60点，多级追踪"
+ },
+ {
+  "id": "33020",
+  "plat": "mt4",
+  "title": "一键平仓",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "一键平仓工具",
+  "rule": ""
+ },
+ {
+  "id": "23239",
+  "plat": "mt5",
+  "title": "EMA LWMA RSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA/LWMA 交叉+RSI 过滤，反向信号平仓反手",
+  "rule": "LWMA8 上穿 EMA28（加权价，用当前bar0）且 RSI(14)>50→买，下穿且 RSI<50→卖；反向信号先平再开；SL/TP150点；图表周期"
+ },
+ {
+  "id": "12641",
+  "plat": "mt5",
+  "title": "风险管理器",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "账户风控工具，只平仓",
+  "rule": ""
+ },
+ {
+  "id": "1198",
+  "plat": "mt5",
+  "title": "EA_MALR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MALR 通道指标源码在 files；默认不加仓，反手单仓",
+  "rule": "价格从 MALR(120) 通道上沿外回到线内（上一根收≥上沿、本根收≤）→卖，下沿对称→买；反向信号平仓反手；SL2550/TP2578点；图表周期"
+ },
+ {
+  "id": "13315",
+  "plat": "mt5",
+  "title": "Well Martin",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "布林带逆势+ADX 低位过滤；输后加倍手数但同时只持一单",
+  "rule": "Ask<BB(84,1.8)下轨 且 ADX(40)<45→买，Bid>上轨→卖（要求与上一单方向交替）；SL1400/TP1200点；新K线；图表周期"
+ },
+ {
+  "id": "20074",
+  "plat": "mt5",
+  "title": "Patterns_EA",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "K线形态识别是程序算的，但交易方向需用户逐个指定（默认全部做多）、默认无止损止盈也无平仓规则，没有成形策略",
+  "rule": ""
+ },
+ {
+  "id": "15679",
+  "plat": "mt5",
+  "title": "自动交易员",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按时间开关自动交易并平仓的工具，调用 DLL",
+  "rule": ""
+ },
+ {
+  "id": "21936",
+  "plat": "mt5",
+  "title": "趋势线与水平线交叉通知 EA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "用户手画线的穿越提醒，不交易",
+  "rule": ""
+ },
+ {
+  "id": "17184",
+  "plat": "mt5",
+  "title": "提款机 5分钟",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "DeMarker+Stoch 双重超卖反转，单仓",
+  "rule": "DeMarker(14) 上穿0.30 且 Stoch(5,3,3) 上穿20（当前bar）→买，对称 0.70/80→卖；隐藏SL30/TP60点，20/35/50点阶梯移损；原为M5"
+ },
+ {
+  "id": "1156",
+  "plat": "mt5",
+  "title": "平均并发买卖",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "多空同时开仓+限价单的对冲马丁",
+  "rule": ""
+ },
+ {
+  "id": "63698",
+  "plat": "mt5",
+  "title": "The RSI Engine",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "新闻过滤默认关闭且只是固定时刻，可去掉",
+  "rule": "RSI(14) 从<30上穿30（或底背离）且同时上穿50→买，对称卖；SL/TP300点，3000点后追踪；新K线；图表周期"
+ },
+ {
+  "id": "7618",
+  "plat": "mt4",
+  "title": "RPM5_MT4_[ea]",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "核心信号依赖 iCustom BullsBearsEyes，源码不在 files",
+  "rule": ""
+ },
+ {
+  "id": "19945",
+  "plat": "mt5",
+  "title": "EMA 交叉竞争对冲",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA 交叉信号；附带的4张同向分层止损单只是加码，按单仓只测信号",
+  "rule": "EMA4 上穿 EMA24（上一根）→买（可选 MACD≥0），下穿→卖；无仓时才开；SL140/TP120点，追踪30点；图表周期"
+ },
+ {
+  "id": "18800",
+  "plat": "mt5",
+  "title": "马丁",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "无信号的双向挂单+亏损反向加倍+整篮盈利平仓",
+  "rule": ""
+ },
+ {
+  "id": "23037",
+  "plat": "mt5",
+  "title": "Breakeven v3",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保本移动工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "61921",
+  "plat": "mt5",
+  "title": "Seven strategies in One expert",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "7个指标子策略各自独立，单品种；MFI 子策略需成交量不测，其余可分别测",
+  "rule": "H1 新K线：AC/ADX/AO/DeMarker/FBB/MACD+Stoch 各按阈值交叉开仓（如 AO 下穿 -55 档买、上穿 +55 档卖），反向信号平仓，虚拟SL/TP；恢复手数默认关"
+ },
+ {
+  "id": "20762",
+  "plat": "mt5",
+  "title": "马丁格尔 (Martingale)",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "均线偏离信号；同向信号重复开仓，手数按余额增减不影响信号",
+  "rule": "M6 每根新K线：Ask 高于 SMA12(shift3,加权价)超过5点→买，低于5点→卖；SL/TP50点，追踪5点"
+ },
+ {
+  "id": "8539",
+  "plat": "mt4",
+  "title": "基于 FXRaider 的交易策略的 EA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只有两个指标文件，没有 EA",
+  "rule": ""
+ },
+ {
+  "id": "68764",
+  "plat": "mt5",
+  "title": "Easy Range Breakout EA - MT5",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "每日固定时段区间突破，单仓",
+  "rule": "01:00-06:00 用M1求区间高低；之后收盘(上一根)破高→买，SL=区间低，TP=高+区间宽；破低对称；22:00 全平；每天一笔"
+ },
+ {
+  "id": "450",
+  "plat": "mt5",
+  "title": "Exp_TEMA",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "多品种只是同一 TEMA 逻辑分别跑在各品种上",
+  "rule": "TEMA(15) 斜率由负转正→买、由正转负→卖；斜率>0平空、<0平多；SL1000/TP2000点；图表周期"
+ },
+ {
+  "id": "8584",
+  "plat": "mt4",
+  "title": "一个实例: 图表度量",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "图表度量代码示例，不交易",
+  "rule": ""
+ },
+ {
+  "id": "22550",
+  "plat": "mt5",
+  "title": "三个指标",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "四条件同向信号，反手单仓",
+  "rule": "M1 新K线：开盘价上升(open0>open1)、MACD(11,53,26)主线下降、Stoch信号线<50、RSI<50 →买；全部相反→卖；反向信号平仓反手；无SL/TP"
+ },
+ {
+  "id": "817",
+  "plat": "mt5",
+  "title": "行情监视 (内存映射文件)",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "内存映射 DLL 行情监视示例",
+  "rule": ""
+ },
+ {
+  "id": "22870",
+  "plat": "mt5",
+  "title": "Bago EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA 交叉+RSI 50 交叉+Vegas 隧道组合信号，单品种",
+  "rule": "EMA快慢交叉、RSI 穿50、收盘穿越 Vegas 隧道(EMA144/169) 在有效期内同时满足→开仓；SL30点，分批平仓+追踪；图表周期"
+ },
+ {
+  "id": "68951",
+  "plat": "mt5",
+  "title": "Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "H4 摆动高低点由程序自算，M15 扫流动性反转",
+  "rule": "H4 求 Range=21 的摆动高/低；M15 收盘：上影刺破摆动高点但收回其下→卖，下影刺破摆动低点收回→买；SL100点，RR1"
+ },
+ {
+  "id": "16994",
+  "plat": "mt5",
+  "title": "布林带",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "同 Blockbuster 布林带极短线反转，OneOrderOnly=true 单仓",
+  "rule": "收盘价高于 BB(4,2) 上轨+3点→卖，低于下轨-3点→买；TP=3+10点、SL=20+10点；图表周期"
+ },
+ {
+  "id": "1135",
+  "plat": "mt5",
+  "title": "Combo_Right",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "感知器权重是输入参数，靠策略测试器优化得到，源码里不自带训练；默认 pass=1 时只剩 CCI 正负号",
+  "rule": ""
+ },
+ {
+  "id": "21299",
+  "plat": "mt5",
+  "title": "自动 ADX",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ADX/DI 趋势信号，单仓",
+  "rule": "+DI>-DI 且 ADX(14)>30 且上升→买；+DI<-DI 且 ADX<30 且下降→卖；DI 反向或 ADX 转向平仓；SL/TP50点，追踪；新K线"
+ },
+ {
+  "id": "224",
+  "plat": "mt5",
+  "title": "ChartReinit",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "图表重初始化工具",
+  "rule": ""
+ },
+ {
+  "id": "915",
+  "plat": "mt5",
+  "title": "IndicatorParameters() 用法示例",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "IndicatorParameters 用法示例",
+  "rule": ""
+ },
+ {
+  "id": "19150",
+  "plat": "mt5",
+  "title": "平缓通道",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "StdDev 连续下降判定横盘后的通道突破挂单；亏损后4倍手数但单仓",
+  "rule": "StdDev 连续下降的K线数≥阈值且通道宽在区间内：在通道高点挂Buy Stop、低点挂Sell Stop，TP=突破价±通道宽，SL=反向2倍通道宽，挂单限时；图表周期"
+ },
+ {
+  "id": "21971",
+  "plat": "mt5",
+  "title": "AMA 交易员",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "顺势 RSI 回调入场后，浮亏时再加仓，只靠整篮总盈利平仓、无止损，核心是摊平",
+  "rule": ""
+ },
+ {
+  "id": "45594",
+  "plat": "mt5",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第五部分",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "《MQL5 Programming for Traders》第五部分配套代码合集（211个文件），不是单一策略",
+  "rule": ""
+ },
+ {
+  "id": "63316",
+  "plat": "mt5",
+  "title": "Risk Calculator",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "风险计算器面板",
+  "rule": ""
+ },
+ {
+  "id": "23139",
+  "plat": "mt5",
+  "title": "扁平通道",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "自带 Standard Deviation smoothing 指标源码；亏损乘数手数但单仓",
+  "rule": "平滑StdDev 连续下降判定横盘，横盘区间高点+缩进挂Buy Stop、低点挂Sell Stop，SL/TP按通道高度比例；限持仓数；新K线；图表周期"
+ },
+ {
+  "id": "59529",
+  "plat": "mt5",
+  "title": "Butterfly Strategy Expert Advisor with Multiple TimeFrames",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "Cypher/蝴蝶谐波形态由程序按分形枢轴自动识别，单品种多周期",
+  "rule": "各启用周期上找最近5个枢轴 X-A-B-C-D，比例满足 Cypher（B≈0.786XA、BC 0.382-0.886、CD 1.27-1.618）→在D点反向开仓；SL/TP、保本、追踪按周期参数；有交易时段限制"
+ },
+ {
+  "id": "23632",
+  "plat": "mt5",
+  "title": "MA 趋势 2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "价格相对均线的趋势跟随，可设只持一单",
+  "rule": "新K线：Ask>MA[1]→买，Bid<MA[1]→卖（可反向、可只一单、可平反向）；SL50/TP140点，追踪；图表周期"
+ },
+ {
+  "id": "1203",
+  "plat": "mt5",
+  "title": "Exp_MAMA",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "MAMA_Optim 指标源码在 files，单品种",
+  "rule": "H4：MAMA 上穿 FAMA→买、下穿→卖，反向信号平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "16921",
+  "plat": "mt5",
+  "title": "TrendMeLeaveMe",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "需人工在图上画名为 buystop/sellstop 的趋势线",
+  "rule": ""
+ },
+ {
+  "id": "359",
+  "plat": "mt5",
+  "title": "EA_OBJPROP_CHART_ID",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "OBJ_CHART 对象操作示例",
+  "rule": ""
+ },
+ {
+  "id": "17069",
+  "plat": "mt5",
+  "title": "Ilan1.4",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Ilan 网格：按点距加仓、手数指数放大、均价止盈",
+  "rule": ""
+ },
+ {
+  "id": "1512",
+  "plat": "mt5",
+  "title": "持仓变化信息",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "持仓变化提醒工具",
+  "rule": ""
+ },
+ {
+  "id": "1392",
+  "plat": "mt5",
+  "title": "Exp_MultiTrend_Signal_KVN",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "MultiTrend_Signal_KVN 指标源码在 files（不用成交量），单品种",
+  "rule": "H4：指标出现买箭头且上一个箭头是卖→买，卖箭头对称；出现反向箭头平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "68424",
+  "plat": "mt5",
+  "title": "Larry Williams XGBoost Onnx",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "依赖外部 ONNX 模型文件（XGBoost），且用成交量",
+  "rule": ""
+ },
+ {
+  "id": "1539",
+  "plat": "mt5",
+  "title": "Exp_ToCloseProfit",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "达到账户利润即平全部仓位的工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "75922",
+  "plat": "mt5",
+  "title": "适用于黄金的Daily Zone Recovery MT5自动交易程序",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Zone Recovery：亏损后反向加大手数开对冲单，整篮平仓",
+  "rule": ""
+ },
+ {
+  "id": "20886",
+  "plat": "mt5",
+  "title": "两条均线一条 RSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "双均线交叉+RSI 过滤，可设最大持仓",
+  "rule": "默认：快MA(10,shift3)上穿慢MA 且 RSI 高于上阈→买，下穿且低于下阈→卖；可平反向；SL/TP、追踪、可选总利润平仓；新K线；图表周期"
+ },
+ {
+  "id": "21120",
+  "plat": "mt5",
+  "title": "Hangseng Trader",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "核心支撑阻力取自 iCustom \"Resistance & Support\"，源码不在 files；还读图上斐波那契对象",
+  "rule": ""
+ },
+ {
+  "id": "18645",
+  "plat": "mt5",
+  "title": "Nevalyashka_BreakdownLevel",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "固定时段区间突破；止损后反向加倍手数但同时只持一单",
+  "rule": "每日 07:26-09:13 区间：之后 Bid>区间高→买（SL=区间低），<区间低→卖；止损出场则当天反向开单、手数×2、SL/TP=亏损距离；可选定时平仓"
+ },
+ {
+  "id": "68537",
+  "plat": "mt5",
+  "title": "Sideways Martingale",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "依赖外部 ONNX 模型文件，且为马丁",
+  "rule": ""
+ },
+ {
+  "id": "17095",
+  "plat": "mt5",
+  "title": "eur usd m5",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "按点距逆势加仓、手数1.5倍的网格马丁",
+  "rule": ""
+ },
+ {
+  "id": "22353",
+  "plat": "mt5",
+  "title": "MA Envelopes",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "均线+包络线的回调限价单（3张同信号不同止盈），按单仓测",
+  "rule": "20-22点，新K线：收盘在 EMA109 之上且低于包络上轨(0.05%)→在 EMA109 挂 Buy Limit，SL=包络下轨，TP=上轨+8点（另两张+13/+21）；对称卖"
+ },
+ {
+  "id": "21672",
+  "plat": "mt5",
+  "title": "1H EUR_USD",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD 拐点+双均线+突破前高的组合信号",
+  "rule": "H1：MACD 主线在零下形成低点拐头、快MA>慢MA、Ask 突破前一根(或前两根)高点→买；对称卖；SL/TP150点，追踪；原为 EURUSD"
+ },
+ {
+  "id": "19469",
+  "plat": "mt5",
+  "title": "GreenTrade",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "均线连续上升+RSI 过滤，同向信号重复开仓",
+  "rule": "新K线：MA67 连续4个点递增 且 RSI(57)>买入阈值→买；递减且 RSI<卖出阈值→卖；SL/TP、追踪；图表周期"
+ },
+ {
+  "id": "22718",
+  "plat": "mt5",
+  "title": "NRTR_Revers",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "NRTR（ATR 跟踪反转线）翻转信号，单仓反手",
+  "rule": "ATR(3)×系数 构造 NRTR 线：收盘跌破多头线或满足反转距离→平多开空，对称开多；SL50/TP1000点，追踪；新K线；图表周期"
+ },
+ {
+  "id": "52318",
+  "plat": "mt5",
+  "title": "Dashboard Panel for displaying information on the chart",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "信息显示面板",
+  "rule": ""
+ },
+ {
+  "id": "18082",
+  "plat": "mt5",
+  "title": "进出场提醒声音",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "平仓声音提醒工具",
+  "rule": ""
+ },
+ {
+  "id": "21852",
+  "plat": "mt5",
+  "title": "Russian20-hp1",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MA+Momentum 趋势信号，单仓",
+  "rule": "无仓：收盘>MA 且 Momentum>100 且收盘上升→买，对称卖；持仓时 Momentum 反穿100 平仓；SL/TP50点；按设定周期新K线"
+ },
+ {
+  "id": "19940",
+  "plat": "mt5",
+  "title": "SAR RSI MTS",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "SAR+RSI 趋势信号，同向最多6张",
+  "rule": "新K线：SAR 在收盘下方且上升、RSI>50 且上升→买；对称卖；SL10/TP40点，追踪；图表周期"
+ },
+ {
+  "id": "50198",
+  "plat": "mt5",
+  "title": "Beginner Programming: Moving Average Crossover with and without Martingale functionality",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MovingAverage.mq5 为纯均线交叉，马丁版只是加倍手数单仓",
+  "rule": "收盘价上穿 SMA50（前收<MA、后收>MA）→买，下穿→卖；无仓才开；SL/TP150点；新K线；图表周期"
+ },
+ {
+  "id": "74840",
+  "plat": "mt5",
+  "title": "EA KCI N-Matrix engine",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "信号是程序自算的效率比/Z分数(KCI)动量，加仓和对冲参数默认关闭",
+  "rule": "KCI 状态>0（默认持续入场）且均值斜率≥500点、H1 KCI 趋势向上、价格离均值不超1000点→买，对称卖；SL=KVR×2、TP=KVR×3（KVR=StdDev×(2-效率比)），追踪"
+ },
+ {
+  "id": "19166",
+  "plat": "mt5",
+  "title": "HarVesteR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD+双SMA+ADX 过滤的趋势回归信号，单向单仓",
+  "rule": "收盘高于 SMA50 和 SMA2(参数)、MACD>0 且近6根 MACD 曾<0（可选 ADX 过滤）→买，SL=近N根最低；对称卖；图表周期"
+ },
+ {
+  "id": "22985",
+  "plat": "mt5",
+  "title": "Tengri",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Ilan 类网格：按点距加仓、手数指数(1.7/2.08)放大、整篮平仓",
+  "rule": ""
+ },
+ {
+  "id": "22595",
+  "plat": "mt5",
+  "title": "成分 EA",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "指定钟点按前N根高低挂限价/止损单的区间策略（默认SL/TP为0需另设）",
+  "rule": "每天 InpStartHour(10)点：取前3根K线高低，默认在低点挂 Buy Limit、高点挂 Sell Limit（或改为突破 Stop 单），当日有效；SL/TP 参数默认0"
+ },
+ {
+  "id": "20827",
+  "plat": "mt5",
+  "title": "MACD 和 SAR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD 与 SAR 条件组合，反向平仓",
+  "rule": "新K线：MACD 主线>信号线、信号线<0、SAR 在价格下方→平空开多；全部相反→平多开空；最多10张同向；图表周期"
+ },
+ {
+  "id": "75264",
+  "plat": "mt5",
+  "title": "BlueMoon",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "包络线入场但核心是按17点间距加仓、手数递增、整篮按金额止盈",
+  "rule": ""
+ },
+ {
+  "id": "20877",
+  "plat": "mt5",
+  "title": "深度缩水均线",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "均线交叉信号；默认 InpLosses=no 时亏损单不平、改设保本止盈并继续开新单（最多5张），按 InpLosses=yes 单仓测",
+  "rule": "快MA(10,shift3) 上穿慢MA→买、下穿→卖；反向交叉平仓（InpLosses=yes）；新K线；图表周期"
+ },
+ {
+  "id": "11456",
+  "plat": "mt5",
+  "title": "IcqMessenger",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "通过 ICQ 消息远程控制/通知的工具",
+  "rule": ""
+ },
+ {
+  "id": "21629",
+  "plat": "mt5",
+  "title": "Sidus",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "鳄鱼线三线同向+RSI 穿50；注意源码括号错误导致交易代码实际不会执行，按作者意图测",
+  "rule": "RSI 上穿50 且 Alligator 颚/齿/唇 都上升超过 Delta→买，SL=前一根低点-3点；对称卖；TP75点，追踪；新K线；图表周期"
+ },
+ {
+  "id": "19578",
+  "plat": "mt5",
+  "title": "ma-shift Puria method",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Puria 方法：快慢均线+MACD 过滤，单仓",
+  "rule": "MA14 与 MA80 偏离超过 20点 且 MACD(11,102) 同向→开仓（每方向最多1张）；SL45/TP75点，追踪/可选分形追踪；新K线；图表周期"
+ },
+ {
+  "id": "11415",
+  "plat": "mt5",
+  "title": "Exp_BvsB",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BvsB 指标源码在 files，单品种",
+  "rule": "H4：BvsB 线上穿信号线→买、下穿→卖，反向信号平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1654",
+  "plat": "mt5",
+  "title": "Exp_F2a_AO",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "F2a_AO 指标源码在 files，单品种",
+  "rule": "H12：F2a_AO 出现买信号→买、卖信号→卖（D1 K线方向作趋势参考），反向信号平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1317",
+  "plat": "mt5",
+  "title": "Exp_MovingAverage_FN",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MovingAverage_FN 指标源码在 files，单品种",
+  "rule": "H4：数字滤波均线由降转升→买、由升转降→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1223",
+  "plat": "mt5",
+  "title": "Exp_TrendValue",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "TrendValue 指标源码在 files，单品种",
+  "rule": "H4：TrendValue 出现上涨信号点→买、下跌信号点→卖，趋势线反向时平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "16337",
+  "plat": "mt5",
+  "title": "SyncChart",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "图表同步工具",
+  "rule": ""
+ },
+ {
+  "id": "19541",
+  "plat": "mt5",
+  "title": "VR---ZVER",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "三均线+Stoch+RSI 组合信号；锁仓挂单（InpLock）是可选的，关掉后单仓",
+  "rule": "三均线多头排列、Stoch 超卖区金叉、RSI 低于下阈 同时满足→买，对称卖；SL50/TP70点，保本；新K线；图表周期"
+ },
+ {
+  "id": "1641",
+  "plat": "mt5",
+  "title": "Exp_FigurelliSeries",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "FigurelliSeries 指标源码在 files，单品种",
+  "rule": "M30：指标>0 且到 08:00 →买、<0 →卖；23:59 后或反向信号平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2288",
+  "plat": "mt5",
+  "title": "Exp_AFIRMA",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "AFIRMA 指标源码在 files，单品种",
+  "rule": "H4：AFIRMA 由降转升→买、由升转降→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "53889",
+  "plat": "mt5",
+  "title": "CloseAgent",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "用布林带/RSI 平已有仓位的平仓工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "22314",
+  "plat": "mt5",
+  "title": "Little EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "开收盘跨越 SMMA 的信号，同向可重复开仓",
+  "rule": "新K线：上一根开盘<SMMA64 且收盘>SMMA64→买（同向最多15张），反向→卖；满仓时反向信号平仓；无SL/TP"
+ },
+ {
+  "id": "36497",
+  "plat": "mt4",
+  "title": "账号信息",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "账户信息显示",
+  "rule": ""
+ },
+ {
+  "id": "2312",
+  "plat": "mt5",
+  "title": "Exp_StochasticCGOscillator",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "StochasticCGOscillator 指标源码在 files，单品种",
+  "rule": "H8：CG 随机振荡主线上穿信号线→买、下穿→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "49021",
+  "plat": "mt5",
+  "title": "Code Block for \"Trailing Stop\" based on current market price. (Ask / Bid)",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "追踪止损代码块，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "77094",
+  "plat": "mt5",
+  "title": "SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "程序自算摆动点的扫流动性+确认入场，ATR 定位，单仓",
+  "rule": "找回看5根的摆动高低点；价格刺破后在3根内确认收回→反向开仓，SL/TP 按 ATR，含高周期趋势过滤；新K线；图表周期"
+ },
+ {
+  "id": "71761",
+  "plat": "mt5",
+  "title": "BEC Lockin Dashboard Manager",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "手动仓位管理面板",
+  "rule": ""
+ },
+ {
+  "id": "1095",
+  "plat": "mt5",
+  "title": "Exp_BinaryWave",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BinaryWave 指标源码在 files（各内置指标加权），单品种",
+  "rule": "H4：BinaryWave 上穿0→买、下穿0→卖（可改拐点模式），反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2158",
+  "plat": "mt5",
+  "title": "Exp_RSIOMA_V2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSIOMA_V2 指标源码在 files，单品种",
+  "rule": "H4：RSIOMA 直方图上穿60→买、下穿40→卖（另有拐点/云模式），反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1409",
+  "plat": "mt5",
+  "title": "Exp_RD-TrendTrigger",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RD-TrendTrigger 指标源码在 files（不用成交量），单品种",
+  "rule": "H4：指标由降转升→买、由升转降→卖（或上穿+50/下穿-50 模式），反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1355",
+  "plat": "mt5",
+  "title": "Exp_ColorTrend_CF",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "ColorTrend_CF 指标源码在 files，单品种",
+  "rule": "H4：上线上穿下线→买、下穿→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1232",
+  "plat": "mt5",
+  "title": "Exp_LinearRegSlopeV2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorLinearRegSlope_V2 指标源码在 files，单品种",
+  "rule": "H4：回归斜率线上穿触发线→买、下穿→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1069",
+  "plat": "mt5",
+  "title": "Exp_3rdGenerationXMA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "3rdGenXMA 指标源码在 files，单品种",
+  "rule": "H4：第三代均线由降转升→买、由升转降→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1384",
+  "plat": "mt5",
+  "title": "Exp_ColorXADX",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorXADX 指标源码在 files，单品种",
+  "rule": "H4：+DI 上穿 -DI 且 ADX>30→买，下穿且 ADX>30→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "49374",
+  "plat": "mt5",
+  "title": "Check Last Closed Trade (Profit / Type / Symbol etc.)",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "查询最后成交的代码示例",
+  "rule": ""
+ },
+ {
+  "id": "1207",
+  "plat": "mt5",
+  "title": "Exp_RMACD",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "ColorRMACD 基于 TRVI，计算用到成交量（VolumeType）",
+  "rule": ""
+ },
+ {
+  "id": "17209",
+  "plat": "mt5",
+  "title": "Master_MM_Droid",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "4个子系统（RSI、定时箱体挂单、周开盘、周跳空）都是单品种行情规则；tick volume 只用来判断新K线",
+  "rule": "RSI 子系统：RSI 上穿30→买、下穿70→卖，盈利后可顺势加码；箱体：6/12/20点挂突破止损单，0/10/16点清理；周一开仓周五平；周跳空：日开盘跳空后反向开仓"
+ },
+ {
+  "id": "17545",
+  "plat": "mt5",
+  "title": "MacdPatternTraderAll0.01",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "6种 MACD 形态信号，单品种",
+  "rule": "MACD 主线在超买/超卖区停留若干根后回落/回升等6种形态→开仓，SL/TP 按前N根高低+偏移；分批平仓管理；可设时间窗；新K线"
+ },
+ {
+  "id": "1278",
+  "plat": "mt5",
+  "title": "Exp_XMA_Range_Bands",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "XMA_Range_Bands 指标源码在 files，单品种",
+  "rule": "H4：收盘上穿通道上轨→买、下穿下轨→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "1315",
+  "plat": "mt5",
+  "title": "Exp_ColorJVariation",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorJVariation 指标源码在 files，单品种",
+  "rule": "D1：JVariation 线由降转升→买、由升转降→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2334",
+  "plat": "mt5",
+  "title": "Exp_DynamicRS_C",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "DynamicRS_C 指标源码在 files，单品种",
+  "rule": "H4：指标颜色变为上涨→买、变为下跌→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "19633",
+  "plat": "mt5",
+  "title": "JS_SISTEM_2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "三均线+OsMA+RVI 组合信号，单仓",
+  "rule": "三MA多头排列且差值小于阈值、OsMA>0、RVI 主线>信号线且信号线≥上阈 →平空开多；对称卖；SL35/TP40点，影线追踪；新K线；图表周期"
+ },
+ {
+  "id": "21298",
+  "plat": "mt5",
+  "title": "CCFp EA",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "CCFp 是8种货币强弱指数，需要多个货币对数据，核心离不开多品种",
+  "rule": ""
+ },
+ {
+  "id": "1062",
+  "plat": "mt5",
+  "title": "Exp_X2MA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "X2MA 指标源码在 files，单品种",
+  "rule": "H4：双重平滑均线由降转升→买、由升转降→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "22578",
+  "plat": "mt5",
+  "title": "MAMy 智能系统",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MAMy v3 指标源码在 files，单仓",
+  "rule": "新K线：指标开仓缓冲由≤0转>0→买、由≥0转<0→卖；平仓缓冲反向穿0时平；无SL/TP；图表周期"
+ },
+ {
+  "id": "17484",
+  "plat": "mt5",
+  "title": "抛光层",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "均线+RSI 判趋势，再用 Stoch/DeMarker/WPR 同时穿越触发，单仓",
+  "rule": "MA9>MA45 且 RSI 上升时，Stoch 上穿19、DeMarker 上穿0.35、WPR 上穿-81 同时发生→买；对称卖；固定 SL/TP；图表周期"
+ },
+ {
+  "id": "1238",
+  "plat": "mt5",
+  "title": "Exp_UltraWPR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "UltraWPR 指标源码在 files，单品种",
+  "rule": "H4：UltraWPR 上线上穿下线→买、下穿→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "76605",
+  "plat": "mt5",
+  "title": "Sniper Gold Hybrid Recovery EA",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "XAUUSD 篮子反弹恢复系统：ATR 间距加仓、整篮平仓",
+  "rule": ""
+ },
+ {
+  "id": "20554",
+  "plat": "mt5",
+  "title": "Firebird v0.60",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "均线偏离入场，但按递增点距逆势加仓、按均价统一止盈，核心是网格摊平",
+  "rule": ""
+ },
+ {
+  "id": "18776",
+  "plat": "mt5",
+  "title": "iCCI iMA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI 穿越自身均线信号，亏损加手数但单向单仓",
+  "rule": "新K线：CCI(14) 上穿其9期均线→买，下穿→卖；CCI 从+100上方回落或反穿均线平多（对称平空）；SL/TP；图表周期"
+ },
+ {
+  "id": "2220",
+  "plat": "mt5",
+  "title": "Exp_ColorJJRSX",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorJJRSX 指标源码在 files，单品种",
+  "rule": "H4：JJRSX 由降转升→买、由升转降→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "18153",
+  "plat": "mt5",
+  "title": "钢琴",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "显示K线涨跌的面板",
+  "rule": ""
+ },
+ {
+  "id": "76153",
+  "plat": "mt5",
+  "title": "Session Opening Range Breakout EA",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "交易时段开盘区间突破，单品种",
+  "rule": "08:00 起30分钟（M1）求区间高低，之后交易窗口内新K线收盘突破区间→顺势开仓，按风险定手数，每时段限笔数"
+ },
+ {
+  "id": "2056",
+  "plat": "mt5",
+  "title": "Exp_BlauErgodic",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BlauErgodic 指标源码在 files，单品种",
+  "rule": "H4：默认拐点模式，直方图由降转升→买、由升转降→卖（可选穿0/云模式），反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2397",
+  "plat": "mt5",
+  "title": "Exp_CronexAO",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CronexAO 指标源码在 files，单品种",
+  "rule": "H8：CronexAO 快线上穿慢线→买、下穿→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "2438",
+  "plat": "mt5",
+  "title": "Exp_JBrainTrend1Stop",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "JBrainTrend1Stop 和 JMA 指标源码都在 files，单品种",
+  "rule": "H4：指标由下跌止损线翻为上涨止损线→买、反之→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "49611",
+  "plat": "mt5",
+  "title": "Get Nth Active Trade from the end in MT5",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "列出第N笔持仓的代码示例",
+  "rule": ""
+ },
+ {
+  "id": "12805",
+  "plat": "mt5",
+  "title": "激活图表",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "检测活动图表的示例",
+  "rule": ""
+ },
+ {
+  "id": "34431",
+  "plat": "mt4",
+  "title": "多币种交易程序架构设计-Multi currency transaction program architecture design",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "多币种程序架构示例，没有交易信号",
+  "rule": ""
+ },
+ {
+  "id": "13871",
+  "plat": "mt5",
+  "title": "GlobalVariable",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "全局变量用法示例",
+  "rule": ""
+ },
+ {
+  "id": "78778",
+  "plat": "mt5",
+  "title": "Supertrend Scalper with Breakeven Win Rate Panel",
+  "cat": "靠图上画线",
+  "status": "可测",
+  "reason": "Supertrend 信号+可选过滤（默认开 RSI 和 EMA 过滤；VWAP 过滤用 tick volume 但默认关）",
+  "rule": "收盘后 Supertrend(ATR14×1.2) 翻多且 RSI、EMA50/200/400 斜率等过滤通过→买，对称卖；SL/TP=ATR×3；图表周期"
+ },
+ {
+  "id": "31660",
+  "plat": "mt4",
+  "title": "数据获取EA(非交易)",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "数据导出工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "20485",
+  "plat": "mt5",
+  "title": "Poker_SHOW",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "开仓要过 MathRand 随机门槛（随机决定是否下单）",
+  "rule": ""
+ },
+ {
+  "id": "33977",
+  "plat": "mt5",
+  "title": "MT5显示未平仓头寸的总止损和止盈价值",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "显示持仓总止损止盈价值的工具",
+  "rule": ""
+ },
+ {
+  "id": "2384",
+  "plat": "mt5",
+  "title": "Exp_CronexRSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CronexRSI 指标源码在 files，单品种",
+  "rule": "H4：CronexRSI 快线上穿慢线→买、下穿→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "11345",
+  "plat": "mt5",
+  "title": "Exp_MaByMa",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MaByMa 指标源码在 files，单品种",
+  "rule": "H12：MaByMa 两线金叉→买、死叉→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "21723",
+  "plat": "mt5",
+  "title": "Exp_ColorXPWMA_Digit_MMRec",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "原分类错了：这是信号 EA，ColorXPWMA_Digit 指标源码在 files；MMRec 只是按近期战绩调手数",
+  "rule": "H1：ColorXPWMA_Digit 颜色转为上涨→买、转为下跌→卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "id": "47846",
+  "plat": "mt5",
+  "title": "Connect Disconnect Sound Alert",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "连接断开声音提醒",
+  "rule": ""
+ },
+ {
+  "id": "2383",
+  "plat": "mt5",
+  "title": "Exp_CronexMFI",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "CronexMFI 基于 MFI，需要成交量",
+  "rule": ""
+ },
+ {
+  "id": "77414",
+  "plat": "mt5",
+  "title": "MACrossoverEA",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "均线交叉，单仓",
+  "rule": "上一根收盘后快MA(5) 上穿慢MA(21)→买、下穿→卖；有仓不开；SL300/TP600点；图表周期"
+ },
+ {
+  "id": "76806",
+  "plat": "mt5",
+  "title": "Trading Tool Assistant v2",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "手动下单/管理工具",
+  "rule": ""
+ },
+ {
+  "id": "76972",
+  "plat": "mt5",
+  "title": "GridCapitalCalculator",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "网格资金计算器，不交易",
+  "rule": ""
+ },
+ {
+  "id": "76117",
+  "plat": "mt5",
+  "title": "Round Trip Cost Reconciler MT5",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "历史成本对账工具，只读",
+  "rule": ""
+ },
+ {
+  "id": "77386",
+  "plat": "mt5",
+  "title": "智能止损——对亏损头寸的提前平仓（ATR不利偏离、持仓时间、EMA失效、RSI、资金上限），并生成CSV交易日志",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只对已有亏损仓位提前平仓的工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "78008",
+  "plat": "mt5",
+  "title": "Tick Integrity Auditor",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "tick 数据完整性审计工具",
+  "rule": ""
+ },
+ {
+  "id": "77919",
+  "plat": "mt5",
+  "title": "History Integrity Auditor",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "K线历史完整性审计工具",
+  "rule": ""
+ },
+ {
+  "id": "75827",
+  "plat": "mt5",
+  "title": "提取MT5经纪商信息",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "读取经纪商参数的诊断工具",
+  "rule": ""
+ },
+ {
+  "id": "77364",
+  "plat": "mt5",
+  "title": "Risk Guard — 基于风险的仓位规模、每日亏损锁定、最大持仓数量、超额交易削减、强制止损",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "风险规则守护工具，不产生交易信号",
+  "rule": ""
+ },
+ {
+  "id": "78842",
+  "plat": "mt5",
+  "title": "Tick Scalper Helper - tick chart and one-click trading panel for MetaTrader 5",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "手动交易面板（tick 图+一键下单）",
+  "rule": ""
+ },
+ {
+  "id": "79151",
+  "plat": "mt5",
+  "title": "Tick Scalper Pro - tick chart and one-click trading panel for MetaTrader 5",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "手动交易面板（tick 图+一键下单）",
+  "rule": ""
+ },
+ {
+  "id": "78946",
+  "plat": "mt5",
+  "title": "Prop-firm Guard - daily loss and max drawdown protection for challenge accounts",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "Prop 账户日亏损/回撤保护工具，不交易",
+  "rule": ""
+ },
+ {
+  "id": "78632",
+  "plat": "mt5",
+  "title": "QuadArb Monitor — four-corner basis dashboard",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "只读套利监视面板",
+  "rule": ""
+ },
+ {
+  "id": "8416",
+  "plat": "mt4",
+  "title": "MartingailExpert_v1.0",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Stochastic 首单后按固定点距逆势加仓并乘倍手数、整篮止盈，核心是马丁网格",
+  "rule": ""
+ },
+ {
+  "id": "7087",
+  "plat": "mt4",
+  "title": "套利",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "开仓手数和方向由账户资金/持仓量计算的“套利”公式决定，不是行情信号",
+  "rule": ""
+ },
+ {
+  "id": "8579",
+  "plat": "mt4",
+  "title": "Divergence Trader",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "单品种两条 SMA 差值的“发散度”信号开仓，basket 平仓只是附加风控",
+  "rule": "当前周期：diverge=(MAf-MAs)-((MAf-MAs)-(MAf1-MAs1)) 落在 [DVBuySell,DVStayOut] 做多、落在负区间做空；SL/TP/保本/跟踪止损平仓"
+ },
+ {
+  "id": "1246",
+  "plat": "mt5",
+  "title": "DDE - Server",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "DDE 导出数据工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "8087",
+  "plat": "mt4",
+  "title": "GTerminal_V5   Graphic orders and indicators",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "按人手画的线（buystop/selllimit 等命名线）触发下单，线不是程序生成",
+  "rule": ""
+ },
+ {
+  "id": "8491",
+  "plat": "mt4",
+  "title": "DailyFX CSV MQL4 基本面交易者",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "依赖 DailyFX 新闻日历 CSV 下载",
+  "rule": ""
+ },
+ {
+  "id": "8294",
+  "plat": "mt4",
+  "title": "MacdPatternTraderAll0.01. 时间&#x2B;马丁格尔",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "六种 MACD 形态信号开仓，“慢马丁”只是亏损后加手数，非网格",
+  "rule": "当前周期：六组不同快慢 EMA 的 MACD(信号1) 在阈值 maxur/minur 上下停留若干根后回落/回升开空/开多，SL/TP 取近 N 根高低点；07:00-17:00；按 EMA7/21/SMA98/EMA365 分批平仓"
+ },
+ {
+  "id": "7650",
+  "plat": "mt4",
+  "title": "ArtificialIntelligence_Right",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "单层感知器权重是输入参数(默认值写死)，信号为 iAC 四个滞后值的线性组合，无需外部模型",
+  "rule": "当前周期新柱：p=Σ(wi-100)*AC(0/7/14/21)，p>0 做多 p<0 做空；止损 sl 点并跟踪，价格离止损超 2*sl 且信号反向时反手"
+ },
+ {
+  "id": "1108",
+  "plat": "mt5",
+  "title": "SelfLearningExperts",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "（复核改判）逐 tick 按 Ask 步进自学习，需要 tick 价格路径，我们只有 1 分钟线",
+  "rule": "逐 tick：多组步长的价格涨跌形态，历史虚拟单上涨概率≥Probab 做多/下跌概率≥Probab 做空，固定 SL/TP(dstop 点)；需 tick 或 M1 价格路径"
+ },
+ {
+  "id": "1637",
+  "plat": "mt5",
+  "title": "盈利亏损计算器",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "盈亏计算面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "21515",
+  "plat": "mt5",
+  "title": "移动平均线交叉",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA13/34 交叉 + Momentum 过滤，单仓",
+  "rule": "当前周期新柱：EMA13(shift1) 上穿 EMA34(shift3) 且 Momentum-100>0.1 并上升做多，反之做空；反向信号平仓，SL/TP 50 点+跟踪"
+ },
+ {
+  "id": "23325",
+  "plat": "mt5",
+  "title": "MACD 清洁工",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "D1 MACD 主线连续三根单调变化开仓，单仓反手",
+  "rule": "D1 新柱：MACD(15,33,11) 主线连续 3 根下降→做多、连续 3 根上升→做空（反向持仓先平）；SL35/TP30 点"
+ },
+ {
+  "id": "223",
+  "plat": "mt5",
+  "title": "Exp5-VirtualTradePad for mt5 v 4 (Contest version)",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "手动交易面板(VirtualTradePad)，按按钮下单",
+  "rule": ""
+ },
+ {
+  "id": "19233",
+  "plat": "mt5",
+  "title": "MACD Stochastic",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD 零轴下金叉/零轴上死叉开仓，可选 Stochastic 过滤，同向最多 5 单",
+  "rule": "当前周期：MACD(12,26,9) 主线在零下上穿信号线做多、零上下穿做空；仅在三个时段窗口内开仓；SL/TP 100 点、保本"
+ },
+ {
+  "id": "61319",
+  "plat": "mt5",
+  "title": "Pending tread EA (Best for Gold)",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "按固定间距在现价上下维持挂单网格",
+  "rule": ""
+ },
+ {
+  "id": "202",
+  "plat": "mt5",
+  "title": "2MA_RSI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA5/EMA20(中价)交叉 + RSI 超买超卖过滤，单仓，马丁只是亏损加手数",
+  "rule": "当前周期新柱：EMA5 上穿 EMA20 且 RSI14<30 做多；下穿且 RSI>70 做空；SL500/TP1500 点；tick_volume 只用于判断新柱"
+ },
+ {
+  "id": "23297",
+  "plat": "mt5",
+  "title": "包围圈大师",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "每次成交后在两边再挂双倍手数止损单，多空同时持有层层加倍，核心是对冲马丁",
+  "rule": ""
+ },
+ {
+  "id": "7850",
+  "plat": "mt4",
+  "title": "TicksInMySQL",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "把 tick 写入 MySQL 的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "1104",
+  "plat": "mt5",
+  "title": "ArtificialIntelligence",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "与 ArtificialIntelligence(MT4) 相同的固定权重感知器，权重为输入参数，无外部模型",
+  "rule": "当前周期新柱(Shift=1)：p=Σ(wi-100)*AC(滞后0/7/14/21)，p>0 做多 p<0 做空；止损 850 点跟踪，价格离止损超 2*SL 且信号反向时加仓反手"
+ },
+ {
+  "id": "14200",
+  "plat": "mt4",
+  "title": "简单消息",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "新闻时刻前后在现价两侧按间距挂一串 stop 单，核心是新闻时间挂单网格",
+  "rule": ""
+ },
+ {
+  "id": "48097",
+  "plat": "mt5",
+  "title": "来自&quot;MQL5算法交易的神经网络&quot;教程的示例",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "神经网络教程示例，EA 需读取外部训练好的模型/数据文件，且用 Examples\\ZigZag",
+  "rule": ""
+ },
+ {
+  "id": "63193",
+  "plat": "mt5",
+  "title": "量子金银交易商",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "信号里含 MathRand 随机“量子态”项，开仓不完全由行情决定",
+  "rule": ""
+ },
+ {
+  "id": "155",
+  "plat": "mt5",
+  "title": "MartGreg",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "双 MACD(中价) 形态开仓，单仓，马丁只是亏损后加手数",
+  "rule": "当前周期新柱：MACD(5,20,3) 主线在上一根形成局部低点且 MACD(10,15,3) 上升做多，局部高点且下降做空；SL500/TP1500 点"
+ },
+ {
+  "id": "68",
+  "plat": "mt5",
+  "title": "TradePad_Sample",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "手动按钮交易面板示例，不下单逻辑",
+  "rule": ""
+ },
+ {
+  "id": "1085",
+  "plat": "mt5",
+  "title": "发散交易",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "单品种两条 MA 发散度信号（与 Divergence Trader 同），单仓或可选同向加仓",
+  "rule": "当前周期新柱：MA7 与 MA88(开盘价) 差值的发散度在 [0.0011,0.0079] 做多、负区间做空；SL/TP 550 点，可选跟踪/保本"
+ },
+ {
+  "id": "58462",
+  "plat": "mt4",
+  "title": "RRS Impulse",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "RSI/Stochastic/布林带极值逆势(或顺势)开仓；随机数变量未用于信号，随机选品种在单品种(Trade_Currencies 设为该品种/测试器用_Symbol)下不影响核心；V2 新闻过滤可关",
+  "rule": "当前周期：默认 RSI14>80 做空、<20 做多(CounterTrend)，可选 Stoch(10,3,3)/BB(20,2) 或三者同时；SL200/TP100 点+跟踪，浮亏达余额 5% 全平"
+ },
+ {
+  "id": "21920",
+  "plat": "mt5",
+  "title": "RenkoChart",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "生成 Renko 自定义品种图表的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "23288",
+  "plat": "mt5",
+  "title": "Cidomo",
+  "cat": "不下单(工具/面板)",
+  "status": "可测",
+  "reason": "H4 前 15 根高低点外挂突破 stop 单，单仓",
+  "rule": "H4 新柱且无持仓/挂单：在 15 根 H4 最高价+3 点挂 Buy Stop、最低价-3 点挂 Sell Stop，一单成交后删另一单；SL/TP 50 点+跟踪；可选只在 9:58 附近挂单"
+ },
+ {
+  "id": "20002",
+  "plat": "mt5",
+  "title": "为 MetaTrader 4 回溯测试取得M1 OHLC数据",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "导出 M1 数据工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "20010",
+  "plat": "mt5",
+  "title": "MACD EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MACD(120,260,90) 金叉/死叉开仓、反向交叉平仓，单仓",
+  "rule": "当前周期新柱：MACD 主线在第 4 根到第 2 根之间上穿信号线做多、下穿做空；反向交叉平仓，盈利 70 点平半仓，SL80/TP500 点"
+ },
+ {
+  "id": "19273",
+  "plat": "mt5",
+  "title": "一个抽象交易机器人, 一个 OOP 范式",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "OOP 交易机器人模板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "19464",
+  "plat": "mt5",
+  "title": "马丁",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "固定方向起仓，亏损按间距反向开倍数手数、盈利顺势加仓，多空同持、整篮按浮盈平仓",
+  "rule": ""
+ },
+ {
+  "id": "16727",
+  "plat": "mt5",
+  "title": "人工智能(Artificial Intelligence)",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "固定权重感知器（与 AI MT4/MT5 同），权重是输入参数，无外部模型",
+  "rule": "当前周期新柱：p=Σ(wi-100)*AC(滞后0/7/14/21)，p>0 做多 p<0 做空，SL 跟踪；信号反向时以 2 倍手数反手(CloseBy 净单仓)"
+ },
+ {
+  "id": "17137",
+  "plat": "mt5",
+  "title": "MTC 神经网络, 加上 MACD",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "三个感知器默认权重全为 100(即权重 0)，默认输出恒为 0 不开仓，需外部优化权重",
+  "rule": ""
+ },
+ {
+  "id": "23255",
+  "plat": "mt5",
+  "title": "TDSGlobal",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "入场需 Force 指数(iForce 用 VOLUME_TICK)，依赖 tick volume",
+  "rule": ""
+ },
+ {
+  "id": "18709",
+  "plat": "mt5",
+  "title": "Trailing_Profit",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按利润百分比平仓工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "18857",
+  "plat": "mt5",
+  "title": "Last ZZ50",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "依赖 iCustom(\"Examples\\ZigZag\")，源码不在 files 里",
+  "rule": ""
+ },
+ {
+  "id": "21331",
+  "plat": "mt5",
+  "title": "MartingailExpert",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Stochastic 首单后按 25 点间距逆势乘 1.6 倍加仓、整篮止盈，核心是马丁网格",
+  "rule": ""
+ },
+ {
+  "id": "62248",
+  "plat": "mt5",
+  "title": "MT5-BuildYourGridEA",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "网格挂单构建工具，核心是按间距层层开单",
+  "rule": ""
+ },
+ {
+  "id": "209",
+  "plat": "mt5",
+  "title": "多币种 OnTickMarketWatch 即时价格事件处理器",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "多品种 tick 事件处理示例，不下单",
+  "rule": ""
+ },
+ {
+  "id": "23234",
+  "plat": "mt5",
+  "title": "BullsBearsEyes EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BullsBearsEyes 指标(源码在 files，基于 iBullsPower/iBearsPower)状态翻转开仓，单仓反手",
+  "rule": "当前周期新柱：指标 buffer0 第 1 根==0 做多、==1 做空（反向持仓先平）；仅 10-16 点；SL/TP 150 点+跟踪"
+ },
+ {
+  "id": "21495",
+  "plat": "mt5",
+  "title": "3sma",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "三条 SMA 多头/空头排列开仓，单方向单仓",
+  "rule": "逐 tick：MA9>MA14+10点 且 MA14>MA29+10点 做多，反之做空；MA9 回穿 MA14 半个间距平仓"
+ },
+ {
+  "id": "64444",
+  "plat": "mt5",
+  "title": "Babi Ngepet",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "按固定点距逆势加仓的马丁序列，整篮达到目标利润平仓",
+  "rule": ""
+ },
+ {
+  "id": "21733",
+  "plat": "mt5",
+  "title": "均线上下",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA6(典型价)位置+斜率开仓，反向持仓先平，单仓",
+  "rule": "逐 tick：本柱开盘价和 Ask 都在 EMA6 下方且 EMA 上升→平空做多；开盘价和 Bid 在 EMA 上方且 EMA 下降→平多做空；无 SL/TP"
+ },
+ {
+  "id": "50850",
+  "plat": "mt5",
+  "title": "Raymond Cloudy Day For EA",
+  "cat": "靠图上画线",
+  "status": "可测",
+  "reason": "程序按上一根 D1 OHLC 自动计算水平(非人工画线)，价格穿越水平开仓",
+  "rule": "当前周期：上一根 K 线最低价低于 TPS1(D1 均价-0.618*区间)且收盘高于它做多（卖出条件写法上不可能触发）；SL/TP 500 点，每根 K 线最多一单"
+ },
+ {
+  "id": "49365",
+  "plat": "mt5",
+  "title": "Trailing with Close by Button and Profit",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "移动止损/一键平仓辅助工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "18024",
+  "plat": "mt5",
+  "title": "突破信号",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "半自动工具，在人工指定水平突破时发信号，不下单",
+  "rule": ""
+ },
+ {
+  "id": "1424",
+  "plat": "mt5",
+  "title": "Exp_TrendEnvelopes",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "TrendEnvelopes 指标(源码在 files)信号开仓/趋势反转平仓，单品种",
+  "rule": "H4：指标出现向上信号点做多(平空)、向下信号点做空(平多)；趋势线反向时平仓；SL/TP 由参数"
+ },
+ {
+  "id": "23319",
+  "plat": "mt5",
+  "title": "动态摊平",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "Stochastic 信号反复开仓摊平、无单笔止损止盈，只靠全部持仓浮盈超阈值整篮平仓，核心是摊平",
+  "rule": ""
+ },
+ {
+  "id": "45595",
+  "plat": "mt5",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第六部分",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "教材第六部分源码合集，其中 BandOsMA.mq5 是完整单品种信号 EA（只用 iOsMA/iBands/iMA 内置指标），其余为示例/工具/马丁示例",
+  "rule": "BandOsMA，当前周期新柱：OsMA(12,26,9,典型价) 向下穿出自身布林带下轨(26,2)→做多方向，向上穿出上轨→做空方向；OsMA 回穿其 SMA10 时方向清零平仓；SL 1000 点+跟踪止损，单仓"
+ },
+ {
+  "id": "45591",
+  "plat": "mt5",
+  "title": "交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第二部分",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "教材第二部分是语言基础示例代码，无交易策略",
+  "rule": ""
+ },
+ {
+  "id": "22084",
+  "plat": "mt5",
+  "title": "专业 v3",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "ADX 判定方向后同时挂多层限价/止损挂单网格，整篮按盈亏平仓",
+  "rule": ""
+ },
+ {
+  "id": "48482",
+  "plat": "mt5",
+  "title": "ONNX 交易员",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "ONNX 模型由 Python 训练后外部嵌入，需要训练好的模型文件",
+  "rule": ""
+ },
+ {
+  "id": "16682",
+  "plat": "mt5",
+  "title": "CyberiaTrader",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "按 K 线收开差的统计“概率”决定方向（CyberiaLogic），全部用价格数据，单品种；MACD/MA/CCI 等过滤默认关闭",
+  "rule": "当前周期：自动挑选统计周期 ValuePeriod，比较当前与前一段 (Close-Open) 方向得出买/卖决策，再用历史买卖成功概率均值×质量做方向许可；止损按统计幅度×StopLossIndex；逻辑复杂，复刻需逐函数照搬"
+ },
+ {
+  "id": "68934",
+  "plat": "mt5",
+  "title": "SilviosEAbest26",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "48 根高低点通道 + RSI 过滤的均值回归，单仓（注意源码把 MT5 iRSI 句柄当数值用，属 bug，按设计意图测）",
+  "rule": "当前周期：无持仓时收盘价≤48根最低价+10点且 RSI14<40 做多；≥最高价-10点且 RSI>55 做空；SL25/TP75 点、5 点保本、15 点跟踪，RSI 反向提前平仓"
+ },
+ {
+  "id": "19914",
+  "plat": "mt5",
+  "title": "NTK 07",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "按 5 点网距挂止损单并 1.7 倍加手数，核心是网格加仓",
+  "rule": ""
+ },
+ {
+  "id": "20178",
+  "plat": "mt5",
+  "title": "Cross_Line_Trader",
+  "cat": "靠图上画线",
+  "status": "确认排除",
+  "reason": "价格穿越人手在图上画的趋势线/水平线对象时开仓，线不是程序生成",
+  "rule": ""
+ },
+ {
+  "id": "19776",
+  "plat": "mt5",
+  "title": "LacusTstopandBE",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "人工交易辅助（止损/保本/跟踪），不开仓",
+  "rule": ""
+ },
+ {
+  "id": "62857",
+  "plat": "mt5",
+  "title": "TardioBot",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "三角套利，需要三个货币对同时报价，不能单品种运行",
+  "rule": ""
+ },
+ {
+  "id": "21032",
+  "plat": "mt5",
+  "title": "FullDump",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI 超买超卖 + 布林带触轨后回到中轨的组合信号，单仓",
+  "rule": "当前周期新柱：最近 6 根内 RSI14<30 且价格触及 BB(20) 下轨、随后 K 线回到中轨上方→做多，SL 放最近局部低点下 10 点、TP 在上轨上方，触上轨移保本；做空对称（RSI>70、上轨、跌破中轨）"
+ },
+ {
+  "id": "448",
+  "plat": "mt5",
+  "title": "精致时钟",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "时钟显示工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "11410",
+  "plat": "mt5",
+  "title": "QuotesDemo",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "从网上获取指数报价示例，不下单",
+  "rule": ""
+ },
+ {
+  "id": "56107",
+  "plat": "mt5",
+  "title": "加密趋势",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "风险管理信息面板（文件实际是 RiskManager 面板），不下单",
+  "rule": ""
+ },
+ {
+  "id": "11429",
+  "plat": "mt5",
+  "title": "Exp_SimpleBars",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "SimpleBars 指标(源码在 files)颜色翻转开仓，单品种",
+  "rule": "H6：SimpleBars 颜色由多转空/空转多时开空/开多并平反向仓；SL/TP 参数"
+ },
+ {
+  "id": "2164",
+  "plat": "mt5",
+  "title": "Exp_AltrTrend_Signal_v2_2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "AltrTrend_Signal_v2_2 指标(源码在 files)箭头信号开仓，单品种",
+  "rule": "H1：指标出现买入箭头做多(平空)、卖出箭头做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "6981",
+  "plat": "mt5",
+  "title": "Exp_TrendMagic",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "TrendMagic 指标(源码在 files，CCI+ATR 趋势线)颜色翻转开仓",
+  "rule": "H4：TrendMagic 颜色转多做多(平空)、转空做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "47584",
+  "plat": "mt5",
+  "title": "Martingale Trade Simulator",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "手动按钮交易培训模拟器+按间距马丁加仓，仅测试器可视化模式运行",
+  "rule": ""
+ },
+ {
+  "id": "17057",
+  "plat": "mt5",
+  "title": "BreakOut15",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "M15 SMA10/80 方向 + 突破确认开仓，单仓",
+  "rule": "M15 新柱：SMA10>SMA80 时记录 Ask+10 点为突破价，价格到达则做多（空头对称）；均线反向或周五 20 点平仓；7-16 点开仓；SL/TP 50 点+跟踪"
+ },
+ {
+  "id": "13769",
+  "plat": "mt4",
+  "title": "OrderTimeAlert",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按持仓时间发声音提醒，不下单",
+  "rule": ""
+ },
+ {
+  "id": "1620",
+  "plat": "mt5",
+  "title": "演示_FileWriteArray",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "FileWriteArray 示例脚本，不下单",
+  "rule": ""
+ },
+ {
+  "id": "21727",
+  "plat": "mt5",
+  "title": "雪崩 AV",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "用 MathRand 随机决定多空方向，开仓不由行情决定",
+  "rule": ""
+ },
+ {
+  "id": "22662",
+  "plat": "mt5",
+  "title": "RSI RFTL EA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "RSI 自身趋势线（程序按 RSI 高低点自动计算）突破 + RFTL 数字滤波(源码在 files)过滤，单品种",
+  "rule": "当前周期新柱：在 RSI(30) 上找两个递升低点/递降高点连趋势线，RSI 上穿下降趋势线且收盘高于 RFTL→做多，跌破上升趋势线且收盘低于 RFTL→做空；RSI>70 平多、<30 平空；SL/TP 50 点+跟踪"
+ },
+ {
+  "id": "17012",
+  "plat": "mt5",
+  "title": "Very Blonde System",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "逆势首单后挂 4 层 2 倍手数限价单网格，整篮盈利平仓",
+  "rule": ""
+ },
+ {
+  "id": "1109",
+  "plat": "mt5",
+  "title": "Exp_BuySell",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "BuySell 指标(源码在 files)趋势翻转开仓，单品种",
+  "rule": "H4：BuySell 由空转多做多(平空)、由多转空做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1070",
+  "plat": "mt5",
+  "title": "Exp_BBands_Stop",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "BBands_Stop_v1 指标(源码在 files，布林带止损线)翻转开仓",
+  "rule": "H4：BBands_Stop 由下降线转上升线做多(平空)，反之做空；SL/TP 参数"
+ },
+ {
+  "id": "20577",
+  "plat": "mt5",
+  "title": "GoldWarrior02b",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "依赖 iCustom(\"Examples\\ZigZag\")(源码不在 files)，且带多层对冲加仓",
+  "rule": ""
+ },
+ {
+  "id": "22647",
+  "plat": "mt5",
+  "title": "Starter",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "SMA120 斜率 + CCI 穿越 ±100 开仓，单仓，手数按历史亏损递减（不影响信号）",
+  "rule": "当前周期新柱：SMA120 本柱-上柱>0.001 且 CCI14(典型价) 由 -100 下方上穿 -100 做多；SMA 斜率<-0.001 且 CCI 由 +100 上方下穿 +100 做空；跟踪止损 5 点"
+ },
+ {
+  "id": "1448",
+  "plat": "mt5",
+  "title": "Exp_SuperWoodiesCCI",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "SuperWoodiesCCI 指标(源码在 files)直方图过零开仓",
+  "rule": "H4：SuperWoodiesCCI 由负翻正做多(平空)、由正翻负做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "62812",
+  "plat": "mt5",
+  "title": "Cincin EA",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "用 MathRand 随机决定多空，且亏损后 2 倍对冲加仓",
+  "rule": ""
+ },
+ {
+  "id": "20752",
+  "plat": "mt5",
+  "title": "波带 2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "布林带突破挂单（时段内在上轨/下轨外挂 buy stop/sell stop，3 档按 15 点递进，属顺势突破分批而非逆势网格）",
+  "rule": "当前周期新柱，4-18 点且收盘在 BB(15,2) 内：在上轨、上轨+15、+30 点挂 Buy Stop，下轨对称挂 Sell Stop，到 HourEnd 过期；SL 在另一侧轨道(或 EMA15)，TP 21/34/55 点，跟踪 15 点；按单仓测只取第一档"
+ },
+ {
+  "id": "19646",
+  "plat": "mt5",
+  "title": "ExpertZZLWA",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "默认模式依赖商业指标 Market\\ZigZagLW Addition.ex5(源码不在 files)；另一模式只是 SMA10/SMMA150 交叉测试",
+  "rule": ""
+ },
+ {
+  "id": "1216",
+  "plat": "mt5",
+  "title": "Exp_MA_Rounding_Channel",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "MA_Rounding_Channel 指标(源码在 files)通道突破开仓",
+  "rule": "H4：收盘上破通道上轨做多(平空)、下破下轨做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1524",
+  "plat": "mt5",
+  "title": "Exp_JMASlope",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "JMASlope 指标(源码在 files)过零/拐头开仓",
+  "rule": "H4：默认 JMA 斜率由负转正做多、由正转负做空（可选拐头模式）；SL/TP 参数"
+ },
+ {
+  "id": "20493",
+  "plat": "mt5",
+  "title": "EMA_WMA v2",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA28/WMA8 交叉反手，单仓",
+  "rule": "当前周期新柱：EMA28 由上方跌到 WMA8 下方(即 WMA 上穿 EMA)平空做多，反之平多做空；SL/TP 50 点+跟踪"
+ },
+ {
+  "id": "32243",
+  "plat": "mt5",
+  "title": "KSU_martin",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "CCI+RSI 首单后按固定步长、1.2 倍手数加仓的网格，整篮按金额止盈",
+  "rule": ""
+ },
+ {
+  "id": "1188",
+  "plat": "mt5",
+  "title": "Exp_AdaptiveRenko",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "AdaptiveRenko 指标(源码在 files，NRTR 类)支撑/阻力线翻转开仓",
+  "rule": "H4：信号柱出现上升支撑线而前一柱没有→做多(平空)，出现下降阻力线而前一柱没有→做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1068",
+  "plat": "mt5",
+  "title": "Exp_3Parabolic",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "三个周期(H6/H3/H1) Parabolic SAR 一致性开仓，仅用内置 iSAR",
+  "rule": "H1 新柱：H6 与 H3 的 SAR 在收盘价下方、H1 SAR 刚由上方翻到下方→做多；对称做空；任一周期 SAR 反向时平仓"
+ },
+ {
+  "id": "1253",
+  "plat": "mt5",
+  "title": "Exp_GG-RSI-CCI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "GG-RSI-CCI 指标(源码在 files)状态翻转开仓",
+  "rule": "H4：指标状态由 2(多) 变为非 2 时做多(平空)、由 0(空) 变为非 0 时做空(平多)，可选中性状态平仓；SL/TP 参数"
+ },
+ {
+  "id": "20492",
+  "plat": "mt5",
+  "title": "TrueSort_1100",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA10/20/50/100/200 完全多头/空头排列 + ADX>20 开仓，排列破坏平仓",
+  "rule": "当前周期新柱：ADX24>20 且本柱与上柱 EMA10>20>50>100>200 做多，完全反向排列做空；任一顺序被破坏平仓；SL50/TP150 点+跟踪"
+ },
+ {
+  "id": "22138",
+  "plat": "mt5",
+  "title": "EA Close",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CCI±120 + Stochastic 超买超卖 + K 线与 LWMA(1) 位置开仓，反手",
+  "rule": "当前周期新柱：上一根 CCI14<-120 且 Stoch(5,3,3)<30 且开盘价高于加权价 LWMA1→平空做多；CCI>120、Stoch>70、收盘低于 LWMA1→平多做空；SL35/TP75 点"
+ },
+ {
+  "id": "1459",
+  "plat": "mt5",
+  "title": "Exp_MBKAsctrend3",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "MBKAsctrend3 指标(源码在 files)箭头信号开仓",
+  "rule": "H4：指标出现买入箭头做多(平空)、卖出箭头做空(平多)；无新信号时按最近一次反向箭头平仓；SL/TP 参数"
+ },
+ {
+  "id": "41601",
+  "plat": "mt5",
+  "title": "检测新柱状或蜡烛的开始",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "检测新 K 线的代码片段，不下单",
+  "rule": ""
+ },
+ {
+  "id": "2035",
+  "plat": "mt5",
+  "title": "Exp_BlauTSStochastic",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BlauTSStochastic 振荡器(源码在 files)开仓",
+  "rule": "H4：默认直方图由负翻正做多、由正翻负做空（可选拐头/云层交叉模式）；SL/TP 参数"
+ },
+ {
+  "id": "47852",
+  "plat": "mt5",
+  "title": "SymbolSyncEA",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "同步所有图表品种的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "1071",
+  "plat": "mt5",
+  "title": "Exp_BBSqueeze",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BBSqueeze 指标(源码在 files)信号开仓",
+  "rule": "H4：BBSqueeze 由下方信号柱转为上方柱时做多、反之做空并平反向仓；SL/TP 参数"
+ },
+ {
+  "id": "11213",
+  "plat": "mt5",
+  "title": "Exp_HullTrend",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "HullTrend 指标(源码在 files)两线交叉开仓",
+  "rule": "H4：Hull 主线上穿信号线做多(平空)、下穿做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "37799",
+  "plat": "mt5",
+  "title": "iCHO 趋势 CCIDualOnMA 过滤器",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "主信号 Chaikin 振荡器(iCHO 用 VOLUME_TICK)，依赖 tick volume",
+  "rule": ""
+ },
+ {
+  "id": "1676",
+  "plat": "mt5",
+  "title": "Exp_MUV_NorDIFF_Cloud",
+  "cat": "神经网络/机器学习",
+  "status": "可测",
+  "reason": "MUV_NorDIFF_Cloud 指标(源码在 files，含 XMUV)信号开仓，名为“神经”但只是指标计算无模型",
+  "rule": "H4：指标出现向上信号做多(平空)、向下信号做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1296",
+  "plat": "mt5",
+  "title": "Exp_ColorNonLagDotMACD",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "ColorNonLagDotMACD 指标(源码在 files)开仓",
+  "rule": "H4：默认 MACD 过零（可选 MACD 拐头/信号线拐头/MACD 与信号线交叉）；SL/TP 参数"
+ },
+ {
+  "id": "22122",
+  "plat": "mt5",
+  "title": "Tunnel 方法",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "三条 SMA(160/80/20) 隧道交叉开仓，单仓",
+  "rule": "每 45 秒检查：MA20 由下穿上 MA160(±0.5 点间距)做多；MA20 由上穿下 MA80 做空；SL/TP 50 点+跟踪"
+ },
+ {
+  "id": "1648",
+  "plat": "mt5",
+  "title": "Exp_Color3rdGenXMA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "Color3rdGenXMA 均线(源码在 files)颜色定方向，固定时刻开仓、固定持仓时长平仓",
+  "rule": "H4：均线颜色为上升且时间=08:00 时做多，下降做空；颜色反向或持仓满 720 分钟平仓"
+ },
+ {
+  "id": "1365",
+  "plat": "mt5",
+  "title": "Exp_VininI_Trend",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "VininI_Trend 振荡器(源码在 files)穿越阈值开仓",
+  "rule": "H4：默认指标上穿 UpLevel 做多(平空)、下穿 DnLevel 做空(平多)（可选拐头模式）；SL/TP 参数"
+ },
+ {
+  "id": "1354",
+  "plat": "mt5",
+  "title": "Exp_ColorLeManTrend",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "ColorLeManTrend 指标(源码在 files)两线交叉开仓",
+  "rule": "H4：上升线穿过下降线做多(平空)，反之做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "17206",
+  "plat": "mt5",
+  "title": "BigBarSound",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "大 K 线声音提醒，不下单",
+  "rule": ""
+ },
+ {
+  "id": "11407",
+  "plat": "mt5",
+  "title": "Exp_BnB",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "BnB 指标需要成交量（VolumeType=VOLUME_TICK 参与计算）",
+  "rule": ""
+ },
+ {
+  "id": "22471",
+  "plat": "mt5",
+  "title": "探索",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "H4 CCI(60) 穿越 ±120 后在现价外 30 点挂突破 stop 单",
+  "rule": "逐 tick 无挂单时：H4 CCI60 由 -120 下方上穿 -120，在 Ask+30 点挂 Buy Stop；由 +120 上方下穿 +120，在 Bid-30 点挂 Sell Stop；SL 50 点+跟踪，无 TP"
+ },
+ {
+  "id": "57849",
+  "plat": "mt5",
+  "title": "New Candle or Bar formation.",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "新 K 线检测代码片段，不下单",
+  "rule": ""
+ },
+ {
+  "id": "22052",
+  "plat": "mt5",
+  "title": "ASCV",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "依赖 iCustom 的 BrainTrend1Sig 指标，源码不在 files",
+  "rule": ""
+ },
+ {
+  "id": "1483",
+  "plat": "mt5",
+  "title": "Exp_ColorCoppock",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorCoppock 振荡器(源码在 files)拐头开仓",
+  "rule": "H4：Coppock 由下降转上升做多(平空)、由上升转下降做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1152",
+  "plat": "mt5",
+  "title": "Exp_ColorBBCandles",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorBBCandles 指标(源码在 files，K 线相对布林带着色)开仓",
+  "rule": "H4：K 线颜色由“上带外”区回落(颜色>5→<6)做多、由“下带外”区回升做空，回到中性色平仓；SL/TP 参数"
+ },
+ {
+  "id": "20548",
+  "plat": "mt5",
+  "title": "Brandy",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA70/EMA20 斜率开仓，单仓（源码把平仓均线误用开仓均线句柄，按源码复刻）",
+  "rule": "当前周期新柱：无持仓时 EMA70[1]>EMA70[0] 且 EMA20[1]>EMA70[0] 做多，反之做空；SL50/TP150 点，均线条件反向时平仓+跟踪"
+ },
+ {
+  "id": "17610",
+  "plat": "mt5",
+  "title": "TypePendingOrderTriggered",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "判断挂单触发的示例代码，不下单",
+  "rule": ""
+ },
+ {
+  "id": "70266",
+  "plat": "mt5",
+  "title": "ExMachina TradePilot",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "手动交易管理面板，按按钮下单",
+  "rule": ""
+ },
+ {
+  "id": "18785",
+  "plat": "mt5",
+  "title": "Exp_ColorFisher_m11",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorFisher_m11 指标(源码在 files)颜色区间翻转开仓",
+  "rule": "H4：Fisher 颜色离开最低色区(0→>0)做多、离开最高色区(4→<4)做空，色区越过中值时平反向仓；SL/TP 参数"
+ },
+ {
+  "id": "1338",
+  "plat": "mt5",
+  "title": "Exp_ColorStochNR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorStochNR 振荡器(源码在 files)开仓",
+  "rule": "H4：默认模式为主线/信号线穿越 50（可选多种拐头/颜色模式）；SL/TP 参数"
+ },
+ {
+  "id": "1348",
+  "plat": "mt5",
+  "title": "Exp_ColorMomentum_AMA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorMomentum_AMA 指标(源码在 files)拐头开仓",
+  "rule": "H4：AMA 平滑动量由下降转上升做多(平空)、由上升转下降做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1935",
+  "plat": "mt5",
+  "title": "Exp_BlauCMomentum",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "BlauCMomentum 蜡烛动量指数(源码在 files)过零/拐头开仓",
+  "rule": "H4：默认指标由负翻正做多、由正翻负做空（可选拐头）；SL/TP 参数"
+ },
+ {
+  "id": "11216",
+  "plat": "mt5",
+  "title": "Exp_TSI_CCI",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "TSI_CCI 振荡器(源码在 files)与信号线交叉开仓",
+  "rule": "H4：TSI_CCI 上穿信号线做多(平空)、下穿做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "18262",
+  "plat": "mt5",
+  "title": "有关交易品种的所有信息",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "显示品种信息的对话框面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "1297",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "ColorMETRO 指标(源码在 files，RSI 阶梯线)快慢线交叉开仓",
+  "rule": "H4：快线上穿慢线做多(平空)、下穿做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1245",
+  "plat": "mt5",
+  "title": "Exp_AnchoredMomentum",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "AnchoredMomentum 指标(源码在 files)越过阈值开仓",
+  "rule": "H4：指标上穿 UpLevel 做多(平空)；做空条件按源码为新值<DnLevel 且前值≤DnLevel（写法有疑似 bug）；SL/TP 参数"
+ },
+ {
+  "id": "1295",
+  "plat": "mt5",
+  "title": "Exp_AML",
+  "cat": "多品种/对冲",
+  "status": "可测",
+  "reason": "ColorAML 自适应均线(源码在 files)颜色翻转开仓",
+  "rule": "H4：AML 颜色转为上升做多(平空)、转为下降做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "1167",
+  "plat": "mt5",
+  "title": "Exp_2pbIdealXOSMA",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "2pbIdealXOSMA 指标(源码在 files)拐头开仓",
+  "rule": "H4：直方图由下降转上升做多(平空)、由上升转下降做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "23073",
+  "plat": "mt5",
+  "title": "Bronze Warrioir",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "CCI/WPR/DayImpuls 首单后在盈亏达阈值时开反向单形成多空对冲，整篮按总盈亏平仓",
+  "rule": ""
+ },
+ {
+  "id": "1151",
+  "plat": "mt5",
+  "title": "Exp_CoeffofLine_true",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "CoeffofLine_true 指标(源码在 files，文件名为 ColorCoeffofLine_true)直方图过零开仓",
+  "rule": "H4：直方图由负翻正做多(平空)、由正翻负做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "20591",
+  "plat": "mt5",
+  "title": "BSS 1_0",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA5/25/125 排列开仓（逆势：空头排列买、多头排列卖），同向最多 2 单、间隔 600 秒",
+  "rule": "逐 tick：EMA125-EMA25≥5 点且 EMA25-EMA5≥5 点→做多并平空；EMA5>EMA25>EMA125 各差≥5 点→做空并平多；无 SL/TP"
+ },
+ {
+  "id": "1063",
+  "plat": "mt5",
+  "title": "Exp_AdaptiveCyberCycle",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "AdaptiveCyberCycle 等指标内部依赖 iCustom(\"CyclePeriod\")，该源码不在 files",
+  "rule": ""
+ },
+ {
+  "id": "16813",
+  "plat": "mt5",
+  "title": "Exp_ZeroFillingStop",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "只把已有持仓移到保本的管理工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "1312",
+  "plat": "mt5",
+  "title": "Exp_ColorStepXCCX",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "ColorStepXCCX 指标(源码在 files)两线交叉开仓",
+  "rule": "H4：快线上穿慢线做多(平空)、下穿做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "49171",
+  "plat": "mt5",
+  "title": "A Code block to detect A &quot;New Candle/Bar&quot; using bars history (very effective way)",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "新 K 线检测代码片段，不下单",
+  "rule": ""
+ },
+ {
+  "id": "65978",
+  "plat": "mt5",
+  "title": "Caculater Margin",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保证金/手数计算工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "36412",
+  "plat": "mt5",
+  "title": "手动位置跟踪面板",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "手动持仓跟踪面板，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "55006",
+  "plat": "mt5",
+  "title": "Symbol Swap Panel Utility",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "切换品种的面板工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "19512",
+  "plat": "mt5",
+  "title": "BeerGodEA",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "SMA60 方向 + 收盘位置，在新 K 线开盘第 3 分钟开仓，单仓反手",
+  "rule": "当前周期：K 线开盘后第 3 分钟，Bid<SMA60 且 SMA60 下降且 Bid<上根收盘→平空做多；Bid>SMA60 且 SMA 上升且 Bid>上根收盘→平多做空；无 SL/TP"
+ },
+ {
+  "id": "19431",
+  "plat": "mt5",
+  "title": "risk",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "按可用保证金计算最大手数的显示工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "20184",
+  "plat": "mt5",
+  "title": "FarhadCrab1",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "EMA15 与上一根 K 线高低点位置开仓，D1 收盘穿越 D1 均线平仓（SAR 计算了但不参与开仓）",
+  "rule": "当前周期新柱：上一根最低价>EMA15 且无多单→做多；上一根最高价<EMA15 且无空单→做空；D1 收盘由上向下穿 D1 EMA15 平多、反向平空；SL/TP 50 点+跟踪"
+ },
+ {
+  "id": "75178",
+  "plat": "mt5",
+  "title": "Interactive Supply and Demand Zone Trading Prototype",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "供需区评分/突破确认用 tick_volume（突破量比部分不受 EnableVolumeValidation 开关控制），且支持人手画矩形区",
+  "rule": ""
+ },
+ {
+  "id": "57676",
+  "plat": "mt5",
+  "title": "Withdrawal Tracking",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "跟踪出金的代码片段，不下单",
+  "rule": ""
+ },
+ {
+  "id": "49213",
+  "plat": "mt5",
+  "title": "Code blocks for &quot;Counters&quot; like Count &quot;X&quot; time and pass",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "计数器代码片段，不下单",
+  "rule": ""
+ },
+ {
+  "id": "19407",
+  "plat": "mt5",
+  "title": "OsMaSter v0",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "OsMA(9,26,5) 连续三根形成谷/峰后开仓，单仓",
+  "rule": "逐 tick（无持仓时）：OsMA 第4>第3 且第3<第2<第1（V 形拐头向上）做多；倒 V 形做空；SL30/TP50 点"
+ },
+ {
+  "id": "8405",
+  "plat": "mt4",
+  "title": "FXTticksCollector",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "收集 tick 写 FXT 文件的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "75487",
+  "plat": "mt5",
+  "title": "Trading Panel EA",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "手动交易面板+按固定点距自动 DCA 加仓",
+  "rule": ""
+ },
+ {
+  "id": "75473",
+  "plat": "mt5",
+  "title": "Relative Moving Average EA",
+  "cat": "靠图上画线",
+  "status": "可测",
+  "reason": "Bloch 相对移动平均(RMA)框架，引擎/信号/交易模块源码全部在 files，指标计算只用价格，图上画线仅为显示",
+  "rule": "当前周期新柱：在窗口 W=106 的分位数空间计算 f_w，f_w 在 0.1 下方拐头向上做多、0.9 上方拐头向下做空；按波动区间(收缩/扩张)自适应交叉平仓，可选逆向移动(D_k)离场；默认无 SL/TP"
+ },
+ {
+  "id": "75112",
+  "plat": "mt5",
+  "title": "Trading Performance journal",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "交易日志/行为分析面板，不下单",
+  "rule": ""
+ },
+ {
+  "id": "11246",
+  "plat": "mt5",
+  "title": "Exp_TSI_WPR",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "TSI_WPR 振荡器(源码在 files)与信号线交叉开仓",
+  "rule": "H4：TSI_WPR 上穿信号线做多(平空)、下穿做空(平多)；SL/TP 参数"
+ },
+ {
+  "id": "77206",
+  "plat": "mt5",
+  "title": "EA AurumNeuro Vanguard",
+  "cat": "神经网络/机器学习",
+  "status": "确认排除",
+  "reason": "逐 tick 在线学习的“神经”模型，输入含 tick volume(t.volume)，需 tick 级数据和成交量",
+  "rule": ""
+ },
+ {
+  "id": "77535",
+  "plat": "mt5",
+  "title": "RegimeRouter — 基于每种策略胜率记录的趋势/区间分类器",
+  "cat": "新闻",
+  "status": "可测",
+  "reason": "ADX/赫斯特指数/滞后1自相关投票分趋势或区间，再分别跑突破或 z 分数回归模块，全部价格数据，单仓",
+  "rule": "当前周期新柱：3 票中≥2 票判趋势→收盘突破 20 根高/低且 EMA12/34 同向开仓，SL 1.5ATR/TP 3ATR+2ATR 跟踪；判区间→价格相对 SMA20 的 z 分数绝对值≥2 反向开仓，SL 1.5ATR/TP 1.2ATR；每日最多 10 单"
+ },
+ {
+  "id": "13719",
+  "plat": "mt5",
+  "title": "HVR_HTF",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "HVR 指标的多周期辅助 EA，不下单",
+  "rule": ""
+ },
+ {
+  "id": "75747",
+  "plat": "mt5",
+  "title": "Professional Margin Requirement Calculator for MetaTrader 5",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "保证金计算器，不下单",
+  "rule": ""
+ },
+ {
+  "id": "77090",
+  "plat": "mt5",
+  "title": "RiskPilot Pro — 支持拖拽下单的风险面板，具备盈亏平衡、追踪止损和每日亏损保护功能",
+  "cat": "多品种/对冲",
+  "status": "确认排除",
+  "reason": "手动拖拽下单的风险面板，不自动开仓",
+  "rule": ""
+ },
+ {
+  "id": "74148",
+  "plat": "mt5",
+  "title": "RealCost Spread P95 Logger MT5",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "点差统计记录工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "77697",
+  "plat": "mt5",
+  "title": "NeonDesk - Neon Manual Trading Panel with Multi-Timeframe Bias",
+  "cat": "新闻",
+  "status": "确认排除",
+  "reason": "手动交易面板，不自动开仓",
+  "rule": ""
+ },
+ {
+  "id": "76518",
+  "plat": "mt5",
+  "title": "Basket Protective Close",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "组合浮亏达限额时平仓的保护工具，不开仓",
+  "rule": ""
+ },
+ {
+  "id": "77842",
+  "plat": "mt5",
+  "title": "Repaint Inspector",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "检测指标重绘的工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "78392",
+  "plat": "mt5",
+  "title": "纽约开盘K线基础",
+  "cat": "马丁/网格/加仓",
+  "status": "可测",
+  "reason": "纽约开盘 9:30 的 M5 K 线实体方向开仓，tick volume 只是可关的过滤(InpUseVolFilter)，关掉后不改变核心",
+  "rule": "M5：服务器时间 16:30 那根 K 线收盘后，实体>上下影线之和则按其方向开仓（阳线做多、阴线做空），每天一笔；SL 30/TP 120 价格单位，19 点强平；原版默认要求该 K 线 tick volume>20 根均量×1.5，测时需关闭"
+ },
+ {
+  "id": "78123",
+  "plat": "mt5",
+  "title": "Broker Clock Auditor",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "经纪商服务器时间审计工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "78078",
+  "plat": "mt5",
+  "title": "Advanced Prop-firm Trade Panel based on S-R",
+  "cat": "马丁/网格/加仓",
+  "status": "确认排除",
+  "reason": "手动交易面板，含网格加仓功能；自动下单只在测试器里为通过市场审核而设",
+  "rule": ""
+ },
+ {
+  "id": "76895",
+  "plat": "mt5",
+  "title": "经纪商分析工具",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "经纪商品种属性分析工具，不下单",
+  "rule": ""
+ },
+ {
+  "id": "79074",
+  "plat": "mt5",
+  "title": "杠杆监控——实际杠杆、保证金等级、掉期、佣金和点差",
+  "cat": "不下单(工具/面板)",
+  "status": "确认排除",
+  "reason": "杠杆/保证金监控面板，不下单",
+  "rule": ""
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "2314",
+  "plat": "mt5",
+  "title": "Exp_HighsLowsSignal",
+  "status": "测",
+  "reason": "HighsLowsSignal：连续 3 根高低点同时抬高/降低出买/卖箭头，开仓并平反向；无箭头时按最近箭头方向平仓；H4，SL100/TP200 点",
+  "func": "X2314"
+ },
+ {
+  "id": "2312",
+  "plat": "mt5",
+  "title": "Exp_StochasticCGOscillator",
+  "status": "测",
+  "reason": "StochasticCG(10) 主线与触发线交叉开仓、反向状态平仓；H8，SL100/TP200 点",
+  "func": "X2312"
+ },
+ {
+  "id": "1354",
+  "plat": "mt5",
+  "title": "Exp_ColorLeManTrend",
+  "status": "不测",
+  "reason": "和已测 14358（Exp_LeManTrend）重复：指标计算、交叉开平规则、H4 和 SL/TP 默认值都相同，只差 MM 写法",
+  "func": null
+ },
+ {
+  "id": "1414",
+  "plat": "mt5",
+  "title": "Exp_StepSto_v1",
+  "status": "测",
+  "reason": "StepSto_v1：慢线 >50 时快线上穿慢线开多、<50 时下穿开空，慢线在 50 哪侧决定平仓；H4，SL100/TP200 点",
+  "func": "X1414"
+ },
+ {
+  "id": "22471",
+  "plat": "mt5",
+  "title": "探索",
+  "status": "测",
+  "reason": "H4 CCI60 由外向内穿 ±120 后在现价外 30 点挂突破止损单，反向离开 45 点删单；止损 50 点、移动止损 5/5 点，各单独立",
+  "func": "X22471"
+ },
+ {
+  "id": "1140",
+  "plat": "mt5",
+  "title": "Exp_CenterOfGravity",
+  "status": "测",
+  "reason": "CenterOfGravity：SMA×LWMA 线与其 SMA3 信号线交叉（颜色 2→1 开多、1→2 开空）；H4，SL100/TP200 点",
+  "func": "X1140"
+ },
+ {
+  "id": "1268",
+  "plat": "mt5",
+  "title": "Exp_XMA_Ishimoku_Channel",
+  "status": "测",
+  "reason": "XMA_Ichimoku_Channel：3 根高低中价的 SMA100 ±1% 通道，收盘上破上轨开多、下破下轨开空；H4，SL100/TP200 点",
+  "func": "X1268"
+ },
+ {
+  "id": "1152",
+  "plat": "mt5",
+  "title": "Exp_ColorBBCandles",
+  "status": "测",
+  "reason": "ColorBBCandles：收盘进入 EMA100±1σ 之外区域时顺势开仓，回到带内平仓；H4，SL100/TP200 点",
+  "func": "X1152"
+ },
+ {
+  "id": "20548",
+  "plat": "mt5",
+  "title": "Brandy",
+  "status": "测",
+  "reason": "EMA70 开盘斜率 + EMA20（源码句柄笔误照字面）开仓，EMA70 斜率反向平仓；H1，SL50/TP150 点，开盘时移动止损 5/5 点",
+  "func": "X20548"
+ },
+ {
+  "id": "1097",
+  "plat": "mt5",
+  "title": "Exp_Arrows_Curves",
+  "status": "测",
+  "reason": "Arrows_Curves：错开 10 根的 20 根通道突破箭头开仓平反向，无箭头时按最近 Stop 点平仓；H4，SL100/TP200 点",
+  "func": "X1097"
+ },
+ {
+  "id": "1103",
+  "plat": "mt5",
+  "title": "Exp_BullsBearsEyes",
+  "status": "测",
+  "reason": "ColorBullsBearsEyes(breakdown2)：Laguerre 平滑的多空力量进入 >75 / <25 区并翻转状态时开仓；H4，SL100/TP200 点",
+  "func": "X1103"
+ },
+ {
+  "id": "17545",
+  "plat": "mt5",
+  "title": "MacdPatternTraderAll0.01",
+  "status": "测",
+  "reason": "六个 MACD 形态中只有形态 6 买入在默认参数下能触发（其余条件自相矛盾），只测它；前 26 根低点止损、分段高点止盈，首次分批平仓按整单平；马丁手数忽略",
+  "func": "X17545"
+ },
+ {
+  "id": "1278",
+  "plat": "mt5",
+  "title": "Exp_XMA_Range_Bands",
+  "status": "测",
+  "reason": "XMA_Range_Bands：SMA100 ± JJMA20(高−低) 通道，收盘上破开多、下破开空；H4，SL100/TP200 点",
+  "func": "X1278"
+ },
+ {
+  "id": "1315",
+  "plat": "mt5",
+  "title": "Exp_ColorJVariation",
+  "status": "测",
+  "reason": "ColorJVariation：三级 SMA12 残差的 JJMA 线拐头开仓、反向斜率平仓；D1，SL100/TP200 点",
+  "func": "X1315"
+ },
+ {
+  "id": "2334",
+  "plat": "mt5",
+  "title": "Exp_DynamicRS_C",
+  "status": "测",
+  "reason": "DynamicRS_C：阶梯支撑阻力线颜色离开 0 开多、离开 2 开空（同时平反向）；H4，SL100/TP200 点",
+  "func": "X2334"
+ },
+ {
+  "id": "1297",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO",
+  "status": "不测",
+  "reason": "和已测 23203（Exp_ColorMETRO_MMRec_Duplex）重复：同一 ColorMETRO(7,5,15) 指标、同样的交叉开平条件、H4、SL/TP 相同，只差多空两本账和 MMRec 手数",
+  "func": null
+ },
+ {
+  "id": "20545",
+  "plat": "mt5",
+  "title": "Momentum-M15",
+  "status": "测",
+  "reason": "M15 新 K 线：开盘价动量(23) 偏离 100 且价格在 SMMA26(低) 同侧、动量单调 6 根时逆势开仓，动量单调 10 根或收盘穿 MA 平仓；跳空计时照写",
+  "func": "X20545"
+ },
+ {
+  "id": "1954",
+  "plat": "mt5",
+  "title": "Exp_BlauCSI",
+  "status": "测",
+  "reason": "BlauCSI（收−开 与 高−低 的三级 EMA 比值）拐头开仓（twist）；H4，SL100/TP200 点",
+  "func": "X1954"
+ },
+ {
+  "id": "17484",
+  "plat": "mt5",
+  "title": "抛光层",
+  "status": "测",
+  "reason": "EMA9/45 + RSI 斜率定方向，Stoch/DeMarker/WPR 同一根同时穿越阈值开仓；H1，单仓，SL77/TP17 点",
+  "func": "X17484"
+ },
+ {
+  "id": "1987",
+  "plat": "mt5",
+  "title": "Exp_BlauErgodicMDI",
+  "status": "测",
+  "reason": "BlauErgodicMDI 柱线拐头开仓（twist）；H4，SL100/TP200 点；与已测 21013（_Tm 版）不同：没有每日 23:59 平仓",
+  "func": "X1987"
+ },
+ {
+  "id": "1255",
+  "plat": "mt5",
+  "title": "Exp_DSSBressert",
+  "status": "测",
+  "reason": "DSS Bressert 双重平滑随机：DSS 与 MIT 交叉开仓、反向状态平仓；H4，SL100/TP200 点",
+  "func": "X1255"
+ },
+ {
+  "id": "1312",
+  "plat": "mt5",
+  "title": "Exp_ColorStepXCCX",
+  "status": "测",
+  "reason": "StepXCCX：JJMA 偏离的 T3 比值做阶梯快慢线，交叉开仓；H4，SL100/TP200 点",
+  "func": "X1312"
+ },
+ {
+  "id": "76153",
+  "plat": "mt5",
+  "title": "Session Opening Range Breakout EA",
+  "status": "测",
+  "reason": "服务器 08:00–08:30 开盘区间，10:30 前 H1 收盘突破 ±2 点顺势开仓，每天 1 笔；止损区间另一侧 ∓3 点、止盈 2 倍风险",
+  "func": "X76153"
+ },
+ {
+  "id": "2306",
+  "plat": "mt5",
+  "title": "Exp_ColorTSI-Oscillator",
+  "status": "不测",
+  "reason": "和已测 15657（Exp_TSICloud）重复：TSI 指标计算、交叉开平规则、H4 和 SL/TP 默认值都相同",
+  "func": null
+ },
+ {
+  "id": "22033",
+  "plat": "mt5",
+  "title": "FT_CCI",
+  "status": "测",
+  "reason": "新 K 线 CCI14(shift 0) < −210 开多并平空、> 210 开空并平多，对冲账户每根都可加一单；H1，SL/TP 各 50 点",
+  "func": "X22033"
+ },
+ {
+  "id": "78778",
+  "plat": "mt5",
+  "title": "Supertrend Scalper with Breakeven Win Rate Panel",
+  "status": "不测",
+  "reason": "默认开着的「概率阈值」要求 14 项检查中 ≥70% 同意，其中 VWAP 一项按 tick volume 加权（要成交量）；ATR 带 0.5–2.5 也是黄金绝对价",
+  "func": null
+ },
+ {
+  "id": "78308",
+  "plat": "mt5",
+  "title": "Gold  MT5 Fractal Breakout EA",
+  "status": "测",
+  "reason": "H1 最近 5/5 分形高低点内侧 0.10% 挂突破止损单（每向最多 3 张、GTC），成交即撤其余；止损 2%、止盈 1%、保本/移动/救援止盈按百分比",
+  "func": "X78308"
+ },
+ {
+  "id": "11256",
+  "plat": "mt5",
+  "title": "Exp_TSI_DeMarker",
+  "status": "测",
+  "reason": "TSI(DeMarker25) 主线与信号线交叉（EA 默认 SMA、信号线 20）；H8，SL100/TP200 点",
+  "func": "X11256"
+ },
+ {
+  "id": "11246",
+  "plat": "mt5",
+  "title": "Exp_TSI_WPR",
+  "status": "测",
+  "reason": "TSI(WPR25) 主线与信号线交叉（EMA、信号线 20）；H4，SL100/TP200 点",
+  "func": "X11246"
+ },
+ {
+  "id": "77414",
+  "plat": "mt5",
+  "title": "MACrossoverEA",
+  "status": "测",
+  "reason": "SMA5/SMA21 交叉，源码数组方向写反照字面（下穿买、上穿卖）；H1，单仓，SL30/TP60 点",
+  "func": "X77414"
+ }
+]

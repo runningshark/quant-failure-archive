@@ -1,0 +1,242 @@
+[
+ {
+  "id": "1648",
+  "plat": "mt5",
+  "title": "Exp_Color3rdGenXMA",
+  "status": "测",
+  "reason": "Color3rdGenXMA（EMA100/EMA50 三代均线）H4 颜色定方向，每天服务器 08:00 开仓，持仓 720 分钟平；SL 100/TP 200 点",
+  "func": "X1648"
+ },
+ {
+  "id": "1365",
+  "plat": "mt5",
+  "title": "Exp_VininI_Trend",
+  "status": "测",
+  "reason": "VininI_Trend（10 条 SMA 上下计数再 JJMA）H4 上穿 +10 开多、下穿 −10 开空，反向平仓",
+  "func": "X1365"
+ },
+ {
+  "id": "1389",
+  "plat": "mt5",
+  "title": "Exp_EF_distance",
+  "status": "测",
+  "reason": "EF_distance 线 H4 拐头开仓，加 Flat-Trend（ATR 与 StdDev 同向变化）过滤；测带过滤的主 EA",
+  "func": "X1389"
+ },
+ {
+  "id": "17147",
+  "plat": "mt5",
+  "title": "跨越&尾随",
+  "status": "测",
+  "reason": "每天服务器 12:00 在现价 ±30 点挂双向止损单（固定时刻，不读新闻），一张成交删另一张；SL 30/TP 60、5 点保本、15 点跟踪",
+  "func": "X17147"
+ },
+ {
+  "id": "1073",
+  "plat": "mt5",
+  "title": "Exp_Bezier",
+  "status": "不测",
+  "reason": "和已测 16883 Exp_Bezier_ReOpen 规则、参数完全相同，只差加仓（已省略），重复",
+  "func": null
+ },
+ {
+  "id": "1409",
+  "plat": "mt5",
+  "title": "Exp_RD-TrendTrigger",
+  "status": "测",
+  "reason": "RD-TrendTrigger（TTF 再 T3）H4 拐头（twist）开仓、反向平仓",
+  "func": "X1409"
+ },
+ {
+  "id": "1483",
+  "plat": "mt5",
+  "title": "Exp_ColorCoppock",
+  "status": "测",
+  "reason": "ColorCoppock（ROC14+ROC10 再 LWMA12）H4 拐头开仓、反向平仓",
+  "func": "X1483"
+ },
+ {
+  "id": "2156",
+  "plat": "mt5",
+  "title": "Exp_T3_TRIX",
+  "status": "测",
+  "reason": "T3_TRIX 快线 H4 拐头（twist）开仓、反向平仓",
+  "func": "X2156"
+ },
+ {
+  "id": "22016",
+  "plat": "mt5",
+  "title": "MySystem",
+  "status": "测",
+  "reason": "(Bulls5+Bears5)/2 在 0 下方回升开多、0 上方回落开空，空仓才开；SL 15/TP 95 点，H1",
+  "func": "X22016"
+ },
+ {
+  "id": "17692",
+  "plat": "mt5",
+  "title": "Exp_IBS_RSI_CCI_v4_X2",
+  "status": "不测",
+  "reason": "和 17527（第 56 批测）源码相同，重复",
+  "func": null
+ },
+ {
+  "id": "17209",
+  "plat": "mt5",
+  "title": "Master_MM_Droid",
+  "status": "测",
+  "reason": "四套子系统合集（对冲账户）：测 RSI 30/70 穿越、定时箱体突破挂单、周一区间突破挂单三套；周一跳空那套加密货币无信号；手数管理忽略",
+  "func": "X17209"
+ },
+ {
+  "id": "1348",
+  "plat": "mt5",
+  "title": "Exp_ColorMomentum_AMA",
+  "status": "测",
+  "reason": "ColorMomentum_AMA（动量 8 再 AMA9）H4 拐头开仓、反向平仓",
+  "func": "X1348"
+ },
+ {
+  "id": "1935",
+  "plat": "mt5",
+  "title": "Exp_BlauCMomentum",
+  "status": "测",
+  "reason": "BlauCMomentum（收−开的三重 EMA）H4 拐头（源码默认 twist）开仓、反向平仓",
+  "func": "X1935"
+ },
+ {
+  "id": "11216",
+  "plat": "mt5",
+  "title": "Exp_TSI_CCI",
+  "status": "测",
+  "reason": "TSI_CCI（CCI15 动量的 TSI）H4 与 EMA10 信号线交叉开仓、反向平仓",
+  "func": "X11216"
+ },
+ {
+  "id": "1335",
+  "plat": "mt5",
+  "title": "Exp_OsHMA",
+  "status": "测",
+  "reason": "OsHMA（HMA13−HMA26）H4 拐头开仓、反向平仓",
+  "func": "X1335"
+ },
+ {
+  "id": "1933",
+  "plat": "mt5",
+  "title": "Exp_BlauCMI",
+  "status": "测",
+  "reason": "BlauCMI（收−开的三重 EMA 比值）H4 拐头开仓、反向平仓",
+  "func": "X1933"
+ },
+ {
+  "id": "1062",
+  "plat": "mt5",
+  "title": "Exp_X2MA",
+  "status": "测",
+  "reason": "X2MA（SMA12 再 JJMA5）H4 拐头开仓、反向平仓",
+  "func": "X1062"
+ },
+ {
+  "id": "22578",
+  "plat": "mt5",
+  "title": "MAMy 智能系统",
+  "status": "测",
+  "reason": "MAMy v3（LWMA3 收/开/加权价组合）开仓缓冲过零开仓、平仓缓冲过零平仓，新 K 线开盘读 shift 0；H1，无止损止盈",
+  "func": "X22578"
+ },
+ {
+  "id": "1256",
+  "plat": "mt5",
+  "title": "Exp_UltraFatl",
+  "status": "测",
+  "reason": "UltraFatl（11 条 JJMA 平滑 FATL 的多空计数）颜色由空翻多开多、由多翻空开空，H4 单仓",
+  "func": "X1256"
+ },
+ {
+  "id": "2171",
+  "plat": "mt5",
+  "title": "Exp_BW-wiseMan-1",
+  "status": "测",
+  "reason": "BW-wiseMan-1（鳄鱼线外的反转 K 线）箭头反着用（retrogradely），开仓并平反向，无箭头按最近箭头平，H1",
+  "func": "X2171"
+ },
+ {
+  "id": "2009",
+  "plat": "mt5",
+  "title": "Exp_BlauTStochI",
+  "status": "测",
+  "reason": "BlauTStochI（三重 EMA 随机指标，EA 传 5/8/3）H4 拐头开仓、反向平仓",
+  "func": "X2009"
+ },
+ {
+  "id": "21962",
+  "plat": "mt5",
+  "title": "VR---BUCH",
+  "status": "测",
+  "reason": "SMA33(加权,右移3) 与 SMA90(右移1) 方向 + 收盘位置开仓，反向条件平仓，H1，无止损止盈",
+  "func": "X21962"
+ },
+ {
+  "id": "2396",
+  "plat": "mt5",
+  "title": "Exp_CronexAC",
+  "status": "测",
+  "reason": "CronexAC（AC 的 SMA14 / SMA25）H8 交叉开仓、反向平仓",
+  "func": "X2396"
+ },
+ {
+  "id": "2397",
+  "plat": "mt5",
+  "title": "Exp_CronexAO",
+  "status": "测",
+  "reason": "CronexAO（AO 的 SMA14 / SMA25）H8 交叉开仓、反向平仓",
+  "func": "X2397"
+ },
+ {
+  "id": "20184",
+  "plat": "mt5",
+  "title": "FarhadCrab1",
+  "status": "测",
+  "reason": "上一根 K 线整根在 EMA15 上/下方开多/空，D1 收盘穿越 D1 EMA15 平仓；SL/TP 50 点+跟踪 10 点；D1 均线周期源码写错，按原意 EMA15",
+  "func": "X20184"
+ },
+ {
+  "id": "19407",
+  "plat": "mt5",
+  "title": "OsMaSter v0",
+  "status": "测",
+  "reason": "OsMA(9,26,5) 连续三根 V 形/倒 V 形开仓，空仓才开；SL 30/TP 50 点，H1",
+  "func": "X19407"
+ },
+ {
+  "id": "2384",
+  "plat": "mt5",
+  "title": "Exp_CronexRSI",
+  "status": "测",
+  "reason": "CronexRSI（RSI25 的 SMA14 / SMA25）H4 交叉开仓、反向平仓",
+  "func": "X2384"
+ },
+ {
+  "id": "11345",
+  "plat": "mt5",
+  "title": "Exp_MaByMa",
+  "status": "测",
+  "reason": "MaByMa（SMA7 与其 JJMA7）H12 交叉开仓、反向平仓",
+  "func": "X11345"
+ },
+ {
+  "id": "2423",
+  "plat": "mt5",
+  "title": "Exp_BlauHLM",
+  "status": "测",
+  "reason": "BlauHLM（高低点动量三重 EMA）H4 拐头开仓、反向平仓",
+  "func": "X2423"
+ },
+ {
+  "id": "77918",
+  "plat": "mt5",
+  "title": "WaveMaster Pro EA",
+  "status": "测",
+  "reason": "SAR(0.02,0.2) 收盘在上持多、在下持空，服务器 2–22 点内翻转平仓反手，H1，无止损止盈",
+  "func": "X77918"
+ }
+]

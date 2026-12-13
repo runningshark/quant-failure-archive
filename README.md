@@ -884,543 +884,543 @@
 | 921 | MQL5 代码库 EA · Exp_Fractal_WPR（MT5 17006，下载 1,310）：Exp_ 系列：Fractal_WPR 上穿 −70 买、下穿 −30 卖（H1，DIRECT）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 12,544 笔，每笔净 −0.30%（t = −4.68） | [mql5_codebase_p2batch2_failureprove · r128](repos/mql5_codebase_p2batch2_failureprove/r128) |
 | 922 | MQL5 代码库 EA · Exp_ElderImpulseSystem（MT5 12548，下载 1,304）：ElderImpulseSystem 颜色变绿开多、变红开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,625 笔，每笔净 +0.10%（t = 0.84） | [mql5_codebase_p2batch2_failureprove · r128](repos/mql5_codebase_p2batch2_failureprove/r128) |
 | 923 | MQL5 代码库 EA · Exp_Hans_Indicator_Cloud_System（MT5 22477，下载 1,301）：Exp_：Hans 区间突破（偏移时间 04–08 点区间 ±10 点）颜色进入多/空区开仓（M30）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,314 笔，每笔净 −0.12%（t = −0.84） | [mql5_codebase_p2batch2_failureprove · r128](repos/mql5_codebase_p2batch2_failureprove/r128) |
-| 924 | MQL5 代码库 EA · Exp_TimeZonePivotsOpenSystem_Tm_Plus（MT5 22479，下载 1,286）：TimeZonePivots 通道（每天 0 点开盘价 ±20 点）收盘突破转色开仓、反色平仓，持仓 720 分钟强平；和已测 22429 区别是 Offset 200 和持仓时限；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,826 笔，每笔净 −0.10%（t = −2.24） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 925 | MQL5 代码库 EA · Exp_CMO_Duplex（MT5 19502，下载 1,270）：CMO(14) 上穿/下穿 0 轴开仓、反向状态平仓，H4，多空两个 magic 独立管理；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,555 笔，每笔净 −0.00%（t = −0.02） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 926 | MQL5 代码库 EA · Exp_ADXCrossing（MT5 12830，下载 1,269）：ADXCrossing：MT5 iADX(50) 的 +DI/−DI 交叉箭头开仓、最近箭头反向平仓（H1），止损 100 止盈 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,055 笔，每笔净 −0.07%（t = −2.77） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 927 | MQL5 代码库 EA · Exp_i-AnyRangeCldTail_System_Tm_Plus（MT5 21861，下载 1,269）：M30 上 2:00–7:00 区间突破颜色（含源码「区间前 K 线一律卖方色」缺陷，照字面）开平仓，持仓 1500 分钟强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,031 笔，每笔净 −0.13%（t = −3.21） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 928 | MQL5 代码库 EA · Ravi AO（MT5 21956，下载 1,268）：AO 和 RAVI(EMA7/EMA65) 同一根一起过零开仓，止损 15 止盈 45 点 + 5/5 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,109 笔，每笔净 −0.13%（t = −2.97） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 929 | MQL5 代码库 EA · Exp_FiboCandles（MT5 15189，下载 1,260）：FiboCandles 颜色 1→0 开多、0→1 开空，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,623 笔，每笔净 −0.10%（t = −3.32） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 930 | MQL5 代码库 EA · Exp_Trigger_Line（MT5 16615，下载 1,258）：线性回归终点 WT 与 LSMA 触发线交叉（等价于 WT 转向），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,499 笔，每笔净 −0.04%（t = −0.58） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 931 | MQL5 代码库 EA · Exp_JSatlCandle（MT5 16427，下载 1,253）：JSatlCandle：开盘价/收盘价各做 SATL→JJMA(5,100)，颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,038 笔，每笔净 +0.14%（t = 0.93） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 932 | MQL5 代码库 EA · Exp_STLMCandle（MT5 16245，下载 1,251）：STLMCandle（SATL−RSTL 再 JJMA 的开/收蜡烛）H4 转色开仓、反色平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,799 笔，每笔净 +0.08%（t = 0.54） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 933 | MQL5 代码库 EA · Exp_BrainTrend2_AbsolutelyNoLagLwma_X2MACandle_MMRec（MT5 22392，下载 1,250）：三套 H6 系统（BrainTrend2、AbsolutelyNoLagLwma、X2MACandle 颜色翻转），每套多空各一个 magic；比已测 21363 多了 X2MACandle 和分 magic；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 18,034 笔，每笔净 +0.15%（t = 1.20） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 934 | MQL5 代码库 EA · Exp_2pbIdealMA_ReOpen（MT5 16958，下载 1,248）：2pbIdeal1MA 上穿/下穿 2pbIdeal3MA（H4）；盈利加仓（每 300 个 5 位点、最多 10 次）省略，按单仓只测信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,353 笔，每笔净 +0.35%（t = 1.29） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 935 | MQL5 代码库 EA · Exp_XPeriodCandle（MT5 21119，下载 1,248）：JJMA 平滑的 5 周期蜡烛颜色转多/转空开仓、反色平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,237 笔，每笔净 +0.03%（t = 0.45） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 936 | MQL5 代码库 EA · Exp_Hans_Indicator_Cloud_System_Tm_Plus（MT5 22478，下载 1,244）：Hans 云：服务器 0–4 点区间 ±10 点突破转色开仓（M30），持仓 1500 分钟强平；和已测 22477 区别是持仓时限；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,192 笔，每笔净 −0.17%（t = −2.21） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 937 | MQL5 代码库 EA · Exp_FrAMACandle（MT5 14103，下载 1,242）：FrAMACandle：MT5 内置 iFrAMA(14) 开盘价版 vs 收盘价版颜色翻转（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,571 笔，每笔净 −0.02%（t = −0.30） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 938 | MQL5 代码库 EA · Exp_Iin_MA_Signal（MT5 21886，下载 1,242）：EMA10/SMA22 交叉箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 18,612 笔，每笔净 +0.05%（t = 1.18） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 939 | MQL5 代码库 EA · Exp_Karacatica（MT5 15215，下载 1,236）：Karacatica 箭头（70 根动量 + DI 方向，交替出现），H1，无箭头时按最近箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,043 笔，每笔净 +0.06%（t = 0.68） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 940 | MQL5 代码库 EA · Exp_FractalAMA_MBK（MT5 13644，下载 1,231）：分形自适应均线 FRAMA 与其触发线交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,245 笔，每笔净 −0.03%（t = −0.33） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 941 | MQL5 代码库 EA · Exp_XFisher_org_v1（MT5 22909，下载 1,230）：XFisher_org_v1（Fisher→JJMA 5）由降转升开多、由升转降开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,663 笔，每笔净 +0.01%（t = 0.23） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 942 | MQL5 代码库 EA · Exp_ForceTrend（MT5 18817，下载 1,226）：ForceTrend（Fisher 变换）颜色翻转开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,934 笔，每笔净 +0.09%（t = 0.67） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 943 | MQL5 代码库 EA · Exp_Stopreversal（MT5 18942，下载 1,224）：Stopreversal（0.4% 价格跟踪线翻转）箭头开仓、最近箭头反向平仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 31,932 笔，每笔净 −0.14%（t = −5.65） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 944 | MQL5 代码库 EA · Exp_UltraFatl_Duplex（MT5 22516，下载 1,224）：UltraFatl（11 条 JJMA 平滑 FATL 的多空计数）Bulls/Bears 交叉，多空两本账独立，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,751 笔，每笔净 +0.24%（t = 0.70） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 945 | MQL5 代码库 EA · Exp_SilverTrend（MT5 15228，下载 1,218）：SilverTrend_Signal 箭头（9 根区间 30% 阈值的状态翻转），H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 32,096 笔，每笔净 −0.11%（t = −4.78） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 946 | MQL5 代码库 EA · Exp_DEMA_Range_Channel_Tm_Plus（MT5 21558，下载 1,203）：收盘突破 DEMA(高,14)/DEMA(低,14) 通道的颜色翻转开仓（H8），持仓最多 1920 分钟；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,453 笔，每笔净 +0.10%（t = 1.12） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 947 | MQL5 代码库 EA · Exp_X2MA_Digit_DM_361（MT5 16681，下载 1,196）：H4 ColorX2MA_Digit 定趋势，M30 ColorDM_361 颜色翻转进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,094 笔，每笔净 +0.28%（t = 1.41） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 948 | MQL5 代码库 EA · Exp_Simple_Trading_System（MT5 12581，下载 1,193）：EMA2 与收盘位置的反转箭头开仓并平反向，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 483 笔，每笔净 −0.36%（t = −0.57） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 949 | MQL5 代码库 EA · Exp_Stochastic_Histogram（MT5 14981，下载 1,190）：Stochastic_Histogram 默认 TMode=Cross：Stoch(5,3,3) 主线/信号线交叉反手（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 22,430 笔，每笔净 −0.03%（t = −0.68） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 950 | MQL5 代码库 EA · Exp_MACD-2（MT5 14400，下载 1,184）：MACD-2 云（MACD 主线/SMA 信号线）H4 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,367 笔，每笔净 −0.01%（t = −0.09） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 951 | MQL5 代码库 EA · Exp_Sinewave2_X2（MT5 20953，下载 1,180）：Ehlers Sinewave：H6 定趋势、M30 LeadSine/Sine 交叉顺势进场；源码 0.001 价格阈值换成 10 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,265 笔，每笔净 −0.37%（t = −2.19） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 952 | MQL5 代码库 EA · Exp_Stochastic_Chaikins_Volatility（MT5 18040，下载 1,179）：Stochastic_Chaikins_Volatility（SMA10 振幅的 5 根随机值→JJMA5）由降转升开多（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 20,131 笔，每笔净 −0.08%（t = −2.27） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 953 | MQL5 代码库 EA · Exp_CandlesticksBW_Tm（MT5 20905，下载 1,175）：CandlesticksBW（AO、AC 同向）H4 转色开仓，每天服务器 23:59 强平；和已测 16081 区别是 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,682 笔，每笔净 −0.03%（t = −0.86） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 954 | MQL5 代码库 EA · Exp_TDI-2_ReOpen（MT5 17455，下载 1,174）：TDI-2 的 Direct 线穿越 TDI 线，H4；同向加仓部分按单仓不做；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,841 笔，每笔净 +0.20%（t = 0.63） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 955 | MQL5 代码库 EA · Exp_BrainTrend2_AbsolutelyNoLagLwma（MT5 21210，下载 1,168）：BrainTrend2 颜色 + LWMA(LWMA) 颜色两套、4 个 magic；与已测 21363 规则相同但周期 H4、止损止盈 100/200（21363 是 H6、200/500）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20,990 笔，每笔净 +0.00%（t = 0.03） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 956 | MQL5 代码库 EA · Exp_NRTR_extr（MT5 15248，下载 1,167）：NRTR_extr（10 根平均振幅比例的跟踪线）H1 翻转箭头反手；dK 按振幅÷价格换算；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 39,574 笔，每笔净 −0.14%（t = −6.79） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 957 | MQL5 代码库 EA · Exp_SilverTrend_CrazyChart（MT5 20885，下载 1,167）：SilverTrend_CrazyChart：A 线上穿自身滞后 8 根的值开多，反之开空（H1）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,745 笔，每笔净 −0.07%（t = −2.55） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 958 | MQL5 代码库 EA · Exp_AroonOscillatorSignAlert（MT5 15950，下载 1,162）：Aroon 振荡器上穿 −50 买、下穿 +50 卖（箭头型），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,356 笔，每笔净 −0.09%（t = −0.77） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 959 | MQL5 代码库 EA · Exp_Fractal_RSI（MT5 16938，下载 1,159）：Fractal_RSI（分形维数调节周期的 RSI）上穿 40 开多、下穿 60 开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,430 笔，每笔净 −0.35%（t = −1.47） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 960 | MQL5 代码库 EA · Exp_CGOscillator_X2（MT5 17666，下载 1,158）：H6 CG 振荡器定趋势，M30 CG 穿越信号线进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,376 笔，每笔净 +0.00%（t = 0.05） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 961 | MQL5 代码库 EA · Exp_PercentageCrossover（MT5 18323，下载 1,158）：PercentageCrossover(1%) H4 转色反手，每天服务器 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 11,703 笔，每笔净 −0.20%（t = −4.61） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 962 | MQL5 代码库 EA · Exp_BykovTrend（MT5 15187，下载 1,145）：BykovTrend（WPR9 过 −30/−70 的状态翻转箭头）H1 反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 32,104 笔，每笔净 −0.11%（t = −4.79） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 963 | MQL5 代码库 EA · Exp_ttm-trend_ReOpen（MT5 17654，下载 1,145）：ttm-trend（Heikin-Ashi + 实体内含继承颜色）颜色翻转开仓（H4）；盈利加仓省略，按单仓只测信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,073 笔，每笔净 −0.10%（t = −3.50） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 964 | MQL5 代码库 EA · Exp_Skyscraper_Fix_Duplex（MT5 22298，下载 1,145）：Skyscraper_Fix 买卖箭头开仓、反向趋势线出现平仓，多空两本账，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,032 笔，每笔净 −0.14%（t = −1.37） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 965 | MQL5 代码库 EA · Exp_Instantaneous_TrendFilter（MT5 13823，下载 1,139）：Ehlers 瞬时趋势线与 Trigger 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,585 笔，每笔净 +0.17%（t = 1.78） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 966 | MQL5 代码库 EA · Exp_Rj_SlidingRangeRj_Digit_System_Tm_Plus（MT5 21557，下载 1,138）：收盘突破滑动高低区间（取整 10 点）颜色转多/转空开仓，持仓 1920 分钟强平，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,197 笔，每笔净 −0.07%（t = −0.54） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 967 | MQL5 代码库 EA · Exp_Daniella（MT5 19501，下载 1,135）：Daniella：ATR15 局部低点拐头时按 K 线阴阳出箭头，最近箭头反向平仓（H1）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 32,680 笔，每笔净 −0.19%（t = −7.98） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 968 | MQL5 代码库 EA · Exp_WPRSIsignal（MT5 15240，下载 1,130）：WPR27 穿 −20/−80 加 RSI27 过滤的箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,450 笔，每笔净 +0.11%（t = 1.11） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 969 | MQL5 代码库 EA · Exp_XFatlXSatlCloud（MT5 18134，下载 1,130）：XFATL / XSATL（JJMA 平滑）交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,702 笔，每笔净 +0.10%（t = 0.53） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 970 | MQL5 代码库 EA · Exp_ColorZeroLAG_MA（MT5 13194，下载 1,124）：ZeroLAG MA（SMA12/JJMA5）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,873 笔，每笔净 −0.02%（t = −0.56） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 971 | MQL5 代码库 EA · Exp_XHullTrend_Digit（MT5 22117，下载 1,124）：XHullTrend_Digit（LWMA Hull 线和其平滑线，按 10 点取整）H8 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,130 笔，每笔净 +0.05%（t = 0.26） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 972 | MQL5 代码库 EA · Exp_BalanceOfPower_Histogram（MT5 16214，下载 1,118）：T3 平滑的 Balance of Power 转向，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,500 笔，每笔净 −0.00%（t = −0.03） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 973 | MQL5 代码库 EA · Exp_X2MA_JFatl（MT5 16665，下载 1,112）：双周期：H4 ColorX2MA(SMA12→JJMA5) 定趋势，M30 ColorJFatl(5,100) 颜色翻转进场；趋势反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,434 笔，每笔净 +0.25%（t = 1.71） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 974 | MQL5 代码库 EA · Exp_Stalin（MT5 15234，下载 1,109）：Stalin（EMA14/21 交叉 + RSI17 过 50，5 位报价下 1 点确认）H1 箭头反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,036 笔，每笔净 +0.03%（t = 0.50） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 975 | MQL5 代码库 EA · Exp_ColorHMA（MT5 13715，下载 1,108）：HMA(13) 斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,291 笔，每笔净 +0.02%（t = 0.14） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 976 | MQL5 代码库 EA · Exp_SlopeDirectionLine（MT5 11254，下载 1,106）：SlopeDirectionLine（Hull 式 LWMA12/6 → SMA3）颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,470 笔，每笔净 +0.08%（t = 1.24） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 977 | MQL5 代码库 EA · Exp_RVIDiff（MT5 16222，下载 1,106）：T3 平滑的 RVI 主线减信号线转向，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,271 笔，每笔净 −0.23%（t = −1.79） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 978 | MQL5 代码库 EA · Exp_EMA-Crossover_Signal（MT5 13588，下载 1,105）：EMA-Crossover_Signal（LWMA5/6 交叉后再确认一根）H4 箭头反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,220 笔，每笔净 −0.04%（t = −0.56） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 979 | MQL5 代码库 EA · Exp_iRSISign（MT5 15764，下载 1,104）：RSI14 上穿 30 / 下穿 70 箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,611 笔，每笔净 −0.93%（t = −3.80） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 980 | MQL5 代码库 EA · Exp_XAng_Zad_C_Tm_MMRec（MT5 21654，下载 1,104）：XAng_Zad_C 两条 JJMA 线交叉，H4，多空分 magic，服务器 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,253 笔，每笔净 −0.10%（t = −1.84） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 981 | MQL5 代码库 EA · Exp_HLRSign（MT5 12573，下载 1,101）：HLRSign MODE_OUT：HLR(40) 跌出 80 / 升出 20 的箭头开仓，最近箭头反向平仓（H1）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 7,656 笔，每笔净 −0.50%（t = −4.60） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 982 | MQL5 代码库 EA · Exp_Ichimoku_Osc（MT5 13788，下载 1,095）：JJMA 平滑的一目振荡器（收盘−SpanB−(Tenkan−Kijun)）转向，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,747 笔，每笔净 +0.02%（t = 0.20） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 983 | MQL5 代码库 EA · Exp_Dots（MT5 14270，下载 1,092）：Dots（NonLagMA，长度 10）颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20,138 笔，每笔净 +0.02%（t = 0.48） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 984 | MQL5 代码库 EA · Exp_ExchangePrice（MT5 11372，下载 1,084）：ExchangePrice（96 根和 288 根动量比较）H8 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,166 笔，每笔净 −0.38%（t = −1.61） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 985 | MQL5 代码库 EA · Exp_CandleStop_System_Tm_Plus（MT5 21541，下载 1,078）：CandleStop_System：收盘突破前 5~9 根最高/最低的颜色翻转开仓（H8），持仓最多 1920 分钟；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,257 笔，每笔净 −0.09%（t = −0.66） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 986 | MQL5 代码库 EA · Exp_Skyscraper_Fix_ColorAML（MT5 22346，下载 1,078）：Skyscraper 颜色线 + ColorAML 颜色两套、4 个 magic，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,262 笔，每笔净 −0.11%（t = −1.19） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 987 | MQL5 代码库 EA · Exp_ColorX2MA_X2（MT5 21001，下载 1,077）：ColorX2MA 双周期：H6 斜率定趋势平反向，M30 转色顺趋势开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,227 笔，每笔净 +0.30%（t = 1.27） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 988 | MQL5 代码库 EA · Exp_WAMI_Cloud_X2（MT5 21092，下载 1,076）：H6 WAMI 定趋势，M30 WAMI 穿越信号线进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,762 笔，每笔净 +0.03%（t = 0.19） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 989 | MQL5 代码库 EA · Exp_BykovTrend_ColorX2MA_MMRec（MT5 21359，下载 1,073）：与已测 21216 同指标同规则，但周期 H2、止盈 250 点（21216 是 H4、200），参数不同按规则要测；MMRec 手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,326 笔，每笔净 −0.01%（t = −0.15） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 990 | MQL5 代码库 EA · Exp_ForexProfitBoost_2nb（MT5 12711，下载 1,070）：ForexProfitBoost_2nb 云 = H6 上 EMA7/SMA21 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,301 笔，每笔净 +0.18%（t = 0.86） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 991 | MQL5 代码库 EA · Exp_ColorRsiMACD（MT5 15753，下载 1,070）：ColorRsiMACD 默认 MACDdisposition：RSI 的 T3 MACD 穿 JJMA 信号线反手（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,140 笔，每笔净 −0.01%（t = −0.12） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 992 | MQL5 代码库 EA · Exp_PChannel_System（MT5 15906，下载 1,066）：价格通道（20 根，右移 2）突破颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,229 笔，每笔净 +0.21%（t = 0.61） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 993 | MQL5 代码库 EA · Exp_CenterOfGravityCandle（MT5 16786，下载 1,062）：重心蜡烛（SMA×LWMA 再 SMA3）颜色转多/转空，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,444 笔，每笔净 +0.17%（t = 1.30） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 994 | MQL5 代码库 EA · Exp_ColorXDerivative（MT5 21054，下载 1,060）：ColorXDerivative（34 根价格导数 JJMA 平滑）H12 变色开仓/平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,746 笔，每笔净 −0.04%（t = −0.25） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 995 | MQL5 代码库 EA · Exp_Ang_Zad_C_Tm_MMRec（MT5 21439，下载 1,060）：Ang_Zad_C(4) 两条线交叉开仓（H12），多空两个魔术号；交易时段到 23:59 → 每天服务器 23:59 平仓；MMRec 手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,937 笔，每笔净 +0.02%（t = 0.26） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 996 | MQL5 代码库 EA · Exp_PA_Oscillator（MT5 14344，下载 1,056）：PA 振荡器（MACD 的一阶差分）变号，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,606 笔，每笔净 +0.09%（t = 1.07） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 997 | MQL5 代码库 EA · Exp_Donchian_Channels_System（MT5 15900，下载 1,055）：唐奇安 20（外扩 2%、右移 2 根）收盘突破颜色开仓、反向突破平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,151 笔，每笔净 +0.24%（t = 0.69） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 998 | MQL5 代码库 EA · Exp_FisherTransform_X2（MT5 16947，下载 1,050）：FisherTransform 双周期：H6 Fisher/信号线定趋势平反向，M30 交叉顺趋势开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,183 笔，每笔净 +0.08%（t = 1.16） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 999 | MQL5 代码库 EA · Exp_Trend_Intensity_Index（MT5 21828，下载 1,050）：Trend_Intensity_Index(60,30) 进入 >80 开多、进入 <20 开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,098 笔，每笔净 +0.17%（t = 0.34） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 1000 | MQL5 代码库 EA · Exp_Sidus（MT5 15227，下载 1,049）：Sidus：LWMA5/LWMA8 交叉或 LWMA8/EMA28 交叉箭头，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 51,461 笔，每笔净 −0.14%（t = −9.64） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 1001 | MQL5 代码库 EA · Exp_ASCtrend（MT5 15186，下载 1,036）：ASCtrend（WPR 自适应周期）反转箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,407 笔，每笔净 −0.08%（t = −2.74） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 1002 | MQL5 代码库 EA · Exp_FatlMacd（MT5 13626，下载 1,034）：FatlMacd（收盘−FATL 再 T3）H12 斜率转折反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,633 笔，每笔净 +0.03%（t = 0.25） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 1003 | MQL5 代码库 EA · Exp_Color_QEMA_Envelopes_Digit_System（MT5 18746，下载 1,034）：收盘突破上一根 QEMA(50) ±0.1% 包络的颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,700 笔，每笔净 −0.01%（t = −0.25） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 1004 | MQL5 代码库 EA · Exp_XPeriodCandle_X2（MT5 21144，下载 1,025）：XPeriodCandle：H6 颜色定趋势、M30 颜色转向顺势进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,447 笔，每笔净 +0.01%（t = 0.12） | [mql5_codebase_p2batch3_failureprove · r129](https://github.com/runningshark/mql5_codebase_p2batch3_failureprove/tree/master/r129/) |
-| 1005 | MQL5 代码库 EA · Exp_Karpenko（MT5 11247，下载 1,022）：Karpenko 通道：H4 最高价是否高于 SMA144 定多空，转向时开仓、反向状态平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,900 笔，每笔净 +0.07%（t = 0.47） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1006 | MQL5 代码库 EA · Exp_TrendlessAG_Hist（MT5 12586，下载 1,016）：TrendlessAG_Hist（DiNapoli 无趋势振荡器，600 根分位数归一化 + JJMA）斜率转折，H12；EA 的 OnInit 误写 INIT_FAILED，按原意修复；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,895 笔，每笔净 +0.07%（t = 0.72） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1007 | MQL5 代码库 EA · Exp_Skyscraper_Fix_ColorAML_X2MACandle_MMRec（MT5 22391，下载 1,013）：Skyscraper_Fix、ColorAML、X2MACandle 三套颜色系统各自多空两本账，H4（A/B 同 22346，C 同 22392 的 C 但周期不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 19,572 笔，每笔净 −0.03%（t = −0.34） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1008 | MQL5 代码库 EA · Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec（MT5 21420，下载 1,009）：AbsolutelyNoLagLwma_Digit 颜色翻转，三套系统 H12/H4/H2 各自止损止盈，多空各一个 magic；MMRec 忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 29,868 笔，每笔净 +0.09%（t = 1.26） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1009 | MQL5 代码库 EA · Exp_Trading_Channel_Index（MT5 21829，下载 1,009）：Trading_Channel_Index（源码 bug 使 TCI = SMA30(±66.7)）：H4 颜色进入 >50 开多、<−50 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 954 笔，每笔净 −0.07%（t = −0.13） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1010 | MQL5 代码库 EA · Exp_ColorZerolagMomentum_X2（MT5 16981，下载 1,008）：ColorZerolagMomentum 五周期动量加权：H6 快慢线定趋势，M30 快慢线交叉顺势进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,192 笔，每笔净 +0.14%（t = 0.95） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1011 | MQL5 代码库 EA · Exp_XRSIDeMarker_Histogram（MT5 20741，下载 1,008）：XRSIDeMarker（RSI 与 DeMarker 平均再 SMA5）斜率转折开平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,587 笔，每笔净 +0.03%（t = 0.60） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1012 | MQL5 代码库 EA · Exp_JFatlCandle_MMRec（MT5 22300，下载 1,008）：JFatlCandle（开/收两条 JJMA 平滑 FATL）颜色切换开平，多空两本账，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,987 笔，每笔净 +0.05%（t = 0.35） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1013 | MQL5 代码库 EA · Exp_EMA_Prediction（MT5 13589，下载 1,005）：EMA_Prediction 箭头（收盘穿 EMA2 且同向 K 线），H6，反向箭头/最近箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,121 笔，每笔净 −0.05%（t = −1.39） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1014 | MQL5 代码库 EA · Exp_MA_Rounding_Candle_MMRec（MT5 22116，下载 1,003）：MA_Rounding_Candle（取整 SMA12 蜡烛）颜色变多/变空开仓，多空两个 magic 独立，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,301 笔，每笔净 +0.09%（t = 1.64） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1015 | MQL5 代码库 EA · Exp_BlauErgodicMDI_Tm（MT5 21013，下载 1,002）：BlauErgodicMDI（EMA 三级平滑）H4 柱转向开仓，服务器 23:59 全平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,363 笔，每笔净 −0.05%（t = −1.51） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1016 | MQL5 代码库 EA · Exp_AverageChangeCandle（MT5 20751，下载 1,001）：AverageChangeCandle（(价/LWMA12)^5 再 JJMA）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20,650 笔，每笔净 +0.01%（t = 0.28） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1017 | MQL5 代码库 EA · Exp_ColorSchaffJCCXTrendCycle_MMRec_Duplex（MT5 22219，下载 997）：ColorSchaffJCCXTrendCycle：STC 穿越 0 开仓、反号平仓，多空两套独立，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,621 笔，每笔净 −0.18%（t = −1.00） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1018 | MQL5 代码库 EA · Exp_i-CAi（MT5 15979，下载 996）：i-CAi（Corrected Average）H4 线转向开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,744 笔，每笔净 +0.33%（t = 1.10） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1019 | MQL5 代码库 EA · Exp_BrainTrend2_V2_Duplex（MT5 20866，下载 994）：BrainTrend2_V2 颜色，多空两本账，H4；开空条件 >0 照字面；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,353 笔，每笔净 −0.02%（t = −0.37） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1020 | MQL5 代码库 EA · Exp_2XMA_Ichimoku_Oscillator（MT5 20739，下载 986）：2XMA_Ichimoku_Oscillator 方向由降转升/由升转降开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,375 笔，每笔净 +0.12%（t = 0.76） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1021 | MQL5 代码库 EA · Exp_ColorZerolagRVI（MT5 13195，下载 985）：ColorZerolagRVI 五周期 RVI 加权：H4 快线穿慢线；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,298 笔，每笔净 +0.14%（t = 1.17） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1022 | MQL5 代码库 EA · Exp_JBrainTrend1Stop_ReOpen（MT5 16894，下载 979）：JBrainTrend1Stop 多空止损线切换，H4；ReOpen 同向加仓省略，只测信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,589 笔，每笔净 −0.05%（t = −0.39） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1023 | MQL5 代码库 EA · Exp_XROC2_VG_X2（MT5 18526，下载 976）：H6 XROC2_VG 快慢线定趋势 + M30 快慢线交叉顺势开仓（X2 型）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,185 笔，每笔净 −0.19%（t = −1.58） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1024 | MQL5 代码库 EA · Exp_ColorXTRIX_Histogram（MT5 15491，下载 974）：ColorXTRIX（JJMA 三重平滑的对数 TRIX）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 17,787 笔，每笔净 +0.04%（t = 0.67） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1025 | MQL5 代码库 EA · Exp_ColorMETRO_XRSX（MT5 14546，下载 973）：ColorMETRO_XRSX 快慢阶梯线交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,978 笔，每笔净 +0.17%（t = 1.08） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1026 | MQL5 代码库 EA · Exp_SilverTrend_ColorJFatl_Digit_MMRec（MT5 21361，下载 973）：SilverTrend（H6）+ ColorJFatl_Digit（H6）两套信号各自多空 magic 四本账；MMRec 手数管理忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,315 笔，每笔净 +0.09%（t = 0.77） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1027 | MQL5 代码库 EA · Exp_ColorXvaMA_Digit（MT5 16341，下载 972）：ColorXvaMA_Digit（EMA15 外推 + JJMA，按 10 点取整）颜色切换，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,570 笔，每笔净 −0.14%（t = −1.03） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1028 | MQL5 代码库 EA · Exp_ForecastOscilator（MT5 13636，下载 968）：Forecast Oscillator 与其 T3 信号线交叉箭头（H12），反向箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,443 笔，每笔净 −0.25%（t = −1.45） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1029 | MQL5 代码库 EA · Exp_MomentumCandleSign（MT5 14250，下载 967）：MomentumCandleSign 开/收动量交叉箭头，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,621 笔，每笔净 −0.09%（t = −1.56） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1030 | MQL5 代码库 EA · Exp_RSI_Histogram（MT5 14951，下载 965）：RSI14 升破 60 开多、跌破 40 开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,326 笔，每笔净 +0.33%（t = 1.02） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1031 | MQL5 代码库 EA · Exp_XMA_Range_Channel（MT5 14234，下载 964）：XMA_Range_Channel：收盘刚站上 SMA7(高) 开多、刚跌破 SMA7(低) 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,642 笔，每笔净 −0.04%（t = −0.38） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1032 | MQL5 代码库 EA · Exp_XDidi_Index_Cloud_Duplex（MT5 19647，下载 964）：XDidi 指数（SMA3/SMA8 与 SMA20/SMA8）交叉，多空两本账，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,524 笔，每笔净 +0.20%（t = 1.77） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1033 | MQL5 代码库 EA · Exp_SilverTrend_ColorJFatl_Digit（MT5 21214，下载 964）：SilverTrend 颜色 + ColorJFatl_Digit 颜色两套系统，各自多空两本账，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,490 笔，每笔净 −0.00%（t = −0.05） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1034 | MQL5 代码库 EA · Exp_ColorJSatl_Digit（MT5 16408，下载 962）：ColorJSatl_Digit（SATL→JJMA 取整）H4 颜色转向开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,341 笔，每笔净 −0.05%（t = −0.22） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1035 | MQL5 代码库 EA · Exp_MaChannel（MT5 15619，下载 961）：MaChannel（T3 高低价通道，源码下轨也 +Renge，照字面）箭头开仓、趋势线平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 9,254 笔，每笔净 −0.39%（t = −4.08） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1036 | MQL5 代码库 EA · Exp_PercentageCrossoverChannel_System（MT5 18422，下载 961）：PercentageCrossoverChannel_System（1% 棘轮通道突破颜色），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,866 笔，每笔净 −0.06%（t = −0.92） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1037 | MQL5 代码库 EA · Exp_Delta_WPR（MT5 16512，下载 958）：Delta_WPR（WPR14 与 WPR30 相对 −50）颜色变化开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,076 笔，每笔净 +0.15%（t = 0.94） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1038 | MQL5 代码库 EA · Exp_SSL_NRTR_Tm_Plus（MT5 22118，下载 957）：SSL_NRTR（T3 高低价通道）H8 颜色转向开仓，持仓满 1920 分钟平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,939 笔，每笔净 −0.06%（t = −0.56） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1039 | MQL5 代码库 EA · Exp_ATR_Normalize_Histogram（MT5 20830，下载 955）：ATR_Normalize_Histogram 进入 >60 / <40 区开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,885 笔，每笔净 +0.48%（t = 1.26） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1040 | MQL5 代码库 EA · Exp_XROC2_VG_Tm（MT5 18524，下载 953）：XROC2_VG 两条平滑动量线交叉（H4），服务器 23:59 全平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,327 笔，每笔净 −0.16%（t = −3.70） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1041 | MQL5 代码库 EA · Exp_UltraAbsolutelyNoLagLwma（MT5 21048，下载 952）：UltraAbsolutelyNoLagLwma（11 条 JJMA 上升条数的多空力量）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,158 笔，每笔净 +0.02%（t = 0.12） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1042 | MQL5 代码库 EA · Exp_VolatilityQuality（MT5 14312，下载 950）：VolatilityQuality（LWMA5 累计 VQ）颜色翻转开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,470 笔，每笔净 −0.02%（t = −0.24） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1043 | MQL5 代码库 EA · 一个用Dxdcn的EA模板改编的EA  仅供参考（MT4 7810，下载 949）：GMMA 长短均线组排列顺势 + 回调进场（H1），40/400 点止损止盈 + 50 点移动止损；最多 3 单加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,928 笔，每笔净 +0.02%（t = 0.28） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1044 | MQL5 代码库 EA · Exp_X2MACandle_MMRec（MT5 22311，下载 947）：X2MACandle 颜色翻转，H6，Buy/Sell 两个 magic；与已测 22392 组合版不同（单系统、止损 100/200）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,162 笔，每笔净 +0.04%（t = 0.20） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1045 | MQL5 代码库 EA · Exp_AbsolutelyNoLagLwma（MT5 20794，下载 946）：AbsolutelyNoLagLwma（LWMA7 两次）颜色切换，单周期 H4（20976 是 X2 版）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,763 笔，每笔净 +0.02%（t = 0.17） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1046 | MQL5 代码库 EA · Exp_ColorSchaffJJRSXTrendCycle_MMRec_Duplex（MT5 22221，下载 945）：ColorSchaffJJRSXTrendCycle：STC 穿越 0 开仓、反号平仓，多空两套独立，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,832 笔，每笔净 +0.13%（t = 0.53） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1047 | MQL5 代码库 EA · Exp_Open_Oscillator_Cloud_MMRec（MT5 21610，下载 943）：Open_Oscillator_Cloud 云转色（H1），多空 magic 两本账；MMRec 忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,386 笔，每笔净 +0.05%（t = 0.86） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1048 | MQL5 代码库 EA · Exp_ColorZerolagTriXOSMA（MT5 13221，下载 940）：ColorZerolagTriXOSMA（5 条 TRIX 加权 + 两级指数平滑）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,434 笔，每笔净 +0.05%（t = 0.35） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1049 | MQL5 代码库 EA · Exp_ColorMETRO_Stochastic（MT5 14463，下载 937）：随机指标信号线的 METRO 快慢阶梯线交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,987 笔，每笔净 −0.16%（t = −1.27） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1050 | MQL5 代码库 EA · Exp_Fisher_org_v1_Sign（MT5 15887，下载 932）：Fisher_org_v1_Sign：Fisher 上穿 −1.5 买箭头、下穿 +1.5 卖箭头，箭头型，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,634 笔，每笔净 −0.29%（t = −1.58） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1051 | MQL5 代码库 EA · Exp_ColorZerolagDeMarker（MT5 14065，下载 927）：ZerolagDeMarker 快线（5 个 DeMarker 加权）与慢线（递推平滑）交叉，H3；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,075 笔，每笔净 −0.04%（t = −0.75） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1052 | MQL5 代码库 EA · Exp_PriceChannel_Stop（MT5 15222，下载 927）：PriceChannel_Stop 趋势翻转信号点开仓、趋势状态平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 31,969 笔，每笔净 −0.16%（t = −7.31） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1053 | MQL5 代码库 EA · Exp_LSMA_Angle（MT5 14046，下载 926）：LSMA_Angle 角度超阈值颜色，H1；1/_Point 换成 10/P；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,099 笔，每笔净 +0.07%（t = 0.96） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1054 | MQL5 代码库 EA · Exp_XWAMI_NN3_MMRec（MT5 21660，下载 926）：XWAMI 主线/信号线交叉，H8/H4/H1 三套参数各自多空 magic 六本账；MMRec 忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 49,387 笔，每笔净 −0.20%（t = −6.32） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1055 | MQL5 代码库 EA · Exp_FisherCyberCycle（MT5 12528，下载 925）：FisherCyberCycle 与触发线（上一根）交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,826 笔，每笔净 −0.23%（t = −2.07） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1056 | MQL5 代码库 EA · Exp_iStochKomposter（MT5 15781，下载 925）：随机指标主线上穿 30 / 下穿 70 箭头开仓，回溯最近箭头平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 30,354 笔，每笔净 −0.23%（t = −7.40） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1057 | MQL5 代码库 EA · Exp_CenterOfGravityOSMA（MT5 13215，下载 924）：CenterOfGravityOSMA 斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,549 笔，每笔净 −0.03%（t = −0.58） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1058 | MQL5 代码库 EA · Exp_ColorMETRO_WPR（MT5 14495，下载 923）：ColorMETRO_WPR（StepWPR 快慢线）交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,783 笔，每笔净 +0.03%（t = 0.51） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1059 | MQL5 代码库 EA · Exp_ColorXPWMA_Digit_NN3_MMRec（MT5 21794，下载 923）：ColorXPWMA_Digit（收盘 SMA5 取整）颜色三套系统：H8/H4/H1，止损止盈各不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 38,050 笔，每笔净 −0.02%（t = −0.30） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1060 | MQL5 代码库 EA · Exp_Delta_RSI（MT5 16487，下载 921）：Delta_RSI：RSI50>50 且 RSI14>RSI50 开多，对称开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,260 笔，每笔净 +0.31%（t = 1.39） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1061 | MQL5 代码库 EA · Exp_FineTuningMA（MT5 13628，下载 920）：FineTuningMA（默认等于典型价 SMA10）转向开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,008 笔，每笔净 +0.04%（t = 0.56） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1062 | MQL5 代码库 EA · Exp_BinaryWave_StDev（MT5 15327，下载 920）：BinaryWave_StDev：7 指标投票 JJMA 平滑，差分超 1.5σ 开仓、wave 方向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,919 笔，每笔净 −0.03%（t = −0.51） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1063 | MQL5 代码库 EA · Exp_XWAMI_MMRec（MT5 21627，下载 918）：XWAMI（T3+三级 JJMA 平滑的动量）两条线交叉，多空两个 magic 独立，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 36,010 笔，每笔净 −0.23%（t = −8.52） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1064 | MQL5 代码库 EA · Exp_3LineBreak（MT5 15185，下载 917）：3LineBreak 三线突破转向（H12）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,051 笔，每笔净 +0.08%（t = 0.53） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1065 | MQL5 代码库 EA · Exp_MA_Rounding_Candle（MT5 14095，下载 916）：MA_Rounding_Candle 颜色翻转，H4；MaRound 50 points 换成 5×P；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,156 笔，每笔净 +0.15%（t = 1.41） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1066 | MQL5 代码库 EA · Exp_DiNapoliStochastic（MT5 13547，下载 912）：DiNapoli 随机指标主线/信号线交叉（H6）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,162 笔，每笔净 +0.14%（t = 1.84） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1067 | MQL5 代码库 EA · Exp_i-CAi_StDev（MT5 16015，下载 910）：i-CAi_StDev 线增量超过 1.5 倍标准差开仓、线转向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,761 笔，每笔净 +0.41%（t = 1.40） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1068 | MQL5 代码库 EA · Exp_DarvasBoxes_System（MT5 15907，下载 909）：DarvasBoxes_System：收盘突破 2 根前箱顶/箱底的颜色变化开仓（箱体 5 根一循环），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,616 笔，每笔净 −0.02%（t = −0.29） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1069 | MQL5 代码库 EA · Exp_TSICloud（MT5 15657，下载 908）：TSICloud（TSI 与上一根 TSI 交叉）翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,637 笔，每笔净 −0.13%（t = −2.14） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1070 | MQL5 代码库 EA · Exp_NRTR_ATR_STOP_Tm（MT5 19343，下载 908）：NRTR_ATR_STOP 箭头（H1）；和已测 18448 同指标同规则，但多了 TimeTrade（服务器 23:59 全平），按规定照测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,401 笔，每笔净 −0.04%（t = −0.69） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1071 | MQL5 代码库 EA · Exp_ColorXMACDCandle（MT5 14980，下载 904）：ColorXMACDCandle（开、收各自 T3 MACD 蜡烛）颜色 2/0 开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,952 笔，每笔净 +0.10%（t = 1.16） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1072 | MQL5 代码库 EA · Exp_ColorX2MA_Digit（MT5 15792，下载 902）：ColorX2MA_Digit 单独 H4 颜色转向开仓（16681 里只当 H4 趋势过滤，规则不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,684 笔，每笔净 +0.02%（t = 0.12） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1073 | MQL5 代码库 EA · Exp_NRTR（MT5 15245，下载 899）：NRTR（收盘版）翻转箭头开仓、趋势线平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 44,121 笔，每笔净 −0.16%（t = −9.22） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1074 | MQL5 代码库 EA · Exp_Bear_Bulls_Power（MT5 16428，下载 899）：Bear_Bulls_Power（中价−SMA12 再 JJMA）斜率颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,232 笔，每笔净 −0.02%（t = −0.48） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1075 | MQL5 代码库 EA · Exp_i_Trend（MT5 13777，下载 897）：i_Trend（收−布林中线 与 −(H+L−2EMA13)）交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,336 笔，每笔净 +0.05%（t = 0.74） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1076 | MQL5 代码库 EA · Exp_MACDCandle（MT5 14383，下载 896）：MACDCandle（开/收的 MACD 信号线比较）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,069 笔，每笔净 +0.00%（t = 0.01） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1077 | MQL5 代码库 EA · Exp_AbsolutelyNoLagLwma_Range_Channel_Tm_Plus（MT5 21540，下载 895）：LWMA 双重平滑高低价通道突破颜色开仓，持仓 960 分钟强平，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,158 笔，每笔净 −0.00%（t = −0.09） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1078 | MQL5 代码库 EA · Exp_i-SpectrAnalysis_WPR（MT5 16117，下载 894）：i-SpectrAnalysis_WPR（129 根 WPR 的 DCT 低通，每根重算）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,113 笔，每笔净 −0.19%（t = −1.04） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1079 | MQL5 代码库 EA · Exp_KalmanFilterCandle（MT5 14384，下载 893）：KalmanFilterCandle（开收两条卡尔曼滤波）颜色转向（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,602 笔，每笔净 +0.09%（t = 1.10） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1080 | MQL5 代码库 EA · Exp_NonLagDot（MT5 15221，下载 892）：NonLagDot 趋势颜色翻转，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 31,863 笔，每笔净 −0.11%（t = −4.42） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1081 | MQL5 代码库 EA · Exp_Loco（MT5 14425，下载 891）：Loco（0.1% 阶梯线）颜色切换，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 21,018 笔，每笔净 −0.04%（t = −1.00） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1082 | MQL5 代码库 EA · Exp_ColorJJRSX_Tm_Plus（MT5 19666，下载 882）：ColorJJRSX 转向（H4），持仓满 240 分钟平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 16,299 笔，每笔净 −0.16%（t = −7.74） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1083 | MQL5 代码库 EA · Exp_KWAN_NRP（MT5 20667，下载 882）：KWAN_NRP（Stoch×RSI/Momentum 再 SMA3）颜色升/降变化开仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 68,753 笔，每笔净 −0.18%（t = −14.15） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1084 | MQL5 代码库 EA · Exp_derivative（MT5 13916，下载 880）：derivative（加权价 34 根差分）穿越 0 开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,986 笔，每笔净 +0.09%（t = 0.80） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1085 | MQL5 代码库 EA · Exp_Chaikin_Volatility_Stochastic（MT5 15780，下载 880）：Chaikin 波动率随机值的 LWMA 由降转升/由升转降开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,094 笔，每笔净 −0.12%（t = −3.66） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1086 | MQL5 代码库 EA · Exp_CaudateXPeriodCandle_Tm_Plus（MT5 21118，下载 880）：CaudateXPeriodCandle 影线颜色状态型开平仓 + 持仓 480 分钟平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,189 笔，每笔净 −0.06%（t = −1.84） | [mql5_codebase_p2batch4_failureprove · r130](https://github.com/runningshark/mql5_codebase_p2batch4_failureprove/tree/master/r130/) |
-| 1087 | MQL5 代码库 EA · Exp_FatlSatlOsma（MT5 12579，下载 876）：FatlSatlOsma（FATL39−SATL65）H12 拐点：由降转升开多、由升转降开空，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,632 笔，每笔净 +0.02%（t = 0.21） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1088 | MQL5 代码库 EA · Exp_Stopreversal_Tm（MT5 19425，下载 875）：Stopreversal（0.4% 价格跟踪线翻转）箭头开仓、最近箭头反向平仓，H1；TimeTrade 默认 0:00–23:59 → 服务器 23:59 强平（和已测 18942 的 H4、无时段不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 95,056 笔，每笔净 −0.14%（t = −16.65） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1089 | MQL5 代码库 EA · Exp_KalmanFilter（MT5 13895，下载 874）：KalmanFilter（H3）速度 V 的正负颜色：转正开多/转负开空（源码 CopyBuffer 下标错位，用第 j−1、j−2 根颜色，照字面）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,744 笔，每笔净 +0.15%（t = 0.76） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1090 | MQL5 代码库 EA · Exp_RangeExpansionIndex（MT5 12529，下载 873）：REI(8) H8；Dn_Indicator_level 为 uint 的 bug 照字面：只剩 REI 从≥60 跌破 60 开空、≥60 平空，没有多单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 994 笔，每笔净 −0.47%（t = −0.97） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1091 | MQL5 代码库 EA · Exp_Laguerre（MT5 15165，下载 873）：ColorLaguerre（γ0.7，85/50/15）颜色 2→1 开多、1→2 开空，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 39,855 笔，每笔净 −0.09%（t = −4.73） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1092 | MQL5 代码库 EA · Exp_ColorXCCXCandle（MT5 14260，下载 872）：ColorXCCXCandle（开/收两条 JJMA+T3 的 XCCX）颜色变 2 开多、变 0 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,428 笔，每笔净 −0.03%（t = −0.27） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1093 | MQL5 代码库 EA · Exp_iCCI_NR（MT5 14475，下载 871）：iCCI_NR（JJMA 平滑 CCI，±100）颜色进入 0/4 开仓，前一根颜色平反向（照字面），H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,428 笔，每笔净 −0.02%（t = −0.13） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1094 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_Tm_Plus（MT5 19653，下载 871）：ColorJFatl_Digit（H4）取整后 JFATL 转升开多/转降开空，持仓满 240 分钟平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 8,751 笔，每笔净 −0.11%（t = −4.82） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1095 | MQL5 代码库 EA · Exp_XDPOCandle（MT5 15513，下载 867）：XDPOCandle（开/收各 SMA12→T3 平滑）颜色翻转开仓，H4；和已测 15294 XDPO_Histogram 指标不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,173 笔，每笔净 +0.16%（t = 1.11） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1096 | MQL5 代码库 EA · Exp_Fisher_org_v1（MT5 15873，下载 867）：Fisher_org_v1（H8）Fish 与触发线（前一根 Fish）交叉开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,953 笔，每笔净 +0.09%（t = 1.34） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1097 | MQL5 代码库 EA · Exp_LaguerreFilter（MT5 13971，下载 866）：LaguerreFilter：FIR 线与 Laguerre 线交叉开仓、反向状态平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,978 笔，每笔净 +0.18%（t = 1.41） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1098 | MQL5 代码库 EA · Exp_Candles_Smoothed（MT5 15188，下载 866）：Candles_Smoothed（LWMA30 平滑开/收）H1 颜色翻转开仓、当前颜色平反向；源码按保证金复利开仓，这里固定单位；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 34,330 笔，每笔净 −0.09%（t = −4.01） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1099 | MQL5 代码库 EA · Exp_XFatlXSatlCloud_Duplex（MT5 19628，下载 864）：XFatlXSatlCloud（H4）XFATL 与 XSATL 交叉，多空两个 magic 独立两本账；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,624 笔，每笔净 −0.05%（t = −0.47） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1100 | MQL5 代码库 EA · Exp_i-AMMA（MT5 13798，下载 862）：i-AMMA（25 期修正均线）斜率转折反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,966 笔，每笔净 +0.02%（t = 0.27） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1101 | MQL5 代码库 EA · Exp_WPR_Histogram（MT5 14953，下载 861）：WPR14 H4 进入 >−30 区开多、进入 <−70 区开空（顺势），反向区平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,735 笔，每笔净 +0.26%（t = 1.78） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1102 | MQL5 代码库 EA · Exp_Directed_Movement（MT5 15575，下载 860）：Directed_Movement（H4）SMA12(RSI14) 与其 JJMA5 平滑线交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,473 笔，每笔净 +0.03%（t = 0.41） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1103 | MQL5 代码库 EA · Exp_ColorX2MA_Digit_NN3_MMRec（MT5 21410，下载 860）：ColorX2MA_Digit 三套（H12/H6/H3，各自止损止盈）颜色转向，每套多空各一个 magic 六本账；MMRec 忽略（和已测 15792 单 H4 不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,193 笔，每笔净 +0.33%（t = 1.89） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1104 | MQL5 代码库 EA · Exp_Leading（MT5 12560，下载 859）：Leading（Ehlers 领先指标）NetLead 与 EMA 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,214 笔，每笔净 +0.14%（t = 1.23） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1105 | MQL5 代码库 EA · Exp_CCI_Woodies（MT5 15581，下载 858）：CCI Woodies：CCI6(中价) 上穿/下穿 CCI14(中价) H4 开仓，当前强弱平反向；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,878 笔，每笔净 −0.13%（t = −2.86） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1106 | MQL5 代码库 EA · Exp_ColorZerolagTriX（MT5 13214，下载 857）：ColorZerolagTriX 快线（5 条 TRIX 加权）与慢线交叉，H4；和已测 13221 ZerolagTriXOSMA（OSMA 斜率）规则不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,541 笔，每笔净 +0.35%（t = 1.40） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1107 | MQL5 代码库 EA · Exp_Laguerre_ADX（MT5 13997，下载 857）：Laguerre_ADX（H4）Laguerre 滤波后的 +DI 与 −DI 交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,864 笔，每笔净 +0.00%（t = 0.01） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1108 | MQL5 代码库 EA · Exp_StepMA_NRTR（MT5 15237，下载 857）：StepMA_NRTR 趋势翻转箭头开仓、趋势状态平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,173 笔，每笔净 +0.00%（t = 0.06） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1109 | MQL5 代码库 EA · Exp_AroonHornSign（MT5 15336，下载 856）：AroonHornSign(9) H4 趋势翻转箭头开仓，无箭头按最近箭头平反向；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,449 笔，每笔净 +0.02%（t = 0.24） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1110 | MQL5 代码库 EA · Exp_iWPRSign（MT5 15771，下载 854）：iWPRSign（H1）WPR 上穿 −70 买箭头、下穿 −30 卖箭头，反向箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 23,209 笔，每笔净 −0.29%（t = −8.52） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1111 | MQL5 代码库 EA · Exp_Directed_Movement_Candle（MT5 15761，下载 852）：Directed_Movement_Candle（开/收 RSI14→SMA12→JJMA5）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,072 笔，每笔净 +0.05%（t = 0.42） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1112 | MQL5 代码库 EA · Exp_RVI_Histogram（MT5 14972，下载 849）：RVI_Histogram 默认 TMode=Cross：RVI(14) 主线穿信号线，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,333 笔，每笔净 +0.06%（t = 1.07） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1113 | MQL5 代码库 EA · Exp_ColorXMUV_Tm（MT5 18434，下载 849）：ColorXMUV（SMA14 的 DeMark 价）H4 拐点开仓，服务器 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 14,308 笔，每笔净 −0.11%（t = −3.93） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1114 | MQL5 代码库 EA · Exp_RAVI_Histogram（MT5 16100，下载 848）：RAVI_Histogram（H4）RAVI 上穿 +0.1% 开多、下穿 −0.1% 开空，越过对面阈值平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,038 笔，每笔净 +0.36%（t = 1.33） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1115 | MQL5 代码库 EA · Exp_iDeMarkerSign（MT5 15801，下载 846）：iDeMarkerSign：DeMarker(14) 上穿 0.3 / 下穿 0.7 箭头开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,513 笔，每笔净 −0.40%（t = −2.25） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1116 | MQL5 代码库 EA · Exp_Modified_Optimum_Elliptic_Filter（MT5 12549，下载 845）：Ehlers Modified Optimum Elliptic Filter H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 16,948 笔，每笔净 +0.05%（t = 1.05） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1117 | MQL5 代码库 EA · Exp_LeManTrendHist（MT5 14375，下载 843）：LeManTrendHist（Bulls−Bears 再 JJMA 平滑）斜率转折，H4（和已测 14358 LeManTrend 的线交叉不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,608 笔，每笔净 +0.05%（t = 0.89） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1118 | MQL5 代码库 EA · Exp_JSatl_Digit_System（MT5 16371，下载 842）：JSatl_Digit_System：收盘突破 2 根前的 JSATL(高/低) 取整通道，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,495 笔，每笔净 +0.01%（t = 0.11） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1119 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_ReOpen（MT5 16872，下载 842）：ColorJFatl_Digit（H4）同 19653 的信号，无持仓时间限制；盈利加仓（每 30 点、最多 10 次）按单仓忽略，等于基础版；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.10%（t = −1.07） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1120 | MQL5 代码库 EA · Exp_DigVariation（MT5 13554，下载 841）：DigVariation(12, SMA, dig_1) H8 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,966 笔，每笔净 −0.07%（t = −0.73） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1121 | MQL5 代码库 EA · Exp_wlxBW5Zone（MT5 16122，下载 839）：wlxBW5Zone：AO、AC 连续 5 根同向的箭头开仓，最近箭头反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,052 笔，每笔净 −0.24%（t = −1.96） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1122 | MQL5 代码库 EA · Exp_NRatioSign（MT5 12594，下载 838）：NRatioSign（1% NRTR 距离比率）上穿 20 / 下穿 80 箭头，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,099 笔，每笔净 −0.43%（t = −2.63） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1123 | MQL5 代码库 EA · Exp_TriXCandle（MT5 14107，下载 838）：TriXCandle（H4）开盘价 TriX 与收盘价 TriX 的颜色翻转开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,577 笔，每笔净 +0.03%（t = 0.27） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1124 | MQL5 代码库 EA · Exp_SMI_Correct（MT5 15996，下载 834）：SMI_Correct（EMA25+JJMA3）与 JJMA5 信号线 H4 交叉开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,513 笔，每笔净 +0.14%（t = 1.75） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1125 | MQL5 代码库 EA · Exp_Laguerre_ROC（MT5 14380，下载 830）：Laguerre_ROC（H8）LROC 上穿 0.75 开多、下穿 0.25 开空，越过 0.5 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,994 笔，每笔净 −0.10%（t = −0.76） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1126 | MQL5 代码库 EA · Exp_ColorJFatl_Digit（MT5 15790，下载 830）：ColorJFatl_Digit 单独 H4 颜色转向开仓（已测 21409 是 D1/H8/H3 三套、21214/21361 带 SilverTrend）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.10%（t = −1.07） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1127 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_Tm（MT5 18424，下载 829）：ColorJFatl_Digit 颜色翻转（H4），Tm：每天服务器 23:59 强制平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.15%（t = −3.13） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1128 | MQL5 代码库 EA · Exp_ColorSchaffDeMarkerTrendCycle（MT5 14064，下载 824）：ColorSchaffDeMarkerTrendCycle（DeMarker23−50 的 STC）进入 ±60 区开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,450 笔，每笔净 −0.01%（t = −0.13） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1129 | MQL5 代码库 EA · Exp_i4_DRF_v2（MT5 16418，下载 824）：i4_DRF_v2（H4）11 根涨跌计数的正负颜色翻转（DIRECT）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,818 笔，每笔净 −0.07%（t = −1.16） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1130 | MQL5 代码库 EA · Exp_TEMA_CUSTOM（MT5 13943，下载 820）：TEMA_CUSTOM（三级 EMA 组合）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 21,370 笔，每笔净 −0.03%（t = −0.72） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1131 | MQL5 代码库 EA · Exp_ColorXvaMA_Digit_StDev（MT5 16478，下载 818）：ColorXvaMA_Digit_StDev（H4）XvaMA 逐根差超过 1.5 倍标准差的点开仓，颜色反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,826 笔，每笔净 +0.12%（t = 1.06） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1132 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_Duplex（MT5 19344，下载 816）：ColorJFatl_Digit 颜色翻转，多空两本账（Duplex），H4；和 18424（净额+每日平仓）及已测 21214/21361/21409 组合规则不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.10%（t = −1.07） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1133 | MQL5 代码库 EA · Exp_ROC2_VG（MT5 15640，下载 814）：ROC2_VG（H4）MOM8 与 MOM14 交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,360 笔，每笔净 −0.19%（t = −3.88） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1134 | MQL5 代码库 EA · Exp_JFatl_Digit_System（MT5 15888，下载 812）：JFatl_Digit_System：收盘突破 2 根前的 JFATL(高/低) 取整通道，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,549 笔，每笔净 −0.02%（t = −0.20） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1135 | MQL5 代码库 EA · Exp_ColorSchaffRSITrendCycle（MT5 13464，下载 811）：Schaff Trend Cycle（RSI23−RSI50, Cycle 10）H4 进入 >60 开多、进入 <−60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,736 笔，每笔净 +0.02%（t = 0.21） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1136 | MQL5 代码库 EA · Exp_XMACandles（MT5 16649，下载 809）：XMACandles：T3 平滑开/收的颜色切换，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,775 笔，每笔净 +0.19%（t = 1.48） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1137 | MQL5 代码库 EA · Exp_ColorXdinMA（MT5 13526，下载 808）：ColorXdinMA（2·SMA10−SMA20）斜率转折，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,398 笔，每笔净 +0.04%（t = 0.45） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1138 | MQL5 代码库 EA · Exp_i4_DRF_v3（MT5 16438，下载 808）：i4_DRF_v3（H4）11 根高低点计数的正负颜色翻转（DIRECT）；指标和 16418 不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,023 笔，每笔净 −0.07%（t = −1.00） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1139 | MQL5 代码库 EA · Exp_AnchoredMomentumCandle（MT5 14392，下载 807）：AnchoredMomentumCandle（EMA8/SMA8 动量蜡烛，源码 SmoothPeriod 没用上照字面）H4 颜色翻转开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,792 笔，每笔净 −0.00%（t = −0.09） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1140 | MQL5 代码库 EA · Exp_ColorSchaffWPRTrendCycle（MT5 13489，下载 806）：ColorSchaffWPRTrendCycle：STC 进入 >60 上升/下降区开多、<−60 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,061 笔，每笔净 +0.05%（t = 0.50） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1141 | MQL5 代码库 EA · Exp_ColorZerolagHLR（MT5 13796，下载 799）：ColorZerolagHLR：五周期 HLR 加权快线穿递推慢线，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,203 笔，每笔净 +0.04%（t = 0.53） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1142 | MQL5 代码库 EA · Exp_ColorBulls（MT5 14317，下载 799）：ColorBulls（JJMA5 平滑的 H−SMA12）H8 颜色由降变升开多、由升变降开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,133 笔，每笔净 −0.11%（t = −1.18） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1143 | MQL5 代码库 EA · SuperTrend TV EA（MT5 77009，下载 799）：SuperTrendTV(10,3) 方向翻转反手，止损放在 SuperTrend 线上，无止盈，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,600 笔，每笔净 +0.04%（t = 0.30） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1144 | MQL5 代码库 EA · Exp_LeManSignal（MT5 15219，下载 798）：LeManSignal（H4）前后两段 12 根高低点突破箭头，单独箭头开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,796 笔，每笔净 −0.07%（t = −0.37） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1145 | MQL5 代码库 EA · Exp_Digital_CCI_Woodies（MT5 14492，下载 795）：Digital_CCI_Woodies（数字滤波 CCI 6/14）快线穿慢线，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,240 笔，每笔净 +0.02%（t = 0.17） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1146 | MQL5 代码库 EA · Exp_KPrmSt（MT5 13928，下载 792）：KPrmSt（H6）18 根随机值的 EMA3 与再 EMA3 交叉（取整值）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,711 笔，每笔净 +0.05%（t = 0.83） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1147 | MQL5 代码库 EA · Exp_LinearRegSlope_V1（MT5 14009，下载 792）：LinearRegSlope_V1：SMA12 的 12 根回归斜率与前一根斜率交叉（斜率转折），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,371 笔，每笔净 −0.08%（t = −0.75） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1148 | MQL5 代码库 EA · Exp_Bezier_StDev（MT5 15322，下载 792）：Bezier_StDev H4：斜率超过 2 倍标准差的点开仓，Bezier 反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,917 笔，每笔净 −0.18%（t = −1.42） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1149 | MQL5 代码库 EA · Exp_iAnchMom（MT5 13787，下载 790）：iAnchMom（100·(EMA20/SMA34−1)）H8 拐点开仓（非严格）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,242 笔，每笔净 +0.17%（t = 1.50） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1150 | MQL5 代码库 EA · Exp_JMACandleSign（MT5 14229，下载 790）：JMACandleSign：JMA(开) 与 JMA(收) 交叉箭头，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,953 笔，每笔净 +0.04%（t = 0.80） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1151 | MQL5 代码库 EA · Exp_ColorHMA_StDev（MT5 15328，下载 787）：ColorHMA_StDev：HMA 变化超过 1.5 倍标准差的点开仓，HMA 反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,143 笔，每笔净 +0.14%（t = 1.41） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1152 | MQL5 代码库 EA · Exp_Go（MT5 15190，下载 785）：Go（H1）SMA174(收−开) 正负翻转开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,864 笔，每笔净 +0.01%（t = 0.22） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1153 | MQL5 代码库 EA · Exp_ColorMETRO_DeMarker（MT5 14452，下载 784）：ColorMETRO_DeMarker（DeMarker7 快慢阶梯线）交叉，H8；和已测 METRO 系列振荡器不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,452 笔，每笔净 −0.07%（t = −0.61） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1154 | MQL5 代码库 EA · Exp_MAOscillatorHist（MT5 14965，下载 783）：MAOscillatorHist（SMA13−SMA24）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,638 笔，每笔净 −0.09%（t = −1.59） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1155 | MQL5 代码库 EA · Exp_DecEMA（MT5 13720，下载 780）：DecEMA（十级 EMA 组合）斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,259 笔，每笔净 +0.05%（t = 0.67） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1156 | MQL5 代码库 EA · Exp_ColorJMomentum（MT5 13357，下载 776）：ColorJMomentum（动量 8 → JJMA8）斜率转折，H8；iCustom 少传参数导致相位=1，照字面；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,649 笔，每笔净 −0.17%（t = −1.55） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1157 | MQL5 代码库 EA · Exp_i-BandsPrice（MT5 13729，下载 776）：i-BandsPrice（H1）布林位置振荡器 JJMA 平滑后上穿 25 开多、下穿 −25 开空，过 0 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,153 笔，每笔净 +0.29%（t = 1.92） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1158 | MQL5 代码库 EA · Exp_DigitalF-T01（MT5 14136，下载 775）：DigitalF-T01 H3：24 抽头 FIR 与「前日收盘±2.5 点」触发线交叉开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,747 笔，每笔净 −0.12%（t = −3.09） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1159 | MQL5 代码库 EA · Exp_HullTrendOSMA（MT5 13793，下载 773）：HullTrendOSMA（Hull 线减其平滑再 JJMA）斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,904 笔，每笔净 −0.06%（t = −0.64） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1160 | MQL5 代码库 EA · Exp_ColorXdinMA_StDev（MT5 15304，下载 772）：ColorXdinMA_StDev（H4）2·SMA10−SMA20 逐根差超过 1.5 倍标准差的点开仓，线反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,034 笔，每笔净 +0.12%（t = 1.25） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1161 | MQL5 代码库 EA · Exp_CyclePeriod（MT5 13538，下载 771）：CyclePeriod（Ehlers 主导周期）斜率转折，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,724 笔，每笔净 −0.12%（t = −1.35） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1162 | MQL5 代码库 EA · Exp_Q2MA（MT5 15618，下载 769）：Q2MA：T3(收,8) 与 T3(开,8) H4 交叉开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,664 笔，每笔净 +0.09%（t = 0.95） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1163 | MQL5 代码库 EA · Exp_ColorZerolagX10MA（MT5 13353，下载 764）：ColorZerolagX10MA（十条 JJMA 加权再 SMA3）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,056 笔，每笔净 +0.09%（t = 1.11） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1164 | MQL5 代码库 EA · Exp_ColorZerolagMomentumOSMA（MT5 13340，下载 762）：ColorZerolagMomentumOSMA（H4）多周期动量 OSMA 的转折；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,294 笔，每笔净 −0.12%（t = −2.35） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1165 | MQL5 代码库 EA · Exp_Extrem_N（MT5 14890，下载 752）：Extrem_N（9 根前高低点突破）只出现新高且前一根有新低开多，反之开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,078 笔，每笔净 +0.06%（t = 0.60） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1166 | MQL5 代码库 EA · Exp_ColorSchaffTriXTrendCycle（MT5 13488，下载 750）：ColorSchaffTriXTrendCycle（H4）TriX MACD 的 Schaff 周期上穿 60 开多、下穿 −60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,370 笔，每笔净 +0.09%（t = 0.45） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1167 | MQL5 代码库 EA · Exp_i-KlPrice（MT5 13736，下载 750）：i-KlPrice（无成交量版）颜色进入 4（>50）开多、0（<−50）开空，越过 0 平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,682 笔，每笔净 +0.07%（t = 1.14） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1168 | MQL5 代码库 EA · Exp_XDerivative（MT5 13944，下载 750）：XDerivative（JJMA7 平滑的 34 根加权价变化率）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,522 笔，每笔净 +0.00%（t = 0.02） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1169 | MQL5 代码库 EA · Exp_ColorZerolagRSIOSMA（MT5 13239，下载 746）：ColorZerolagRSIOSMA（五周期 RSI 加权 + 递推 OSMA，Factor 误用照字面）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,008 笔，每笔净 −0.05%（t = −1.25） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1170 | MQL5 代码库 EA · Exp_ColorZerolagJCCX（MT5 13875，下载 744）：ColorZerolagJCCX：五周期 JCCX 加权快线穿递推慢线，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,939 笔，每笔净 −0.03%（t = −0.20） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1171 | MQL5 代码库 EA · Exp_CronexCCI（MT5 13535，下载 742）：CronexCCI（CCI25 的 SMA14 / SMA25）交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,197 笔，每笔净 +0.00%（t = 0.02） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1172 | MQL5 代码库 EA · Exp_ColorSchaffMomentumTrendCycle（MT5 13463，下载 737）：Schaff Trend Cycle（Momentum23−Momentum50）H4 进入 >60 开多、进入 <−60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,664 笔，每笔净 −0.07%（t = −0.62） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1173 | MQL5 代码库 EA · Exp_ColorBears（MT5 14314，下载 735）：ColorBears（JJMA 平滑的 Bears）颜色由降转升开多、由升转降开空，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,379 笔，每笔净 −0.10%（t = −0.88） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1174 | MQL5 代码库 EA · Exp_ColorJ2JMAStDev（MT5 15331，下载 734）：ColorJ2JMAStDev（H4）双 JJMA 逐根差超过 1.5 倍标准差的点开仓，线反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,377 笔，每笔净 +0.09%（t = 1.00） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1175 | MQL5 代码库 EA · Exp_ColorSchaffJJRSXTrendCycle（MT5 13850，下载 731）：ColorSchaffJJRSXTrendCycle：STC 进入 ±60 区开仓，净额 H4；已测 22221 是 Duplex、H8、穿 0 开仓，规则不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,543 笔，每笔净 −0.40%（t = −2.87） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1176 | MQL5 代码库 EA · Exp_ColorSchaffRVITrendCycle（MT5 13487，下载 728）：Schaff Trend Cycle（RVI23−RVI50）H4 进入 >60 开多、进入 <−60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,378 笔，每笔净 +0.02%（t = 0.18） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1177 | MQL5 代码库 EA · Exp_ColorJFatl_StDev（MT5 15334，下载 719）：ColorJFatl_StDev：JFatl 变化超过 1.5 倍标准差的点开仓，线反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,934 笔，每笔净 +0.09%（t = 0.84） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1178 | MQL5 代码库 EA · Exp_ColorXXDPO（MT5 13525，下载 715）：ColorXXDPO（H6）T3 去趋势后 JJMA 平滑线的转折；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,534 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1179 | MQL5 代码库 EA · Exp_CoppockHist（MT5 13533，下载 714）：CoppockHist（ROC14+ROC11 再 SMA3）斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,580 笔，每笔净 −0.07%（t = −1.06） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1180 | MQL5 代码库 EA · Exp_ColorSchaffJCCXTrendCycle（MT5 13879，下载 711）：ColorSchaffJCCXTrendCycle：STC 进入 >60 区开多、<−60 区开空，H4（和已测 22219 的 H8 穿 0、多空分开不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,807 笔，每笔净 −0.20%（t = −1.83） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1181 | MQL5 代码库 EA · Exp_ColorBullsGap（MT5 14434，下载 711）：ColorBullsGap（JJMA 平滑的 H−SMA(开) 减上一根 H−SMA(收)）H8 正负翻转开仓；非纯跳空信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,355 笔，每笔净 +0.06%（t = 0.69） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1182 | MQL5 代码库 EA · Exp_ColorZerolagJJRSX（MT5 13854，下载 706）：ColorZerolagJJRSX（H4）五周期 JJRSX 加权快线与其平滑慢线交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,531 笔，每笔净 +0.37%（t = 1.90） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1183 | MQL5 代码库 EA · Exp_ColorBearsGap（MT5 14433，下载 705）：ColorBearsGap（JJMA 平滑的 最高−SMA12(开) 与上一根 最高−SMA12(收) 之差）正负翻转，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,355 笔，每笔净 +0.06%（t = 0.69） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1184 | MQL5 代码库 EA · Exp_XKRI_Histogram（MT5 13962，下载 703）：XKRI（JJMA7 平滑的 Kairi 20）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,986 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1185 | MQL5 代码库 EA · Exp_ColorJLaguerre（MT5 13358，下载 696）：ColorJLaguerre（Laguerre RSI 再 JJMA）颜色 2→1 开多、1→2 开空，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,981 笔，每笔净 −0.07%（t = −2.50） | [mql5_codebase_p2batch5_failureprove · r131](https://github.com/runningshark/mql5_codebase_p2batch5_failureprove/tree/master/r131/) |
-| 1186 | MQL5 代码库 EA · 自动交易系统 "合集"（MT4 7917，下载 41290）：默认 pass=1 只用基础系统：每根新 K 线空仓时 CCI(10,开盘价)>0 买、否则卖，SL/TP 各 50 点；感知器权重默认全 0 且默认不启用；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,546 笔，每笔净 +0.17%（t = 1.26） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1187 | MQL5 代码库 EA · Demark Lines EA（MT4 8296，下载 24530）：DeMark lines 指标翻成函数：最近两个 TD 高/低点连趋势线，第一根有效突破的箭头（shift 1）开仓并反手，止损 30 点（4 张分批单按第一档）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 30,438 笔，每笔净 −0.12%（t = −4.53） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1188 | MQL5 代码库 EA · Straddle&Trail（MT4 8366，下载 18357）：每天服务器 12:00–12:30 起在现价±30 点挂双向止损单，字面上挂单全天每分钟跟随价格（只在 12:28–12:30 冻结），一张成交删另一张；SL30/TP60、5 点保本+15 点移动；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,045 笔，每笔净 −2.29%（t = −28.07） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1189 | MQL5 代码库 EA · CashMachine | 5 min | Hidden Stop Loss & Hidden Take Profit thresholds || EURUSD（MT4 8246，下载 17607）：M5：DeMarker(14) 上穿 0.30 且 Stoch(5,3,3) 主线上穿 20 买，对称卖；隐藏 SL30/TP60 点 + 三档移损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,791 笔，每笔净 −0.17%（t = −3.62） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1190 | MQL5 代码库 EA · Dual Trix EA 交易（MT5 165，下载 15017）：TRIX(9,中价) 拐点、空仓才开，SL 50/TP 150 点；马丁只改手数，忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,642 笔，每笔净 −0.44%（t = −1.20） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1191 | MQL5 代码库 EA · BollTrade（MT4 7636，下载 13829）：BB(4,2,开盘价) 收盘越过上/下轨 3 点反向开仓，单仓；浮盈 3 点平、浮亏 20 点平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 56,745 笔，每笔净 −0.10%（t = −20.32） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1192 | MQL5 代码库 EA · 移动均线仓位系统（MT4 8313，下载 13626）：收盘穿 LWMA240 开仓、收盘回到另一侧平仓；默认开着的马丁模块（累计点数触发翻倍并全平）按关掉测；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,845 笔，每笔净 +0.06%（t = 0.68） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1193 | MQL5 代码库 EA · MacdPatternTraderAll0.01. 时间+马丁格尔（MT4 8294，下载 12496）：六组 MACD 形态状态机（07–17 点处理），SL/TP 取近 N 根高低点，首次分批平仓当整单平；慢马丁忽略，每个信号独立一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,591 笔，每笔净 −0.20%（t = −5.30） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1194 | MQL5 代码库 EA · Polish Layer Expert Advisor System Efficient  - at a glance: "PLEASE"（MT4 8214，下载 12402）：M15：均线和 RSI 均线定趋势，Stoch/DeMarker/WPR 同时上穿开仓，单仓，TP 17 点、SL 7777 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 257 笔，每笔净 −0.06%（t = −0.11） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1195 | MQL5 代码库 EA · Currencyprofits_01.1（MT4 7708，下载 10905）：EMA6>SMA12 且收盘跌到前 6 根最低买，反之卖；碰前 6 根反向极值平仓，SL50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,429 笔，每笔净 −0.11%（t = −3.14） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1196 | MQL5 代码库 EA · JPAlonso-modoki（MT5 1288，下载 10185）：向导 + 改版 Envelopes(SMA200,0.35%)：开盘价在下轨下或中轨与上轨之间买、反之卖，空仓就进，SL77/TP127 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,533 笔，每笔净 −2.24%（t = −4.53） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1197 | MQL5 代码库 EA · CCI 和马丁（MT5 21511，下载 9692）：CCI(27) 拐头 + 三根 K 线形态，单仓，SL 20/TP 50 点 + 移动止损；马丁只改手数；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,785 笔，每笔净 −0.11%（t = −3.53） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1198 | MQL5 代码库 EA · Multik（MT5 158，下载 8293）：单品种 SMA50 连续两段斜率同向顺势开仓、斜率反向平仓（局部数组非时间序列，按字面下标）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,927 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1199 | MQL5 代码库 EA · 移动平均线交叉（MT5 21515，下载 8048）：EMA13(移1)/EMA34(移3) 交叉 + Momentum 过滤，对冲账户每个信号一单，止损止盈 50、移动止损 5/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,300 笔，每笔净 −0.04%（t = −1.38） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1200 | MQL5 代码库 EA · EMA Cross Contest Hedged（MT4 7700，下载 8044）：EMA4/24 收盘交叉 + MACD(4,24,12) 信号线过滤，反向交叉平仓，SL/TP150 + 移动 40；同向 4 张追加止损挂单不测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,278 笔，每笔净 −0.03%（t = −0.75） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1201 | MQL5 代码库 EA · RSI 和布林带（MT5 18255，下载 7950）：RSI 上的布林带 + 分形挂突破止损单（RSI 越 30/70 删单），SAR 移动止损；H4（源码注释 set 文件）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,480 笔，每笔净 −0.25%（t = −1.01） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1202 | MQL5 代码库 EA · MACD 清洁工（MT5 23325，下载 7912）：H1 图上看 D1 MACD(15,33,11) 主线连续 3 根下降做多/上升做空，反向先平；SL35/TP30 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,238 笔，每笔净 −0.27%（t = −4.91） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1203 | MQL5 代码库 EA · EMA 6.12（MT4 7702，下载 7705）：EMA6/12 交叉开仓、反向交叉平仓反手，移动止损 40；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,103 笔，每笔净 −0.09%（t = −3.67） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1204 | MQL5 代码库 EA · KA-Gold Bot MT5（MT5 48251，下载 7468）：M15：收盘破 Keltner(EMA50±平均振幅50) 且在 EMA200 同侧、EMA10 刚穿轨；SL/TP/追踪按黄金点数换算成 ATR（见 rules）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 20,030 笔，每笔净 −0.10%（t = −9.06） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1205 | MQL5 代码库 EA · ScalpWiz 9001（MT5 22678，下载 7378）：布林带外 20 点后挂反向止损单（只测第一档 10 点），15 分钟过期，SL/TP 50 点 + 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 237 笔，每笔净 −0.37%（t = −0.85） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1206 | MQL5 代码库 EA · MACD Stochastic（MT5 19233，下载 7184）：MACD 零下金叉买/零上死叉卖，只在三个服务器时段内开，最多同时 5 单；SL/TP 100 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 689 笔，每笔净 −0.16%（t = −0.33） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1207 | MQL5 代码库 EA · Price Action Intraday Trading - Expert for MT5（MT5 68704，下载 6800）：Pin bar/吞没/内包线 + EMA20/50 趋势，服务器 2–20 点，止损 40 止盈 80、保本和移动止损，20 点平仓，日亏 3% 停；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,924 笔，每笔净 −0.15%（t = −3.74） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1208 | MQL5 代码库 EA · 2MA_RSI（MT5 202，下载 6750）：EMA5/20(中价) 交叉 + RSI14(中价) 过滤；照字面是「下穿且 RSI<30 买、上穿且 RSI>70 卖」，SL50/TP150 点；合成数据上 0 笔（条件罕见）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 101 笔，每笔净 +1.39%（t = 1.00） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1209 | MQL5 代码库 EA · 布林带 RSI（MT5 19459，下载 6487）：BB(140) 1.5 倍带逆势进场 + Stoch(20) 95/5 过滤，2.5 倍带平仓，多空各一单，SL/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 560 笔，每笔净 −0.33%（t = −0.40） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1210 | MQL5 代码库 EA · 五指标感知（MT5 193，下载 6378）：调权重函数从未被调用，权重恒为 1：五个指标投票总分定方向，多空必须交替；SL100/TP40 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,740 笔，每笔净 −0.50%（t = −2.05） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1211 | MQL5 代码库 EA · e-News-Lucky$（MT4 7672，下载 6281）：每天 10:30 价格 ±20 点双向突破挂单（OCO、每根 H1 重挂），止损 15、移动止损 25/5，22:30 平仓；无新闻日历；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,507 笔，每笔净 −0.18%（t = −5.90） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1212 | MQL5 代码库 EA · Blockbuster EA（MT4 7659，下载 6166）：BB(4,2,开盘价) 外 3 点逆势进场，TP3/SL20 点，单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 56,745 笔，每笔净 −0.10%（t = −20.32） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1213 | MQL5 代码库 EA · ArtificialIntelligence（MT5 1104，下载 5906）：AC 四点感知器（默认权重非零），每根开盘判断，85 点止损，盈利够大时反手或抬止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,137 笔，每笔净 +0.48%（t = 1.55） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1214 | MQL5 代码库 EA · BreakOut15（MT4 7660，下载 5818）：M15 EMA10/80 定方向，7–16 点在当前价 ±35 点设虚拟突破价，触及开仓，止损 60、移动止损 45，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,403 笔，每笔净 −0.14%（t = −1.30） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1215 | MQL5 代码库 EA · EMA LWMA RSI（MT5 23239，下载 5426）：LWMA8 上穿 EMA28（加权价）且 RSI14>50 买，反之卖，反向信号先平再开，SL/TP150 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,575 笔，每笔净 −0.02%（t = −0.44） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1216 | MQL5 代码库 EA · MartGreg（MT5 155，下载 5262）：双 MACD(中价) 形态：MACD1 局部低点且 MACD2 上升做多，反之做空，新 K 线空仓才开；马丁手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,775 笔，每笔净 +0.36%（t = 1.02） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1217 | MQL5 代码库 EA · RSI 布林带 EA（MT5 20705，下载 5222）：M15 Trigger 1：M15/H1/H4 RSI 超买超卖 + 布林带宽/ATR/随机指标过滤，固定止损止盈；外汇绝对点数阈值按 ×P 换算；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,475 笔，每笔净 −0.13%（t = −0.94） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1218 | MQL5 代码库 EA · EA_MALR（MT5 1198，下载 5105）：MALR(120,1.1,1.1) 外轨回归：收盘从外轨外回到轨内反向开仓，反手；SL255/TP257.8 点；加仓/翻倍手数关闭或忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,500 笔，每笔净 −2.51%（t = −4.60） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1219 | MQL5 代码库 EA · Well Martin（MT5 13315，下载 4914）：BB(84,1.8) 逆势 + ADX(40)<45 过滤，多空与上一单交替，SL 140/TP 120 点；马丁只改手数；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 854 笔，每笔净 −0.56%（t = −0.89） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1220 | MQL5 代码库 EA · ProMart（MT5 186，下载 4789）：MACD(5,20) 拐点 + MACD(10,15) 方向开仓，上一笔亏损则直接反向开仓；马丁加倍手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,973 笔，每笔净 +0.70%（t = 2.00） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1221 | MQL5 代码库 EA · RRS Impulse（MT4 58462，下载 4654）：测 V1：RSI14 >80 卖 / <20 买（逆势），多空各至多一单，SL20/TP10 点；V2、Plus 是多周期轮换版不测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,505 笔，每笔净 −0.20%（t = −2.88） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1222 | MQL5 代码库 EA · RSI_Expert_v2.0（MT5 22458，下载 4604）：RSI(21) 穿 30/70 + SMA50/200 方向，每个信号各开一笔，SL/TP 50 点（移动止损函数未被调用）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,003 笔，每笔净 −0.71%（t = −1.78） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1223 | MQL5 代码库 EA · Cidomo（MT5 23288，下载 4421）：H4 前 15 根高低点外 3 点挂双向止损单，当日有效，一边成交删另一边；SL/TP 50 点、H4 开盘移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,482 笔，每笔净 +0.04%（t = 0.38） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1224 | MQL5 代码库 EA · Simple EA MA plus MACD（MT5 23040，下载 4392）：MACD 穿零 + LWMA100 位置确定信号 K 线，价格突破其高/低点进场，止损止盈 50、移动止损 5/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,056 笔，每笔净 −0.07%（t = −1.39） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1225 | MQL5 代码库 EA · EMA 6.12（MT5 19546，下载 4320）：SMA6/SMA54 开盘交叉，反向交叉平仓（不同根反手），TP 10 点 + 每根开盘移动止损 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,975 笔，每笔净 −0.20%（t = −3.76） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1226 | MQL5 代码库 EA · MACD EA（MT5 20010，下载 4310）：MACD(120,260,90) 开盘看 shift2/shift4 金叉死叉开仓、反向平仓；浮盈 70 点整单平，SL80/TP500 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,686 笔，每笔净 +0.31%（t = 1.68） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1227 | MQL5 代码库 EA · The RSI Engine（MT5 63698，下载 4272）：RSI14：(底背离 或 上穿30) 且 同一根上穿 50 买，对称卖；SL/TP30 点，追踪门槛 300 点等于不起作用；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,761 笔，每笔净 −0.26%（t = −2.65） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1228 | MQL5 代码库 EA · EMA 交叉竞争对冲（MT5 19945，下载 4140）：EMA4/24 交叉、空仓才开，止损 140 止盈 120，开盘移动止损 30/1；4 张同向加码挂单按规则只测第一档；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,060 笔，每笔净 −1.26%（t = −3.48） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1229 | MQL5 代码库 EA · Martingale Pulse EA（MT5 63569，下载 4140）：默认 EMA15 收盘穿越开仓，反向只平不反手，每天服务器 23:00 强平、周末不交易；马丁和资金风控忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 20,713 笔，每笔净 −0.12%（t = −5.59） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1230 | MQL5 代码库 EA · 人工智能(Artificial Intelligence)（MT5 16727，下载 4134）：固定权重感知器(76,47,153,135) × AC(0/7/14/21)，空仓按符号开，浮盈超 1 倍止损距离时按符号反手或把止损跟到 价−835.5 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 660 笔，每笔净 −0.01%（t = −0.01） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1231 | MQL5 代码库 EA · MACD Stochastic 2（MT5 16918，下载 4063）：D1 MACD（含当天未完成）零下/零上拐头 + H1 Stoch 20/80，每根都开，SL/TP 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,212 笔，每笔净 +0.50%（t = 1.29） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1232 | MQL5 代码库 EA · BollingerBandsEA（MT5 54612，下载 3952）：按 Ver3.0：收在布林带外的阴/阳线且价在 D1 SMA100 另一侧逆势开仓，止盈当日极值，30 分钟后浮亏平，按浮盈比例移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,199 笔，每笔净 −0.15%（t = −3.85） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1233 | MQL5 代码库 EA · Extreme EA（MT5 22703，下载 3749）：H1 图表：M15 EMA75(中价) 与 EMA15 同向且 M30 CCI12 超 ±50 开仓，慢均线转向平仓；同向最多 3 仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,579 笔，每笔净 −0.10%（t = −1.19） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1234 | MQL5 代码库 EA · 马丁格尔 (Martingale)（MT5 20762，下载 3716）：M6→M5：开盘价离 SMA12(加权价,右移3) 超过 5 点顺势开，单仓，SL/TP 50 点 + 每根开盘移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,395 笔，每笔净 −0.09%（t = −1.95） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1235 | MQL5 代码库 EA · EMA_RSI_RISK-EA（MT5 62732，下载 3660）：EMA12/26 交叉 + RSI 确认，01–23 点开仓，SL30/TP60、15 点保本、20 点移动；字面交叉写反导致 0 笔，按原意修；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,850 笔，每笔净 −0.13%（t = −3.07） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1236 | MQL5 代码库 EA · 普里亚（Puria）方法（MT5 23250，下载 3563）：Puria：SMMA69/74(高) 与 EMA19(开) 排列 + 开盘价 MACD 连续 9 值单调，止损 150、开盘移动止损 45/5、浮盈 100 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 898 笔，每笔净 −0.42%（t = −0.81） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1237 | MQL5 代码库 EA · Easy Range Breakout EA - MT5（MT5 68764，下载 3557）：服务器 01:00–06:00 的 M1 高低点为区间，06:15 后 M15 收盘破区间开仓（每天一次），SL=区间另一侧、TP=1 倍区间，22:00 全平；71460 是同一份源码；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,830 笔，每笔净 −0.11%（t = −3.58） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1238 | MQL5 代码库 EA · MACD 无样品（MT5 23210，下载 3550）：LWMA12 方向 + MACD 零下金叉/零上死叉反手，无止损止盈，每根开盘移动止损 25 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,065 笔，每笔净 −0.43%（t = −3.27） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1239 | MQL5 代码库 EA · Exp_TEMA（MT5 450，下载 3546）：单品种 TEMA(15) 拐点开仓（静态数组非时间序列，按字面下标，平仓方向与原意相反），SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,873 笔，每笔净 −0.15%（t = −4.79） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1240 | MQL5 代码库 EA · BullsBearsEyes EA（MT5 23234，下载 3425）：BullsBearsEyes 指标（源码在文件里，已翻）恰为 0 买、恰为 1 卖并反手，止损止盈 150、开盘移动止损 25/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,139 笔，每笔净 −0.29%（t = −5.13） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1241 | MQL5 代码库 EA · 三个指标（MT5 22550，下载 3398）：M1→M5：开盘价、MACD 斜率、Stoch 信号线、RSI 四项同向反手，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,428 笔，每笔净 −0.20%（t = −5.44） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1242 | MQL5 代码库 EA · 3sma（MT5 21495，下载 3391）：SMA9/14/29（位移 0/1/2）间距 10 点多头/空头排列开仓、MA9 回穿 MA14 半个间距平仓；与已测 7639 参数不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,361 笔，每笔净 +0.16%（t = 1.09） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1243 | MQL5 代码库 EA · Bago EA（MT5 22870，下载 3309）：EMA5/12 交叉 + RSI 穿 50 + Vegas 隧道位置开仓，隧道分档止损；分批平仓按整单在第一档平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,515 笔，每笔净 −0.07%（t = −1.65） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1244 | MQL5 代码库 EA · 均线上下（MT5 21733，下载 3306）：开盘和收盘都在上升的 EMA6(典型价) 下方 → 平空做多，反之平多做空，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,731 笔，每笔净 −0.44%（t = −1.43） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1245 | MQL5 代码库 EA · Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5（MT5 68951，下载 3272）：H4 左右各 21 根的摆动高低点，M15 刺破后收回反向开仓，止损止盈各 10 点，可多单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,088 笔，每笔净 −0.15%（t = −1.16） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1246 | MQL5 代码库 EA · Raymond Cloudy Day For EA（MT5 50850，下载 3271）：上一根 K 线最低价低于昨日 TPS1 且收盘高于它就买（卖出条件不可能成立），每根 K 线可再开一单，SL/TP 以收盘价为基准各 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,057 笔，每笔净 +0.01%（t = 0.04） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1247 | MQL5 代码库 EA · Trend_Catcher（MT5 17386，下载 3260）：SAR 翻转 + EMA50/200 + EMA25 过滤，止损=到 SAR 距离(10–200 点)、TP=1×SL，反向信号平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,098 笔，每笔净 +0.15%（t = 0.79） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1248 | MQL5 代码库 EA · DoubleMA Crossover EA（MT5 17752，下载 3249）：SMA2>SMA5 时在现价上 45 点挂 Buy Stop（反之 Sell Stop），SL25 点，11–16 点挂单，MA 反向删单平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,823 笔，每笔净 −0.30%（t = −2.74） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1249 | MQL5 代码库 EA · 自动 ADX（MT5 21299，下载 3107）：ADX(14)/DI 趋势开仓、DI 反向或 ADX 转向平仓，SL/TP 50 点 + 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 54,512 笔，每笔净 −0.14%（t = −24.00） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1250 | MQL5 代码库 EA · Exp_TrendEnvelopes（MT5 1424，下载 3105）：H4 TrendEnvelopes 信号点开仓、趋势线反向平仓（指标已翻译），SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,878 笔，每笔净 −0.02%（t = −0.33） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1251 | MQL5 代码库 EA · Lego EA（MT5 22900，下载 3087）：Lego 默认只开 MA 模块：SMA14/67(移1) 位置开仓、反向位置平仓（下一根再开），止损止盈 200；亏损加倍忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,505 笔，每笔净 +0.23%（t = 1.83） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1252 | MQL5 代码库 EA · 一款均线 EA（MT5 21499，下载 3074）：EMA44(右移4)：K 线开在均线上方 14 点外、最低价回踩到 均线~均线+14 点 之间买，空单对称(3 点)，多空各一单，SL100/TP50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,078 笔，每笔净 −0.13%（t = −0.98） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1253 | MQL5 代码库 EA · Exp_TMA（MT5 1456，下载 3050）：Exp_TMA：H4 收盘突破 TMA(30)±30 点开仓并平反向，SL 100/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,256 笔，每笔净 +0.09%（t = 0.38） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1254 | MQL5 代码库 EA · 交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第六部分（MT5 45595，下载 2989）：合集只测 BandOsMA：OsMA 回到自身布林带内定方向、穿回 SMA10 清零，方向变就平仓/反手；100 点止损按开盘移动；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,654 笔，每笔净 −0.42%（t = −6.54） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1255 | MQL5 代码库 EA · BADX（MT5 23029，下载 2910）：新 K 线空仓时 ADX(30)<20 且价格在 BB(10,1.5) 下轨下买、上轨上卖，SL/TP50 点（移动止损代码只在空仓时调用，等于不起作用）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,860 笔，每笔净 −0.34%（t = −3.42） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1256 | MQL5 代码库 EA · Gordago EA（MT5 21878，下载 2884）：M3 工作周期：M12 MACD 零下拐头 + H1 Stoch 低位上升开多（对称开空），按单仓，移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,874 笔，每笔净 −0.16%（t = −7.52） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1257 | MQL5 代码库 EA · 扁平通道（MT5 23139，下载 2817）：平滑标准差连续下降判横盘，通道高低点挂突破止损单，止损止盈按通道高度，最多 5 单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 31,868 笔，每笔净 −0.11%（t = −6.98） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1258 | MQL5 代码库 EA · SilviosEAbest26（MT5 68934，下载 2800）：照字面：iRSI 句柄当 RSI 值，只做多；收盘接近 48 根低点买，SL25/TP75，5 点保本、15 点移动止损从开仓就生效；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,160 笔，每笔净 −0.18%（t = −10.16） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1259 | MQL5 代码库 EA · SAR trading v2.0（MT5 19608，下载 2797）：空仓即开：SAR<MA 或 收盘(2)<MA 买否则卖，止损止盈 50、移动止损 15/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,772 笔，每笔净 −0.18%（t = −3.30） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1260 | MQL5 代码库 EA · Butterfly Strategy Expert Advisor with Multiple TimeFrames（MT5 59529，下载 2784）：默认只开 M2（改用 M5）：左右各 1 根的枢轴取最近 5 个 XABCD，Cypher/蝴蝶比例成立且连续两根确认后在 D 反向开仓，TP1=到 C 的 1/3、SL=2 倍距离；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,015 笔，每笔净 −0.14%（t = −9.35） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1261 | MQL5 代码库 EA · Exp_Digital_MACD（MT5 2159，下载 2716）：H4 Digital_MACD（FIR 指标已翻译）MACDtwist：主线由降转升做多、由升转降做空，反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,999 笔，每笔净 +0.08%（t = 1.18） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1262 | MQL5 代码库 EA · MA 趋势 2（MT5 23632，下载 2715）：新 K 线开盘价在 LWMA12(移3) 上方买、下方卖，止损 50 止盈 140、开盘移动止损 15/5；每根加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,554 笔，每笔净 +0.11%（t = 1.14） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1263 | MQL5 代码库 EA · MTC Сombo（MT5 16762，下载 2697）：默认 pass=10 只用基础系统：每根新 K 线空仓时 SMA(2) 的 bar0−bar1 >0 买、否则卖，SL/TP 各 50 点；感知器权重默认全 0；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,546 笔，每笔净 +0.10%（t = 0.79） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1264 | MQL5 代码库 EA · Exp_CandleTrend（MT5 1640，下载 2666）：Exp_CandleTrend：H4 连续 3 根同色开仓并平反向，SL 100/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,271 笔，每笔净 +0.12%（t = 0.88） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1265 | MQL5 代码库 EA · Exp_MAMA（MT5 1203，下载 2658）：H4 MAMA_Optim（已翻译）MAMA 上穿 FAMA 做多、下穿做空，反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,894 笔，每笔净 +0.24%（t = 1.40） | [mql5_codebase_p3batch1_failureprove · r132](https://github.com/runningshark/mql5_codebase_p3batch1_failureprove/tree/master/r132/) |
-| 1266 | MQL5 代码库 EA · KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode（MT5 71467，下载 2648）：FVG 回踩（扫描 200 根、最多 50 个、按开盘价判回补）+ H4 EMA50/200 与 ADX 环境过滤；止损 1.5ATR、止盈 3ATR，开盘保本/中点平仓/ATR 移动；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,422 笔，每笔净 −0.04%（t = −0.74） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1267 | MQL5 代码库 EA · RNN（MT5 22573，下载 2620）：Reshetov 概率网络：RSI9(开盘价) 三个时点按 8 个默认权重组合，空仓每根开盘按概率买/卖，SL=TP=100 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,535 笔，每笔净 −1.38%（t = −2.09） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1268 | MQL5 代码库 EA · Peceptron_Mult（MT5 22693，下载 2609）：感知器权重是输入、默认 0/−80/−40/−60 不全为 0：AC 第 7/14/21 根加权和定方向，无仓开，SL40/TP95；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,517 笔，每笔净 −0.19%（t = −0.89） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1269 | MQL5 代码库 EA · 鳄鱼（MT5 17156，下载 2582）：鳄鱼(加权价)唇颚张口状态由 0 变 1 开仓，多空各一本账；止损止盈 80 点、逐 tick 移动止损；马丁梯子按关掉测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,764 笔，每笔净 −0.33%（t = −2.33） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1270 | MQL5 代码库 EA · FullDump（MT5 21032，下载 2582）：BB(20,2)+RSI14：近 6 根 RSI<30 且碰过下轨、开盘回到中轨上方买，止损近 6 根最低−10 点、止盈上轨+10 点、到上轨保本；空对称；字面「现价≤旧下轨」0 次成立，按原意改成该根价格碰轨；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,491 笔，每笔净 −0.13%（t = −0.69） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1271 | MQL5 代码库 EA · 唐奇安 (Donchain) 顺势交易（MT5 20444，下载 2556）：H1 唐奇安(20，不含当根) 上轨抬升买/下轨下移卖，止损放对侧轨并跟随，24 小时最多开一次，逐分钟；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,113 笔，每笔净 +0.01%（t = 0.12） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1272 | MQL5 代码库 EA · T3MA(MTC)（MT5 1150，下载 2522）：T3MA-ALARM（EMA19 的 EMA19）转向箭头开仓、反向箭头平仓，TP 30 点无止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,688 笔，每笔净 −0.05%（t = −1.57） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1273 | MQL5 代码库 EA · 独立交易（MT5 21523，下载 2506）：EMA14/65 位置 + ATR26/StdDev54 低波动过滤（外汇绝对阈值换成点数），SL/TP 50 点+移动止损，按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,409 笔，每笔净 −0.08%（t = −2.87） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1274 | MQL5 代码库 EA · Exp_MultiTrend_Signal_KVN（MT5 1392，下载 2504）：MultiTrend_Signal_KVN（ADX 自适应窗口的高低区间突破箭头）反向箭头开仓、反向平仓，H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,931 笔，每笔净 −0.02%（t = −0.51） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1275 | MQL5 代码库 EA · Exp_SimpleBars（MT5 11429，下载 2443）：H6 SimpleBars 颜色翻转开仓、颜色反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,238 笔，每笔净 −0.05%（t = −0.27） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1276 | MQL5 代码库 EA · 基础 CCI RSI（MT5 21976，下载 2439）：RSI15 与 CCI12 连续两根超阈值顺势开仓，每信号独立一笔（对冲写法），SL125/TP60+移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,173 笔，每笔净 +0.11%（t = 1.12） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1277 | MQL5 代码库 EA · Exp_AltrTrend_Signal_v2_2（MT5 2164，下载 2430）：AltrTrend_Signal_v2_2 指标翻成函数：自适应窗口(150/ADX)通道翻转箭头开仓并反手，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 45,501 笔，每笔净 −0.16%（t = −9.71） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1278 | MQL5 代码库 EA · RSI_Expert（MT5 21759，下载 2425）：RSI14 上穿 20 买、下穿 60 卖并平反向；TP60 点、移动止损 15/5 点，每个信号各一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,723 笔，每笔净 −2.64%（t = −3.61） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1279 | MQL5 代码库 EA · Exp_TrendMagic（MT5 6981，下载 2384）：H4 TrendMagic 颜色（CCI50 中价正负）翻转开仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,245 笔，每笔净 +0.16%（t = 1.31） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1280 | MQL5 代码库 EA · AlliHeik（MT5 20680，下载 2380）：Heiken ashi 平滑振荡器（同 16764 的指标，EA 规则不同）val 过零开仓，SL/TP 50；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,541 笔，每笔净 −0.24%（t = −1.37） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1281 | MQL5 代码库 EA · 两条均线一条 RSI（MT5 20886，下载 2370）：SMA10(右移3)/SMA20 交叉 + RSI10 >70/<30 顺势，多空各单仓，SL50/TP150+移动止损；总浮盈平仓忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,719 笔，每笔净 +0.10%（t = 0.81） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1282 | MQL5 代码库 EA · Freeman（MT5 21616，下载 2359）：RSI15/20 + SMA5/9（shift 0/1 数组方向照字面反过来）超卖超买开仓，SL14×ATR5、TP2×ATR5（空单误用 14×），移动止损 5/5 点；多空各单仓，加仓省略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,948 笔，每笔净 −0.39%（t = −3.14） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1283 | MQL5 代码库 EA · BreakOut15（MT5 17057，下载 2352）：M15 SMA10/80 + 开盘价突破 10 点进多，快<慢或周五 20 点平；源码空单函数首行 return，只做多；SL/TP50、移动 15；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,001 笔，每笔净 −0.11%（t = −2.94） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1284 | MQL5 代码库 EA · Nevalyashka_BreakdownLevel（MT5 18645，下载 2318）：08:00–09:59（H1 图）区间突破，止损后反手（加倍手数忽略）直到盈利，1 分钟线模拟；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 21,280 笔，每笔净 −0.10%（t = −5.71） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1285 | MQL5 代码库 EA · Breakthrough_BB（MT5 18222，下载 2241）：收盘上破 BB(28,1.6) 且 SMA9 上升买、下破卖，收盘回到中轨另一侧平仓，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,186 笔，每笔净 +0.04%（t = 0.55） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1286 | MQL5 代码库 EA · 外汇 Fraus M1（MT5 21679，下载 2224）：M1：WPR360 开盘值 <−99.9 买、>−0.1 卖并平反向，7–17 点，SL50/TP150、移动止损 1/1 点，每个信号各一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,213 笔，每笔净 −0.13%（t = −16.75） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1287 | MQL5 代码库 EA · MA Envelopes（MT5 22353，下载 2218）：H1 服务器 20–21 点在 EMA109 挂回调限价单，SL=对侧包络、TP=包络+8 点，22 点删单；三档只测第一档；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 397 笔，每笔净 −0.10%（t = −12.27） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1288 | MQL5 代码库 EA · RSI RFTL EA（MT5 22662，下载 2214）：RSI30 高低点趋势线突破 + RFTL 过滤（静态数组不清零照字面），RSI>70/<30 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,891 笔，每笔净 −0.15%（t = −3.47） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1289 | MQL5 代码库 EA · Gold Breakout EA for XAUUSD H4 +90 Percent in a 2020 to 2026 Backtest（MT5 77691，下载 2207）：H4 唐奇安 20 根突破 + EMA200，只做多（默认关空），止损 2ATR20、止盈 2R；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,339 笔，每笔净 +0.56%（t = 1.99） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1290 | MQL5 代码库 EA · 1H EUR_USD（MT5 21672，下载 2188）：MACD 零下拐头 + SMA10>SMA100 + 开盘价突破前一/前二根高点买（对称卖），SL/TP150、移动 5/5 点，每个信号各一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,098 笔，每笔净 −0.23%（t = −2.76） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1291 | MQL5 代码库 EA · VR---ZVER v.2（MT5 19781，下载 2187）：三 EMA + Stoch + RSI 共振，SL33/TP70、20 点保本、15 点移动止损；锁仓挂单按关掉测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 589 笔，每笔净 −0.34%（t = −1.68） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1292 | MQL5 代码库 EA · Exp_BuySell（MT5 1109，下载 2167）：BuySell 指标 = SMA14 斜率翻转：由降转升开多平空、由升转降开空平多，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,101 笔，每笔净 −0.05%（t = −0.67） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1293 | MQL5 代码库 EA · NRTR_Revers（MT5 22718，下载 2159）：NRTR 状态翻转：空仓时按新方向开、持仓时只平；SL50/TP1000、移动 15；参数与已测 mt4 7624 不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,397 笔，每笔净 −0.14%（t = −7.49） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1294 | MQL5 代码库 EA · Exp_BBands_Stop（MT5 1070，下载 2143）：BBands_Stop_v1 趋势翻转开仓、反向趋势平仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,448 笔，每笔净 +0.17%（t = 0.64） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1295 | MQL5 代码库 EA · FT CCI MA（MT5 23061，下载 2123）：收盘与 LWMA200 位置 + CCI14 阈值开仓，SL/TP150 点，5–10 点全平；VOLUME_LIMIT 判断按不限处理；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 45,553 笔，每笔净 −0.20%（t = −4.97） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1296 | MQL5 代码库 EA · DoubleUp 建仓和平仓（MT5 16886，下载 2052）：CCI8>230 且 MACD>2.3 点逆势卖（反之买），反向信号平仓；浮盈平仓代码因 bug 不执行，手数翻倍忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,180 笔，每笔净 −2.57%（t = −3.17） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1297 | MQL5 代码库 EA · LBS（MT5 22884，下载 2050）：服务器 10/11/12 点在前一根高低点(至少离开盘 10 点)挂双向止损单，止损 50 点+移动止损，先成交删其余；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,938 笔，每笔净 −0.18%（t = −3.10） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1298 | MQL5 代码库 EA · Exp_SuperWoodiesCCI（MT5 1448，下载 2040）：H4 SuperWoodiesCCI 直方图（CCI50 典型价）过零开仓/反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,032 笔，每笔净 +0.17%（t = 1.35） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1299 | MQL5 代码库 EA · BollTrade（MT5 17390，下载 2035）：布林(4,2,开盘价) 外 3 点逆势进，TP3/SL20（M30，tick 级改收盘判断）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 55,194 笔，每笔净 −0.12%（t = −16.65） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1300 | MQL5 代码库 EA · SAR RSI MTS（MT5 19940，下载 2031）：SAR(0.05,0.5) 在价下且上升 + RSI14>50 且上升（开盘那一刻的 shift 0）买，对称卖；SL10/TP40，开盘移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 30,818 笔，每笔净 −0.13%（t = −7.80） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1301 | MQL5 代码库 EA · Exp_JBrainSig1_UltraRSI（MT5 1189，下载 2015）：Composition 模式：JBrainTrend1Sig 箭头 + UltraRSI 交叉互相确认开仓，两者都反向才平，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,964 笔，每笔净 −0.10%（t = −0.65） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1302 | MQL5 代码库 EA · Beginner Programming: Moving Average Crossover with and without Martingale functionality（MT5 50198，下载 1986）：收盘穿 SMA50 开仓，SL/TP 15 点；测无马丁的 MovingAverage.mq5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,359 笔，每笔净 −0.14%（t = −8.61） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1303 | MQL5 代码库 EA · 波带 2（MT5 20752，下载 1982）：时段内开盘价在 BB(15,2) 内时在上/下轨挂突破单（只测第一档），止损另一侧轨、止盈 21 点，每次成交独立一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 58,465 笔，每笔净 −0.10%（t = −3.88） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1304 | MQL5 代码库 EA · Trend Me Leave Me（MT5 19951，下载 1978）：空仓时 SAR 方向 + ADX<20 开仓，止盈后同向、止损后换向，SL50/TP180、新 K 线保本 5 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,827 笔，每笔净 −0.04%（t = −0.51） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1305 | MQL5 代码库 EA · 区域 MACD（MT5 21124，下载 1958）：60 根 MACD 正负面积比较定方向，每根新 K 线开一单（overlap），SL100/TP150+移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 351,034 笔，每笔净 −0.14%（t = −3.50） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1306 | MQL5 代码库 EA · Exp_MA_Rounding_Channel（MT5 1216，下载 1954）：MA_Rounding_Channel 通道（MaRound=500）收盘突破上/下轨开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,023 笔，每笔净 −0.02%（t = −0.11） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1307 | MQL5 代码库 EA · HarVesteR（MT5 19166，下载 1954）：MACD 刚翻负 + 收盘贴近 SMA50/100 做空（ADX 关时源码 adxbuy 恒假，只做空），止损近 6 根最高，2R 分批平仓按整单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,726 笔，每笔净 −0.14%（t = −1.00） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1308 | MQL5 代码库 EA · Exp_JMASlope（MT5 1524，下载 1940）：H4 JMA(14) 斜率过零开仓（breakdown 模式），反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,711 笔，每笔净 +0.11%（t = 1.08） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1309 | MQL5 代码库 EA · Exp_Kolier_SuperTrend（MT5 1209，下载 1923）：Kolier SuperTrend 翻转开仓、趋势线反向平仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,043 笔，每笔净 +0.02%（t = 0.08） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1310 | MQL5 代码库 EA · EMA_WMA v2（MT5 20493，下载 1897）：开盘价 EMA28/LWMA8 交叉反手，SL/TP50 点；移动止损源码单位错永不生效；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,552 笔，每笔净 −0.05%（t = −1.56） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1311 | MQL5 代码库 EA · MACD 和 SAR（MT5 20827，下载 1878）：H1 MACD 主线>信号线且信号线<0 且 SAR 在价下 → 平空开多，对称；同向加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,921 笔，每笔净 −0.24%（t = −2.38） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1312 | MQL5 代码库 EA · Exp_Beginner（MT5 1443，下载 1864）：Beginner 箭头开仓、最近箭头方向平反向仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,742 笔，每笔净 +0.11%（t = 1.05） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1313 | MQL5 代码库 EA · Exp_XMACD（MT5 1096，下载 1861）：XMACD（EMA12/26、信号 SMA9，Kositsin 平滑库）主线穿信号线开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,381 笔，每笔净 −0.00%（t = −0.04） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1314 | MQL5 代码库 EA · Exp_AdaptiveRenko（MT5 1188，下载 1852）：AdaptiveRenko（ATR 砖块 NRTR）趋势线翻转开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,265 笔，每笔净 +0.31%（t = 1.14） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1315 | MQL5 代码库 EA · Exp_ADX_Smoothed（MT5 1294，下载 1851）：H4 ADX_Smoothed 的 +DI/−DI 交叉开仓、反向状态平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,390 笔，每笔净 +0.04%（t = 0.52） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1316 | MQL5 代码库 EA · Exp_KaufWMAcross（MT5 11418，下载 1849）：AMA(9,2,30) 与 LWMA13 交叉箭头（买在 AMA 下穿）开仓（H6，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,313 笔，每笔净 −0.03%（t = −0.21） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1317 | MQL5 代码库 EA · Exp_3Parabolic（MT5 1068，下载 1830）：H6、H3 SAR 同向 + H1 SAR 刚翻转开仓，H1 SAR 反向平仓（H6/H3 平仓标志被清零不生效）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,625 笔，每笔净 −0.03%（t = −0.57） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1318 | MQL5 代码库 EA · Exp_GG-RSI-CCI（MT5 1253，下载 1823）：GG-RSI-CCI（RSI8/CCI8 各 SMMA14 对 SMMA20）颜色翻转开仓、中性色全平，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,451 笔，每笔净 +0.20%（t = 1.53） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1319 | MQL5 代码库 EA · Ivan（MT5 17706，下载 1819）：CCI100 穿 ±100 定全局方向开仓、穿回全平，止损放 SMMA36 并跟随、5 点保本；加仓（CCI13）和权益保护省略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 457 笔，每笔净 −0.31%（t = −2.94） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1320 | MQL5 代码库 EA · Exp_VolatilityPivot（MT5 2277，下载 1819）：H4 VolatilityPivot（3×EMA10(ATR100) 止损线）翻转开仓、所在段反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,310 笔，每笔净 +0.10%（t = 0.35） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1321 | MQL5 代码库 EA · Sidus（MT5 21629，下载 1818）：源码括号错误字面 0 笔，按原意：RSI 穿 50 + 鳄鱼三线同向，SL=前根高低±3 点，TP75+移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,740 笔，每笔净 −0.11%（t = −3.22） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1322 | MQL5 代码库 EA · TrueSort_1100（MT5 20492，下载 1817）：EMA10/20/50/100/200 完全多/空排列（开盘那一刻 shift0 与 shift1）且 ADX24>20 开仓，排列破坏平仓；SL50/TP150；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,391 笔，每笔净 −0.08%（t = −2.28） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1323 | MQL5 代码库 EA · Exp_AsimmetricStochNR（MT5 1279，下载 1815）：AsimmetricStochNR 主线/信号线交叉（EA iCustom 参数错位照字面：Sens=80、窗口固定 12/5），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,869 笔，每笔净 +0.11%（t = 1.99） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1324 | MQL5 代码库 EA · ma-shift Puria method（MT5 19578，下载 1814）：EMA14/80 + MACD(11,102) 过零，多空各一单，SL45/TP75+移动止损（阈值单位 bug 按外汇字面）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,867 笔，每笔净 −0.13%（t = −1.22） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1325 | MQL5 代码库 EA · UniversalMACrossEA（MT5 20621，下载 1814）：H1 EMA10/80 交叉反手，SL100/TP200、移动 40 步长 5；与已测 mt4 7595 只差移动止损步长，照测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,140 笔，每笔净 −0.05%（t = −0.69） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1326 | MQL5 代码库 EA · EA Close（MT5 22138，下载 1796）：CCI14±120 + Stoch(5,3,3) 30/70 + 开/收盘相对加权价，平反向并开仓，每个信号一笔，SL35/TP75；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 37,233 笔，每笔净 −0.15%（t = −2.93） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1327 | MQL5 代码库 EA · Exp_Slow-Stoch（MT5 2183，下载 1795）：Slow-Stoch（JJMA 平滑随机）twist 拐头开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 17,364 笔，每笔净 +0.06%（t = 1.13） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1328 | MQL5 代码库 EA · Exp_BvsB（MT5 11415，下载 1790）：H4 BvsB（中价相对 SMA12）交叉开仓、反向状态平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,594 笔，每笔净 +0.02%（t = 0.28） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1329 | MQL5 代码库 EA · Exp_3XMA_Ishimoku（MT5 1290，下载 1787）：XMA1 穿越 XMA2/XMA3 云带开仓、回到另一侧平仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,966 笔，每笔净 +0.42%（t = 1.27） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1330 | MQL5 代码库 EA · Exp_MBKAsctrend3（MT5 1459，下载 1787）：MBKAsctrend3（三条 WPR 加权）趋势翻转箭头开仓并反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,633 笔，每笔净 +0.28%（t = 0.79） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1331 | MQL5 代码库 EA · Exp_F2a_AO（MT5 1654，下载 1780）：H12 F2a_AO 箭头开仓（D1 上一根阴阳过滤）、反向箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,481 笔，每笔净 +0.12%（t = 0.56） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1332 | MQL5 代码库 EA · Exp_MovingAverage_FN（MT5 1317，下载 1772）：MovingAverage_FN（N44 FIR + JJMA12）转向开仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,716 笔，每笔净 −0.03%（t = −0.12） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1333 | MQL5 代码库 EA · Exp_BlauTSStochastic（MT5 2035，下载 1771）：BlauTSStochastic 直方图拐头开仓反手（默认 twist 模式），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,792 笔，每笔净 +0.13%（t = 1.90） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1334 | MQL5 代码库 EA · Exp_TSI_MACD（MT5 11214，下载 1764）：TSI_MACD 主线/信号线交叉开仓平反向，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,311 笔，每笔净 +0.08%（t = 0.93） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1335 | MQL5 代码库 EA · Exp_TrendValue（MT5 1223，下载 1762）：H4 TrendValue（LWMA13 高低线 ± 1.5 ATR15）翻转开仓、所在段反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,208 笔，每笔净 +0.17%（t = 0.59） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1336 | MQL5 代码库 EA · GlamTrader（MT5 22906，下载 1759）：LWMA14(右移1) vs 收盘 + Laguerre + AO 方向，无仓开，SL/TP 50 + 新 K 线移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,870 笔，每笔净 −0.12%（t = −1.55） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1337 | MQL5 代码库 EA · Exp_BBSqueeze（MT5 1071，下载 1758）：BBSqueeze 回归柱状线正负翻转开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,336 笔，每笔净 +0.19%（t = 1.13） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1338 | MQL5 代码库 EA · VR---ZVER（MT5 19541，下载 1749）：VR---ZVER 旧版：同 19781 信号和保本，但无移动止损（默认参数不同，照测）；锁仓按关掉；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 586 笔，每笔净 −0.47%（t = −2.05） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1339 | MQL5 代码库 EA · Exp_HullTrend（MT5 11213，下载 1748）：HullTrend（2·LWMA10−LWMA20 与其 LWMA4）交叉开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,379 笔，每笔净 +0.02%（t = 0.34） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1340 | MQL5 代码库 EA · Trade in Channel（MT5 18824，下载 1745）：20 根价格通道上沿持平时碰上沿/在枢轴与上沿间开空（下沿对称开多），SL=通道外 ATR4，碰另一侧平仓，新 K 线移动止损 30 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,184 笔，每笔净 −0.39%（t = −4.89） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1341 | MQL5 代码库 EA · Exp_ADX_Cross_Hull_Style（MT5 1469，下载 1742）：H4 ADX_Cross_Hull_Style 箭头开仓，UltraXMA（11 条 JJMA 升降计数）方向平仓并禁止逆向开仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,362 笔，每笔净 −0.00%（t = −0.03） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1342 | MQL5 代码库 EA · Exp_FigurelliSeries（MT5 1641，下载 1739）：FigurelliSeries（36 条 EMA 多空计数）每天 08:00 按符号开仓，反号或 23:59 平仓（M30）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,487 笔，每笔净 −0.10%（t = −2.16） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1343 | MQL5 代码库 EA · Exp_CorrectedAverage（MT5 1363，下载 1735）：收盘上穿/下穿 CorrectedAverage(SMA12 自适应修正) ±30 点开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,971 笔，每笔净 +0.16%（t = 0.65） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1344 | MQL5 代码库 EA · Exp_AFIRMA（MT5 2288，下载 1734）：AFIRMA 的 ARMA 线（开盘时重算 shift1–3）拐头开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,534 笔，每笔净 +0.00%（t = 0.03） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1345 | MQL5 代码库 EA · Exp_MUV_NorDIFF_Cloud（MT5 1676，下载 1733）：H4 MUV_NorDIFF_Cloud（SMA/EMA 版 XMUV 动量归一到 ±100）箭头开仓、最近箭头反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,046 笔，每笔净 +0.03%（t = 0.25） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1346 | MQL5 代码库 EA · Contrarian trade MA（MT5 22914，下载 1732）：周一按上周 W1 LWMA7 与本周开盘价比较开仓，SL300 点，持仓满 7 天平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,946 笔，每笔净 −1.06%（t = −2.32） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1347 | MQL5 代码库 EA · Exp_ColorNonLagDotMACD（MT5 1296，下载 1717）：ColorNonLagDotMACD（NonLagDot12−NonLagDot26 与 EMA9 信号线）交叉开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,019 笔，每笔净 −0.09%（t = −0.64） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1348 | MQL5 代码库 EA · Exp_ColorX2MA-Parabolic（MT5 1204，下载 1711）：ColorX2MA-Parabolic（X2MA 上的 SAR）翻转箭头开仓、反向箭头平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,894 笔，每笔净 +0.01%（t = 0.06） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1349 | MQL5 代码库 EA · e-News-Lucky（MT5 20637，下载 1710）：每天服务器 10:30 现价 ±20 点双向止损挂单，成交删另一张，SL50/TP150、移动 5，22:30 平仓；参数与已测 mt4 7672 不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,290 笔，每笔净 −0.16%（t = −8.20） | [mql5_codebase_p3batch2_failureprove · r133](https://github.com/runningshark/mql5_codebase_p3batch2_failureprove/tree/master/r133/) |
-| 1350 | MQL5 代码库 EA · Tunnel 方法（MT5 22122，下载 1707）：三条 SMA（160/80/20，后两条水平平移 1、2 根）：SMA20 上穿 SMA160 做多、下穿 SMA80 做空，止损止盈 50 点 + 5/5 点移动止损，单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,617 笔，每笔净 −0.08%（t = −1.18） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1351 | MQL5 代码库 EA · Exp_HighsLowsSignal（MT5 2314，下载 1698）：HighsLowsSignal：连续 3 根高低点同时抬高/降低出买/卖箭头，开仓并平反向；无箭头时按最近箭头方向平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,550 笔，每笔净 +0.35%（t = 1.80） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1352 | MQL5 代码库 EA · Exp_Color3rdGenXMA（MT5 1648，下载 1696）：Color3rdGenXMA（EMA100/EMA50 三代均线）H4 颜色定方向，每天服务器 08:00 开仓，持仓 720 分钟平；SL 100/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,539 笔，每笔净 −0.09%（t = −1.91） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1353 | MQL5 代码库 EA · Exp_AroonSignal（MT5 1066，下载 1695）：AroonSignal(9) 箭头（最高价在当根且最低价在 8 根前、上一趋势为空 → 买箭头），反向箭头/最近箭头平仓，H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,348 笔，每笔净 +0.29%（t = 1.04） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1354 | MQL5 代码库 EA · Exp_QQECloud（MT5 1645，下载 1695）：QQECloud（RSI14 → SMA5 平滑 + 跟踪线）M30：快线在跟踪线上方时只在服务器 08:00 开多、下方开空，反向平仓，23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,641 笔，每笔净 −0.15%（t = −5.10） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1355 | MQL5 代码库 EA · Exp_VininI_Trend（MT5 1365，下载 1694）：VininI_Trend（10 条 SMA 上下计数再 JJMA）H4 上穿 +10 开多、下穿 −10 开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,823 笔，每笔净 +0.16%（t = 0.71） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1356 | MQL5 代码库 EA · Exp_StochasticCGOscillator（MT5 2312，下载 1694）：StochasticCG(10) 主线与触发线交叉开仓、反向状态平仓；H8，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,758 笔，每笔净 −0.18%（t = −1.57） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1357 | MQL5 代码库 EA · Exp_VininI_Trend_LRMA（MT5 1366，下载 1685）：VininI_Trend_LRMA（10 条 SMA 投票 + JJMA）H4：上穿 +10 且 ChangeOfVolatility > 60 开多、下穿 −10 开空，越过阈值平反向仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,956 笔，每笔净 +0.37%（t = 1.32） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1358 | MQL5 代码库 EA · Alexav D1 Profit GBPUSD（MT5 21196，下载 1685）：D1：开在 EMA6(高) 下收在其上 + RSI10 在 60–80 + MACD(5,21) 条件买，空对称；SL 1.6ATR28，四单分批止盈按第一档 1ATR 整单；对冲每信号一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 301 笔，每笔净 +0.87%（t = 1.67） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1359 | MQL5 代码库 EA · Exp_EF_distance（MT5 1389，下载 1659）：EF_distance 线 H4 拐头开仓，加 Flat-Trend（ATR 与 StdDev 同向变化）过滤；测带过滤的主 EA；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,472 笔，每笔净 −0.02%（t = −0.40） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1360 | MQL5 代码库 EA · Exp_TrendContinuation（MT5 1596，下载 1658）：TrendContinuation（环形 20 根涨跌累计，T3 平滑；源码把 XMethod=7 误当长度）两线交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,994 笔，每笔净 +0.08%（t = 0.40） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1361 | MQL5 代码库 EA · SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)（MT5 77094，下载 1658）：自算摆动高低点（左右各 5 根）被刺破后收回 → 3 根内收盘突破刺破那根实体确认反向进场，止损 = 刺破极值 ± 0.1 ATR、止盈 2R，H1 EMA50 顺势过滤；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,807 笔，每笔净 +0.28%（t = 1.32） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1362 | MQL5 代码库 EA · Exp_StepSto_v1（MT5 1414，下载 1646）：StepSto_v1：慢线 >50 时快线上穿慢线开多、<50 时下穿开空，慢线在 50 哪侧决定平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 651 笔，每笔净 −0.39%（t = −0.63） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1363 | MQL5 代码库 EA · 跨越&尾随（MT5 17147，下载 1634）：每天服务器 12:00 在现价 ±30 点挂双向止损单（固定时刻，不读新闻），一张成交删另一张；SL 30/TP 60、5 点保本、15 点跟踪；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,248 笔，每笔净 −0.24%（t = −10.02） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1364 | MQL5 代码库 EA · Exp_BinaryWave（MT5 1095，下载 1631）：BinaryWave 7 指标投票 JJMA 平滑，穿 0 开仓（breakdown），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,090 笔，每笔净 +0.12%（t = 1.19） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1365 | MQL5 代码库 EA · Momo_trades（MT5 19573，下载 1627）：MACD 主线连续上升并在第 8/7 根之间由负转正 + 第 6 根收盘高于 SMA22 5 点以上做多（空对称），止损 25 点、浮盈 10 点保本，日终平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,541 笔，每笔净 −0.15%（t = −3.12） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1366 | MQL5 代码库 EA · 探索（MT5 22471，下载 1627）：H4 CCI60 由外向内穿 ±120 后在现价外 30 点挂突破止损单，反向离开 45 点删单；止损 50 点、移动止损 5/5 点，各单独立；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,177 笔，每笔净 −0.26%（t = −2.37） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1367 | MQL5 代码库 EA · Exp_RSIOMA_V2（MT5 2158，下载 1622）：RSIOMA_V2（EMA14 动量的 RSI）上穿 60 买、下穿 40 卖（breakdown），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,985 笔，每笔净 +0.41%（t = 1.38） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1368 | MQL5 代码库 EA · Exp_MaRsi-Trigger（MT5 1129，下载 1614）：EMA5/10 与 RSI3/13 两项打分之和由负转正开多、由正转负开空（EA 内用 iMA/iRSI 自算），反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,415 笔，每笔净 +0.15%（t = 1.43） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1369 | MQL5 代码库 EA · Exp_CenterOfGravity（MT5 1140，下载 1611）：CenterOfGravity：SMA×LWMA 线与其 SMA3 信号线交叉（颜色 2→1 开多、1→2 开空）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,389 笔，每笔净 +0.06%（t = 0.76） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1370 | MQL5 代码库 EA · Exp_RD-TrendTrigger（MT5 1409，下载 1610）：RD-TrendTrigger（TTF 再 T3）H4 拐头（twist）开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,077 笔，每笔净 −0.09%（t = −1.37） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1371 | MQL5 代码库 EA · Exp_ColorTrend_CF（MT5 1355，下载 1597）：ColorTrend_CF（30 根内上涨/下跌幅度与连涨连跌累计之差）上线上穿下线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,795 笔，每笔净 +0.07%（t = 0.58） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1372 | MQL5 代码库 EA · Exp_ColorCoppock（MT5 1483，下载 1592）：ColorCoppock（ROC14+ROC10 再 LWMA12）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,289 笔，每笔净 −0.02%（t = −0.31） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1373 | MQL5 代码库 EA · Binario（MT5 20844，下载 1590）：SMA144(高/低) 通道内时在上轨+25 点挂买入止损、下轨−25 点挂卖出止损，一侧成交删另一侧；TP50 点、移动止损 15/5 点；对冲；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,618 笔，每笔净 −0.20%（t = −2.80） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1374 | MQL5 代码库 EA · Exp_LinearRegSlopeV2（MT5 1232，下载 1588）：ColorLinearRegSlope_V2（SMA12 的 12 根回归拟合值与触发线）触发线上穿开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,738 笔，每笔净 +0.08%（t = 0.60） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1375 | MQL5 代码库 EA · Exp_ColorBBCandles（MT5 1152，下载 1585）：ColorBBCandles：收盘进入 EMA100±1σ 之外区域时顺势开仓，回到带内平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,198 笔，每笔净 +0.21%（t = 1.76） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1376 | MQL5 代码库 EA · Exp_T3_TRIX（MT5 2156，下载 1584）：T3_TRIX 快线 H4 拐头（twist）开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 22,185 笔，每笔净 −0.03%（t = −0.64） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1377 | MQL5 代码库 EA · Exp_ColorSchaffTrendCycle（MT5 1426，下载 1583）：ColorSchaffTrendCycle(EMA23/50, Cycle 10) 颜色：7 且前一根 ≥6 开多，<2 且前一根 ≥2 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,059 笔，每笔净 +0.20%（t = 1.33） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1378 | MQL5 代码库 EA · Exp_3rdGenerationXMA（MT5 1069，下载 1577）：3rdGenXMA（EMA100 与 EMA50(EMA100) 的第三代均线，典型价）由降转升开多、由升转降开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,385 笔，每笔净 +0.05%（t = 0.53） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1379 | MQL5 代码库 EA · Brandy（MT5 20548，下载 1573）：EMA70 开盘斜率 + EMA20（源码句柄笔误照字面）开仓，EMA70 斜率反向平仓；H1，SL50/TP150 点，开盘时移动止损 5/5 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,991 笔，每笔净 −0.16%（t = −7.14） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1380 | MQL5 代码库 EA · Exp_ColorXADX（MT5 1384，下载 1566）：ColorXADX（T3 平滑 DI/ADX）+DI 上穿 −DI 且 ADX>30 买，反之卖，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,363 笔，每笔净 −0.13%（t = −1.10） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1381 | MQL5 代码库 EA · MySystem（MT5 22016，下载 1566）：(Bulls5+Bears5)/2 在 0 下方回升开多、0 上方回落开空，空仓才开；SL 15/TP 95 点，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,028 笔，每笔净 −0.26%（t = −2.72） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1382 | MQL5 代码库 EA · MAMACD（MT5 19334，下载 1558）：EMA5 先跌到 LWMA85/75(最低价) 两者下方、再升到两者上方且 MACD(15,26)>0 或上升时做多（空对称），止损止盈各 15 点，多空各一本账；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,054 笔，每笔净 −0.11%（t = −5.27） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1383 | MQL5 代码库 EA · Exp_Arrows_Curves（MT5 1097，下载 1549）：Arrows_Curves：错开 10 根的 20 根通道突破箭头开仓平反向，无箭头时按最近 Stop 点平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,732 笔，每笔净 +0.21%（t = 0.95） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1384 | MQL5 代码库 EA · Exp_XD-RangeSwitch（MT5 2274，下载 1535）：XD-RangeSwitch(4) 区间突破线起点，默认 FalshDirect 逆向开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,752 笔，每笔净 −0.14%（t = −1.46） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1385 | MQL5 代码库 EA · Exp_ColorFisher_m11（MT5 18785，下载 1528）：ColorFisher_m11（Fisher 变换）进入 >+1.01 区开多、进入 <−1.01 区开空，越过 0 轴平反向仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,547 笔，每笔净 +0.11%（t = 0.90） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1386 | MQL5 代码库 EA · Exp_BullsBearsEyes（MT5 1103，下载 1524）：ColorBullsBearsEyes(breakdown2)：Laguerre 平滑的多空力量进入 >75 / <25 区并翻转状态时开仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,638 笔，每笔净 −0.25%（t = −1.82） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1387 | MQL5 代码库 EA · Exp_ColorStochNR（MT5 1338，下载 1519）：ColorStochNR(5,3,3) 主线相对信号线的颜色（OscDisposition），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 22,708 笔，每笔净 −0.03%（t = −0.74） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1388 | MQL5 代码库 EA · Master_MM_Droid（MT5 17209，下载 1519）：四套子系统合集（对冲账户）：测 RSI 30/70 穿越、定时箱体突破挂单、周一区间突破挂单三套；周一跳空那套加密货币无信号；手数管理忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 48,279 笔，每笔净 −0.22%（t = −9.56） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1389 | MQL5 代码库 EA · Exp_CMO（MT5 1141，下载 1514）：CMO(14，基于 SMA14 的涨跌) 上穿 0 开多、下穿 0 开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,550 笔，每笔净 −0.00%（t = −0.01） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1390 | MQL5 代码库 EA · MacdPatternTraderAll0.01（MT5 17545，下载 1512）：六个 MACD 形态中只有形态 6 买入在默认参数下能触发（其余条件自相矛盾），只测它；前 26 根低点止损、分段高点止盈，首次分批平仓按整单平；马丁手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20 笔，每笔净 +0.54%（t = 0.63） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1391 | MQL5 代码库 EA · Exp_ColorMomentum_AMA（MT5 1348，下载 1511）：ColorMomentum_AMA（动量 8 再 AMA9）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,400 笔，每笔净 −0.10%（t = −1.91） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1392 | MQL5 代码库 EA · RSI 橡皮（MT5 19414，下载 1509）：H1 RSI14>50 且价格在昨日最低+40 点以内买（<50 且在昨日最高−40 点以内卖），SL50/TP150 点、浮盈 50 点保本；每方向当天的单未平不再开；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 21,099 笔，每笔净 +0.03%（t = 0.26） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1393 | MQL5 代码库 EA · Exp_Extremum（MT5 1235，下载 1505）：Extremum(20)：本根出现正值柱且上一根是负值柱开多、反之开空，有柱即平反向仓（m 的循环源码写错，照字面）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,846 笔，每笔净 +0.03%（t = 0.35） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1394 | MQL5 代码库 EA · Exp_BlauCMomentum（MT5 1935，下载 1502）：BlauCMomentum（收−开的三重 EMA）H4 拐头（源码默认 twist）开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,382 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1395 | MQL5 代码库 EA · Statistics(统计)（MT5 18164，下载 1500）：每根 H1 开盘平旧开新：过去 10 天同一时刻 K 线（实体≥1 点）阳线实体和 > 阴线实体和买，反之卖；SL15 点；马丁 1.618 手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 349,843 笔，每笔净 −0.14%（t = −58.44） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1396 | MQL5 代码库 EA · Exp_XRVI（MT5 1305，下载 1494）：XRVI（RVI 的 JurX10 平滑）主线上穿信号线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,733 笔，每笔净 +0.04%（t = 0.58） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1397 | MQL5 代码库 EA · Exp_ColorJVariation（MT5 1315，下载 1486）：ColorJVariation：三级 SMA12 残差的 JJMA 线拐头开仓、反向斜率平仓；D1，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,627 笔，每笔净 +0.57%（t = 1.52） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1398 | MQL5 代码库 EA · Exp_TSI_CCI（MT5 11216，下载 1481）：TSI_CCI（CCI15 动量的 TSI）H4 与 EMA10 信号线交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,319 笔，每笔净 +0.06%（t = 1.00） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1399 | MQL5 代码库 EA · Exp_VortexIndicator（MT5 1234，下载 1479）：VortexIndicator(14) VI+ 与 VI− 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,410 笔，每笔净 +0.05%（t = 0.69） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1400 | MQL5 代码库 EA · Exp_2MoHLC（MT5 1159，下载 1473）：2MoHLC（24/48 根 HL 中线云）Breakdown：收盘向上突破云开多、向下跌破开空，在云外平反向仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,338 笔，每笔净 +0.12%（t = 0.76） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1401 | MQL5 代码库 EA · Exp_DynamicRS_C（MT5 2334，下载 1470）：DynamicRS_C：阶梯支撑阻力线颜色离开 0 开多、离开 2 开空（同时平反向）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,880 笔，每笔净 +0.02%（t = 0.18） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1402 | MQL5 代码库 EA · Exp_OsHMA（MT5 1335，下载 1467）：OsHMA（HMA13−HMA26）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,552 笔，每笔净 +0.05%（t = 0.84） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1403 | MQL5 代码库 EA · Currencyprofits_01.1（MT5 17641，下载 1465）：SMA32>SMA86 时价格碰前 6 根最低开多、碰前 6 根最高平多，空对称；SL170 点；逐分钟模拟碰价（源码 iHighest/iLowest 是自写的返回价格，不是 bug）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 19,807 笔，每笔净 −0.13%（t = −5.09） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1404 | MQL5 代码库 EA · JS_SISTEM_2（MT5 19633，下载 1464）：EMA55>89>144 且差距 <28 点、OsMA>0、RVI44 主线>信号且信号 ≥0.04 → 平空开多（空对称），止损 35 止盈 40 点，按 M5 影线移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,408 笔，每笔净 +0.03%（t = 0.50） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1405 | MQL5 代码库 EA · Exp_BlauCMI（MT5 1933，下载 1456）：BlauCMI（收−开的三重 EMA 比值）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,725 笔，每笔净 +0.01%（t = 0.17） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1406 | MQL5 代码库 EA · Exp_AnchoredMomentum（MT5 1245，下载 1451）：AnchoredMomentum（100·(EMA8/SMA8−1)）上穿 0.025 买；开空条件照字面为当根和前一根都 ≤−0.025，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,744 笔，每笔净 +0.01%（t = 0.19） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1407 | MQL5 代码库 EA · Exp_FisherCGOscillator（MT5 2236，下载 1449）：FisherCGOscillator(10) H8：主线上穿触发线（上一根的值）开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,152 笔，每笔净 −0.19%（t = −1.70） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1408 | MQL5 代码库 EA · Momentum-M15（MT5 20545，下载 1447）：M15 新 K 线：开盘价动量(23) 偏离 100 且价格在 SMMA26(低) 同侧、动量单调 6 根时逆势开仓，动量单调 10 根或收盘穿 MA 平仓；跳空计时照写；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,818 笔，每笔净 −0.13%（t = −18.30） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1409 | MQL5 代码库 EA · Exp_X2MA（MT5 1062，下载 1441）：X2MA（SMA12 再 JJMA5）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,313 笔，每笔净 +0.14%（t = 1.14） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1410 | MQL5 代码库 EA · Exp_AML（MT5 1295，下载 1439）：ColorAML 颜色转升开多、转降开空（指标同已测 22346 的 B 部分，但 EA 不同），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,234 笔，每笔净 −0.06%（t = −0.46） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1411 | MQL5 代码库 EA · AOCCI（MT5 21345，下载 1436）：AO>0、CCI55≥0、价格在上一根典型价之上且上一根尚未全部满足时做多；卖出条件源码写成与买入相同 ⇒ 只做多；止损止盈 50 点 + 5/5 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,756 笔，每笔净 −0.09%（t = −2.45） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1412 | MQL5 代码库 EA · Exp_BlauCSI（MT5 1954，下载 1429）：BlauCSI（收−开 与 高−低 的三级 EMA 比值）拐头开仓（twist）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,748 笔，每笔净 −0.00%（t = −0.06） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1413 | MQL5 代码库 EA · Exp_2pbIdealXOSMA（MT5 1167，下载 1428）：2pbIdealXOSMA（IdealMA 快慢差再 JJMA9）斜率转折，H4；dS² 项按 4 位点换算保持外汇量纲；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,255 笔，每笔净 −0.07%（t = −0.55） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1414 | MQL5 代码库 EA · MAMy 智能系统（MT5 22578，下载 1428）：MAMy v3（LWMA3 收/开/加权价组合）开仓缓冲过零开仓、平仓缓冲过零平仓，新 K 线开盘读 shift 0；H1，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,967 笔，每笔净 −0.15%（t = −3.14） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1415 | MQL5 代码库 EA · Exp_Oracle（MT5 1179，下载 1427）：Oracle(55，CCI 与 RSI 差的组合，会重画)的 8 根平均信号线由降转升开多、由升转降开空（按决策时刻重算），反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,656 笔，每笔净 −0.02%（t = −0.38） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1416 | MQL5 代码库 EA · 抛光层（MT5 17484，下载 1425）：EMA9/45 + RSI 斜率定方向，Stoch/DeMarker/WPR 同一根同时穿越阈值开仓；H1，单仓，SL77/TP17 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 69 笔，每笔净 −0.13%（t = −0.23） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1417 | MQL5 代码库 EA · Exp_UltraFatl（MT5 1256，下载 1418）：UltraFatl（11 条 JJMA 平滑 FATL 的多空计数）颜色由空翻多开多、由多翻空开空，H4 单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,741 笔，每笔净 −0.06%（t = −0.43） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1418 | MQL5 代码库 EA · Exp_UltraWPR（MT5 1238，下载 1415）：UltraWPR（WPR13 的 11 条 JJMA 计数）Bulls/Bears 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,191 笔，每笔净 +0.09%（t = 0.86） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1419 | MQL5 代码库 EA · Exp_CoeffofLine_true（MT5 1151，下载 1409）：CoeffofLine_true（中价与平移 3 根的 SMMA5 的 5 点回归比较）过零开仓，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,009 笔，每笔净 −0.13%（t = −2.59） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1420 | MQL5 代码库 EA · Exp_BlauErgodicMDI（MT5 1987，下载 1408）：BlauErgodicMDI 柱线拐头开仓（twist）；H4，SL100/TP200 点；与已测 21013（_Tm 版）不同：没有每日 23:59 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,348 笔，每笔净 −0.00%（t = −0.01） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1421 | MQL5 代码库 EA · Exp_BW-wiseMan-1（MT5 2171，下载 1406）：BW-wiseMan-1（鳄鱼线外的反转 K 线）箭头反着用（retrogradely），开仓并平反向，无箭头按最近箭头平，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,374 笔，每笔净 +0.17%（t = 1.84） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1422 | MQL5 代码库 EA · RabbitM2（MT5 18663，下载 1398）：EMA40/80(H1) 定方向，M1 WPR50 穿 −20/−80 + CCI14(H1) 过滤入场；均线反转或破 100 根高低平仓；SL/TP50 点；按 M1 收盘判断；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,564 笔，每笔净 −0.00%（t = −0.05） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1423 | MQL5 代码库 EA · BSS 1_0（MT5 20591，下载 1398）：逆势均线排列：EMA125−EMA25 和 EMA25−EMA5 都 ≥5 点（空头排列）做多并平空，多头排列做空并平多；无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,584 笔，每笔净 −1.50%（t = −2.69） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1424 | MQL5 代码库 EA · Exp_DSSBressert（MT5 1255，下载 1395）：DSS Bressert 双重平滑随机：DSS 与 MIT 交叉开仓、反向状态平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,091 笔，每笔净 −0.19%（t = −1.66） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1425 | MQL5 代码库 EA · Exp_BlauTStochI（MT5 2009，下载 1382）：BlauTStochI（三重 EMA 随机指标，EA 传 5/8/3）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,097 笔，每笔净 +0.07%（t = 0.70） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1426 | MQL5 代码库 EA · iCCI iMA（MT5 18776，下载 1375）：H1 新 K 线开盘：CCI14(典型价) 上穿/下穿其 EMA15 开仓，CCI 回落过 ±100 或反穿平仓；SL50/TP40 点；对冲每信号一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 91,493 笔，每笔净 −0.17%（t = −12.97） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1427 | MQL5 代码库 EA · Exp_ColorJJRSX（MT5 2220，下载 1351）：ColorJJRSX（JurX 版 RSX 再 JJMA）由降转升开多、由升转降开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 16,299 笔，每笔净 +0.05%（t = 0.91） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1428 | MQL5 代码库 EA · Exp_ColorStepXCCX（MT5 1312，下载 1350）：StepXCCX：JJMA 偏离的 T3 比值做阶梯快慢线，交叉开仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,308 笔，每笔净 −0.04%（t = −0.34） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1429 | MQL5 代码库 EA · VR---BUCH（MT5 21962，下载 1348）：SMA33(加权,右移3) 与 SMA90(右移1) 方向 + 收盘位置开仓，反向条件平仓，H1，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,819 笔，每笔净 +0.57%（t = 1.84） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1430 | MQL5 代码库 EA · Breadandbutter2（MT5 22003，下载 1330）：H1 新 K 线开盘：ADX14 下降且 AMA(9,2,30) 上升买并平空，ADX 上升且 AMA 下降卖并平多；SL/TP50 点；对冲每信号一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 174,587 笔，每笔净 −0.14%（t = −4.87） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1431 | MQL5 代码库 EA · Exp_CronexDeMarker（MT5 2398，下载 1328）：CronexDeMarker：DeMarker25 的 SMA14 快线上穿其 SMA25 慢线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,183 笔，每笔净 −0.08%（t = −0.35） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1432 | MQL5 代码库 EA · Session Opening Range Breakout EA（MT5 76153，下载 1328）：服务器 08:00–08:30 开盘区间，10:30 前 H1 收盘突破 ±2 点顺势开仓，每天 1 笔；止损区间另一侧 ∓3 点、止盈 2 倍风险；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,698 笔，每笔净 −0.09%（t = −1.71） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1433 | MQL5 代码库 EA · Exp_CronexAC（MT5 2396，下载 1325）：CronexAC（AC 的 SMA14 / SMA25）H8 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,366 笔，每笔净 +0.26%（t = 0.90） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1434 | MQL5 代码库 EA · Exp_BlauErgodic（MT5 2056，下载 1324）：BlauErgodic（EMA20/5/3 三重平滑动量比）直方图拐头（twist），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,750 笔，每笔净 +0.00%（t = 0.11） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1435 | MQL5 代码库 EA · Starter_v6mod（MT5 19550，下载 1303）：Laguerre RSI <0.15、两条 EMA(中价)下行、CCI<0、EMA34 6 根跌幅 >3 点/根时做多（逆势，空对称），Laguerre >0.85 平多；止损 35 止盈 10 点；周五 18 点停开 20 点全平、当日亏损 3 次停手；同向加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 333 笔，每笔净 −0.23%（t = −1.57） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1436 | MQL5 代码库 EA · Exp_CronexAO（MT5 2397，下载 1286）：CronexAO（AO 的 SMA14 / SMA25）H8 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,623 笔，每笔净 +0.36%（t = 0.93） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1437 | MQL5 代码库 EA · BeerGodEA（MT5 19512，下载 1271）：每根 H1 开盘后第 3 分钟：价格低于上一根 EMA60 和上一根收盘 → 平空做多，高于两者 → 平多做空；无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 19,387 笔，每笔净 −0.22%（t = −4.14） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1438 | MQL5 代码库 EA · FT_CCI（MT5 22033，下载 1261）：新 K 线 CCI14(shift 0) < −210 开多并平空、> 210 开空并平多，对冲账户每根都可加一单；H1，SL/TP 各 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,773 笔，每笔净 −0.27%（t = −2.85） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1439 | MQL5 代码库 EA · FarhadCrab1（MT5 20184，下载 1222）：上一根 K 线整根在 EMA15 上/下方开多/空，D1 收盘穿越 D1 EMA15 平仓；SL/TP 50 点+跟踪 10 点；D1 均线周期源码写错，按原意 EMA15；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,786 笔，每笔净 −0.10%（t = −2.85） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1440 | MQL5 代码库 EA · SessionReopenEA（MT5 77060，下载 1191）：纯时间规则：服务器 01:00 开多（跳过周一），持有 2 小时，SL = 2×前 480 根 H1 平均振幅；原为黄金 CME 重开；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,455 笔，每笔净 −0.14%（t = −7.02） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1441 | MQL5 代码库 EA · Exp_IBS_RSI_CCI_v4（MT5 17527，下载 1177）：IBS_RSI_CCI_v4（IBS/RSI/CCI 合成、±50 台阶跟随线与 25 根包络中线）主线上穿信号线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,997 笔，每笔净 +0.14%（t = 1.12） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1442 | MQL5 代码库 EA · OsMaSter v0（MT5 19407，下载 1135）：OsMA(9,26,5) 连续三根 V 形/倒 V 形开仓，空仓才开；SL 30/TP 50 点，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,050 笔，每笔净 −0.13%（t = −1.47） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1443 | MQL5 代码库 EA · JS-MA-Day（MT5 16952，下载 1111）：D1 SMA3(中价) 连两天下降且两天开盘都在 MA 下方时买（MA 上升且开在上方卖），H1 检查；SL50/TP300、移动止损 15/5 点，服务器 23 点全平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,117 笔，每笔净 −0.17%（t = −3.13） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1444 | MQL5 代码库 EA · Sensitive（MT5 22087，下载 1085）：新 K 线开盘：MACD 主线在 0 下方上穿信号线且 /主线/ >0.3 点 → 平空开多（空对称），对冲账户每个信号各开一单，止损 35 止盈 75 点 + 5/5 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,107 笔，每笔净 −0.21%（t = −7.40） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1445 | MQL5 代码库 EA · Gold  MT5 Fractal Breakout EA（MT5 78308，下载 1076）：H1 最近 5/5 分形高低点内侧 0.10% 挂突破止损单（每向最多 3 张、GTC），成交即撤其余；止损 2%、止盈 1%、保本/移动/救援止盈按百分比；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 57,039 笔，每笔净 −0.12%（t = −45.99） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1446 | MQL5 代码库 EA · Exp_CronexRSI（MT5 2384，下载 1050）：CronexRSI（RSI25 的 SMA14 / SMA25）H4 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,477 笔，每笔净 +0.01%（t = 0.04） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1447 | MQL5 代码库 EA · Exp_BlauSMStochastic（MT5 2014，下载 1043）：BlauSMStochastic（5 根随机动量三重 EMA）直方图拐头（twist），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,792 笔，每笔净 +0.13%（t = 1.90） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1448 | MQL5 代码库 EA · Relative Moving Average EA（MT5 75473，下载 1043）：RMA 框架：106 根窗口里收盘价分位 f_w 在 0.1 以下/0.9 以上武装，分位跨档拐头进场；按收缩/扩张 regime、逆向移动 D_k、分位回归等规则平仓或反手，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,035 笔，每笔净 −0.12%（t = −1.24） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1449 | MQL5 代码库 EA · Exp_TSI_DeMarker（MT5 11256，下载 1016）：TSI(DeMarker25) 主线与信号线交叉（EA 默认 SMA、信号线 20）；H8，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,384 笔，每笔净 +0.33%（t = 1.51） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1450 | MQL5 代码库 EA · Exp_MaByMa（MT5 11345，下载 1003）：MaByMa（SMA7 与其 JJMA7）H12 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,389 笔，每笔净 +0.20%（t = 0.89） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1451 | MQL5 代码库 EA · Exp_i-SpectrAnalysis_RVI（MT5 16109，下载 935）：i-SpectrAnalysis_RVI：RVI14 主线/信号线各做 129 根 DCT 低通（每根重算），两线交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,392 笔，每笔净 −0.01%（t = −0.08） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1452 | MQL5 代码库 EA · Exp_ColorXPWMA_Digit_MMRec（MT5 21723，下载 901）：ColorXPWMA_Digit(PWMA14 + SMA5，按 10 点取整) 颜色转升开多、转降开空，反向颜色平仓，多空按 magic 分两本账；与已测 21794 同指标但 EA 是单周期 H1、iPeriod=14、止损止盈 100/200，不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,233 笔，每笔净 +0.01%（t = 0.11） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1453 | MQL5 代码库 EA · Exp_TSI_WPR（MT5 11246，下载 884）：TSI(WPR25) 主线与信号线交叉（EMA、信号线 20）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,565 笔，每笔净 +0.05%（t = 0.74） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1454 | MQL5 代码库 EA · Exp_BlauHLM（MT5 2423，下载 883）：BlauHLM（高低点动量三重 EMA）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,205 笔，每笔净 +0.01%（t = 0.15） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1455 | MQL5 代码库 EA · London Breakout EA：简单且透明/London Breakout 自动交易程序：简单且透明（MT5 78293，下载 874）：伦敦突破：服务器 0–7 点区间，7–11 点 H1 收盘破区间 ±1 点开仓，SL 区间对侧（超 3×ATR 当天放弃），TP 1.5R，20 点平仓，每天一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,547 笔，每笔净 −0.05%（t = −0.61） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1456 | MQL5 代码库 EA · RegimeRouter — 基于每种策略胜率记录的趋势/区间分类器（MT5 77535，下载 834）：ADX14/Hurst(256)/一阶自相关(120) 三票：≥2 票趋势 → EMA12/34 同向且收盘突破前 20 根高低开仓（1.5/3 ATR，趋势单每根开盘 2 ATR 移动止损）；≥2 票区间 → 20 根 z 分数 ≤−2 买、≥2 卖（1.5/1.2 ATR）；每日 10 单、日亏 3% 停；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,421 笔，每笔净 −0.16%（t = −4.24） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1457 | MQL5 代码库 EA · MACrossoverEA（MT5 77414，下载 743）：SMA5/SMA21 交叉，源码数组方向写反照字面（下穿买、上穿卖）；H1，单仓，SL30/TP60 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,466 笔，每笔净 −0.28%（t = −2.61） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1458 | MQL5 代码库 EA · WaveMaster Pro EA（MT5 77918，下载 627）：SAR(0.02,0.2) 收盘在上持多、在下持空，服务器 2–22 点内翻转平仓反手，H1，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,694 笔，每笔净 −0.07%（t = −2.38） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1459 | MQL5 代码库 EA · Session Range Desk MT5（MT5 76927，下载 569）：01:15 取前 8 根 H1 高低为区间，宽度在 D1 ATR 的 0.1–0.4 倍才有效；H1 收盘突破开仓，SL 区间对侧，TP 2R、1R 保本，23 点平仓，每天一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,550 笔，每笔净 −0.14%（t = −2.57） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
-| 1460 | MQL5 代码库 EA · 纽约开盘K线基础（MT5 78392，下载 451）：服务器 16:30 那根 M5 K 线实体大于上下影线之和时按其方向开仓，止损 30 / 止盈 120 价格单位（价格 <5000 时按 价格/20000 缩放），19:00 强平，每天一笔；成交量过滤按关闭测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,642 笔，每笔净 −0.13%（t = −23.66） | [mql5_codebase_p3batch3_failureprove · r134](https://github.com/runningshark/mql5_codebase_p3batch3_failureprove/tree/master/r134/) |
+| 924 | MQL5 代码库 EA · Exp_TimeZonePivotsOpenSystem_Tm_Plus（MT5 22479，下载 1,286）：TimeZonePivots 通道（每天 0 点开盘价 ±20 点）收盘突破转色开仓、反色平仓，持仓 720 分钟强平；和已测 22429 区别是 Offset 200 和持仓时限；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,826 笔，每笔净 −0.10%（t = −2.24） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 925 | MQL5 代码库 EA · Exp_CMO_Duplex（MT5 19502，下载 1,270）：CMO(14) 上穿/下穿 0 轴开仓、反向状态平仓，H4，多空两个 magic 独立管理；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,555 笔，每笔净 −0.00%（t = −0.02） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 926 | MQL5 代码库 EA · Exp_ADXCrossing（MT5 12830，下载 1,269）：ADXCrossing：MT5 iADX(50) 的 +DI/−DI 交叉箭头开仓、最近箭头反向平仓（H1），止损 100 止盈 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,055 笔，每笔净 −0.07%（t = −2.77） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 927 | MQL5 代码库 EA · Exp_i-AnyRangeCldTail_System_Tm_Plus（MT5 21861，下载 1,269）：M30 上 2:00–7:00 区间突破颜色（含源码「区间前 K 线一律卖方色」缺陷，照字面）开平仓，持仓 1500 分钟强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,031 笔，每笔净 −0.13%（t = −3.21） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 928 | MQL5 代码库 EA · Ravi AO（MT5 21956，下载 1,268）：AO 和 RAVI(EMA7/EMA65) 同一根一起过零开仓，止损 15 止盈 45 点 + 5/5 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,109 笔，每笔净 −0.13%（t = −2.97） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 929 | MQL5 代码库 EA · Exp_FiboCandles（MT5 15189，下载 1,260）：FiboCandles 颜色 1→0 开多、0→1 开空，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,623 笔，每笔净 −0.10%（t = −3.32） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 930 | MQL5 代码库 EA · Exp_Trigger_Line（MT5 16615，下载 1,258）：线性回归终点 WT 与 LSMA 触发线交叉（等价于 WT 转向），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,499 笔，每笔净 −0.04%（t = −0.58） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 931 | MQL5 代码库 EA · Exp_JSatlCandle（MT5 16427，下载 1,253）：JSatlCandle：开盘价/收盘价各做 SATL→JJMA(5,100)，颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,038 笔，每笔净 +0.14%（t = 0.93） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 932 | MQL5 代码库 EA · Exp_STLMCandle（MT5 16245，下载 1,251）：STLMCandle（SATL−RSTL 再 JJMA 的开/收蜡烛）H4 转色开仓、反色平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,799 笔，每笔净 +0.08%（t = 0.54） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 933 | MQL5 代码库 EA · Exp_BrainTrend2_AbsolutelyNoLagLwma_X2MACandle_MMRec（MT5 22392，下载 1,250）：三套 H6 系统（BrainTrend2、AbsolutelyNoLagLwma、X2MACandle 颜色翻转），每套多空各一个 magic；比已测 21363 多了 X2MACandle 和分 magic；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 18,034 笔，每笔净 +0.15%（t = 1.20） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 934 | MQL5 代码库 EA · Exp_2pbIdealMA_ReOpen（MT5 16958，下载 1,248）：2pbIdeal1MA 上穿/下穿 2pbIdeal3MA（H4）；盈利加仓（每 300 个 5 位点、最多 10 次）省略，按单仓只测信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,353 笔，每笔净 +0.35%（t = 1.29） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 935 | MQL5 代码库 EA · Exp_XPeriodCandle（MT5 21119，下载 1,248）：JJMA 平滑的 5 周期蜡烛颜色转多/转空开仓、反色平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,237 笔，每笔净 +0.03%（t = 0.45） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 936 | MQL5 代码库 EA · Exp_Hans_Indicator_Cloud_System_Tm_Plus（MT5 22478，下载 1,244）：Hans 云：服务器 0–4 点区间 ±10 点突破转色开仓（M30），持仓 1500 分钟强平；和已测 22477 区别是持仓时限；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,192 笔，每笔净 −0.17%（t = −2.21） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 937 | MQL5 代码库 EA · Exp_FrAMACandle（MT5 14103，下载 1,242）：FrAMACandle：MT5 内置 iFrAMA(14) 开盘价版 vs 收盘价版颜色翻转（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,571 笔，每笔净 −0.02%（t = −0.30） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 938 | MQL5 代码库 EA · Exp_Iin_MA_Signal（MT5 21886，下载 1,242）：EMA10/SMA22 交叉箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 18,612 笔，每笔净 +0.05%（t = 1.18） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 939 | MQL5 代码库 EA · Exp_Karacatica（MT5 15215，下载 1,236）：Karacatica 箭头（70 根动量 + DI 方向，交替出现），H1，无箭头时按最近箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,043 笔，每笔净 +0.06%（t = 0.68） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 940 | MQL5 代码库 EA · Exp_FractalAMA_MBK（MT5 13644，下载 1,231）：分形自适应均线 FRAMA 与其触发线交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,245 笔，每笔净 −0.03%（t = −0.33） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 941 | MQL5 代码库 EA · Exp_XFisher_org_v1（MT5 22909，下载 1,230）：XFisher_org_v1（Fisher→JJMA 5）由降转升开多、由升转降开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,663 笔，每笔净 +0.01%（t = 0.23） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 942 | MQL5 代码库 EA · Exp_ForceTrend（MT5 18817，下载 1,226）：ForceTrend（Fisher 变换）颜色翻转开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,934 笔，每笔净 +0.09%（t = 0.67） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 943 | MQL5 代码库 EA · Exp_Stopreversal（MT5 18942，下载 1,224）：Stopreversal（0.4% 价格跟踪线翻转）箭头开仓、最近箭头反向平仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 31,932 笔，每笔净 −0.14%（t = −5.65） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 944 | MQL5 代码库 EA · Exp_UltraFatl_Duplex（MT5 22516，下载 1,224）：UltraFatl（11 条 JJMA 平滑 FATL 的多空计数）Bulls/Bears 交叉，多空两本账独立，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,751 笔，每笔净 +0.24%（t = 0.70） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 945 | MQL5 代码库 EA · Exp_SilverTrend（MT5 15228，下载 1,218）：SilverTrend_Signal 箭头（9 根区间 30% 阈值的状态翻转），H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 32,096 笔，每笔净 −0.11%（t = −4.78） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 946 | MQL5 代码库 EA · Exp_DEMA_Range_Channel_Tm_Plus（MT5 21558，下载 1,203）：收盘突破 DEMA(高,14)/DEMA(低,14) 通道的颜色翻转开仓（H8），持仓最多 1920 分钟；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,453 笔，每笔净 +0.10%（t = 1.12） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 947 | MQL5 代码库 EA · Exp_X2MA_Digit_DM_361（MT5 16681，下载 1,196）：H4 ColorX2MA_Digit 定趋势，M30 ColorDM_361 颜色翻转进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,094 笔，每笔净 +0.28%（t = 1.41） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 948 | MQL5 代码库 EA · Exp_Simple_Trading_System（MT5 12581，下载 1,193）：EMA2 与收盘位置的反转箭头开仓并平反向，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 483 笔，每笔净 −0.36%（t = −0.57） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 949 | MQL5 代码库 EA · Exp_Stochastic_Histogram（MT5 14981，下载 1,190）：Stochastic_Histogram 默认 TMode=Cross：Stoch(5,3,3) 主线/信号线交叉反手（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 22,430 笔，每笔净 −0.03%（t = −0.68） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 950 | MQL5 代码库 EA · Exp_MACD-2（MT5 14400，下载 1,184）：MACD-2 云（MACD 主线/SMA 信号线）H4 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,367 笔，每笔净 −0.01%（t = −0.09） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 951 | MQL5 代码库 EA · Exp_Sinewave2_X2（MT5 20953，下载 1,180）：Ehlers Sinewave：H6 定趋势、M30 LeadSine/Sine 交叉顺势进场；源码 0.001 价格阈值换成 10 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,265 笔，每笔净 −0.37%（t = −2.19） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 952 | MQL5 代码库 EA · Exp_Stochastic_Chaikins_Volatility（MT5 18040，下载 1,179）：Stochastic_Chaikins_Volatility（SMA10 振幅的 5 根随机值→JJMA5）由降转升开多（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 20,131 笔，每笔净 −0.08%（t = −2.27） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 953 | MQL5 代码库 EA · Exp_CandlesticksBW_Tm（MT5 20905，下载 1,175）：CandlesticksBW（AO、AC 同向）H4 转色开仓，每天服务器 23:59 强平；和已测 16081 区别是 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,682 笔，每笔净 −0.03%（t = −0.86） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 954 | MQL5 代码库 EA · Exp_TDI-2_ReOpen（MT5 17455，下载 1,174）：TDI-2 的 Direct 线穿越 TDI 线，H4；同向加仓部分按单仓不做；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,841 笔，每笔净 +0.20%（t = 0.63） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 955 | MQL5 代码库 EA · Exp_BrainTrend2_AbsolutelyNoLagLwma（MT5 21210，下载 1,168）：BrainTrend2 颜色 + LWMA(LWMA) 颜色两套、4 个 magic；与已测 21363 规则相同但周期 H4、止损止盈 100/200（21363 是 H6、200/500）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20,990 笔，每笔净 +0.00%（t = 0.03） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 956 | MQL5 代码库 EA · Exp_NRTR_extr（MT5 15248，下载 1,167）：NRTR_extr（10 根平均振幅比例的跟踪线）H1 翻转箭头反手；dK 按振幅÷价格换算；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 39,574 笔，每笔净 −0.14%（t = −6.79） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 957 | MQL5 代码库 EA · Exp_SilverTrend_CrazyChart（MT5 20885，下载 1,167）：SilverTrend_CrazyChart：A 线上穿自身滞后 8 根的值开多，反之开空（H1）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,745 笔，每笔净 −0.07%（t = −2.55） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 958 | MQL5 代码库 EA · Exp_AroonOscillatorSignAlert（MT5 15950，下载 1,162）：Aroon 振荡器上穿 −50 买、下穿 +50 卖（箭头型），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,356 笔，每笔净 −0.09%（t = −0.77） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 959 | MQL5 代码库 EA · Exp_Fractal_RSI（MT5 16938，下载 1,159）：Fractal_RSI（分形维数调节周期的 RSI）上穿 40 开多、下穿 60 开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,430 笔，每笔净 −0.35%（t = −1.47） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 960 | MQL5 代码库 EA · Exp_CGOscillator_X2（MT5 17666，下载 1,158）：H6 CG 振荡器定趋势，M30 CG 穿越信号线进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,376 笔，每笔净 +0.00%（t = 0.05） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 961 | MQL5 代码库 EA · Exp_PercentageCrossover（MT5 18323，下载 1,158）：PercentageCrossover(1%) H4 转色反手，每天服务器 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 11,703 笔，每笔净 −0.20%（t = −4.61） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 962 | MQL5 代码库 EA · Exp_BykovTrend（MT5 15187，下载 1,145）：BykovTrend（WPR9 过 −30/−70 的状态翻转箭头）H1 反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 32,104 笔，每笔净 −0.11%（t = −4.79） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 963 | MQL5 代码库 EA · Exp_ttm-trend_ReOpen（MT5 17654，下载 1,145）：ttm-trend（Heikin-Ashi + 实体内含继承颜色）颜色翻转开仓（H4）；盈利加仓省略，按单仓只测信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,073 笔，每笔净 −0.10%（t = −3.50） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 964 | MQL5 代码库 EA · Exp_Skyscraper_Fix_Duplex（MT5 22298，下载 1,145）：Skyscraper_Fix 买卖箭头开仓、反向趋势线出现平仓，多空两本账，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,032 笔，每笔净 −0.14%（t = −1.37） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 965 | MQL5 代码库 EA · Exp_Instantaneous_TrendFilter（MT5 13823，下载 1,139）：Ehlers 瞬时趋势线与 Trigger 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,585 笔，每笔净 +0.17%（t = 1.78） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 966 | MQL5 代码库 EA · Exp_Rj_SlidingRangeRj_Digit_System_Tm_Plus（MT5 21557，下载 1,138）：收盘突破滑动高低区间（取整 10 点）颜色转多/转空开仓，持仓 1920 分钟强平，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,197 笔，每笔净 −0.07%（t = −0.54） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 967 | MQL5 代码库 EA · Exp_Daniella（MT5 19501，下载 1,135）：Daniella：ATR15 局部低点拐头时按 K 线阴阳出箭头，最近箭头反向平仓（H1）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 32,680 笔，每笔净 −0.19%（t = −7.98） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 968 | MQL5 代码库 EA · Exp_WPRSIsignal（MT5 15240，下载 1,130）：WPR27 穿 −20/−80 加 RSI27 过滤的箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,450 笔，每笔净 +0.11%（t = 1.11） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 969 | MQL5 代码库 EA · Exp_XFatlXSatlCloud（MT5 18134，下载 1,130）：XFATL / XSATL（JJMA 平滑）交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,702 笔，每笔净 +0.10%（t = 0.53） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 970 | MQL5 代码库 EA · Exp_ColorZeroLAG_MA（MT5 13194，下载 1,124）：ZeroLAG MA（SMA12/JJMA5）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,873 笔，每笔净 −0.02%（t = −0.56） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 971 | MQL5 代码库 EA · Exp_XHullTrend_Digit（MT5 22117，下载 1,124）：XHullTrend_Digit（LWMA Hull 线和其平滑线，按 10 点取整）H8 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,130 笔，每笔净 +0.05%（t = 0.26） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 972 | MQL5 代码库 EA · Exp_BalanceOfPower_Histogram（MT5 16214，下载 1,118）：T3 平滑的 Balance of Power 转向，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,500 笔，每笔净 −0.00%（t = −0.03） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 973 | MQL5 代码库 EA · Exp_X2MA_JFatl（MT5 16665，下载 1,112）：双周期：H4 ColorX2MA(SMA12→JJMA5) 定趋势，M30 ColorJFatl(5,100) 颜色翻转进场；趋势反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,434 笔，每笔净 +0.25%（t = 1.71） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 974 | MQL5 代码库 EA · Exp_Stalin（MT5 15234，下载 1,109）：Stalin（EMA14/21 交叉 + RSI17 过 50，5 位报价下 1 点确认）H1 箭头反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,036 笔，每笔净 +0.03%（t = 0.50） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 975 | MQL5 代码库 EA · Exp_ColorHMA（MT5 13715，下载 1,108）：HMA(13) 斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,291 笔，每笔净 +0.02%（t = 0.14） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 976 | MQL5 代码库 EA · Exp_SlopeDirectionLine（MT5 11254，下载 1,106）：SlopeDirectionLine（Hull 式 LWMA12/6 → SMA3）颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,470 笔，每笔净 +0.08%（t = 1.24） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 977 | MQL5 代码库 EA · Exp_RVIDiff（MT5 16222，下载 1,106）：T3 平滑的 RVI 主线减信号线转向，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,271 笔，每笔净 −0.23%（t = −1.79） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 978 | MQL5 代码库 EA · Exp_EMA-Crossover_Signal（MT5 13588，下载 1,105）：EMA-Crossover_Signal（LWMA5/6 交叉后再确认一根）H4 箭头反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,220 笔，每笔净 −0.04%（t = −0.56） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 979 | MQL5 代码库 EA · Exp_iRSISign（MT5 15764，下载 1,104）：RSI14 上穿 30 / 下穿 70 箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,611 笔，每笔净 −0.93%（t = −3.80） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 980 | MQL5 代码库 EA · Exp_XAng_Zad_C_Tm_MMRec（MT5 21654，下载 1,104）：XAng_Zad_C 两条 JJMA 线交叉，H4，多空分 magic，服务器 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,253 笔，每笔净 −0.10%（t = −1.84） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 981 | MQL5 代码库 EA · Exp_HLRSign（MT5 12573，下载 1,101）：HLRSign MODE_OUT：HLR(40) 跌出 80 / 升出 20 的箭头开仓，最近箭头反向平仓（H1）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 7,656 笔，每笔净 −0.50%（t = −4.60） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 982 | MQL5 代码库 EA · Exp_Ichimoku_Osc（MT5 13788，下载 1,095）：JJMA 平滑的一目振荡器（收盘−SpanB−(Tenkan−Kijun)）转向，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,747 笔，每笔净 +0.02%（t = 0.20） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 983 | MQL5 代码库 EA · Exp_Dots（MT5 14270，下载 1,092）：Dots（NonLagMA，长度 10）颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20,138 笔，每笔净 +0.02%（t = 0.48） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 984 | MQL5 代码库 EA · Exp_ExchangePrice（MT5 11372，下载 1,084）：ExchangePrice（96 根和 288 根动量比较）H8 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,166 笔，每笔净 −0.38%（t = −1.61） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 985 | MQL5 代码库 EA · Exp_CandleStop_System_Tm_Plus（MT5 21541，下载 1,078）：CandleStop_System：收盘突破前 5~9 根最高/最低的颜色翻转开仓（H8），持仓最多 1920 分钟；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,257 笔，每笔净 −0.09%（t = −0.66） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 986 | MQL5 代码库 EA · Exp_Skyscraper_Fix_ColorAML（MT5 22346，下载 1,078）：Skyscraper 颜色线 + ColorAML 颜色两套、4 个 magic，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,262 笔，每笔净 −0.11%（t = −1.19） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 987 | MQL5 代码库 EA · Exp_ColorX2MA_X2（MT5 21001，下载 1,077）：ColorX2MA 双周期：H6 斜率定趋势平反向，M30 转色顺趋势开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,227 笔，每笔净 +0.30%（t = 1.27） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 988 | MQL5 代码库 EA · Exp_WAMI_Cloud_X2（MT5 21092，下载 1,076）：H6 WAMI 定趋势，M30 WAMI 穿越信号线进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,762 笔，每笔净 +0.03%（t = 0.19） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 989 | MQL5 代码库 EA · Exp_BykovTrend_ColorX2MA_MMRec（MT5 21359，下载 1,073）：与已测 21216 同指标同规则，但周期 H2、止盈 250 点（21216 是 H4、200），参数不同按规则要测；MMRec 手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,326 笔，每笔净 −0.01%（t = −0.15） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 990 | MQL5 代码库 EA · Exp_ForexProfitBoost_2nb（MT5 12711，下载 1,070）：ForexProfitBoost_2nb 云 = H6 上 EMA7/SMA21 交叉反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,301 笔，每笔净 +0.18%（t = 0.86） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 991 | MQL5 代码库 EA · Exp_ColorRsiMACD（MT5 15753，下载 1,070）：ColorRsiMACD 默认 MACDdisposition：RSI 的 T3 MACD 穿 JJMA 信号线反手（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,140 笔，每笔净 −0.01%（t = −0.12） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 992 | MQL5 代码库 EA · Exp_PChannel_System（MT5 15906，下载 1,066）：价格通道（20 根，右移 2）突破颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,229 笔，每笔净 +0.21%（t = 0.61） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 993 | MQL5 代码库 EA · Exp_CenterOfGravityCandle（MT5 16786，下载 1,062）：重心蜡烛（SMA×LWMA 再 SMA3）颜色转多/转空，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,444 笔，每笔净 +0.17%（t = 1.30） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 994 | MQL5 代码库 EA · Exp_ColorXDerivative（MT5 21054，下载 1,060）：ColorXDerivative（34 根价格导数 JJMA 平滑）H12 变色开仓/平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,746 笔，每笔净 −0.04%（t = −0.25） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 995 | MQL5 代码库 EA · Exp_Ang_Zad_C_Tm_MMRec（MT5 21439，下载 1,060）：Ang_Zad_C(4) 两条线交叉开仓（H12），多空两个魔术号；交易时段到 23:59 → 每天服务器 23:59 平仓；MMRec 手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,937 笔，每笔净 +0.02%（t = 0.26） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 996 | MQL5 代码库 EA · Exp_PA_Oscillator（MT5 14344，下载 1,056）：PA 振荡器（MACD 的一阶差分）变号，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,606 笔，每笔净 +0.09%（t = 1.07） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 997 | MQL5 代码库 EA · Exp_Donchian_Channels_System（MT5 15900，下载 1,055）：唐奇安 20（外扩 2%、右移 2 根）收盘突破颜色开仓、反向突破平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,151 笔，每笔净 +0.24%（t = 0.69） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 998 | MQL5 代码库 EA · Exp_FisherTransform_X2（MT5 16947，下载 1,050）：FisherTransform 双周期：H6 Fisher/信号线定趋势平反向，M30 交叉顺趋势开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,183 笔，每笔净 +0.08%（t = 1.16） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 999 | MQL5 代码库 EA · Exp_Trend_Intensity_Index（MT5 21828，下载 1,050）：Trend_Intensity_Index(60,30) 进入 >80 开多、进入 <20 开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,098 笔，每笔净 +0.17%（t = 0.34） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 1000 | MQL5 代码库 EA · Exp_Sidus（MT5 15227，下载 1,049）：Sidus：LWMA5/LWMA8 交叉或 LWMA8/EMA28 交叉箭头，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 51,461 笔，每笔净 −0.14%（t = −9.64） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 1001 | MQL5 代码库 EA · Exp_ASCtrend（MT5 15186，下载 1,036）：ASCtrend（WPR 自适应周期）反转箭头开仓并平反向，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,407 笔，每笔净 −0.08%（t = −2.74） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 1002 | MQL5 代码库 EA · Exp_FatlMacd（MT5 13626，下载 1,034）：FatlMacd（收盘−FATL 再 T3）H12 斜率转折反手；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,633 笔，每笔净 +0.03%（t = 0.25） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 1003 | MQL5 代码库 EA · Exp_Color_QEMA_Envelopes_Digit_System（MT5 18746，下载 1,034）：收盘突破上一根 QEMA(50) ±0.1% 包络的颜色翻转开仓（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,700 笔，每笔净 −0.01%（t = −0.25） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 1004 | MQL5 代码库 EA · Exp_XPeriodCandle_X2（MT5 21144，下载 1,025）：XPeriodCandle：H6 颜色定趋势、M30 颜色转向顺势进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,447 笔，每笔净 +0.01%（t = 0.12） | [mql5_codebase_p2batch3_failureprove · r129](repos/mql5_codebase_p2batch3_failureprove/r129/) |
+| 1005 | MQL5 代码库 EA · Exp_Karpenko（MT5 11247，下载 1,022）：Karpenko 通道：H4 最高价是否高于 SMA144 定多空，转向时开仓、反向状态平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,900 笔，每笔净 +0.07%（t = 0.47） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1006 | MQL5 代码库 EA · Exp_TrendlessAG_Hist（MT5 12586，下载 1,016）：TrendlessAG_Hist（DiNapoli 无趋势振荡器，600 根分位数归一化 + JJMA）斜率转折，H12；EA 的 OnInit 误写 INIT_FAILED，按原意修复；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,895 笔，每笔净 +0.07%（t = 0.72） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1007 | MQL5 代码库 EA · Exp_Skyscraper_Fix_ColorAML_X2MACandle_MMRec（MT5 22391，下载 1,013）：Skyscraper_Fix、ColorAML、X2MACandle 三套颜色系统各自多空两本账，H4（A/B 同 22346，C 同 22392 的 C 但周期不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 19,572 笔，每笔净 −0.03%（t = −0.34） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1008 | MQL5 代码库 EA · Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec（MT5 21420，下载 1,009）：AbsolutelyNoLagLwma_Digit 颜色翻转，三套系统 H12/H4/H2 各自止损止盈，多空各一个 magic；MMRec 忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 29,868 笔，每笔净 +0.09%（t = 1.26） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1009 | MQL5 代码库 EA · Exp_Trading_Channel_Index（MT5 21829，下载 1,009）：Trading_Channel_Index（源码 bug 使 TCI = SMA30(±66.7)）：H4 颜色进入 >50 开多、<−50 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 954 笔，每笔净 −0.07%（t = −0.13） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1010 | MQL5 代码库 EA · Exp_ColorZerolagMomentum_X2（MT5 16981，下载 1,008）：ColorZerolagMomentum 五周期动量加权：H6 快慢线定趋势，M30 快慢线交叉顺势进场；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,192 笔，每笔净 +0.14%（t = 0.95） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1011 | MQL5 代码库 EA · Exp_XRSIDeMarker_Histogram（MT5 20741，下载 1,008）：XRSIDeMarker（RSI 与 DeMarker 平均再 SMA5）斜率转折开平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,587 笔，每笔净 +0.03%（t = 0.60） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1012 | MQL5 代码库 EA · Exp_JFatlCandle_MMRec（MT5 22300，下载 1,008）：JFatlCandle（开/收两条 JJMA 平滑 FATL）颜色切换开平，多空两本账，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,987 笔，每笔净 +0.05%（t = 0.35） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1013 | MQL5 代码库 EA · Exp_EMA_Prediction（MT5 13589，下载 1,005）：EMA_Prediction 箭头（收盘穿 EMA2 且同向 K 线），H6，反向箭头/最近箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,121 笔，每笔净 −0.05%（t = −1.39） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1014 | MQL5 代码库 EA · Exp_MA_Rounding_Candle_MMRec（MT5 22116，下载 1,003）：MA_Rounding_Candle（取整 SMA12 蜡烛）颜色变多/变空开仓，多空两个 magic 独立，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,301 笔，每笔净 +0.09%（t = 1.64） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1015 | MQL5 代码库 EA · Exp_BlauErgodicMDI_Tm（MT5 21013，下载 1,002）：BlauErgodicMDI（EMA 三级平滑）H4 柱转向开仓，服务器 23:59 全平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,363 笔，每笔净 −0.05%（t = −1.51） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1016 | MQL5 代码库 EA · Exp_AverageChangeCandle（MT5 20751，下载 1,001）：AverageChangeCandle（(价/LWMA12)^5 再 JJMA）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20,650 笔，每笔净 +0.01%（t = 0.28） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1017 | MQL5 代码库 EA · Exp_ColorSchaffJCCXTrendCycle_MMRec_Duplex（MT5 22219，下载 997）：ColorSchaffJCCXTrendCycle：STC 穿越 0 开仓、反号平仓，多空两套独立，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,621 笔，每笔净 −0.18%（t = −1.00） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1018 | MQL5 代码库 EA · Exp_i-CAi（MT5 15979，下载 996）：i-CAi（Corrected Average）H4 线转向开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,744 笔，每笔净 +0.33%（t = 1.10） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1019 | MQL5 代码库 EA · Exp_BrainTrend2_V2_Duplex（MT5 20866，下载 994）：BrainTrend2_V2 颜色，多空两本账，H4；开空条件 >0 照字面；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,353 笔，每笔净 −0.02%（t = −0.37） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1020 | MQL5 代码库 EA · Exp_2XMA_Ichimoku_Oscillator（MT5 20739，下载 986）：2XMA_Ichimoku_Oscillator 方向由降转升/由升转降开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,375 笔，每笔净 +0.12%（t = 0.76） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1021 | MQL5 代码库 EA · Exp_ColorZerolagRVI（MT5 13195，下载 985）：ColorZerolagRVI 五周期 RVI 加权：H4 快线穿慢线；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,298 笔，每笔净 +0.14%（t = 1.17） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1022 | MQL5 代码库 EA · Exp_JBrainTrend1Stop_ReOpen（MT5 16894，下载 979）：JBrainTrend1Stop 多空止损线切换，H4；ReOpen 同向加仓省略，只测信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,589 笔，每笔净 −0.05%（t = −0.39） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1023 | MQL5 代码库 EA · Exp_XROC2_VG_X2（MT5 18526，下载 976）：H6 XROC2_VG 快慢线定趋势 + M30 快慢线交叉顺势开仓（X2 型）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,185 笔，每笔净 −0.19%（t = −1.58） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1024 | MQL5 代码库 EA · Exp_ColorXTRIX_Histogram（MT5 15491，下载 974）：ColorXTRIX（JJMA 三重平滑的对数 TRIX）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 17,787 笔，每笔净 +0.04%（t = 0.67） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1025 | MQL5 代码库 EA · Exp_ColorMETRO_XRSX（MT5 14546，下载 973）：ColorMETRO_XRSX 快慢阶梯线交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,978 笔，每笔净 +0.17%（t = 1.08） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1026 | MQL5 代码库 EA · Exp_SilverTrend_ColorJFatl_Digit_MMRec（MT5 21361，下载 973）：SilverTrend（H6）+ ColorJFatl_Digit（H6）两套信号各自多空 magic 四本账；MMRec 手数管理忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,315 笔，每笔净 +0.09%（t = 0.77） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1027 | MQL5 代码库 EA · Exp_ColorXvaMA_Digit（MT5 16341，下载 972）：ColorXvaMA_Digit（EMA15 外推 + JJMA，按 10 点取整）颜色切换，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,570 笔，每笔净 −0.14%（t = −1.03） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1028 | MQL5 代码库 EA · Exp_ForecastOscilator（MT5 13636，下载 968）：Forecast Oscillator 与其 T3 信号线交叉箭头（H12），反向箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,443 笔，每笔净 −0.25%（t = −1.45） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1029 | MQL5 代码库 EA · Exp_MomentumCandleSign（MT5 14250，下载 967）：MomentumCandleSign 开/收动量交叉箭头，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,621 笔，每笔净 −0.09%（t = −1.56） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1030 | MQL5 代码库 EA · Exp_RSI_Histogram（MT5 14951，下载 965）：RSI14 升破 60 开多、跌破 40 开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,326 笔，每笔净 +0.33%（t = 1.02） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1031 | MQL5 代码库 EA · Exp_XMA_Range_Channel（MT5 14234，下载 964）：XMA_Range_Channel：收盘刚站上 SMA7(高) 开多、刚跌破 SMA7(低) 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,642 笔，每笔净 −0.04%（t = −0.38） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1032 | MQL5 代码库 EA · Exp_XDidi_Index_Cloud_Duplex（MT5 19647，下载 964）：XDidi 指数（SMA3/SMA8 与 SMA20/SMA8）交叉，多空两本账，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,524 笔，每笔净 +0.20%（t = 1.77） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1033 | MQL5 代码库 EA · Exp_SilverTrend_ColorJFatl_Digit（MT5 21214，下载 964）：SilverTrend 颜色 + ColorJFatl_Digit 颜色两套系统，各自多空两本账，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,490 笔，每笔净 −0.00%（t = −0.05） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1034 | MQL5 代码库 EA · Exp_ColorJSatl_Digit（MT5 16408，下载 962）：ColorJSatl_Digit（SATL→JJMA 取整）H4 颜色转向开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,341 笔，每笔净 −0.05%（t = −0.22） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1035 | MQL5 代码库 EA · Exp_MaChannel（MT5 15619，下载 961）：MaChannel（T3 高低价通道，源码下轨也 +Renge，照字面）箭头开仓、趋势线平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 9,254 笔，每笔净 −0.39%（t = −4.08） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1036 | MQL5 代码库 EA · Exp_PercentageCrossoverChannel_System（MT5 18422，下载 961）：PercentageCrossoverChannel_System（1% 棘轮通道突破颜色），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,866 笔，每笔净 −0.06%（t = −0.92） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1037 | MQL5 代码库 EA · Exp_Delta_WPR（MT5 16512，下载 958）：Delta_WPR（WPR14 与 WPR30 相对 −50）颜色变化开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,076 笔，每笔净 +0.15%（t = 0.94） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1038 | MQL5 代码库 EA · Exp_SSL_NRTR_Tm_Plus（MT5 22118，下载 957）：SSL_NRTR（T3 高低价通道）H8 颜色转向开仓，持仓满 1920 分钟平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,939 笔，每笔净 −0.06%（t = −0.56） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1039 | MQL5 代码库 EA · Exp_ATR_Normalize_Histogram（MT5 20830，下载 955）：ATR_Normalize_Histogram 进入 >60 / <40 区开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,885 笔，每笔净 +0.48%（t = 1.26） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1040 | MQL5 代码库 EA · Exp_XROC2_VG_Tm（MT5 18524，下载 953）：XROC2_VG 两条平滑动量线交叉（H4），服务器 23:59 全平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,327 笔，每笔净 −0.16%（t = −3.70） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1041 | MQL5 代码库 EA · Exp_UltraAbsolutelyNoLagLwma（MT5 21048，下载 952）：UltraAbsolutelyNoLagLwma（11 条 JJMA 上升条数的多空力量）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,158 笔，每笔净 +0.02%（t = 0.12） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1042 | MQL5 代码库 EA · Exp_VolatilityQuality（MT5 14312，下载 950）：VolatilityQuality（LWMA5 累计 VQ）颜色翻转开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,470 笔，每笔净 −0.02%（t = −0.24） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1043 | MQL5 代码库 EA · 一个用Dxdcn的EA模板改编的EA  仅供参考（MT4 7810，下载 949）：GMMA 长短均线组排列顺势 + 回调进场（H1），40/400 点止损止盈 + 50 点移动止损；最多 3 单加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,928 笔，每笔净 +0.02%（t = 0.28） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1044 | MQL5 代码库 EA · Exp_X2MACandle_MMRec（MT5 22311，下载 947）：X2MACandle 颜色翻转，H6，Buy/Sell 两个 magic；与已测 22392 组合版不同（单系统、止损 100/200）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,162 笔，每笔净 +0.04%（t = 0.20） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1045 | MQL5 代码库 EA · Exp_AbsolutelyNoLagLwma（MT5 20794，下载 946）：AbsolutelyNoLagLwma（LWMA7 两次）颜色切换，单周期 H4（20976 是 X2 版）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,763 笔，每笔净 +0.02%（t = 0.17） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1046 | MQL5 代码库 EA · Exp_ColorSchaffJJRSXTrendCycle_MMRec_Duplex（MT5 22221，下载 945）：ColorSchaffJJRSXTrendCycle：STC 穿越 0 开仓、反号平仓，多空两套独立，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,832 笔，每笔净 +0.13%（t = 0.53） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1047 | MQL5 代码库 EA · Exp_Open_Oscillator_Cloud_MMRec（MT5 21610，下载 943）：Open_Oscillator_Cloud 云转色（H1），多空 magic 两本账；MMRec 忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,386 笔，每笔净 +0.05%（t = 0.86） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1048 | MQL5 代码库 EA · Exp_ColorZerolagTriXOSMA（MT5 13221，下载 940）：ColorZerolagTriXOSMA（5 条 TRIX 加权 + 两级指数平滑）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,434 笔，每笔净 +0.05%（t = 0.35） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1049 | MQL5 代码库 EA · Exp_ColorMETRO_Stochastic（MT5 14463，下载 937）：随机指标信号线的 METRO 快慢阶梯线交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,987 笔，每笔净 −0.16%（t = −1.27） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1050 | MQL5 代码库 EA · Exp_Fisher_org_v1_Sign（MT5 15887，下载 932）：Fisher_org_v1_Sign：Fisher 上穿 −1.5 买箭头、下穿 +1.5 卖箭头，箭头型，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,634 笔，每笔净 −0.29%（t = −1.58） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1051 | MQL5 代码库 EA · Exp_ColorZerolagDeMarker（MT5 14065，下载 927）：ZerolagDeMarker 快线（5 个 DeMarker 加权）与慢线（递推平滑）交叉，H3；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,075 笔，每笔净 −0.04%（t = −0.75） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1052 | MQL5 代码库 EA · Exp_PriceChannel_Stop（MT5 15222，下载 927）：PriceChannel_Stop 趋势翻转信号点开仓、趋势状态平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 31,969 笔，每笔净 −0.16%（t = −7.31） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1053 | MQL5 代码库 EA · Exp_LSMA_Angle（MT5 14046，下载 926）：LSMA_Angle 角度超阈值颜色，H1；1/_Point 换成 10/P；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,099 笔，每笔净 +0.07%（t = 0.96） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1054 | MQL5 代码库 EA · Exp_XWAMI_NN3_MMRec（MT5 21660，下载 926）：XWAMI 主线/信号线交叉，H8/H4/H1 三套参数各自多空 magic 六本账；MMRec 忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 49,387 笔，每笔净 −0.20%（t = −6.32） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1055 | MQL5 代码库 EA · Exp_FisherCyberCycle（MT5 12528，下载 925）：FisherCyberCycle 与触发线（上一根）交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,826 笔，每笔净 −0.23%（t = −2.07） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1056 | MQL5 代码库 EA · Exp_iStochKomposter（MT5 15781，下载 925）：随机指标主线上穿 30 / 下穿 70 箭头开仓，回溯最近箭头平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 30,354 笔，每笔净 −0.23%（t = −7.40） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1057 | MQL5 代码库 EA · Exp_CenterOfGravityOSMA（MT5 13215，下载 924）：CenterOfGravityOSMA 斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,549 笔，每笔净 −0.03%（t = −0.58） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1058 | MQL5 代码库 EA · Exp_ColorMETRO_WPR（MT5 14495，下载 923）：ColorMETRO_WPR（StepWPR 快慢线）交叉，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,783 笔，每笔净 +0.03%（t = 0.51） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1059 | MQL5 代码库 EA · Exp_ColorXPWMA_Digit_NN3_MMRec（MT5 21794，下载 923）：ColorXPWMA_Digit（收盘 SMA5 取整）颜色三套系统：H8/H4/H1，止损止盈各不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 38,050 笔，每笔净 −0.02%（t = −0.30） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1060 | MQL5 代码库 EA · Exp_Delta_RSI（MT5 16487，下载 921）：Delta_RSI：RSI50>50 且 RSI14>RSI50 开多，对称开空（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,260 笔，每笔净 +0.31%（t = 1.39） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1061 | MQL5 代码库 EA · Exp_FineTuningMA（MT5 13628，下载 920）：FineTuningMA（默认等于典型价 SMA10）转向开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,008 笔，每笔净 +0.04%（t = 0.56） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1062 | MQL5 代码库 EA · Exp_BinaryWave_StDev（MT5 15327，下载 920）：BinaryWave_StDev：7 指标投票 JJMA 平滑，差分超 1.5σ 开仓、wave 方向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,919 笔，每笔净 −0.03%（t = −0.51） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1063 | MQL5 代码库 EA · Exp_XWAMI_MMRec（MT5 21627，下载 918）：XWAMI（T3+三级 JJMA 平滑的动量）两条线交叉，多空两个 magic 独立，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 36,010 笔，每笔净 −0.23%（t = −8.52） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1064 | MQL5 代码库 EA · Exp_3LineBreak（MT5 15185，下载 917）：3LineBreak 三线突破转向（H12）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,051 笔，每笔净 +0.08%（t = 0.53） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1065 | MQL5 代码库 EA · Exp_MA_Rounding_Candle（MT5 14095，下载 916）：MA_Rounding_Candle 颜色翻转，H4；MaRound 50 points 换成 5×P；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,156 笔，每笔净 +0.15%（t = 1.41） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1066 | MQL5 代码库 EA · Exp_DiNapoliStochastic（MT5 13547，下载 912）：DiNapoli 随机指标主线/信号线交叉（H6）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,162 笔，每笔净 +0.14%（t = 1.84） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1067 | MQL5 代码库 EA · Exp_i-CAi_StDev（MT5 16015，下载 910）：i-CAi_StDev 线增量超过 1.5 倍标准差开仓、线转向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,761 笔，每笔净 +0.41%（t = 1.40） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1068 | MQL5 代码库 EA · Exp_DarvasBoxes_System（MT5 15907，下载 909）：DarvasBoxes_System：收盘突破 2 根前箱顶/箱底的颜色变化开仓（箱体 5 根一循环），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,616 笔，每笔净 −0.02%（t = −0.29） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1069 | MQL5 代码库 EA · Exp_TSICloud（MT5 15657，下载 908）：TSICloud（TSI 与上一根 TSI 交叉）翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,637 笔，每笔净 −0.13%（t = −2.14） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1070 | MQL5 代码库 EA · Exp_NRTR_ATR_STOP_Tm（MT5 19343，下载 908）：NRTR_ATR_STOP 箭头（H1）；和已测 18448 同指标同规则，但多了 TimeTrade（服务器 23:59 全平），按规定照测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,401 笔，每笔净 −0.04%（t = −0.69） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1071 | MQL5 代码库 EA · Exp_ColorXMACDCandle（MT5 14980，下载 904）：ColorXMACDCandle（开、收各自 T3 MACD 蜡烛）颜色 2/0 开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,952 笔，每笔净 +0.10%（t = 1.16） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1072 | MQL5 代码库 EA · Exp_ColorX2MA_Digit（MT5 15792，下载 902）：ColorX2MA_Digit 单独 H4 颜色转向开仓（16681 里只当 H4 趋势过滤，规则不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,684 笔，每笔净 +0.02%（t = 0.12） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1073 | MQL5 代码库 EA · Exp_NRTR（MT5 15245，下载 899）：NRTR（收盘版）翻转箭头开仓、趋势线平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 44,121 笔，每笔净 −0.16%（t = −9.22） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1074 | MQL5 代码库 EA · Exp_Bear_Bulls_Power（MT5 16428，下载 899）：Bear_Bulls_Power（中价−SMA12 再 JJMA）斜率颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,232 笔，每笔净 −0.02%（t = −0.48） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1075 | MQL5 代码库 EA · Exp_i_Trend（MT5 13777，下载 897）：i_Trend（收−布林中线 与 −(H+L−2EMA13)）交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,336 笔，每笔净 +0.05%（t = 0.74） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1076 | MQL5 代码库 EA · Exp_MACDCandle（MT5 14383，下载 896）：MACDCandle（开/收的 MACD 信号线比较）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,069 笔，每笔净 +0.00%（t = 0.01） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1077 | MQL5 代码库 EA · Exp_AbsolutelyNoLagLwma_Range_Channel_Tm_Plus（MT5 21540，下载 895）：LWMA 双重平滑高低价通道突破颜色开仓，持仓 960 分钟强平，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,158 笔，每笔净 −0.00%（t = −0.09） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1078 | MQL5 代码库 EA · Exp_i-SpectrAnalysis_WPR（MT5 16117，下载 894）：i-SpectrAnalysis_WPR（129 根 WPR 的 DCT 低通，每根重算）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,113 笔，每笔净 −0.19%（t = −1.04） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1079 | MQL5 代码库 EA · Exp_KalmanFilterCandle（MT5 14384，下载 893）：KalmanFilterCandle（开收两条卡尔曼滤波）颜色转向（H4）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,602 笔，每笔净 +0.09%（t = 1.10） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1080 | MQL5 代码库 EA · Exp_NonLagDot（MT5 15221，下载 892）：NonLagDot 趋势颜色翻转，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 31,863 笔，每笔净 −0.11%（t = −4.42） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1081 | MQL5 代码库 EA · Exp_Loco（MT5 14425，下载 891）：Loco（0.1% 阶梯线）颜色切换，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 21,018 笔，每笔净 −0.04%（t = −1.00） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1082 | MQL5 代码库 EA · Exp_ColorJJRSX_Tm_Plus（MT5 19666，下载 882）：ColorJJRSX 转向（H4），持仓满 240 分钟平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 16,299 笔，每笔净 −0.16%（t = −7.74） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1083 | MQL5 代码库 EA · Exp_KWAN_NRP（MT5 20667，下载 882）：KWAN_NRP（Stoch×RSI/Momentum 再 SMA3）颜色升/降变化开仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 68,753 笔，每笔净 −0.18%（t = −14.15） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1084 | MQL5 代码库 EA · Exp_derivative（MT5 13916，下载 880）：derivative（加权价 34 根差分）穿越 0 开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,986 笔，每笔净 +0.09%（t = 0.80） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1085 | MQL5 代码库 EA · Exp_Chaikin_Volatility_Stochastic（MT5 15780，下载 880）：Chaikin 波动率随机值的 LWMA 由降转升/由升转降开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,094 笔，每笔净 −0.12%（t = −3.66） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1086 | MQL5 代码库 EA · Exp_CaudateXPeriodCandle_Tm_Plus（MT5 21118，下载 880）：CaudateXPeriodCandle 影线颜色状态型开平仓 + 持仓 480 分钟平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,189 笔，每笔净 −0.06%（t = −1.84） | [mql5_codebase_p2batch4_failureprove · r130](repos/mql5_codebase_p2batch4_failureprove/r130/) |
+| 1087 | MQL5 代码库 EA · Exp_FatlSatlOsma（MT5 12579，下载 876）：FatlSatlOsma（FATL39−SATL65）H12 拐点：由降转升开多、由升转降开空，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,632 笔，每笔净 +0.02%（t = 0.21） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1088 | MQL5 代码库 EA · Exp_Stopreversal_Tm（MT5 19425，下载 875）：Stopreversal（0.4% 价格跟踪线翻转）箭头开仓、最近箭头反向平仓，H1；TimeTrade 默认 0:00–23:59 → 服务器 23:59 强平（和已测 18942 的 H4、无时段不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 95,056 笔，每笔净 −0.14%（t = −16.65） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1089 | MQL5 代码库 EA · Exp_KalmanFilter（MT5 13895，下载 874）：KalmanFilter（H3）速度 V 的正负颜色：转正开多/转负开空（源码 CopyBuffer 下标错位，用第 j−1、j−2 根颜色，照字面）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,744 笔，每笔净 +0.15%（t = 0.76） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1090 | MQL5 代码库 EA · Exp_RangeExpansionIndex（MT5 12529，下载 873）：REI(8) H8；Dn_Indicator_level 为 uint 的 bug 照字面：只剩 REI 从≥60 跌破 60 开空、≥60 平空，没有多单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 994 笔，每笔净 −0.47%（t = −0.97） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1091 | MQL5 代码库 EA · Exp_Laguerre（MT5 15165，下载 873）：ColorLaguerre（γ0.7，85/50/15）颜色 2→1 开多、1→2 开空，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 39,855 笔，每笔净 −0.09%（t = −4.73） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1092 | MQL5 代码库 EA · Exp_ColorXCCXCandle（MT5 14260，下载 872）：ColorXCCXCandle（开/收两条 JJMA+T3 的 XCCX）颜色变 2 开多、变 0 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,428 笔，每笔净 −0.03%（t = −0.27） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1093 | MQL5 代码库 EA · Exp_iCCI_NR（MT5 14475，下载 871）：iCCI_NR（JJMA 平滑 CCI，±100）颜色进入 0/4 开仓，前一根颜色平反向（照字面），H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,428 笔，每笔净 −0.02%（t = −0.13） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1094 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_Tm_Plus（MT5 19653，下载 871）：ColorJFatl_Digit（H4）取整后 JFATL 转升开多/转降开空，持仓满 240 分钟平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 8,751 笔，每笔净 −0.11%（t = −4.82） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1095 | MQL5 代码库 EA · Exp_XDPOCandle（MT5 15513，下载 867）：XDPOCandle（开/收各 SMA12→T3 平滑）颜色翻转开仓，H4；和已测 15294 XDPO_Histogram 指标不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,173 笔，每笔净 +0.16%（t = 1.11） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1096 | MQL5 代码库 EA · Exp_Fisher_org_v1（MT5 15873，下载 867）：Fisher_org_v1（H8）Fish 与触发线（前一根 Fish）交叉开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,953 笔，每笔净 +0.09%（t = 1.34） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1097 | MQL5 代码库 EA · Exp_LaguerreFilter（MT5 13971，下载 866）：LaguerreFilter：FIR 线与 Laguerre 线交叉开仓、反向状态平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,978 笔，每笔净 +0.18%（t = 1.41） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1098 | MQL5 代码库 EA · Exp_Candles_Smoothed（MT5 15188，下载 866）：Candles_Smoothed（LWMA30 平滑开/收）H1 颜色翻转开仓、当前颜色平反向；源码按保证金复利开仓，这里固定单位；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 34,330 笔，每笔净 −0.09%（t = −4.01） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1099 | MQL5 代码库 EA · Exp_XFatlXSatlCloud_Duplex（MT5 19628，下载 864）：XFatlXSatlCloud（H4）XFATL 与 XSATL 交叉，多空两个 magic 独立两本账；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,624 笔，每笔净 −0.05%（t = −0.47） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1100 | MQL5 代码库 EA · Exp_i-AMMA（MT5 13798，下载 862）：i-AMMA（25 期修正均线）斜率转折反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,966 笔，每笔净 +0.02%（t = 0.27） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1101 | MQL5 代码库 EA · Exp_WPR_Histogram（MT5 14953，下载 861）：WPR14 H4 进入 >−30 区开多、进入 <−70 区开空（顺势），反向区平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,735 笔，每笔净 +0.26%（t = 1.78） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1102 | MQL5 代码库 EA · Exp_Directed_Movement（MT5 15575，下载 860）：Directed_Movement（H4）SMA12(RSI14) 与其 JJMA5 平滑线交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,473 笔，每笔净 +0.03%（t = 0.41） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1103 | MQL5 代码库 EA · Exp_ColorX2MA_Digit_NN3_MMRec（MT5 21410，下载 860）：ColorX2MA_Digit 三套（H12/H6/H3，各自止损止盈）颜色转向，每套多空各一个 magic 六本账；MMRec 忽略（和已测 15792 单 H4 不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,193 笔，每笔净 +0.33%（t = 1.89） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1104 | MQL5 代码库 EA · Exp_Leading（MT5 12560，下载 859）：Leading（Ehlers 领先指标）NetLead 与 EMA 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,214 笔，每笔净 +0.14%（t = 1.23） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1105 | MQL5 代码库 EA · Exp_CCI_Woodies（MT5 15581，下载 858）：CCI Woodies：CCI6(中价) 上穿/下穿 CCI14(中价) H4 开仓，当前强弱平反向；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,878 笔，每笔净 −0.13%（t = −2.86） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1106 | MQL5 代码库 EA · Exp_ColorZerolagTriX（MT5 13214，下载 857）：ColorZerolagTriX 快线（5 条 TRIX 加权）与慢线交叉，H4；和已测 13221 ZerolagTriXOSMA（OSMA 斜率）规则不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,541 笔，每笔净 +0.35%（t = 1.40） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1107 | MQL5 代码库 EA · Exp_Laguerre_ADX（MT5 13997，下载 857）：Laguerre_ADX（H4）Laguerre 滤波后的 +DI 与 −DI 交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,864 笔，每笔净 +0.00%（t = 0.01） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1108 | MQL5 代码库 EA · Exp_StepMA_NRTR（MT5 15237，下载 857）：StepMA_NRTR 趋势翻转箭头开仓、趋势状态平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,173 笔，每笔净 +0.00%（t = 0.06） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1109 | MQL5 代码库 EA · Exp_AroonHornSign（MT5 15336，下载 856）：AroonHornSign(9) H4 趋势翻转箭头开仓，无箭头按最近箭头平反向；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,449 笔，每笔净 +0.02%（t = 0.24） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1110 | MQL5 代码库 EA · Exp_iWPRSign（MT5 15771，下载 854）：iWPRSign（H1）WPR 上穿 −70 买箭头、下穿 −30 卖箭头，反向箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 23,209 笔，每笔净 −0.29%（t = −8.52） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1111 | MQL5 代码库 EA · Exp_Directed_Movement_Candle（MT5 15761，下载 852）：Directed_Movement_Candle（开/收 RSI14→SMA12→JJMA5）颜色翻转，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,072 笔，每笔净 +0.05%（t = 0.42） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1112 | MQL5 代码库 EA · Exp_RVI_Histogram（MT5 14972，下载 849）：RVI_Histogram 默认 TMode=Cross：RVI(14) 主线穿信号线，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,333 笔，每笔净 +0.06%（t = 1.07） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1113 | MQL5 代码库 EA · Exp_ColorXMUV_Tm（MT5 18434，下载 849）：ColorXMUV（SMA14 的 DeMark 价）H4 拐点开仓，服务器 23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 14,308 笔，每笔净 −0.11%（t = −3.93） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1114 | MQL5 代码库 EA · Exp_RAVI_Histogram（MT5 16100，下载 848）：RAVI_Histogram（H4）RAVI 上穿 +0.1% 开多、下穿 −0.1% 开空，越过对面阈值平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,038 笔，每笔净 +0.36%（t = 1.33） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1115 | MQL5 代码库 EA · Exp_iDeMarkerSign（MT5 15801，下载 846）：iDeMarkerSign：DeMarker(14) 上穿 0.3 / 下穿 0.7 箭头开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,513 笔，每笔净 −0.40%（t = −2.25） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1116 | MQL5 代码库 EA · Exp_Modified_Optimum_Elliptic_Filter（MT5 12549，下载 845）：Ehlers Modified Optimum Elliptic Filter H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 16,948 笔，每笔净 +0.05%（t = 1.05） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1117 | MQL5 代码库 EA · Exp_LeManTrendHist（MT5 14375，下载 843）：LeManTrendHist（Bulls−Bears 再 JJMA 平滑）斜率转折，H4（和已测 14358 LeManTrend 的线交叉不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,608 笔，每笔净 +0.05%（t = 0.89） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1118 | MQL5 代码库 EA · Exp_JSatl_Digit_System（MT5 16371，下载 842）：JSatl_Digit_System：收盘突破 2 根前的 JSATL(高/低) 取整通道，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,495 笔，每笔净 +0.01%（t = 0.11） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1119 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_ReOpen（MT5 16872，下载 842）：ColorJFatl_Digit（H4）同 19653 的信号，无持仓时间限制；盈利加仓（每 30 点、最多 10 次）按单仓忽略，等于基础版；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.10%（t = −1.07） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1120 | MQL5 代码库 EA · Exp_DigVariation（MT5 13554，下载 841）：DigVariation(12, SMA, dig_1) H8 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,966 笔，每笔净 −0.07%（t = −0.73） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1121 | MQL5 代码库 EA · Exp_wlxBW5Zone（MT5 16122，下载 839）：wlxBW5Zone：AO、AC 连续 5 根同向的箭头开仓，最近箭头反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,052 笔，每笔净 −0.24%（t = −1.96） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1122 | MQL5 代码库 EA · Exp_NRatioSign（MT5 12594，下载 838）：NRatioSign（1% NRTR 距离比率）上穿 20 / 下穿 80 箭头，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,099 笔，每笔净 −0.43%（t = −2.63） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1123 | MQL5 代码库 EA · Exp_TriXCandle（MT5 14107，下载 838）：TriXCandle（H4）开盘价 TriX 与收盘价 TriX 的颜色翻转开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,577 笔，每笔净 +0.03%（t = 0.27） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1124 | MQL5 代码库 EA · Exp_SMI_Correct（MT5 15996，下载 834）：SMI_Correct（EMA25+JJMA3）与 JJMA5 信号线 H4 交叉开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,513 笔，每笔净 +0.14%（t = 1.75） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1125 | MQL5 代码库 EA · Exp_Laguerre_ROC（MT5 14380，下载 830）：Laguerre_ROC（H8）LROC 上穿 0.75 开多、下穿 0.25 开空，越过 0.5 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,994 笔，每笔净 −0.10%（t = −0.76） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1126 | MQL5 代码库 EA · Exp_ColorJFatl_Digit（MT5 15790，下载 830）：ColorJFatl_Digit 单独 H4 颜色转向开仓（已测 21409 是 D1/H8/H3 三套、21214/21361 带 SilverTrend）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.10%（t = −1.07） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1127 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_Tm（MT5 18424，下载 829）：ColorJFatl_Digit 颜色翻转（H4），Tm：每天服务器 23:59 强制平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.15%（t = −3.13） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1128 | MQL5 代码库 EA · Exp_ColorSchaffDeMarkerTrendCycle（MT5 14064，下载 824）：ColorSchaffDeMarkerTrendCycle（DeMarker23−50 的 STC）进入 ±60 区开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,450 笔，每笔净 −0.01%（t = −0.13） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1129 | MQL5 代码库 EA · Exp_i4_DRF_v2（MT5 16418，下载 824）：i4_DRF_v2（H4）11 根涨跌计数的正负颜色翻转（DIRECT）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,818 笔，每笔净 −0.07%（t = −1.16） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1130 | MQL5 代码库 EA · Exp_TEMA_CUSTOM（MT5 13943，下载 820）：TEMA_CUSTOM（三级 EMA 组合）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 21,370 笔，每笔净 −0.03%（t = −0.72） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1131 | MQL5 代码库 EA · Exp_ColorXvaMA_Digit_StDev（MT5 16478，下载 818）：ColorXvaMA_Digit_StDev（H4）XvaMA 逐根差超过 1.5 倍标准差的点开仓，颜色反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,826 笔，每笔净 +0.12%（t = 1.06） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1132 | MQL5 代码库 EA · Exp_ColorJFatl_Digit_Duplex（MT5 19344，下载 816）：ColorJFatl_Digit 颜色翻转，多空两本账（Duplex），H4；和 18424（净额+每日平仓）及已测 21214/21361/21409 组合规则不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,751 笔，每笔净 −0.10%（t = −1.07） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1133 | MQL5 代码库 EA · Exp_ROC2_VG（MT5 15640，下载 814）：ROC2_VG（H4）MOM8 与 MOM14 交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,360 笔，每笔净 −0.19%（t = −3.88） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1134 | MQL5 代码库 EA · Exp_JFatl_Digit_System（MT5 15888，下载 812）：JFatl_Digit_System：收盘突破 2 根前的 JFATL(高/低) 取整通道，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,549 笔，每笔净 −0.02%（t = −0.20） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1135 | MQL5 代码库 EA · Exp_ColorSchaffRSITrendCycle（MT5 13464，下载 811）：Schaff Trend Cycle（RSI23−RSI50, Cycle 10）H4 进入 >60 开多、进入 <−60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,736 笔，每笔净 +0.02%（t = 0.21） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1136 | MQL5 代码库 EA · Exp_XMACandles（MT5 16649，下载 809）：XMACandles：T3 平滑开/收的颜色切换，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,775 笔，每笔净 +0.19%（t = 1.48） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1137 | MQL5 代码库 EA · Exp_ColorXdinMA（MT5 13526，下载 808）：ColorXdinMA（2·SMA10−SMA20）斜率转折，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,398 笔，每笔净 +0.04%（t = 0.45） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1138 | MQL5 代码库 EA · Exp_i4_DRF_v3（MT5 16438，下载 808）：i4_DRF_v3（H4）11 根高低点计数的正负颜色翻转（DIRECT）；指标和 16418 不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,023 笔，每笔净 −0.07%（t = −1.00） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1139 | MQL5 代码库 EA · Exp_AnchoredMomentumCandle（MT5 14392，下载 807）：AnchoredMomentumCandle（EMA8/SMA8 动量蜡烛，源码 SmoothPeriod 没用上照字面）H4 颜色翻转开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,792 笔，每笔净 −0.00%（t = −0.09） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1140 | MQL5 代码库 EA · Exp_ColorSchaffWPRTrendCycle（MT5 13489，下载 806）：ColorSchaffWPRTrendCycle：STC 进入 >60 上升/下降区开多、<−60 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,061 笔，每笔净 +0.05%（t = 0.50） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1141 | MQL5 代码库 EA · Exp_ColorZerolagHLR（MT5 13796，下载 799）：ColorZerolagHLR：五周期 HLR 加权快线穿递推慢线，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,203 笔，每笔净 +0.04%（t = 0.53） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1142 | MQL5 代码库 EA · Exp_ColorBulls（MT5 14317，下载 799）：ColorBulls（JJMA5 平滑的 H−SMA12）H8 颜色由降变升开多、由升变降开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,133 笔，每笔净 −0.11%（t = −1.18） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1143 | MQL5 代码库 EA · SuperTrend TV EA（MT5 77009，下载 799）：SuperTrendTV(10,3) 方向翻转反手，止损放在 SuperTrend 线上，无止盈，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,600 笔，每笔净 +0.04%（t = 0.30） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1144 | MQL5 代码库 EA · Exp_LeManSignal（MT5 15219，下载 798）：LeManSignal（H4）前后两段 12 根高低点突破箭头，单独箭头开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,796 笔，每笔净 −0.07%（t = −0.37） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1145 | MQL5 代码库 EA · Exp_Digital_CCI_Woodies（MT5 14492，下载 795）：Digital_CCI_Woodies（数字滤波 CCI 6/14）快线穿慢线，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,240 笔，每笔净 +0.02%（t = 0.17） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1146 | MQL5 代码库 EA · Exp_KPrmSt（MT5 13928，下载 792）：KPrmSt（H6）18 根随机值的 EMA3 与再 EMA3 交叉（取整值）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,711 笔，每笔净 +0.05%（t = 0.83） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1147 | MQL5 代码库 EA · Exp_LinearRegSlope_V1（MT5 14009，下载 792）：LinearRegSlope_V1：SMA12 的 12 根回归斜率与前一根斜率交叉（斜率转折），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,371 笔，每笔净 −0.08%（t = −0.75） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1148 | MQL5 代码库 EA · Exp_Bezier_StDev（MT5 15322，下载 792）：Bezier_StDev H4：斜率超过 2 倍标准差的点开仓，Bezier 反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,917 笔，每笔净 −0.18%（t = −1.42） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1149 | MQL5 代码库 EA · Exp_iAnchMom（MT5 13787，下载 790）：iAnchMom（100·(EMA20/SMA34−1)）H8 拐点开仓（非严格）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,242 笔，每笔净 +0.17%（t = 1.50） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1150 | MQL5 代码库 EA · Exp_JMACandleSign（MT5 14229，下载 790）：JMACandleSign：JMA(开) 与 JMA(收) 交叉箭头，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,953 笔，每笔净 +0.04%（t = 0.80） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1151 | MQL5 代码库 EA · Exp_ColorHMA_StDev（MT5 15328，下载 787）：ColorHMA_StDev：HMA 变化超过 1.5 倍标准差的点开仓，HMA 反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,143 笔，每笔净 +0.14%（t = 1.41） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1152 | MQL5 代码库 EA · Exp_Go（MT5 15190，下载 785）：Go（H1）SMA174(收−开) 正负翻转开仓/反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,864 笔，每笔净 +0.01%（t = 0.22） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1153 | MQL5 代码库 EA · Exp_ColorMETRO_DeMarker（MT5 14452，下载 784）：ColorMETRO_DeMarker（DeMarker7 快慢阶梯线）交叉，H8；和已测 METRO 系列振荡器不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,452 笔，每笔净 −0.07%（t = −0.61） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1154 | MQL5 代码库 EA · Exp_MAOscillatorHist（MT5 14965，下载 783）：MAOscillatorHist（SMA13−SMA24）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,638 笔，每笔净 −0.09%（t = −1.59） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1155 | MQL5 代码库 EA · Exp_DecEMA（MT5 13720，下载 780）：DecEMA（十级 EMA 组合）斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,259 笔，每笔净 +0.05%（t = 0.67） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1156 | MQL5 代码库 EA · Exp_ColorJMomentum（MT5 13357，下载 776）：ColorJMomentum（动量 8 → JJMA8）斜率转折，H8；iCustom 少传参数导致相位=1，照字面；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,649 笔，每笔净 −0.17%（t = −1.55） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1157 | MQL5 代码库 EA · Exp_i-BandsPrice（MT5 13729，下载 776）：i-BandsPrice（H1）布林位置振荡器 JJMA 平滑后上穿 25 开多、下穿 −25 开空，过 0 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,153 笔，每笔净 +0.29%（t = 1.92） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1158 | MQL5 代码库 EA · Exp_DigitalF-T01（MT5 14136，下载 775）：DigitalF-T01 H3：24 抽头 FIR 与「前日收盘±2.5 点」触发线交叉开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,747 笔，每笔净 −0.12%（t = −3.09） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1159 | MQL5 代码库 EA · Exp_HullTrendOSMA（MT5 13793，下载 773）：HullTrendOSMA（Hull 线减其平滑再 JJMA）斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,904 笔，每笔净 −0.06%（t = −0.64） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1160 | MQL5 代码库 EA · Exp_ColorXdinMA_StDev（MT5 15304，下载 772）：ColorXdinMA_StDev（H4）2·SMA10−SMA20 逐根差超过 1.5 倍标准差的点开仓，线反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,034 笔，每笔净 +0.12%（t = 1.25） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1161 | MQL5 代码库 EA · Exp_CyclePeriod（MT5 13538，下载 771）：CyclePeriod（Ehlers 主导周期）斜率转折，H6；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,724 笔，每笔净 −0.12%（t = −1.35） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1162 | MQL5 代码库 EA · Exp_Q2MA（MT5 15618，下载 769）：Q2MA：T3(收,8) 与 T3(开,8) H4 交叉开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,664 笔，每笔净 +0.09%（t = 0.95） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1163 | MQL5 代码库 EA · Exp_ColorZerolagX10MA（MT5 13353，下载 764）：ColorZerolagX10MA（十条 JJMA 加权再 SMA3）斜率转折，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,056 笔，每笔净 +0.09%（t = 1.11） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1164 | MQL5 代码库 EA · Exp_ColorZerolagMomentumOSMA（MT5 13340，下载 762）：ColorZerolagMomentumOSMA（H4）多周期动量 OSMA 的转折；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,294 笔，每笔净 −0.12%（t = −2.35） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1165 | MQL5 代码库 EA · Exp_Extrem_N（MT5 14890，下载 752）：Extrem_N（9 根前高低点突破）只出现新高且前一根有新低开多，反之开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,078 笔，每笔净 +0.06%（t = 0.60） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1166 | MQL5 代码库 EA · Exp_ColorSchaffTriXTrendCycle（MT5 13488，下载 750）：ColorSchaffTriXTrendCycle（H4）TriX MACD 的 Schaff 周期上穿 60 开多、下穿 −60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,370 笔，每笔净 +0.09%（t = 0.45） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1167 | MQL5 代码库 EA · Exp_i-KlPrice（MT5 13736，下载 750）：i-KlPrice（无成交量版）颜色进入 4（>50）开多、0（<−50）开空，越过 0 平仓，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,682 笔，每笔净 +0.07%（t = 1.14） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1168 | MQL5 代码库 EA · Exp_XDerivative（MT5 13944，下载 750）：XDerivative（JJMA7 平滑的 34 根加权价变化率）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,522 笔，每笔净 +0.00%（t = 0.02） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1169 | MQL5 代码库 EA · Exp_ColorZerolagRSIOSMA（MT5 13239，下载 746）：ColorZerolagRSIOSMA（五周期 RSI 加权 + 递推 OSMA，Factor 误用照字面）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,008 笔，每笔净 −0.05%（t = −1.25） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1170 | MQL5 代码库 EA · Exp_ColorZerolagJCCX（MT5 13875，下载 744）：ColorZerolagJCCX：五周期 JCCX 加权快线穿递推慢线，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,939 笔，每笔净 −0.03%（t = −0.20） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1171 | MQL5 代码库 EA · Exp_CronexCCI（MT5 13535，下载 742）：CronexCCI（CCI25 的 SMA14 / SMA25）交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,197 笔，每笔净 +0.00%（t = 0.02） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1172 | MQL5 代码库 EA · Exp_ColorSchaffMomentumTrendCycle（MT5 13463，下载 737）：Schaff Trend Cycle（Momentum23−Momentum50）H4 进入 >60 开多、进入 <−60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,664 笔，每笔净 −0.07%（t = −0.62） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1173 | MQL5 代码库 EA · Exp_ColorBears（MT5 14314，下载 735）：ColorBears（JJMA 平滑的 Bears）颜色由降转升开多、由升转降开空，H12；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,379 笔，每笔净 −0.10%（t = −0.88） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1174 | MQL5 代码库 EA · Exp_ColorJ2JMAStDev（MT5 15331，下载 734）：ColorJ2JMAStDev（H4）双 JJMA 逐根差超过 1.5 倍标准差的点开仓，线反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,377 笔，每笔净 +0.09%（t = 1.00） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1175 | MQL5 代码库 EA · Exp_ColorSchaffJJRSXTrendCycle（MT5 13850，下载 731）：ColorSchaffJJRSXTrendCycle：STC 进入 ±60 区开仓，净额 H4；已测 22221 是 Duplex、H8、穿 0 开仓，规则不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,543 笔，每笔净 −0.40%（t = −2.87） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1176 | MQL5 代码库 EA · Exp_ColorSchaffRVITrendCycle（MT5 13487，下载 728）：Schaff Trend Cycle（RVI23−RVI50）H4 进入 >60 开多、进入 <−60 开空；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,378 笔，每笔净 +0.02%（t = 0.18） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1177 | MQL5 代码库 EA · Exp_ColorJFatl_StDev（MT5 15334，下载 719）：ColorJFatl_StDev：JFatl 变化超过 1.5 倍标准差的点开仓，线反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,934 笔，每笔净 +0.09%（t = 0.84） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1178 | MQL5 代码库 EA · Exp_ColorXXDPO（MT5 13525，下载 715）：ColorXXDPO（H6）T3 去趋势后 JJMA 平滑线的转折；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,534 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1179 | MQL5 代码库 EA · Exp_CoppockHist（MT5 13533，下载 714）：CoppockHist（ROC14+ROC11 再 SMA3）斜率转折，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,580 笔，每笔净 −0.07%（t = −1.06） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1180 | MQL5 代码库 EA · Exp_ColorSchaffJCCXTrendCycle（MT5 13879，下载 711）：ColorSchaffJCCXTrendCycle：STC 进入 >60 区开多、<−60 区开空，H4（和已测 22219 的 H8 穿 0、多空分开不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,807 笔，每笔净 −0.20%（t = −1.83） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1181 | MQL5 代码库 EA · Exp_ColorBullsGap（MT5 14434，下载 711）：ColorBullsGap（JJMA 平滑的 H−SMA(开) 减上一根 H−SMA(收)）H8 正负翻转开仓；非纯跳空信号；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,355 笔，每笔净 +0.06%（t = 0.69） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1182 | MQL5 代码库 EA · Exp_ColorZerolagJJRSX（MT5 13854，下载 706）：ColorZerolagJJRSX（H4）五周期 JJRSX 加权快线与其平滑慢线交叉；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,531 笔，每笔净 +0.37%（t = 1.90） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1183 | MQL5 代码库 EA · Exp_ColorBearsGap（MT5 14433，下载 705）：ColorBearsGap（JJMA 平滑的 最高−SMA12(开) 与上一根 最高−SMA12(收) 之差）正负翻转，H8；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,355 笔，每笔净 +0.06%（t = 0.69） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1184 | MQL5 代码库 EA · Exp_XKRI_Histogram（MT5 13962，下载 703）：XKRI（JJMA7 平滑的 Kairi 20）H4 拐点开仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,986 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1185 | MQL5 代码库 EA · Exp_ColorJLaguerre（MT5 13358，下载 696）：ColorJLaguerre（Laguerre RSI 再 JJMA）颜色 2→1 开多、1→2 开空，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,981 笔，每笔净 −0.07%（t = −2.50） | [mql5_codebase_p2batch5_failureprove · r131](repos/mql5_codebase_p2batch5_failureprove/r131/) |
+| 1186 | MQL5 代码库 EA · 自动交易系统 "合集"（MT4 7917，下载 41290）：默认 pass=1 只用基础系统：每根新 K 线空仓时 CCI(10,开盘价)>0 买、否则卖，SL/TP 各 50 点；感知器权重默认全 0 且默认不启用；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,546 笔，每笔净 +0.17%（t = 1.26） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1187 | MQL5 代码库 EA · Demark Lines EA（MT4 8296，下载 24530）：DeMark lines 指标翻成函数：最近两个 TD 高/低点连趋势线，第一根有效突破的箭头（shift 1）开仓并反手，止损 30 点（4 张分批单按第一档）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 30,438 笔，每笔净 −0.12%（t = −4.53） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1188 | MQL5 代码库 EA · Straddle&Trail（MT4 8366，下载 18357）：每天服务器 12:00–12:30 起在现价±30 点挂双向止损单，字面上挂单全天每分钟跟随价格（只在 12:28–12:30 冻结），一张成交删另一张；SL30/TP60、5 点保本+15 点移动；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,045 笔，每笔净 −2.29%（t = −28.07） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1189 | MQL5 代码库 EA · CashMachine | 5 min | Hidden Stop Loss & Hidden Take Profit thresholds || EURUSD（MT4 8246，下载 17607）：M5：DeMarker(14) 上穿 0.30 且 Stoch(5,3,3) 主线上穿 20 买，对称卖；隐藏 SL30/TP60 点 + 三档移损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,791 笔，每笔净 −0.17%（t = −3.62） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1190 | MQL5 代码库 EA · Dual Trix EA 交易（MT5 165，下载 15017）：TRIX(9,中价) 拐点、空仓才开，SL 50/TP 150 点；马丁只改手数，忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,642 笔，每笔净 −0.44%（t = −1.20） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1191 | MQL5 代码库 EA · BollTrade（MT4 7636，下载 13829）：BB(4,2,开盘价) 收盘越过上/下轨 3 点反向开仓，单仓；浮盈 3 点平、浮亏 20 点平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 56,745 笔，每笔净 −0.10%（t = −20.32） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1192 | MQL5 代码库 EA · 移动均线仓位系统（MT4 8313，下载 13626）：收盘穿 LWMA240 开仓、收盘回到另一侧平仓；默认开着的马丁模块（累计点数触发翻倍并全平）按关掉测；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,845 笔，每笔净 +0.06%（t = 0.68） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1193 | MQL5 代码库 EA · MacdPatternTraderAll0.01. 时间+马丁格尔（MT4 8294，下载 12496）：六组 MACD 形态状态机（07–17 点处理），SL/TP 取近 N 根高低点，首次分批平仓当整单平；慢马丁忽略，每个信号独立一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,591 笔，每笔净 −0.20%（t = −5.30） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1194 | MQL5 代码库 EA · Polish Layer Expert Advisor System Efficient  - at a glance: "PLEASE"（MT4 8214，下载 12402）：M15：均线和 RSI 均线定趋势，Stoch/DeMarker/WPR 同时上穿开仓，单仓，TP 17 点、SL 7777 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 257 笔，每笔净 −0.06%（t = −0.11） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1195 | MQL5 代码库 EA · Currencyprofits_01.1（MT4 7708，下载 10905）：EMA6>SMA12 且收盘跌到前 6 根最低买，反之卖；碰前 6 根反向极值平仓，SL50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,429 笔，每笔净 −0.11%（t = −3.14） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1196 | MQL5 代码库 EA · JPAlonso-modoki（MT5 1288，下载 10185）：向导 + 改版 Envelopes(SMA200,0.35%)：开盘价在下轨下或中轨与上轨之间买、反之卖，空仓就进，SL77/TP127 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,533 笔，每笔净 −2.24%（t = −4.53） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1197 | MQL5 代码库 EA · CCI 和马丁（MT5 21511，下载 9692）：CCI(27) 拐头 + 三根 K 线形态，单仓，SL 20/TP 50 点 + 移动止损；马丁只改手数；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,785 笔，每笔净 −0.11%（t = −3.53） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1198 | MQL5 代码库 EA · Multik（MT5 158，下载 8293）：单品种 SMA50 连续两段斜率同向顺势开仓、斜率反向平仓（局部数组非时间序列，按字面下标）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,927 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1199 | MQL5 代码库 EA · 移动平均线交叉（MT5 21515，下载 8048）：EMA13(移1)/EMA34(移3) 交叉 + Momentum 过滤，对冲账户每个信号一单，止损止盈 50、移动止损 5/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,300 笔，每笔净 −0.04%（t = −1.38） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1200 | MQL5 代码库 EA · EMA Cross Contest Hedged（MT4 7700，下载 8044）：EMA4/24 收盘交叉 + MACD(4,24,12) 信号线过滤，反向交叉平仓，SL/TP150 + 移动 40；同向 4 张追加止损挂单不测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,278 笔，每笔净 −0.03%（t = −0.75） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1201 | MQL5 代码库 EA · RSI 和布林带（MT5 18255，下载 7950）：RSI 上的布林带 + 分形挂突破止损单（RSI 越 30/70 删单），SAR 移动止损；H4（源码注释 set 文件）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,480 笔，每笔净 −0.25%（t = −1.01） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1202 | MQL5 代码库 EA · MACD 清洁工（MT5 23325，下载 7912）：H1 图上看 D1 MACD(15,33,11) 主线连续 3 根下降做多/上升做空，反向先平；SL35/TP30 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,238 笔，每笔净 −0.27%（t = −4.91） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1203 | MQL5 代码库 EA · EMA 6.12（MT4 7702，下载 7705）：EMA6/12 交叉开仓、反向交叉平仓反手，移动止损 40；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,103 笔，每笔净 −0.09%（t = −3.67） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1204 | MQL5 代码库 EA · KA-Gold Bot MT5（MT5 48251，下载 7468）：M15：收盘破 Keltner(EMA50±平均振幅50) 且在 EMA200 同侧、EMA10 刚穿轨；SL/TP/追踪按黄金点数换算成 ATR（见 rules）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 20,030 笔，每笔净 −0.10%（t = −9.06） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1205 | MQL5 代码库 EA · ScalpWiz 9001（MT5 22678，下载 7378）：布林带外 20 点后挂反向止损单（只测第一档 10 点），15 分钟过期，SL/TP 50 点 + 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 237 笔，每笔净 −0.37%（t = −0.85） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1206 | MQL5 代码库 EA · MACD Stochastic（MT5 19233，下载 7184）：MACD 零下金叉买/零上死叉卖，只在三个服务器时段内开，最多同时 5 单；SL/TP 100 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 689 笔，每笔净 −0.16%（t = −0.33） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1207 | MQL5 代码库 EA · Price Action Intraday Trading - Expert for MT5（MT5 68704，下载 6800）：Pin bar/吞没/内包线 + EMA20/50 趋势，服务器 2–20 点，止损 40 止盈 80、保本和移动止损，20 点平仓，日亏 3% 停；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,924 笔，每笔净 −0.15%（t = −3.74） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1208 | MQL5 代码库 EA · 2MA_RSI（MT5 202，下载 6750）：EMA5/20(中价) 交叉 + RSI14(中价) 过滤；照字面是「下穿且 RSI<30 买、上穿且 RSI>70 卖」，SL50/TP150 点；合成数据上 0 笔（条件罕见）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 101 笔，每笔净 +1.39%（t = 1.00） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1209 | MQL5 代码库 EA · 布林带 RSI（MT5 19459，下载 6487）：BB(140) 1.5 倍带逆势进场 + Stoch(20) 95/5 过滤，2.5 倍带平仓，多空各一单，SL/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 560 笔，每笔净 −0.33%（t = −0.40） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1210 | MQL5 代码库 EA · 五指标感知（MT5 193，下载 6378）：调权重函数从未被调用，权重恒为 1：五个指标投票总分定方向，多空必须交替；SL100/TP40 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,740 笔，每笔净 −0.50%（t = −2.05） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1211 | MQL5 代码库 EA · e-News-Lucky$（MT4 7672，下载 6281）：每天 10:30 价格 ±20 点双向突破挂单（OCO、每根 H1 重挂），止损 15、移动止损 25/5，22:30 平仓；无新闻日历；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,507 笔，每笔净 −0.18%（t = −5.90） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1212 | MQL5 代码库 EA · Blockbuster EA（MT4 7659，下载 6166）：BB(4,2,开盘价) 外 3 点逆势进场，TP3/SL20 点，单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 56,745 笔，每笔净 −0.10%（t = −20.32） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1213 | MQL5 代码库 EA · ArtificialIntelligence（MT5 1104，下载 5906）：AC 四点感知器（默认权重非零），每根开盘判断，85 点止损，盈利够大时反手或抬止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,137 笔，每笔净 +0.48%（t = 1.55） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1214 | MQL5 代码库 EA · BreakOut15（MT4 7660，下载 5818）：M15 EMA10/80 定方向，7–16 点在当前价 ±35 点设虚拟突破价，触及开仓，止损 60、移动止损 45，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,403 笔，每笔净 −0.14%（t = −1.30） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1215 | MQL5 代码库 EA · EMA LWMA RSI（MT5 23239，下载 5426）：LWMA8 上穿 EMA28（加权价）且 RSI14>50 买，反之卖，反向信号先平再开，SL/TP150 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,575 笔，每笔净 −0.02%（t = −0.44） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1216 | MQL5 代码库 EA · MartGreg（MT5 155，下载 5262）：双 MACD(中价) 形态：MACD1 局部低点且 MACD2 上升做多，反之做空，新 K 线空仓才开；马丁手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,775 笔，每笔净 +0.36%（t = 1.02） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1217 | MQL5 代码库 EA · RSI 布林带 EA（MT5 20705，下载 5222）：M15 Trigger 1：M15/H1/H4 RSI 超买超卖 + 布林带宽/ATR/随机指标过滤，固定止损止盈；外汇绝对点数阈值按 ×P 换算；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,475 笔，每笔净 −0.13%（t = −0.94） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1218 | MQL5 代码库 EA · EA_MALR（MT5 1198，下载 5105）：MALR(120,1.1,1.1) 外轨回归：收盘从外轨外回到轨内反向开仓，反手；SL255/TP257.8 点；加仓/翻倍手数关闭或忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,500 笔，每笔净 −2.51%（t = −4.60） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1219 | MQL5 代码库 EA · Well Martin（MT5 13315，下载 4914）：BB(84,1.8) 逆势 + ADX(40)<45 过滤，多空与上一单交替，SL 140/TP 120 点；马丁只改手数；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 854 笔，每笔净 −0.56%（t = −0.89） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1220 | MQL5 代码库 EA · ProMart（MT5 186，下载 4789）：MACD(5,20) 拐点 + MACD(10,15) 方向开仓，上一笔亏损则直接反向开仓；马丁加倍手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,973 笔，每笔净 +0.70%（t = 2.00） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1221 | MQL5 代码库 EA · RRS Impulse（MT4 58462，下载 4654）：测 V1：RSI14 >80 卖 / <20 买（逆势），多空各至多一单，SL20/TP10 点；V2、Plus 是多周期轮换版不测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,505 笔，每笔净 −0.20%（t = −2.88） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1222 | MQL5 代码库 EA · RSI_Expert_v2.0（MT5 22458，下载 4604）：RSI(21) 穿 30/70 + SMA50/200 方向，每个信号各开一笔，SL/TP 50 点（移动止损函数未被调用）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,003 笔，每笔净 −0.71%（t = −1.78） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1223 | MQL5 代码库 EA · Cidomo（MT5 23288，下载 4421）：H4 前 15 根高低点外 3 点挂双向止损单，当日有效，一边成交删另一边；SL/TP 50 点、H4 开盘移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,482 笔，每笔净 +0.04%（t = 0.38） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1224 | MQL5 代码库 EA · Simple EA MA plus MACD（MT5 23040，下载 4392）：MACD 穿零 + LWMA100 位置确定信号 K 线，价格突破其高/低点进场，止损止盈 50、移动止损 5/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,056 笔，每笔净 −0.07%（t = −1.39） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1225 | MQL5 代码库 EA · EMA 6.12（MT5 19546，下载 4320）：SMA6/SMA54 开盘交叉，反向交叉平仓（不同根反手），TP 10 点 + 每根开盘移动止损 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,975 笔，每笔净 −0.20%（t = −3.76） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1226 | MQL5 代码库 EA · MACD EA（MT5 20010，下载 4310）：MACD(120,260,90) 开盘看 shift2/shift4 金叉死叉开仓、反向平仓；浮盈 70 点整单平，SL80/TP500 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,686 笔，每笔净 +0.31%（t = 1.68） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1227 | MQL5 代码库 EA · The RSI Engine（MT5 63698，下载 4272）：RSI14：(底背离 或 上穿30) 且 同一根上穿 50 买，对称卖；SL/TP30 点，追踪门槛 300 点等于不起作用；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,761 笔，每笔净 −0.26%（t = −2.65） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1228 | MQL5 代码库 EA · EMA 交叉竞争对冲（MT5 19945，下载 4140）：EMA4/24 交叉、空仓才开，止损 140 止盈 120，开盘移动止损 30/1；4 张同向加码挂单按规则只测第一档；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,060 笔，每笔净 −1.26%（t = −3.48） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1229 | MQL5 代码库 EA · Martingale Pulse EA（MT5 63569，下载 4140）：默认 EMA15 收盘穿越开仓，反向只平不反手，每天服务器 23:00 强平、周末不交易；马丁和资金风控忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 20,713 笔，每笔净 −0.12%（t = −5.59） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1230 | MQL5 代码库 EA · 人工智能(Artificial Intelligence)（MT5 16727，下载 4134）：固定权重感知器(76,47,153,135) × AC(0/7/14/21)，空仓按符号开，浮盈超 1 倍止损距离时按符号反手或把止损跟到 价−835.5 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 660 笔，每笔净 −0.01%（t = −0.01） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1231 | MQL5 代码库 EA · MACD Stochastic 2（MT5 16918，下载 4063）：D1 MACD（含当天未完成）零下/零上拐头 + H1 Stoch 20/80，每根都开，SL/TP 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,212 笔，每笔净 +0.50%（t = 1.29） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1232 | MQL5 代码库 EA · BollingerBandsEA（MT5 54612，下载 3952）：按 Ver3.0：收在布林带外的阴/阳线且价在 D1 SMA100 另一侧逆势开仓，止盈当日极值，30 分钟后浮亏平，按浮盈比例移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,199 笔，每笔净 −0.15%（t = −3.85） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1233 | MQL5 代码库 EA · Extreme EA（MT5 22703，下载 3749）：H1 图表：M15 EMA75(中价) 与 EMA15 同向且 M30 CCI12 超 ±50 开仓，慢均线转向平仓；同向最多 3 仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,579 笔，每笔净 −0.10%（t = −1.19） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1234 | MQL5 代码库 EA · 马丁格尔 (Martingale)（MT5 20762，下载 3716）：M6→M5：开盘价离 SMA12(加权价,右移3) 超过 5 点顺势开，单仓，SL/TP 50 点 + 每根开盘移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,395 笔，每笔净 −0.09%（t = −1.95） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1235 | MQL5 代码库 EA · EMA_RSI_RISK-EA（MT5 62732，下载 3660）：EMA12/26 交叉 + RSI 确认，01–23 点开仓，SL30/TP60、15 点保本、20 点移动；字面交叉写反导致 0 笔，按原意修；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,850 笔，每笔净 −0.13%（t = −3.07） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1236 | MQL5 代码库 EA · 普里亚（Puria）方法（MT5 23250，下载 3563）：Puria：SMMA69/74(高) 与 EMA19(开) 排列 + 开盘价 MACD 连续 9 值单调，止损 150、开盘移动止损 45/5、浮盈 100 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 898 笔，每笔净 −0.42%（t = −0.81） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1237 | MQL5 代码库 EA · Easy Range Breakout EA - MT5（MT5 68764，下载 3557）：服务器 01:00–06:00 的 M1 高低点为区间，06:15 后 M15 收盘破区间开仓（每天一次），SL=区间另一侧、TP=1 倍区间，22:00 全平；71460 是同一份源码；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,830 笔，每笔净 −0.11%（t = −3.58） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1238 | MQL5 代码库 EA · MACD 无样品（MT5 23210，下载 3550）：LWMA12 方向 + MACD 零下金叉/零上死叉反手，无止损止盈，每根开盘移动止损 25 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,065 笔，每笔净 −0.43%（t = −3.27） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1239 | MQL5 代码库 EA · Exp_TEMA（MT5 450，下载 3546）：单品种 TEMA(15) 拐点开仓（静态数组非时间序列，按字面下标，平仓方向与原意相反），SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,873 笔，每笔净 −0.15%（t = −4.79） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1240 | MQL5 代码库 EA · BullsBearsEyes EA（MT5 23234，下载 3425）：BullsBearsEyes 指标（源码在文件里，已翻）恰为 0 买、恰为 1 卖并反手，止损止盈 150、开盘移动止损 25/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 17,139 笔，每笔净 −0.29%（t = −5.13） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1241 | MQL5 代码库 EA · 三个指标（MT5 22550，下载 3398）：M1→M5：开盘价、MACD 斜率、Stoch 信号线、RSI 四项同向反手，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,428 笔，每笔净 −0.20%（t = −5.44） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1242 | MQL5 代码库 EA · 3sma（MT5 21495，下载 3391）：SMA9/14/29（位移 0/1/2）间距 10 点多头/空头排列开仓、MA9 回穿 MA14 半个间距平仓；与已测 7639 参数不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,361 笔，每笔净 +0.16%（t = 1.09） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1243 | MQL5 代码库 EA · Bago EA（MT5 22870，下载 3309）：EMA5/12 交叉 + RSI 穿 50 + Vegas 隧道位置开仓，隧道分档止损；分批平仓按整单在第一档平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,515 笔，每笔净 −0.07%（t = −1.65） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1244 | MQL5 代码库 EA · 均线上下（MT5 21733，下载 3306）：开盘和收盘都在上升的 EMA6(典型价) 下方 → 平空做多，反之平多做空，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,731 笔，每笔净 −0.44%（t = −1.43） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1245 | MQL5 代码库 EA · Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5（MT5 68951，下载 3272）：H4 左右各 21 根的摆动高低点，M15 刺破后收回反向开仓，止损止盈各 10 点，可多单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,088 笔，每笔净 −0.15%（t = −1.16） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1246 | MQL5 代码库 EA · Raymond Cloudy Day For EA（MT5 50850，下载 3271）：上一根 K 线最低价低于昨日 TPS1 且收盘高于它就买（卖出条件不可能成立），每根 K 线可再开一单，SL/TP 以收盘价为基准各 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,057 笔，每笔净 +0.01%（t = 0.04） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1247 | MQL5 代码库 EA · Trend_Catcher（MT5 17386，下载 3260）：SAR 翻转 + EMA50/200 + EMA25 过滤，止损=到 SAR 距离(10–200 点)、TP=1×SL，反向信号平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,098 笔，每笔净 +0.15%（t = 0.79） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1248 | MQL5 代码库 EA · DoubleMA Crossover EA（MT5 17752，下载 3249）：SMA2>SMA5 时在现价上 45 点挂 Buy Stop（反之 Sell Stop），SL25 点，11–16 点挂单，MA 反向删单平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,823 笔，每笔净 −0.30%（t = −2.74） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1249 | MQL5 代码库 EA · 自动 ADX（MT5 21299，下载 3107）：ADX(14)/DI 趋势开仓、DI 反向或 ADX 转向平仓，SL/TP 50 点 + 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 54,512 笔，每笔净 −0.14%（t = −24.00） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1250 | MQL5 代码库 EA · Exp_TrendEnvelopes（MT5 1424，下载 3105）：H4 TrendEnvelopes 信号点开仓、趋势线反向平仓（指标已翻译），SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,878 笔，每笔净 −0.02%（t = −0.33） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1251 | MQL5 代码库 EA · Lego EA（MT5 22900，下载 3087）：Lego 默认只开 MA 模块：SMA14/67(移1) 位置开仓、反向位置平仓（下一根再开），止损止盈 200；亏损加倍忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,505 笔，每笔净 +0.23%（t = 1.83） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1252 | MQL5 代码库 EA · 一款均线 EA（MT5 21499，下载 3074）：EMA44(右移4)：K 线开在均线上方 14 点外、最低价回踩到 均线~均线+14 点 之间买，空单对称(3 点)，多空各一单，SL100/TP50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,078 笔，每笔净 −0.13%（t = −0.98） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1253 | MQL5 代码库 EA · Exp_TMA（MT5 1456，下载 3050）：Exp_TMA：H4 收盘突破 TMA(30)±30 点开仓并平反向，SL 100/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,256 笔，每笔净 +0.09%（t = 0.38） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1254 | MQL5 代码库 EA · 交易者的MQL5编程(MQL5 Programming for Traders) - 源代码第六部分（MT5 45595，下载 2989）：合集只测 BandOsMA：OsMA 回到自身布林带内定方向、穿回 SMA10 清零，方向变就平仓/反手；100 点止损按开盘移动；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,654 笔，每笔净 −0.42%（t = −6.54） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1255 | MQL5 代码库 EA · BADX（MT5 23029，下载 2910）：新 K 线空仓时 ADX(30)<20 且价格在 BB(10,1.5) 下轨下买、上轨上卖，SL/TP50 点（移动止损代码只在空仓时调用，等于不起作用）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,860 笔，每笔净 −0.34%（t = −3.42） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1256 | MQL5 代码库 EA · Gordago EA（MT5 21878，下载 2884）：M3 工作周期：M12 MACD 零下拐头 + H1 Stoch 低位上升开多（对称开空），按单仓，移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,874 笔，每笔净 −0.16%（t = −7.52） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1257 | MQL5 代码库 EA · 扁平通道（MT5 23139，下载 2817）：平滑标准差连续下降判横盘，通道高低点挂突破止损单，止损止盈按通道高度，最多 5 单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 31,868 笔，每笔净 −0.11%（t = −6.98） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1258 | MQL5 代码库 EA · SilviosEAbest26（MT5 68934，下载 2800）：照字面：iRSI 句柄当 RSI 值，只做多；收盘接近 48 根低点买，SL25/TP75，5 点保本、15 点移动止损从开仓就生效；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,160 笔，每笔净 −0.18%（t = −10.16） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1259 | MQL5 代码库 EA · SAR trading v2.0（MT5 19608，下载 2797）：空仓即开：SAR<MA 或 收盘(2)<MA 买否则卖，止损止盈 50、移动止损 15/5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,772 笔，每笔净 −0.18%（t = −3.30） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1260 | MQL5 代码库 EA · Butterfly Strategy Expert Advisor with Multiple TimeFrames（MT5 59529，下载 2784）：默认只开 M2（改用 M5）：左右各 1 根的枢轴取最近 5 个 XABCD，Cypher/蝴蝶比例成立且连续两根确认后在 D 反向开仓，TP1=到 C 的 1/3、SL=2 倍距离；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,015 笔，每笔净 −0.14%（t = −9.35） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1261 | MQL5 代码库 EA · Exp_Digital_MACD（MT5 2159，下载 2716）：H4 Digital_MACD（FIR 指标已翻译）MACDtwist：主线由降转升做多、由升转降做空，反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,999 笔，每笔净 +0.08%（t = 1.18） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1262 | MQL5 代码库 EA · MA 趋势 2（MT5 23632，下载 2715）：新 K 线开盘价在 LWMA12(移3) 上方买、下方卖，止损 50 止盈 140、开盘移动止损 15/5；每根加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,554 笔，每笔净 +0.11%（t = 1.14） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1263 | MQL5 代码库 EA · MTC Сombo（MT5 16762，下载 2697）：默认 pass=10 只用基础系统：每根新 K 线空仓时 SMA(2) 的 bar0−bar1 >0 买、否则卖，SL/TP 各 50 点；感知器权重默认全 0；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,546 笔，每笔净 +0.10%（t = 0.79） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1264 | MQL5 代码库 EA · Exp_CandleTrend（MT5 1640，下载 2666）：Exp_CandleTrend：H4 连续 3 根同色开仓并平反向，SL 100/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,271 笔，每笔净 +0.12%（t = 0.88） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1265 | MQL5 代码库 EA · Exp_MAMA（MT5 1203，下载 2658）：H4 MAMA_Optim（已翻译）MAMA 上穿 FAMA 做多、下穿做空，反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,894 笔，每笔净 +0.24%（t = 1.40） | [mql5_codebase_p3batch1_failureprove · r132](repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1266 | MQL5 代码库 EA · KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode（MT5 71467，下载 2648）：FVG 回踩（扫描 200 根、最多 50 个、按开盘价判回补）+ H4 EMA50/200 与 ADX 环境过滤；止损 1.5ATR、止盈 3ATR，开盘保本/中点平仓/ATR 移动；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,422 笔，每笔净 −0.04%（t = −0.74） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1267 | MQL5 代码库 EA · RNN（MT5 22573，下载 2620）：Reshetov 概率网络：RSI9(开盘价) 三个时点按 8 个默认权重组合，空仓每根开盘按概率买/卖，SL=TP=100 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,535 笔，每笔净 −1.38%（t = −2.09） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1268 | MQL5 代码库 EA · Peceptron_Mult（MT5 22693，下载 2609）：感知器权重是输入、默认 0/−80/−40/−60 不全为 0：AC 第 7/14/21 根加权和定方向，无仓开，SL40/TP95；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,517 笔，每笔净 −0.19%（t = −0.89） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1269 | MQL5 代码库 EA · 鳄鱼（MT5 17156，下载 2582）：鳄鱼(加权价)唇颚张口状态由 0 变 1 开仓，多空各一本账；止损止盈 80 点、逐 tick 移动止损；马丁梯子按关掉测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,764 笔，每笔净 −0.33%（t = −2.33） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1270 | MQL5 代码库 EA · FullDump（MT5 21032，下载 2582）：BB(20,2)+RSI14：近 6 根 RSI<30 且碰过下轨、开盘回到中轨上方买，止损近 6 根最低−10 点、止盈上轨+10 点、到上轨保本；空对称；字面「现价≤旧下轨」0 次成立，按原意改成该根价格碰轨；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,491 笔，每笔净 −0.13%（t = −0.69） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1271 | MQL5 代码库 EA · 唐奇安 (Donchain) 顺势交易（MT5 20444，下载 2556）：H1 唐奇安(20，不含当根) 上轨抬升买/下轨下移卖，止损放对侧轨并跟随，24 小时最多开一次，逐分钟；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,113 笔，每笔净 +0.01%（t = 0.12） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1272 | MQL5 代码库 EA · T3MA(MTC)（MT5 1150，下载 2522）：T3MA-ALARM（EMA19 的 EMA19）转向箭头开仓、反向箭头平仓，TP 30 点无止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,688 笔，每笔净 −0.05%（t = −1.57） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1273 | MQL5 代码库 EA · 独立交易（MT5 21523，下载 2506）：EMA14/65 位置 + ATR26/StdDev54 低波动过滤（外汇绝对阈值换成点数），SL/TP 50 点+移动止损，按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 28,409 笔，每笔净 −0.08%（t = −2.87） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1274 | MQL5 代码库 EA · Exp_MultiTrend_Signal_KVN（MT5 1392，下载 2504）：MultiTrend_Signal_KVN（ADX 自适应窗口的高低区间突破箭头）反向箭头开仓、反向平仓，H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 18,931 笔，每笔净 −0.02%（t = −0.51） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1275 | MQL5 代码库 EA · Exp_SimpleBars（MT5 11429，下载 2443）：H6 SimpleBars 颜色翻转开仓、颜色反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,238 笔，每笔净 −0.05%（t = −0.27） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1276 | MQL5 代码库 EA · 基础 CCI RSI（MT5 21976，下载 2439）：RSI15 与 CCI12 连续两根超阈值顺势开仓，每信号独立一笔（对冲写法），SL125/TP60+移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,173 笔，每笔净 +0.11%（t = 1.12） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1277 | MQL5 代码库 EA · Exp_AltrTrend_Signal_v2_2（MT5 2164，下载 2430）：AltrTrend_Signal_v2_2 指标翻成函数：自适应窗口(150/ADX)通道翻转箭头开仓并反手，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 45,501 笔，每笔净 −0.16%（t = −9.71） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1278 | MQL5 代码库 EA · RSI_Expert（MT5 21759，下载 2425）：RSI14 上穿 20 买、下穿 60 卖并平反向；TP60 点、移动止损 15/5 点，每个信号各一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,723 笔，每笔净 −2.64%（t = −3.61） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1279 | MQL5 代码库 EA · Exp_TrendMagic（MT5 6981，下载 2384）：H4 TrendMagic 颜色（CCI50 中价正负）翻转开仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,245 笔，每笔净 +0.16%（t = 1.31） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1280 | MQL5 代码库 EA · AlliHeik（MT5 20680，下载 2380）：Heiken ashi 平滑振荡器（同 16764 的指标，EA 规则不同）val 过零开仓，SL/TP 50；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,541 笔，每笔净 −0.24%（t = −1.37） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1281 | MQL5 代码库 EA · 两条均线一条 RSI（MT5 20886，下载 2370）：SMA10(右移3)/SMA20 交叉 + RSI10 >70/<30 顺势，多空各单仓，SL50/TP150+移动止损；总浮盈平仓忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,719 笔，每笔净 +0.10%（t = 0.81） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1282 | MQL5 代码库 EA · Freeman（MT5 21616，下载 2359）：RSI15/20 + SMA5/9（shift 0/1 数组方向照字面反过来）超卖超买开仓，SL14×ATR5、TP2×ATR5（空单误用 14×），移动止损 5/5 点；多空各单仓，加仓省略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,948 笔，每笔净 −0.39%（t = −3.14） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1283 | MQL5 代码库 EA · BreakOut15（MT5 17057，下载 2352）：M15 SMA10/80 + 开盘价突破 10 点进多，快<慢或周五 20 点平；源码空单函数首行 return，只做多；SL/TP50、移动 15；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,001 笔，每笔净 −0.11%（t = −2.94） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1284 | MQL5 代码库 EA · Nevalyashka_BreakdownLevel（MT5 18645，下载 2318）：08:00–09:59（H1 图）区间突破，止损后反手（加倍手数忽略）直到盈利，1 分钟线模拟；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 21,280 笔，每笔净 −0.10%（t = −5.71） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1285 | MQL5 代码库 EA · Breakthrough_BB（MT5 18222，下载 2241）：收盘上破 BB(28,1.6) 且 SMA9 上升买、下破卖，收盘回到中轨另一侧平仓，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,186 笔，每笔净 +0.04%（t = 0.55） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1286 | MQL5 代码库 EA · 外汇 Fraus M1（MT5 21679，下载 2224）：M1：WPR360 开盘值 <−99.9 买、>−0.1 卖并平反向，7–17 点，SL50/TP150、移动止损 1/1 点，每个信号各一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,213 笔，每笔净 −0.13%（t = −16.75） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1287 | MQL5 代码库 EA · MA Envelopes（MT5 22353，下载 2218）：H1 服务器 20–21 点在 EMA109 挂回调限价单，SL=对侧包络、TP=包络+8 点，22 点删单；三档只测第一档；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 397 笔，每笔净 −0.10%（t = −12.27） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1288 | MQL5 代码库 EA · RSI RFTL EA（MT5 22662，下载 2214）：RSI30 高低点趋势线突破 + RFTL 过滤（静态数组不清零照字面），RSI>70/<30 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,891 笔，每笔净 −0.15%（t = −3.47） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1289 | MQL5 代码库 EA · Gold Breakout EA for XAUUSD H4 +90 Percent in a 2020 to 2026 Backtest（MT5 77691，下载 2207）：H4 唐奇安 20 根突破 + EMA200，只做多（默认关空），止损 2ATR20、止盈 2R；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,339 笔，每笔净 +0.56%（t = 1.99） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1290 | MQL5 代码库 EA · 1H EUR_USD（MT5 21672，下载 2188）：MACD 零下拐头 + SMA10>SMA100 + 开盘价突破前一/前二根高点买（对称卖），SL/TP150、移动 5/5 点，每个信号各一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,098 笔，每笔净 −0.23%（t = −2.76） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1291 | MQL5 代码库 EA · VR---ZVER v.2（MT5 19781，下载 2187）：三 EMA + Stoch + RSI 共振，SL33/TP70、20 点保本、15 点移动止损；锁仓挂单按关掉测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 589 笔，每笔净 −0.34%（t = −1.68） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1292 | MQL5 代码库 EA · Exp_BuySell（MT5 1109，下载 2167）：BuySell 指标 = SMA14 斜率翻转：由降转升开多平空、由升转降开空平多，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,101 笔，每笔净 −0.05%（t = −0.67） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1293 | MQL5 代码库 EA · NRTR_Revers（MT5 22718，下载 2159）：NRTR 状态翻转：空仓时按新方向开、持仓时只平；SL50/TP1000、移动 15；参数与已测 mt4 7624 不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 23,397 笔，每笔净 −0.14%（t = −7.49） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1294 | MQL5 代码库 EA · Exp_BBands_Stop（MT5 1070，下载 2143）：BBands_Stop_v1 趋势翻转开仓、反向趋势平仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,448 笔，每笔净 +0.17%（t = 0.64） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1295 | MQL5 代码库 EA · FT CCI MA（MT5 23061，下载 2123）：收盘与 LWMA200 位置 + CCI14 阈值开仓，SL/TP150 点，5–10 点全平；VOLUME_LIMIT 判断按不限处理；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 45,553 笔，每笔净 −0.20%（t = −4.97） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1296 | MQL5 代码库 EA · DoubleUp 建仓和平仓（MT5 16886，下载 2052）：CCI8>230 且 MACD>2.3 点逆势卖（反之买），反向信号平仓；浮盈平仓代码因 bug 不执行，手数翻倍忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,180 笔，每笔净 −2.57%（t = −3.17） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1297 | MQL5 代码库 EA · LBS（MT5 22884，下载 2050）：服务器 10/11/12 点在前一根高低点(至少离开盘 10 点)挂双向止损单，止损 50 点+移动止损，先成交删其余；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,938 笔，每笔净 −0.18%（t = −3.10） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1298 | MQL5 代码库 EA · Exp_SuperWoodiesCCI（MT5 1448，下载 2040）：H4 SuperWoodiesCCI 直方图（CCI50 典型价）过零开仓/反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,032 笔，每笔净 +0.17%（t = 1.35） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1299 | MQL5 代码库 EA · BollTrade（MT5 17390，下载 2035）：布林(4,2,开盘价) 外 3 点逆势进，TP3/SL20（M30，tick 级改收盘判断）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 55,194 笔，每笔净 −0.12%（t = −16.65） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1300 | MQL5 代码库 EA · SAR RSI MTS（MT5 19940，下载 2031）：SAR(0.05,0.5) 在价下且上升 + RSI14>50 且上升（开盘那一刻的 shift 0）买，对称卖；SL10/TP40，开盘移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 30,818 笔，每笔净 −0.13%（t = −7.80） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1301 | MQL5 代码库 EA · Exp_JBrainSig1_UltraRSI（MT5 1189，下载 2015）：Composition 模式：JBrainTrend1Sig 箭头 + UltraRSI 交叉互相确认开仓，两者都反向才平，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,964 笔，每笔净 −0.10%（t = −0.65） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1302 | MQL5 代码库 EA · Beginner Programming: Moving Average Crossover with and without Martingale functionality（MT5 50198，下载 1986）：收盘穿 SMA50 开仓，SL/TP 15 点；测无马丁的 MovingAverage.mq5；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,359 笔，每笔净 −0.14%（t = −8.61） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1303 | MQL5 代码库 EA · 波带 2（MT5 20752，下载 1982）：时段内开盘价在 BB(15,2) 内时在上/下轨挂突破单（只测第一档），止损另一侧轨、止盈 21 点，每次成交独立一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 58,465 笔，每笔净 −0.10%（t = −3.88） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1304 | MQL5 代码库 EA · Trend Me Leave Me（MT5 19951，下载 1978）：空仓时 SAR 方向 + ADX<20 开仓，止盈后同向、止损后换向，SL50/TP180、新 K 线保本 5 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,827 笔，每笔净 −0.04%（t = −0.51） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1305 | MQL5 代码库 EA · 区域 MACD（MT5 21124，下载 1958）：60 根 MACD 正负面积比较定方向，每根新 K 线开一单（overlap），SL100/TP150+移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 351,034 笔，每笔净 −0.14%（t = −3.50） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1306 | MQL5 代码库 EA · Exp_MA_Rounding_Channel（MT5 1216，下载 1954）：MA_Rounding_Channel 通道（MaRound=500）收盘突破上/下轨开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,023 笔，每笔净 −0.02%（t = −0.11） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1307 | MQL5 代码库 EA · HarVesteR（MT5 19166，下载 1954）：MACD 刚翻负 + 收盘贴近 SMA50/100 做空（ADX 关时源码 adxbuy 恒假，只做空），止损近 6 根最高，2R 分批平仓按整单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,726 笔，每笔净 −0.14%（t = −1.00） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1308 | MQL5 代码库 EA · Exp_JMASlope（MT5 1524，下载 1940）：H4 JMA(14) 斜率过零开仓（breakdown 模式），反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,711 笔，每笔净 +0.11%（t = 1.08） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1309 | MQL5 代码库 EA · Exp_Kolier_SuperTrend（MT5 1209，下载 1923）：Kolier SuperTrend 翻转开仓、趋势线反向平仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,043 笔，每笔净 +0.02%（t = 0.08） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1310 | MQL5 代码库 EA · EMA_WMA v2（MT5 20493，下载 1897）：开盘价 EMA28/LWMA8 交叉反手，SL/TP50 点；移动止损源码单位错永不生效；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,552 笔，每笔净 −0.05%（t = −1.56） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1311 | MQL5 代码库 EA · MACD 和 SAR（MT5 20827，下载 1878）：H1 MACD 主线>信号线且信号线<0 且 SAR 在价下 → 平空开多，对称；同向加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,921 笔，每笔净 −0.24%（t = −2.38） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1312 | MQL5 代码库 EA · Exp_Beginner（MT5 1443，下载 1864）：Beginner 箭头开仓、最近箭头方向平反向仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,742 笔，每笔净 +0.11%（t = 1.05） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1313 | MQL5 代码库 EA · Exp_XMACD（MT5 1096，下载 1861）：XMACD（EMA12/26、信号 SMA9，Kositsin 平滑库）主线穿信号线开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,381 笔，每笔净 −0.00%（t = −0.04） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1314 | MQL5 代码库 EA · Exp_AdaptiveRenko（MT5 1188，下载 1852）：AdaptiveRenko（ATR 砖块 NRTR）趋势线翻转开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,265 笔，每笔净 +0.31%（t = 1.14） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1315 | MQL5 代码库 EA · Exp_ADX_Smoothed（MT5 1294，下载 1851）：H4 ADX_Smoothed 的 +DI/−DI 交叉开仓、反向状态平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,390 笔，每笔净 +0.04%（t = 0.52） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1316 | MQL5 代码库 EA · Exp_KaufWMAcross（MT5 11418，下载 1849）：AMA(9,2,30) 与 LWMA13 交叉箭头（买在 AMA 下穿）开仓（H6，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,313 笔，每笔净 −0.03%（t = −0.21） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1317 | MQL5 代码库 EA · Exp_3Parabolic（MT5 1068，下载 1830）：H6、H3 SAR 同向 + H1 SAR 刚翻转开仓，H1 SAR 反向平仓（H6/H3 平仓标志被清零不生效）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,625 笔，每笔净 −0.03%（t = −0.57） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1318 | MQL5 代码库 EA · Exp_GG-RSI-CCI（MT5 1253，下载 1823）：GG-RSI-CCI（RSI8/CCI8 各 SMMA14 对 SMMA20）颜色翻转开仓、中性色全平，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,451 笔，每笔净 +0.20%（t = 1.53） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1319 | MQL5 代码库 EA · Ivan（MT5 17706，下载 1819）：CCI100 穿 ±100 定全局方向开仓、穿回全平，止损放 SMMA36 并跟随、5 点保本；加仓（CCI13）和权益保护省略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 457 笔，每笔净 −0.31%（t = −2.94） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1320 | MQL5 代码库 EA · Exp_VolatilityPivot（MT5 2277，下载 1819）：H4 VolatilityPivot（3×EMA10(ATR100) 止损线）翻转开仓、所在段反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,310 笔，每笔净 +0.10%（t = 0.35） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1321 | MQL5 代码库 EA · Sidus（MT5 21629，下载 1818）：源码括号错误字面 0 笔，按原意：RSI 穿 50 + 鳄鱼三线同向，SL=前根高低±3 点，TP75+移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,740 笔，每笔净 −0.11%（t = −3.22） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1322 | MQL5 代码库 EA · TrueSort_1100（MT5 20492，下载 1817）：EMA10/20/50/100/200 完全多/空排列（开盘那一刻 shift0 与 shift1）且 ADX24>20 开仓，排列破坏平仓；SL50/TP150；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,391 笔，每笔净 −0.08%（t = −2.28） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1323 | MQL5 代码库 EA · Exp_AsimmetricStochNR（MT5 1279，下载 1815）：AsimmetricStochNR 主线/信号线交叉（EA iCustom 参数错位照字面：Sens=80、窗口固定 12/5），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,869 笔，每笔净 +0.11%（t = 1.99） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1324 | MQL5 代码库 EA · ma-shift Puria method（MT5 19578，下载 1814）：EMA14/80 + MACD(11,102) 过零，多空各一单，SL45/TP75+移动止损（阈值单位 bug 按外汇字面）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,867 笔，每笔净 −0.13%（t = −1.22） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1325 | MQL5 代码库 EA · UniversalMACrossEA（MT5 20621，下载 1814）：H1 EMA10/80 交叉反手，SL100/TP200、移动 40 步长 5；与已测 mt4 7595 只差移动止损步长，照测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,140 笔，每笔净 −0.05%（t = −0.69） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1326 | MQL5 代码库 EA · EA Close（MT5 22138，下载 1796）：CCI14±120 + Stoch(5,3,3) 30/70 + 开/收盘相对加权价，平反向并开仓，每个信号一笔，SL35/TP75；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 37,233 笔，每笔净 −0.15%（t = −2.93） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1327 | MQL5 代码库 EA · Exp_Slow-Stoch（MT5 2183，下载 1795）：Slow-Stoch（JJMA 平滑随机）twist 拐头开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 17,364 笔，每笔净 +0.06%（t = 1.13） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1328 | MQL5 代码库 EA · Exp_BvsB（MT5 11415，下载 1790）：H4 BvsB（中价相对 SMA12）交叉开仓、反向状态平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,594 笔，每笔净 +0.02%（t = 0.28） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1329 | MQL5 代码库 EA · Exp_3XMA_Ishimoku（MT5 1290，下载 1787）：XMA1 穿越 XMA2/XMA3 云带开仓、回到另一侧平仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,966 笔，每笔净 +0.42%（t = 1.27） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1330 | MQL5 代码库 EA · Exp_MBKAsctrend3（MT5 1459，下载 1787）：MBKAsctrend3（三条 WPR 加权）趋势翻转箭头开仓并反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,633 笔，每笔净 +0.28%（t = 0.79） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1331 | MQL5 代码库 EA · Exp_F2a_AO（MT5 1654，下载 1780）：H12 F2a_AO 箭头开仓（D1 上一根阴阳过滤）、反向箭头平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,481 笔，每笔净 +0.12%（t = 0.56） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1332 | MQL5 代码库 EA · Exp_MovingAverage_FN（MT5 1317，下载 1772）：MovingAverage_FN（N44 FIR + JJMA12）转向开仓（H4，100/200 点）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,716 笔，每笔净 −0.03%（t = −0.12） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1333 | MQL5 代码库 EA · Exp_BlauTSStochastic（MT5 2035，下载 1771）：BlauTSStochastic 直方图拐头开仓反手（默认 twist 模式），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,792 笔，每笔净 +0.13%（t = 1.90） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1334 | MQL5 代码库 EA · Exp_TSI_MACD（MT5 11214，下载 1764）：TSI_MACD 主线/信号线交叉开仓平反向，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,311 笔，每笔净 +0.08%（t = 0.93） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1335 | MQL5 代码库 EA · Exp_TrendValue（MT5 1223，下载 1762）：H4 TrendValue（LWMA13 高低线 ± 1.5 ATR15）翻转开仓、所在段反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,208 笔，每笔净 +0.17%（t = 0.59） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1336 | MQL5 代码库 EA · GlamTrader（MT5 22906，下载 1759）：LWMA14(右移1) vs 收盘 + Laguerre + AO 方向，无仓开，SL/TP 50 + 新 K 线移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,870 笔，每笔净 −0.12%（t = −1.55） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1337 | MQL5 代码库 EA · Exp_BBSqueeze（MT5 1071，下载 1758）：BBSqueeze 回归柱状线正负翻转开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,336 笔，每笔净 +0.19%（t = 1.13） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1338 | MQL5 代码库 EA · VR---ZVER（MT5 19541，下载 1749）：VR---ZVER 旧版：同 19781 信号和保本，但无移动止损（默认参数不同，照测）；锁仓按关掉；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 586 笔，每笔净 −0.47%（t = −2.05） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1339 | MQL5 代码库 EA · Exp_HullTrend（MT5 11213，下载 1748）：HullTrend（2·LWMA10−LWMA20 与其 LWMA4）交叉开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,379 笔，每笔净 +0.02%（t = 0.34） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1340 | MQL5 代码库 EA · Trade in Channel（MT5 18824，下载 1745）：20 根价格通道上沿持平时碰上沿/在枢轴与上沿间开空（下沿对称开多），SL=通道外 ATR4，碰另一侧平仓，新 K 线移动止损 30 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,184 笔，每笔净 −0.39%（t = −4.89） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1341 | MQL5 代码库 EA · Exp_ADX_Cross_Hull_Style（MT5 1469，下载 1742）：H4 ADX_Cross_Hull_Style 箭头开仓，UltraXMA（11 条 JJMA 升降计数）方向平仓并禁止逆向开仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,362 笔，每笔净 −0.00%（t = −0.03） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1342 | MQL5 代码库 EA · Exp_FigurelliSeries（MT5 1641，下载 1739）：FigurelliSeries（36 条 EMA 多空计数）每天 08:00 按符号开仓，反号或 23:59 平仓（M30）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,487 笔，每笔净 −0.10%（t = −2.16） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1343 | MQL5 代码库 EA · Exp_CorrectedAverage（MT5 1363，下载 1735）：收盘上穿/下穿 CorrectedAverage(SMA12 自适应修正) ±30 点开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,971 笔，每笔净 +0.16%（t = 0.65） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1344 | MQL5 代码库 EA · Exp_AFIRMA（MT5 2288，下载 1734）：AFIRMA 的 ARMA 线（开盘时重算 shift1–3）拐头开仓、反向平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,534 笔，每笔净 +0.00%（t = 0.03） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1345 | MQL5 代码库 EA · Exp_MUV_NorDIFF_Cloud（MT5 1676，下载 1733）：H4 MUV_NorDIFF_Cloud（SMA/EMA 版 XMUV 动量归一到 ±100）箭头开仓、最近箭头反向平仓，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,046 笔，每笔净 +0.03%（t = 0.25） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1346 | MQL5 代码库 EA · Contrarian trade MA（MT5 22914，下载 1732）：周一按上周 W1 LWMA7 与本周开盘价比较开仓，SL300 点，持仓满 7 天平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,946 笔，每笔净 −1.06%（t = −2.32） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1347 | MQL5 代码库 EA · Exp_ColorNonLagDotMACD（MT5 1296，下载 1717）：ColorNonLagDotMACD（NonLagDot12−NonLagDot26 与 EMA9 信号线）交叉开仓反手，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,019 笔，每笔净 −0.09%（t = −0.64） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1348 | MQL5 代码库 EA · Exp_ColorX2MA-Parabolic（MT5 1204，下载 1711）：ColorX2MA-Parabolic（X2MA 上的 SAR）翻转箭头开仓、反向箭头平仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,894 笔，每笔净 +0.01%（t = 0.06） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1349 | MQL5 代码库 EA · e-News-Lucky（MT5 20637，下载 1710）：每天服务器 10:30 现价 ±20 点双向止损挂单，成交删另一张，SL50/TP150、移动 5，22:30 平仓；参数与已测 mt4 7672 不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,290 笔，每笔净 −0.16%（t = −8.20） | [mql5_codebase_p3batch2_failureprove · r133](repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1350 | MQL5 代码库 EA · Tunnel 方法（MT5 22122，下载 1707）：三条 SMA（160/80/20，后两条水平平移 1、2 根）：SMA20 上穿 SMA160 做多、下穿 SMA80 做空，止损止盈 50 点 + 5/5 点移动止损，单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,617 笔，每笔净 −0.08%（t = −1.18） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1351 | MQL5 代码库 EA · Exp_HighsLowsSignal（MT5 2314，下载 1698）：HighsLowsSignal：连续 3 根高低点同时抬高/降低出买/卖箭头，开仓并平反向；无箭头时按最近箭头方向平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,550 笔，每笔净 +0.35%（t = 1.80） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1352 | MQL5 代码库 EA · Exp_Color3rdGenXMA（MT5 1648，下载 1696）：Color3rdGenXMA（EMA100/EMA50 三代均线）H4 颜色定方向，每天服务器 08:00 开仓，持仓 720 分钟平；SL 100/TP 200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,539 笔，每笔净 −0.09%（t = −1.91） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1353 | MQL5 代码库 EA · Exp_AroonSignal（MT5 1066，下载 1695）：AroonSignal(9) 箭头（最高价在当根且最低价在 8 根前、上一趋势为空 → 买箭头），反向箭头/最近箭头平仓，H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,348 笔，每笔净 +0.29%（t = 1.04） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1354 | MQL5 代码库 EA · Exp_QQECloud（MT5 1645，下载 1695）：QQECloud（RSI14 → SMA5 平滑 + 跟踪线）M30：快线在跟踪线上方时只在服务器 08:00 开多、下方开空，反向平仓，23:59 强平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,641 笔，每笔净 −0.15%（t = −5.10） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1355 | MQL5 代码库 EA · Exp_VininI_Trend（MT5 1365，下载 1694）：VininI_Trend（10 条 SMA 上下计数再 JJMA）H4 上穿 +10 开多、下穿 −10 开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,823 笔，每笔净 +0.16%（t = 0.71） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1356 | MQL5 代码库 EA · Exp_StochasticCGOscillator（MT5 2312，下载 1694）：StochasticCG(10) 主线与触发线交叉开仓、反向状态平仓；H8，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,758 笔，每笔净 −0.18%（t = −1.57） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1357 | MQL5 代码库 EA · Exp_VininI_Trend_LRMA（MT5 1366，下载 1685）：VininI_Trend_LRMA（10 条 SMA 投票 + JJMA）H4：上穿 +10 且 ChangeOfVolatility > 60 开多、下穿 −10 开空，越过阈值平反向仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,956 笔，每笔净 +0.37%（t = 1.32） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1358 | MQL5 代码库 EA · Alexav D1 Profit GBPUSD（MT5 21196，下载 1685）：D1：开在 EMA6(高) 下收在其上 + RSI10 在 60–80 + MACD(5,21) 条件买，空对称；SL 1.6ATR28，四单分批止盈按第一档 1ATR 整单；对冲每信号一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 301 笔，每笔净 +0.87%（t = 1.67） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1359 | MQL5 代码库 EA · Exp_EF_distance（MT5 1389，下载 1659）：EF_distance 线 H4 拐头开仓，加 Flat-Trend（ATR 与 StdDev 同向变化）过滤；测带过滤的主 EA；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,472 笔，每笔净 −0.02%（t = −0.40） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1360 | MQL5 代码库 EA · Exp_TrendContinuation（MT5 1596，下载 1658）：TrendContinuation（环形 20 根涨跌累计，T3 平滑；源码把 XMethod=7 误当长度）两线交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,994 笔，每笔净 +0.08%（t = 0.40） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1361 | MQL5 代码库 EA · SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)（MT5 77094，下载 1658）：自算摆动高低点（左右各 5 根）被刺破后收回 → 3 根内收盘突破刺破那根实体确认反向进场，止损 = 刺破极值 ± 0.1 ATR、止盈 2R，H1 EMA50 顺势过滤；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,807 笔，每笔净 +0.28%（t = 1.32） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1362 | MQL5 代码库 EA · Exp_StepSto_v1（MT5 1414，下载 1646）：StepSto_v1：慢线 >50 时快线上穿慢线开多、<50 时下穿开空，慢线在 50 哪侧决定平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 651 笔，每笔净 −0.39%（t = −0.63） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1363 | MQL5 代码库 EA · 跨越&尾随（MT5 17147，下载 1634）：每天服务器 12:00 在现价 ±30 点挂双向止损单（固定时刻，不读新闻），一张成交删另一张；SL 30/TP 60、5 点保本、15 点跟踪；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,248 笔，每笔净 −0.24%（t = −10.02） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1364 | MQL5 代码库 EA · Exp_BinaryWave（MT5 1095，下载 1631）：BinaryWave 7 指标投票 JJMA 平滑，穿 0 开仓（breakdown），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,090 笔，每笔净 +0.12%（t = 1.19） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1365 | MQL5 代码库 EA · Momo_trades（MT5 19573，下载 1627）：MACD 主线连续上升并在第 8/7 根之间由负转正 + 第 6 根收盘高于 SMA22 5 点以上做多（空对称），止损 25 点、浮盈 10 点保本，日终平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,541 笔，每笔净 −0.15%（t = −3.12） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1366 | MQL5 代码库 EA · 探索（MT5 22471，下载 1627）：H4 CCI60 由外向内穿 ±120 后在现价外 30 点挂突破止损单，反向离开 45 点删单；止损 50 点、移动止损 5/5 点，各单独立；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,177 笔，每笔净 −0.26%（t = −2.37） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1367 | MQL5 代码库 EA · Exp_RSIOMA_V2（MT5 2158，下载 1622）：RSIOMA_V2（EMA14 动量的 RSI）上穿 60 买、下穿 40 卖（breakdown），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,985 笔，每笔净 +0.41%（t = 1.38） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1368 | MQL5 代码库 EA · Exp_MaRsi-Trigger（MT5 1129，下载 1614）：EMA5/10 与 RSI3/13 两项打分之和由负转正开多、由正转负开空（EA 内用 iMA/iRSI 自算），反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,415 笔，每笔净 +0.15%（t = 1.43） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1369 | MQL5 代码库 EA · Exp_CenterOfGravity（MT5 1140，下载 1611）：CenterOfGravity：SMA×LWMA 线与其 SMA3 信号线交叉（颜色 2→1 开多、1→2 开空）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,389 笔，每笔净 +0.06%（t = 0.76） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1370 | MQL5 代码库 EA · Exp_RD-TrendTrigger（MT5 1409，下载 1610）：RD-TrendTrigger（TTF 再 T3）H4 拐头（twist）开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,077 笔，每笔净 −0.09%（t = −1.37） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1371 | MQL5 代码库 EA · Exp_ColorTrend_CF（MT5 1355，下载 1597）：ColorTrend_CF（30 根内上涨/下跌幅度与连涨连跌累计之差）上线上穿下线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,795 笔，每笔净 +0.07%（t = 0.58） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1372 | MQL5 代码库 EA · Exp_ColorCoppock（MT5 1483，下载 1592）：ColorCoppock（ROC14+ROC10 再 LWMA12）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,289 笔，每笔净 −0.02%（t = −0.31） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1373 | MQL5 代码库 EA · Binario（MT5 20844，下载 1590）：SMA144(高/低) 通道内时在上轨+25 点挂买入止损、下轨−25 点挂卖出止损，一侧成交删另一侧；TP50 点、移动止损 15/5 点；对冲；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,618 笔，每笔净 −0.20%（t = −2.80） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1374 | MQL5 代码库 EA · Exp_LinearRegSlopeV2（MT5 1232，下载 1588）：ColorLinearRegSlope_V2（SMA12 的 12 根回归拟合值与触发线）触发线上穿开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,738 笔，每笔净 +0.08%（t = 0.60） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1375 | MQL5 代码库 EA · Exp_ColorBBCandles（MT5 1152，下载 1585）：ColorBBCandles：收盘进入 EMA100±1σ 之外区域时顺势开仓，回到带内平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,198 笔，每笔净 +0.21%（t = 1.76） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1376 | MQL5 代码库 EA · Exp_T3_TRIX（MT5 2156，下载 1584）：T3_TRIX 快线 H4 拐头（twist）开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 22,185 笔，每笔净 −0.03%（t = −0.64） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1377 | MQL5 代码库 EA · Exp_ColorSchaffTrendCycle（MT5 1426，下载 1583）：ColorSchaffTrendCycle(EMA23/50, Cycle 10) 颜色：7 且前一根 ≥6 开多，<2 且前一根 ≥2 开空，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,059 笔，每笔净 +0.20%（t = 1.33） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1378 | MQL5 代码库 EA · Exp_3rdGenerationXMA（MT5 1069，下载 1577）：3rdGenXMA（EMA100 与 EMA50(EMA100) 的第三代均线，典型价）由降转升开多、由升转降开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,385 笔，每笔净 +0.05%（t = 0.53） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1379 | MQL5 代码库 EA · Brandy（MT5 20548，下载 1573）：EMA70 开盘斜率 + EMA20（源码句柄笔误照字面）开仓，EMA70 斜率反向平仓；H1，SL50/TP150 点，开盘时移动止损 5/5 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 13,991 笔，每笔净 −0.16%（t = −7.14） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1380 | MQL5 代码库 EA · Exp_ColorXADX（MT5 1384，下载 1566）：ColorXADX（T3 平滑 DI/ADX）+DI 上穿 −DI 且 ADX>30 买，反之卖，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,363 笔，每笔净 −0.13%（t = −1.10） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1381 | MQL5 代码库 EA · MySystem（MT5 22016，下载 1566）：(Bulls5+Bears5)/2 在 0 下方回升开多、0 上方回落开空，空仓才开；SL 15/TP 95 点，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,028 笔，每笔净 −0.26%（t = −2.72） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1382 | MQL5 代码库 EA · MAMACD（MT5 19334，下载 1558）：EMA5 先跌到 LWMA85/75(最低价) 两者下方、再升到两者上方且 MACD(15,26)>0 或上升时做多（空对称），止损止盈各 15 点，多空各一本账；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,054 笔，每笔净 −0.11%（t = −5.27） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1383 | MQL5 代码库 EA · Exp_Arrows_Curves（MT5 1097，下载 1549）：Arrows_Curves：错开 10 根的 20 根通道突破箭头开仓平反向，无箭头时按最近 Stop 点平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,732 笔，每笔净 +0.21%（t = 0.95） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1384 | MQL5 代码库 EA · Exp_XD-RangeSwitch（MT5 2274，下载 1535）：XD-RangeSwitch(4) 区间突破线起点，默认 FalshDirect 逆向开仓，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,752 笔，每笔净 −0.14%（t = −1.46） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1385 | MQL5 代码库 EA · Exp_ColorFisher_m11（MT5 18785，下载 1528）：ColorFisher_m11（Fisher 变换）进入 >+1.01 区开多、进入 <−1.01 区开空，越过 0 轴平反向仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,547 笔，每笔净 +0.11%（t = 0.90） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1386 | MQL5 代码库 EA · Exp_BullsBearsEyes（MT5 1103，下载 1524）：ColorBullsBearsEyes(breakdown2)：Laguerre 平滑的多空力量进入 >75 / <25 区并翻转状态时开仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,638 笔，每笔净 −0.25%（t = −1.82） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1387 | MQL5 代码库 EA · Exp_ColorStochNR（MT5 1338，下载 1519）：ColorStochNR(5,3,3) 主线相对信号线的颜色（OscDisposition），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 22,708 笔，每笔净 −0.03%（t = −0.74） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1388 | MQL5 代码库 EA · Master_MM_Droid（MT5 17209，下载 1519）：四套子系统合集（对冲账户）：测 RSI 30/70 穿越、定时箱体突破挂单、周一区间突破挂单三套；周一跳空那套加密货币无信号；手数管理忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 48,279 笔，每笔净 −0.22%（t = −9.56） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1389 | MQL5 代码库 EA · Exp_CMO（MT5 1141，下载 1514）：CMO(14，基于 SMA14 的涨跌) 上穿 0 开多、下穿 0 开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,550 笔，每笔净 −0.00%（t = −0.01） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1390 | MQL5 代码库 EA · MacdPatternTraderAll0.01（MT5 17545，下载 1512）：六个 MACD 形态中只有形态 6 买入在默认参数下能触发（其余条件自相矛盾），只测它；前 26 根低点止损、分段高点止盈，首次分批平仓按整单平；马丁手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 20 笔，每笔净 +0.54%（t = 0.63） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1391 | MQL5 代码库 EA · Exp_ColorMomentum_AMA（MT5 1348，下载 1511）：ColorMomentum_AMA（动量 8 再 AMA9）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,400 笔，每笔净 −0.10%（t = −1.91） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1392 | MQL5 代码库 EA · RSI 橡皮（MT5 19414，下载 1509）：H1 RSI14>50 且价格在昨日最低+40 点以内买（<50 且在昨日最高−40 点以内卖），SL50/TP150 点、浮盈 50 点保本；每方向当天的单未平不再开；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 21,099 笔，每笔净 +0.03%（t = 0.26） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1393 | MQL5 代码库 EA · Exp_Extremum（MT5 1235，下载 1505）：Extremum(20)：本根出现正值柱且上一根是负值柱开多、反之开空，有柱即平反向仓（m 的循环源码写错，照字面）；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,846 笔，每笔净 +0.03%（t = 0.35） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1394 | MQL5 代码库 EA · Exp_BlauCMomentum（MT5 1935，下载 1502）：BlauCMomentum（收−开的三重 EMA）H4 拐头（源码默认 twist）开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,382 笔，每笔净 −0.00%（t = −0.07） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1395 | MQL5 代码库 EA · Statistics(统计)（MT5 18164，下载 1500）：每根 H1 开盘平旧开新：过去 10 天同一时刻 K 线（实体≥1 点）阳线实体和 > 阴线实体和买，反之卖；SL15 点；马丁 1.618 手数忽略；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 349,843 笔，每笔净 −0.14%（t = −58.44） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1396 | MQL5 代码库 EA · Exp_XRVI（MT5 1305，下载 1494）：XRVI（RVI 的 JurX10 平滑）主线上穿信号线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,733 笔，每笔净 +0.04%（t = 0.58） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1397 | MQL5 代码库 EA · Exp_ColorJVariation（MT5 1315，下载 1486）：ColorJVariation：三级 SMA12 残差的 JJMA 线拐头开仓、反向斜率平仓；D1，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,627 笔，每笔净 +0.57%（t = 1.52） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1398 | MQL5 代码库 EA · Exp_TSI_CCI（MT5 11216，下载 1481）：TSI_CCI（CCI15 动量的 TSI）H4 与 EMA10 信号线交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,319 笔，每笔净 +0.06%（t = 1.00） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1399 | MQL5 代码库 EA · Exp_VortexIndicator（MT5 1234，下载 1479）：VortexIndicator(14) VI+ 与 VI− 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 9,410 笔，每笔净 +0.05%（t = 0.69） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1400 | MQL5 代码库 EA · Exp_2MoHLC（MT5 1159，下载 1473）：2MoHLC（24/48 根 HL 中线云）Breakdown：收盘向上突破云开多、向下跌破开空，在云外平反向仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 4,338 笔，每笔净 +0.12%（t = 0.76） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1401 | MQL5 代码库 EA · Exp_DynamicRS_C（MT5 2334，下载 1470）：DynamicRS_C：阶梯支撑阻力线颜色离开 0 开多、离开 2 开空（同时平反向）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,880 笔，每笔净 +0.02%（t = 0.18） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1402 | MQL5 代码库 EA · Exp_OsHMA（MT5 1335，下载 1467）：OsHMA（HMA13−HMA26）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 14,552 笔，每笔净 +0.05%（t = 0.84） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1403 | MQL5 代码库 EA · Currencyprofits_01.1（MT5 17641，下载 1465）：SMA32>SMA86 时价格碰前 6 根最低开多、碰前 6 根最高平多，空对称；SL170 点；逐分钟模拟碰价（源码 iHighest/iLowest 是自写的返回价格，不是 bug）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 19,807 笔，每笔净 −0.13%（t = −5.09） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1404 | MQL5 代码库 EA · JS_SISTEM_2（MT5 19633，下载 1464）：EMA55>89>144 且差距 <28 点、OsMA>0、RVI44 主线>信号且信号 ≥0.04 → 平空开多（空对称），止损 35 止盈 40 点，按 M5 影线移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,408 笔，每笔净 +0.03%（t = 0.50） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1405 | MQL5 代码库 EA · Exp_BlauCMI（MT5 1933，下载 1456）：BlauCMI（收−开的三重 EMA 比值）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,725 笔，每笔净 +0.01%（t = 0.17） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1406 | MQL5 代码库 EA · Exp_AnchoredMomentum（MT5 1245，下载 1451）：AnchoredMomentum（100·(EMA8/SMA8−1)）上穿 0.025 买；开空条件照字面为当根和前一根都 ≤−0.025，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 12,744 笔，每笔净 +0.01%（t = 0.19） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1407 | MQL5 代码库 EA · Exp_FisherCGOscillator（MT5 2236，下载 1449）：FisherCGOscillator(10) H8：主线上穿触发线（上一根的值）开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,152 笔，每笔净 −0.19%（t = −1.70） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1408 | MQL5 代码库 EA · Momentum-M15（MT5 20545，下载 1447）：M15 新 K 线：开盘价动量(23) 偏离 100 且价格在 SMMA26(低) 同侧、动量单调 6 根时逆势开仓，动量单调 10 根或收盘穿 MA 平仓；跳空计时照写；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 25,818 笔，每笔净 −0.13%（t = −18.30） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1409 | MQL5 代码库 EA · Exp_X2MA（MT5 1062，下载 1441）：X2MA（SMA12 再 JJMA5）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 6,313 笔，每笔净 +0.14%（t = 1.14） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1410 | MQL5 代码库 EA · Exp_AML（MT5 1295，下载 1439）：ColorAML 颜色转升开多、转降开空（指标同已测 22346 的 B 部分，但 EA 不同），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,234 笔，每笔净 −0.06%（t = −0.46） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1411 | MQL5 代码库 EA · AOCCI（MT5 21345，下载 1436）：AO>0、CCI55≥0、价格在上一根典型价之上且上一根尚未全部满足时做多；卖出条件源码写成与买入相同 ⇒ 只做多；止损止盈 50 点 + 5/5 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 14,756 笔，每笔净 −0.09%（t = −2.45） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1412 | MQL5 代码库 EA · Exp_BlauCSI（MT5 1954，下载 1429）：BlauCSI（收−开 与 高−低 的三级 EMA 比值）拐头开仓（twist）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,748 笔，每笔净 −0.00%（t = −0.06） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1413 | MQL5 代码库 EA · Exp_2pbIdealXOSMA（MT5 1167，下载 1428）：2pbIdealXOSMA（IdealMA 快慢差再 JJMA9）斜率转折，H4；dS² 项按 4 位点换算保持外汇量纲；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,255 笔，每笔净 −0.07%（t = −0.55） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1414 | MQL5 代码库 EA · MAMy 智能系统（MT5 22578，下载 1428）：MAMy v3（LWMA3 收/开/加权价组合）开仓缓冲过零开仓、平仓缓冲过零平仓，新 K 线开盘读 shift 0；H1，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,967 笔，每笔净 −0.15%（t = −3.14） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1415 | MQL5 代码库 EA · Exp_Oracle（MT5 1179，下载 1427）：Oracle(55，CCI 与 RSI 差的组合，会重画)的 8 根平均信号线由降转升开多、由升转降开空（按决策时刻重算），反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,656 笔，每笔净 −0.02%（t = −0.38） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1416 | MQL5 代码库 EA · 抛光层（MT5 17484，下载 1425）：EMA9/45 + RSI 斜率定方向，Stoch/DeMarker/WPR 同一根同时穿越阈值开仓；H1，单仓，SL77/TP17 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 69 笔，每笔净 −0.13%（t = −0.23） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1417 | MQL5 代码库 EA · Exp_UltraFatl（MT5 1256，下载 1418）：UltraFatl（11 条 JJMA 平滑 FATL 的多空计数）颜色由空翻多开多、由多翻空开空，H4 单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,741 笔，每笔净 −0.06%（t = −0.43） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1418 | MQL5 代码库 EA · Exp_UltraWPR（MT5 1238，下载 1415）：UltraWPR（WPR13 的 11 条 JJMA 计数）Bulls/Bears 交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 7,191 笔，每笔净 +0.09%（t = 0.86） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1419 | MQL5 代码库 EA · Exp_CoeffofLine_true（MT5 1151，下载 1409）：CoeffofLine_true（中价与平移 3 根的 SMMA5 的 5 点回归比较）过零开仓，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 9,009 笔，每笔净 −0.13%（t = −2.59） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1420 | MQL5 代码库 EA · Exp_BlauErgodicMDI（MT5 1987，下载 1408）：BlauErgodicMDI 柱线拐头开仓（twist）；H4，SL100/TP200 点；与已测 21013（_Tm 版）不同：没有每日 23:59 平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,348 笔，每笔净 −0.00%（t = −0.01） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1421 | MQL5 代码库 EA · Exp_BW-wiseMan-1（MT5 2171，下载 1406）：BW-wiseMan-1（鳄鱼线外的反转 K 线）箭头反着用（retrogradely），开仓并平反向，无箭头按最近箭头平，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,374 笔，每笔净 +0.17%（t = 1.84） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1422 | MQL5 代码库 EA · RabbitM2（MT5 18663，下载 1398）：EMA40/80(H1) 定方向，M1 WPR50 穿 −20/−80 + CCI14(H1) 过滤入场；均线反转或破 100 根高低平仓；SL/TP50 点；按 M1 收盘判断；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 11,564 笔，每笔净 −0.00%（t = −0.05） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1423 | MQL5 代码库 EA · BSS 1_0（MT5 20591，下载 1398）：逆势均线排列：EMA125−EMA25 和 EMA25−EMA5 都 ≥5 点（空头排列）做多并平空，多头排列做空并平多；无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,584 笔，每笔净 −1.50%（t = −2.69） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1424 | MQL5 代码库 EA · Exp_DSSBressert（MT5 1255，下载 1395）：DSS Bressert 双重平滑随机：DSS 与 MIT 交叉开仓、反向状态平仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,091 笔，每笔净 −0.19%（t = −1.66） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1425 | MQL5 代码库 EA · Exp_BlauTStochI（MT5 2009，下载 1382）：BlauTStochI（三重 EMA 随机指标，EA 传 5/8/3）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 8,097 笔，每笔净 +0.07%（t = 0.70） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1426 | MQL5 代码库 EA · iCCI iMA（MT5 18776，下载 1375）：H1 新 K 线开盘：CCI14(典型价) 上穿/下穿其 EMA15 开仓，CCI 回落过 ±100 或反穿平仓；SL50/TP40 点；对冲每信号一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 91,493 笔，每笔净 −0.17%（t = −12.97） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1427 | MQL5 代码库 EA · Exp_ColorJJRSX（MT5 2220，下载 1351）：ColorJJRSX（JurX 版 RSX 再 JJMA）由降转升开多、由升转降开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 16,299 笔，每笔净 +0.05%（t = 0.91） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1428 | MQL5 代码库 EA · Exp_ColorStepXCCX（MT5 1312，下载 1350）：StepXCCX：JJMA 偏离的 T3 比值做阶梯快慢线，交叉开仓；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,308 笔，每笔净 −0.04%（t = −0.34） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1429 | MQL5 代码库 EA · VR---BUCH（MT5 21962，下载 1348）：SMA33(加权,右移3) 与 SMA90(右移1) 方向 + 收盘位置开仓，反向条件平仓，H1，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,819 笔，每笔净 +0.57%（t = 1.84） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1430 | MQL5 代码库 EA · Breadandbutter2（MT5 22003，下载 1330）：H1 新 K 线开盘：ADX14 下降且 AMA(9,2,30) 上升买并平空，ADX 上升且 AMA 下降卖并平多；SL/TP50 点；对冲每信号一笔；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 174,587 笔，每笔净 −0.14%（t = −4.87） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1431 | MQL5 代码库 EA · Exp_CronexDeMarker（MT5 2398，下载 1328）：CronexDeMarker：DeMarker25 的 SMA14 快线上穿其 SMA25 慢线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 3,183 笔，每笔净 −0.08%（t = −0.35） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1432 | MQL5 代码库 EA · Session Opening Range Breakout EA（MT5 76153，下载 1328）：服务器 08:00–08:30 开盘区间，10:30 前 H1 收盘突破 ±2 点顺势开仓，每天 1 笔；止损区间另一侧 ∓3 点、止盈 2 倍风险；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,698 笔，每笔净 −0.09%（t = −1.71） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1433 | MQL5 代码库 EA · Exp_CronexAC（MT5 2396，下载 1325）：CronexAC（AC 的 SMA14 / SMA25）H8 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 2,366 笔，每笔净 +0.26%（t = 0.90） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1434 | MQL5 代码库 EA · Exp_BlauErgodic（MT5 2056，下载 1324）：BlauErgodic（EMA20/5/3 三重平滑动量比）直方图拐头（twist），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 15,750 笔，每笔净 +0.00%（t = 0.11） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1435 | MQL5 代码库 EA · Starter_v6mod（MT5 19550，下载 1303）：Laguerre RSI <0.15、两条 EMA(中价)下行、CCI<0、EMA34 6 根跌幅 >3 点/根时做多（逆势，空对称），Laguerre >0.85 平多；止损 35 止盈 10 点；周五 18 点停开 20 点全平、当日亏损 3 次停手；同向加仓按单仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 333 笔，每笔净 −0.23%（t = −1.57） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1436 | MQL5 代码库 EA · Exp_CronexAO（MT5 2397，下载 1286）：CronexAO（AO 的 SMA14 / SMA25）H8 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,623 笔，每笔净 +0.36%（t = 0.93） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1437 | MQL5 代码库 EA · BeerGodEA（MT5 19512，下载 1271）：每根 H1 开盘后第 3 分钟：价格低于上一根 EMA60 和上一根收盘 → 平空做多，高于两者 → 平多做空；无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 19,387 笔，每笔净 −0.22%（t = −4.14） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1438 | MQL5 代码库 EA · FT_CCI（MT5 22033，下载 1261）：新 K 线 CCI14(shift 0) < −210 开多并平空、> 210 开空并平多，对冲账户每根都可加一单；H1，SL/TP 各 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,773 笔，每笔净 −0.27%（t = −2.85） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1439 | MQL5 代码库 EA · FarhadCrab1（MT5 20184，下载 1222）：上一根 K 线整根在 EMA15 上/下方开多/空，D1 收盘穿越 D1 EMA15 平仓；SL/TP 50 点+跟踪 10 点；D1 均线周期源码写错，按原意 EMA15；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 16,786 笔，每笔净 −0.10%（t = −2.85） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1440 | MQL5 代码库 EA · SessionReopenEA（MT5 77060，下载 1191）：纯时间规则：服务器 01:00 开多（跳过周一），持有 2 小时，SL = 2×前 480 根 H1 平均振幅；原为黄金 CME 重开；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 12,455 笔，每笔净 −0.14%（t = −7.02） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1441 | MQL5 代码库 EA · Exp_IBS_RSI_CCI_v4（MT5 17527，下载 1177）：IBS_RSI_CCI_v4（IBS/RSI/CCI 合成、±50 台阶跟随线与 25 根包络中线）主线上穿信号线开多、下穿开空，反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 5,997 笔，每笔净 +0.14%（t = 1.12） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1442 | MQL5 代码库 EA · OsMaSter v0（MT5 19407，下载 1135）：OsMA(9,26,5) 连续三根 V 形/倒 V 形开仓，空仓才开；SL 30/TP 50 点，H1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,050 笔，每笔净 −0.13%（t = −1.47） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1443 | MQL5 代码库 EA · JS-MA-Day（MT5 16952，下载 1111）：D1 SMA3(中价) 连两天下降且两天开盘都在 MA 下方时买（MA 上升且开在上方卖），H1 检查；SL50/TP300、移动止损 15/5 点，服务器 23 点全平；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 10,117 笔，每笔净 −0.17%（t = −3.13） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1444 | MQL5 代码库 EA · Sensitive（MT5 22087，下载 1085）：新 K 线开盘：MACD 主线在 0 下方上穿信号线且 /主线/ >0.3 点 → 平空开多（空对称），对冲账户每个信号各开一单，止损 35 止盈 75 点 + 5/5 移动止损；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 15,107 笔，每笔净 −0.21%（t = −7.40） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1445 | MQL5 代码库 EA · Gold  MT5 Fractal Breakout EA（MT5 78308，下载 1076）：H1 最近 5/5 分形高低点内侧 0.10% 挂突破止损单（每向最多 3 张、GTC），成交即撤其余；止损 2%、止盈 1%、保本/移动/救援止盈按百分比；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 57,039 笔，每笔净 −0.12%（t = −45.99） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1446 | MQL5 代码库 EA · Exp_CronexRSI（MT5 2384，下载 1050）：CronexRSI（RSI25 的 SMA14 / SMA25）H4 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,477 笔，每笔净 +0.01%（t = 0.04） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1447 | MQL5 代码库 EA · Exp_BlauSMStochastic（MT5 2014，下载 1043）：BlauSMStochastic（5 根随机动量三重 EMA）直方图拐头（twist），H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 10,792 笔，每笔净 +0.13%（t = 1.90） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1448 | MQL5 代码库 EA · Relative Moving Average EA（MT5 75473，下载 1043）：RMA 框架：106 根窗口里收盘价分位 f_w 在 0.1 以下/0.9 以上武装，分位跨档拐头进场；按收缩/扩张 regime、逆向移动 D_k、分位回归等规则平仓或反手，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,035 笔，每笔净 −0.12%（t = −1.24） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1449 | MQL5 代码库 EA · Exp_TSI_DeMarker（MT5 11256，下载 1016）：TSI(DeMarker25) 主线与信号线交叉（EA 默认 SMA、信号线 20）；H8，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,384 笔，每笔净 +0.33%（t = 1.51） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1450 | MQL5 代码库 EA · Exp_MaByMa（MT5 11345，下载 1003）：MaByMa（SMA7 与其 JJMA7）H12 交叉开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,389 笔，每笔净 +0.20%（t = 0.89） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1451 | MQL5 代码库 EA · Exp_i-SpectrAnalysis_RVI（MT5 16109，下载 935）：i-SpectrAnalysis_RVI：RVI14 主线/信号线各做 129 根 DCT 低通（每根重算），两线交叉，H4；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,392 笔，每笔净 −0.01%（t = −0.08） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1452 | MQL5 代码库 EA · Exp_ColorXPWMA_Digit_MMRec（MT5 21723，下载 901）：ColorXPWMA_Digit(PWMA14 + SMA5，按 10 点取整) 颜色转升开多、转降开空，反向颜色平仓，多空按 magic 分两本账；与已测 21794 同指标但 EA 是单周期 H1、iPeriod=14、止损止盈 100/200，不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,233 笔，每笔净 +0.01%（t = 0.11） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1453 | MQL5 代码库 EA · Exp_TSI_WPR（MT5 11246，下载 884）：TSI(WPR25) 主线与信号线交叉（EMA、信号线 20）；H4，SL100/TP200 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,565 笔，每笔净 +0.05%（t = 0.74） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1454 | MQL5 代码库 EA · Exp_BlauHLM（MT5 2423，下载 883）：BlauHLM（高低点动量三重 EMA）H4 拐头开仓、反向平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 13,205 笔，每笔净 +0.01%（t = 0.15） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1455 | MQL5 代码库 EA · London Breakout EA：简单且透明/London Breakout 自动交易程序：简单且透明（MT5 78293，下载 874）：伦敦突破：服务器 0–7 点区间，7–11 点 H1 收盘破区间 ±1 点开仓，SL 区间对侧（超 3×ATR 当天放弃），TP 1.5R，20 点平仓，每天一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,547 笔，每笔净 −0.05%（t = −0.61） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1456 | MQL5 代码库 EA · RegimeRouter — 基于每种策略胜率记录的趋势/区间分类器（MT5 77535，下载 834）：ADX14/Hurst(256)/一阶自相关(120) 三票：≥2 票趋势 → EMA12/34 同向且收盘突破前 20 根高低开仓（1.5/3 ATR，趋势单每根开盘 2 ATR 移动止损）；≥2 票区间 → 20 根 z 分数 ≤−2 买、≥2 卖（1.5/1.2 ATR）；每日 10 单、日亏 3% 停；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 7,421 笔，每笔净 −0.16%（t = −4.24） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1457 | MQL5 代码库 EA · MACrossoverEA（MT5 77414，下载 743）：SMA5/SMA21 交叉，源码数组方向写反照字面（下穿买、上穿卖）；H1，单仓，SL30/TP60 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,466 笔，每笔净 −0.28%（t = −2.61） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1458 | MQL5 代码库 EA · WaveMaster Pro EA（MT5 77918，下载 627）：SAR(0.02,0.2) 收盘在上持多、在下持空，服务器 2–22 点内翻转平仓反手，H1，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,694 笔，每笔净 −0.07%（t = −2.38） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1459 | MQL5 代码库 EA · Session Range Desk MT5（MT5 76927，下载 569）：01:15 取前 8 根 H1 高低为区间，宽度在 D1 ATR 的 0.1–0.4 倍才有效；H1 收盘突破开仓，SL 区间对侧，TP 2R、1R 保本，23 点平仓，每天一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,550 笔，每笔净 −0.14%（t = −2.57） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1460 | MQL5 代码库 EA · 纽约开盘K线基础（MT5 78392，下载 451）：服务器 16:30 那根 M5 K 线实体大于上下影线之和时按其方向开仓，止损 30 / 止盈 120 价格单位（价格 <5000 时按 价格/20000 缩放），19:00 强平，每天一笔；成交量过滤按关闭测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,642 笔，每笔净 −0.13%（t = −23.66） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -1435,8 +1435,8 @@
 复现：
 
 ```bash
-git clone repos/gp_eth_failureprove/
-cd gp_eth_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/gp_eth_failureprove
 py main.py tests          # 27/27
 py verify/01_gp_holdout.py
 ```
@@ -1452,8 +1452,8 @@ py verify/01_gp_holdout.py
 同一份信号在 1 天上是 +2331%（买入持有 +1858%），样本外 +283% vs 买入持有 −32.9%，216 组参数样本外全正——但那段样本外是 ETH 单边下跌，趋势策略顺风，单品种单区间，只能算「值得再验」，不能算 edge。
 
 ```bash
-git clone repos/eth_1h_failureprove/
-cd eth_1h_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/eth_1h_failureprove
 py verify/01_reproduce.py        # 8/8：−85.5% / −90.5% / 612 笔
 py verify/02_grid_and_costs.py   # 1h 参数面 0/64、成本阶梯
 ```
@@ -1467,8 +1467,8 @@ py verify/02_grid_and_costs.py   # 1h 参数面 0/64、成本阶梯
 - 2026-11-21 暴跌时连续三个小时接刀、连续止损，纸面账户一周 **−12.9%**。
 
 ```bash
-git clone repos/h1_dip_stop_failureprove/
-cd h1_dip_stop_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_dip_stop_failureprove
 py verify.py
 ```
 
@@ -1480,8 +1480,8 @@ py verify.py
 - 六个币四个亏。BNB 样本外 +30%，但同一套规则在其他五个币都亏——对品种和参数敏感，判为过拟合。
 
 ```bash
-git clone repos/h1_dip_nostop_failureprove/
-cd h1_dip_nostop_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_dip_nostop_failureprove
 py verify.py
 ```
 
@@ -1494,8 +1494,8 @@ py verify.py
 - 回看窗口 6 到 336 小时**全部为负**，不是参数没调好。
 
 ```bash
-git clone repos/h1_reversal_failureprove/
-cd h1_reversal_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_reversal_failureprove
 py verify.py
 ```
 
@@ -1509,8 +1509,8 @@ py verify.py
 - 不算"亏损失败"，算"性价比失败"：在系统里占一个位置，却几乎不产生收益。
 
 ```bash
-git clone repos/d1_meanrev_failureprove/
-cd d1_meanrev_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_meanrev_failureprove
 py verify.py
 ```
 
@@ -1524,8 +1524,8 @@ py verify.py
 - 剩下的线索：窗口拉长到 7～14 天明显更好（但那已是日线突破）；做空只在日线下跌趋势里做，空单从全亏变成接近不亏——这一条是事后挑出来的，需要新数据再确认。
 
 ```bash
-git clone repos/h1_breakout_failureprove/
-cd h1_breakout_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_breakout_failureprove
 py verify.py
 ```
 
@@ -1539,8 +1539,8 @@ py verify.py
 - 回看越短越差（24 小时 BTC −65%、ETH −84%）。336 小时样本外很好，但是孤立尖峰：312 小时做空版六币全亏，属于幸运参数。360～720 小时较稳，但那已经等于日线动量。
 
 ```bash
-git clone repos/h1_momentum_failureprove/
-cd h1_momentum_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_momentum_failureprove
 py verify.py
 ```
 
@@ -1555,8 +1555,8 @@ py verify.py
 - 教训：给现成策略加指标，要和"不加"的版本逐笔对照，而不是只看加了以后赚不赚钱。
 
 ```bash
-git clone repos/d1_flow_filter_failureprove/
-cd d1_flow_filter_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_flow_filter_failureprove
 py verify.py
 ```
 
@@ -1570,8 +1570,8 @@ py verify.py
 - 回测没算强平、基差和交易所风险，真实结果只会更差。可以当"市场狂热度"指标用：资金费年化重新上到 10% 以上时才值得开。
 
 ```bash
-git clone repos/d1_funding_carry_failureprove/
-cd d1_funding_carry_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_funding_carry_failureprove
 py verify.py
 ```
 
@@ -1585,8 +1585,8 @@ py verify.py
 - 教训和 09 一样：给突破加一个"听起来有道理"的过滤条件，要和不加的版本对照，并且把这个条件从严到松扫一遍。
 
 ```bash
-git clone repos/d1_squeeze_failureprove/
-cd d1_squeeze_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_squeeze_failureprove
 py verify.py
 ```
 
@@ -1599,8 +1599,8 @@ py verify.py
 - 改进探测：均线 20–150 日差别不大（50 日两段都最好）；打开做空回撤更深（−63%）；加 200 日方向过滤几乎没变化；改成 2 倍 ATR 止损 + 每笔 1% 风险，回撤降到 −11% 但收益也几乎没了。**方向是按波动率定仓位、多条均线投票**，介于满仓和 1% 风险之间。
 
 ```bash
-git clone repos/d1_ma_baseline_failureprove/
-cd d1_ma_baseline_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_ma_baseline_failureprove
 py verify.py
 ```
 
@@ -1615,8 +1615,8 @@ Vegas 隧道 EMA144/169 + EMA12 过滤 + 主区 EMA576/676 + MACD + 斐波那契
 - 剩下的线索：S1 日线 EMA20/60 作为「该不该空仓」的风控开关确实有效（回撤 −9.3% vs 旧主区 −22.7%、买入持有 −38.1%），可以拆出来单独当风控条件用，但不能当收益引擎。
 
 ```bash
-git clone repos/vegas_channel_failureprove/
-cd vegas_channel_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/vegas_channel_failureprove
 py verify.py
 ```
 
@@ -1639,8 +1639,8 @@ py verify.py
 - 剩下的线索：一周动量在零成本下是有的（t = 2.48），方向和文献一致。要让它在扣成本后接近显著，单边成本大约要压到这里假设的一半以下；能不能做到没有验证。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py X1
 ```
 
@@ -1653,8 +1653,8 @@ py verify.py X1
 - **变体里没有一个 t 到 2。** 从 0.50 到 1.58。2021、2022、2024、2026 四年为负（−13.4%、−5.2%、−3.0%、−22.0%）。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py X2
 ```
 
@@ -1669,8 +1669,8 @@ py verify.py X2
 - 剩下的线索：在 90 天这个周期上，大币更像反转而不是延续（验证段 t = −2.19）。但这是事后看到的方向，反过来用需要新数据确认，不能当成结论。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py X3
 ```
 
@@ -1685,8 +1685,8 @@ py verify.py X3
 - 剩下的线索：资金费率的信息集中在最近几天，30 天的平均把它抹平了。同一研究里更短回看期的版本没有被判为失败，仍在纸面观察，不属于本档案。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py X5
 ```
 
@@ -1701,8 +1701,8 @@ py verify.py X5
 - 和第 05 条对照：小时级的反转在零成本下是正的；到了日线、换成大币的横截面，连零成本都不成立。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py X8
 ```
 
@@ -1717,8 +1717,8 @@ py verify.py X8
 - 剩下的线索：作为风控是有用的，最大回撤 −38.6%，而等权持有同一批币是 −96.3%。但同样的事，只对 BTC 一个币做均线择时（第 12 条）就能做到，分散到 30 个币没有多出东西。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py T1
 ```
 
@@ -1732,8 +1732,8 @@ py verify.py T1
 - 剩下的线索：2020 到 2023 年是赚钱的（训练段夏普 1.02）。只用 30 天回看的变体 t = 2.52，但这是事后挑出来的。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py T2
 ```
 
@@ -1747,8 +1747,8 @@ BTC 现货仓位 = min(1, 40% ÷ 过去 30 天的年化波动率)，每周日收
 - 剩下的线索：可以当成降低回撤的旋钮，不能当成收益来源。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py T3
 ```
 
@@ -1763,8 +1763,8 @@ py verify.py T3
 - 剩下的线索：慢的趋势（半年、一年）在零成本下是一个真实但很弱的溢价，而且危机年份为正（2008 年 +7.2%、2020 年 +3.7%、2022 年 +2.6%）。对交易成本只有这里十分之一的机构，它仍然成立；对按零售成本交易的个人，不成立。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py download_data.py --yahoo   # ETF 日线不随仓库分发，先下载一次
 py verify.py T5
 ```
@@ -1780,8 +1780,8 @@ py verify.py T5
 - 剩下的线索：和第 10 条一样，可以当成“市场热度”的指标，资金费重新回到高位时才值得看。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py C1
 ```
 
@@ -1795,8 +1795,8 @@ py verify.py C1
 - 剩下的线索：山寨币相对 BTC 的弱势在 2022 年以后确实存在（2022 到 2025 年每年为正），但一次山寨季就能亏掉几年的积累，而且统计上不显著。
 
 ```bash
-git clone repos/factor_study_failureprove/
-cd factor_study_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study_failureprove
 py verify.py S1
 ```
 
@@ -1819,8 +1819,8 @@ py verify.py S1
 - 剩下的线索：新币会跌这件事是真的：上线第 7 天买入、持有到第 90 天，76% 的币是亏的，中位数 −39.0%。能用的结论是“别在上线头几个月买新币”，而不是“做空它”。负的资金费说明做空这个方向已经很拥挤。
 
 ```bash
-git clone repos/factor_study2_failureprove/
-cd factor_study2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study2_failureprove
 py verify.py N1
 ```
 
@@ -1835,8 +1835,8 @@ py verify.py N1
 - 剩下的线索：和第 25 条一样：上线第 91 天买入、持有到第 365 天，74% 下跌，中位数 −51.2%。结论同样是不要买，而不是做空。
 
 ```bash
-git clone repos/factor_study2_failureprove/
-cd factor_study2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study2_failureprove
 py verify.py N2
 ```
 
@@ -1850,8 +1850,8 @@ py verify.py N2
 - **全区间不显著。** t = 0.62，零成本也只有 1.04。
 
 ```bash
-git clone repos/factor_study2_failureprove/
-cd factor_study2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study2_failureprove
 py verify.py P1
 ```
 
@@ -1864,8 +1864,8 @@ py verify.py P1
 - **可用的数据很短。** 归档里这个字段 2022 年几乎是空的，321 周里实际有仓位的只有 216 周，主要在 2023 年以后，训练段只有一年左右。
 
 ```bash
-git clone repos/factor_study2_failureprove/
-cd factor_study2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study2_failureprove
 py verify.py P2
 ```
 
@@ -1880,8 +1880,8 @@ py verify.py P2
 - 剩下的线索：持仓量增长快的币之后表现更好，方向和商品期货上的文献（Hong、Yogo）一致。但扣成本后不显著，验证段接近零，而且这是事后看到的方向，不能当成结论。
 
 ```bash
-git clone repos/factor_study2_failureprove/
-cd factor_study2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/factor_study2_failureprove
 py verify.py P3
 ```
 
@@ -1896,8 +1896,8 @@ py verify.py P3
 - 剩下的线索：趋势类规则（均线、MACD、布林带突破、SuperTrend、一目均衡表等）超额为正的占 89% 到 100%，方向一致，但没有一条单独显著。它们实在的作用是降回撤：一直持有这 30 个币，夏普 0.43、最大回撤 −94.9%；467 条里夏普超过持有的占 58%，夏普最高的一条（距 50 日低点涨 5% 买 距高点跌 5% 卖）夏普 1.18、最大回撤 −21.1%。可以当风控，不能当成稳定的超额来源。
 
 ```bash
-git clone repos/d1_indicator_zoo_failureprove/
-cd d1_indicator_zoo_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_indicator_zoo_failureprove
 py verify.py
 ```
 
@@ -1919,8 +1919,8 @@ py verify.py
 - 剩下的线索：卖方的优势如果存在，也薄到被买卖价差吃掉：用全部成交的均价（接近中间价）再打 97 折是 −6.4%，按买一价是 +1.9%，差别就在这几个点的成交价上。对做市商（挂单、赚价差）和对散户（吃单、付价差）来说，这是两个不同的策略。
 
 ```bash
-git clone repos/w1_short_straddle_failureprove/
-cd w1_short_straddle_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/w1_short_straddle_failureprove
 py verify.py V1
 ```
 
@@ -1934,8 +1934,8 @@ py verify.py V1
 - **成交稀疏。** 382 周里只有 332 周找得到两条腿都有主动卖出成交的行权价，每周用到的成交笔数中位数只有 18 笔。
 
 ```bash
-git clone repos/w1_short_straddle_failureprove/
-cd w1_short_straddle_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/w1_short_straddle_failureprove
 py verify.py V2
 ```
 
@@ -1950,8 +1950,8 @@ py verify.py V2
 - 剩下的线索：每天对冲的 BTC 版本是四个里唯一为正的（年化 +6.8%，下午进场的变体 t = 2.21），但没有过任何一条门槛，而且下午进场是事后看到的。要判断它需要更细的数据（挂单价、盘口深度），日线级别的回测判断不了。
 
 ```bash
-git clone repos/w1_short_straddle_failureprove/
-cd w1_short_straddle_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/w1_short_straddle_failureprove
 py verify.py V3
 ```
 
@@ -1964,8 +1964,8 @@ py verify.py V3
 - **压力测试和多数变体为负。** 权利金打 95 折 −21.4%，费用翻倍 −13.4%；全部成交均价打 97 折 −13.0%，宽跨式 −10.5%。
 
 ```bash
-git clone repos/w1_short_straddle_failureprove/
-cd w1_short_straddle_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/w1_short_straddle_failureprove
 py verify.py V4
 ```
 
@@ -1986,8 +1986,8 @@ py verify.py V4
 - **拆开看。** 做空的一侧（涨得多的那个币）每年在价格上亏 6.0%，做多的一侧赚 +5.3%，合起来接近零，再扣成本每年 1.7%。
 
 ```bash
-git clone repos/pairs_trading_failureprove/
-cd pairs_trading_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/pairs_trading_failureprove
 py verify.py S1
 ```
 
@@ -2002,8 +2002,8 @@ py verify.py S1
 - 剩下的线索：在成交额最高的这批币里，价差拉开之后更常见的是继续拉开，而不是收回来。这和合集第 14 条（一周动量在零成本下为正）、第 18 条（一日反转零成本也亏）是同一件事的不同侧面。反过来做扣成本后 t = 2.44，没到门槛，而且是事后看到的方向，需要新数据确认，不能当成结论。
 
 ```bash
-git clone repos/pairs_trading_failureprove/
-cd pairs_trading_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/pairs_trading_failureprove
 py verify.py S2
 ```
 
@@ -2017,8 +2017,8 @@ ETH/BTC 的比值相对过去 90 天偏离超过 2 倍标准差，就赌它回�
 - **次数太少。** 六年多只开仓 36 次，就算有效果，统计上也说明不了。
 
 ```bash
-git clone repos/pairs_trading_failureprove/
-cd pairs_trading_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/pairs_trading_failureprove
 py verify.py S3
 ```
 
@@ -2040,8 +2040,8 @@ CME 的比特币期货周五收盘、周日开盘，中间价格跳开的那一�
 - **变体。** 门槛 0.5%、门槛 2%、最多拿 48 小时、加止损，依次是 −23.2%、−18.5%、−17.8%、−23.3%；换成 ETH 是 +11.6%（t = 0.60），不显著，也和 BTC 的结果相反。
 
 ```bash
-git clone repos/h1_calendar_failureprove/
-cd h1_calendar_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_calendar_failureprove
 py verify.py G1
 ```
 
@@ -2055,8 +2055,8 @@ py verify.py G1
 - **统计上不显著。** 全区间年化 +4.8%，t = 1.41，对 BTC 回归后的超额 t = 1.13；4 个变体依次是 +4.1%、+5.2%、+4.4%、+0.3%。
 
 ```bash
-git clone repos/h1_calendar_failureprove/
-cd h1_calendar_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_calendar_failureprove
 py verify.py F1
 ```
 
@@ -2071,8 +2071,8 @@ py verify.py F1
 - 剩下的线索：UTC 21 点到 23 点这两个小时，BTC 平均是涨的：不扣成本 t = 4.35，训练段和验证段各自都接近 3，ETH 上也成立，窗口是原文事先给定的，不是这里挑出来的。它不够付吃单的手续费，不能当成一个策略。能想到的用处是“反正要成交的时候挑时间”：同一笔买入放在 21 点比放在 23 点平均便宜约 0.07%。这个用法没有单独检验过。
 
 ```bash
-git clone repos/h1_calendar_failureprove/
-cd h1_calendar_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_calendar_failureprove
 py verify.py T1
 ```
 
@@ -2096,8 +2096,8 @@ py verify.py T1
 - 剩下的线索：还在解锁期的币整体跑输老币，这在真实日期和随机日期的结果里都看得到（t 在 1 上下），但没有到显著的程度，也和解锁的日子无关。“解锁前会跌”作为描述大体成立（63% 下跌），作为交易依据不成立。
 
 ```bash
-git clone repos/token_events_failureprove/
-cd token_events_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/token_events_failureprove
 py verify.py U1      # 没有 DefiLlama 数据时只显示归档数字
 ```
 
@@ -2113,8 +2113,8 @@ py verify.py U1      # 没有 DefiLlama 数据时只显示归档数字
 - 剩下的线索：和第 41 条相同：跑输是这批币的常态，不是解锁那一天带来的。
 
 ```bash
-git clone repos/token_events_failureprove/
-cd token_events_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/token_events_failureprove
 py verify.py U2      # 没有 DefiLlama 数据时只显示归档数字
 ```
 
@@ -2129,8 +2129,8 @@ py verify.py U2      # 没有 DefiLlama 数据时只显示归档数字
 - 剩下的线索：方向和流传的说法一致（临近大额解锁的币跑输筹码已经放完的币），多空年化 +9.3%，但 t 只有 1.20，而且主要来自多头那一组。需要更长的样本才能下结论。
 
 ```bash
-git clone repos/token_events_failureprove/
-cd token_events_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/token_events_failureprove
 py verify.py U3      # 没有 DefiLlama 数据时只显示归档数字
 ```
 
@@ -2145,8 +2145,8 @@ py verify.py U3      # 没有 DefiLlama 数据时只显示归档数字
 - 剩下的线索：能用的结论是反过来的：别在下架公告之后去做空流动性差的币。多数时候小赚，偶尔一次被逼空亏掉很多，和合集第 25 条（做空新上线的币）是同一种死法。
 
 ```bash
-git clone repos/token_events_failureprove/
-cd token_events_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/token_events_failureprove
 py verify.py D1
 ```
 
@@ -2160,8 +2160,8 @@ py verify.py D1
 - **变体。** 拿 14 天、拿 60 天、成交额门槛 200 万美元、只用 BTC 对冲，依次是 +2.8%、+7.2%、−2.8%、+5.4%；门槛放宽后有 73 个事件，最差的一周亏 25.5%。
 
 ```bash
-git clone repos/token_events_failureprove/
-cd token_events_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/token_events_failureprove
 py verify.py M1
 ```
 
@@ -2183,8 +2183,8 @@ py verify.py M1
 - 剩下的线索：在成交额最高的这批币里，流动性越好的币表现越好，持有冷门币没有得到补偿，和原文在股票上的方向相反。反过来做（多流动性好的、空流动性差的）是事后的方向，t 的绝对值也只有 1.84，不能当成结论。
 
 ```bash
-git clone repos/volume_liquidity_failureprove/
-cd volume_liquidity_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/volume_liquidity_failureprove
 py verify.py L1
 ```
 
@@ -2198,8 +2198,8 @@ py verify.py L1
 - **分年不稳定。** 2021、2022、2026 年为负，其中 2022 年 −24.4%、2026 年 −22.4%。
 
 ```bash
-git clone repos/volume_liquidity_failureprove/
-cd volume_liquidity_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/volume_liquidity_failureprove
 py verify.py L2
 ```
 
@@ -2214,8 +2214,8 @@ py verify.py L2
 - 剩下的线索：不加成交量条件的 7 天动量，不扣成本 t = 2.51，扣成本后 1.91，和合集第 14 条的结果一致：一周动量是有的，但不够显著，也经不起成本。成交量条件没有帮上忙。动量在缩量的那一半里更强一些（t = 1.70），这是事后看到的，需要新数据确认。
 
 ```bash
-git clone repos/volume_liquidity_failureprove/
-cd volume_liquidity_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/volume_liquidity_failureprove
 py verify.py L3
 ```
 
@@ -2240,8 +2240,8 @@ py verify.py L3
 - 剩下的线索：择时超额一直是正的，顶部线从 3.0 到 4.2 都是（+19% 到 +36%），训练段和验证段也都为正。原文的 3.7 事后重算 t = 3.14、平移检验 p = 0.0002，但那是看了结果之后才用的线，样本只有 3 次离场，而且 2024–2025 这一轮 MVRV 最高只到 2.78，按哪条线都没有信号。要把它当成候选，需要一条不依赖固定数值的规则，另外登记，等新的周期来验证。
 
 ```bash
-git clone repos/onchain_timing_failureprove/
-cd onchain_timing_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/onchain_timing_failureprove
 py verify.py O1
 ```
 
@@ -2256,8 +2256,8 @@ py verify.py O1
 - **换手多。** 进出 297 次；成本翻倍后择时超额剩 +3.6%。
 
 ```bash
-git clone repos/onchain_timing_failureprove/
-cd onchain_timing_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/onchain_timing_failureprove
 py verify.py O2
 ```
 
@@ -2272,8 +2272,8 @@ py verify.py O2
 - **钱比一直持有少，回撤一样大。** 规则把 1 变成 8,993，一直持有是 16,253；最大回撤 −84.5% 对 −84.5%。
 
 ```bash
-git clone repos/onchain_timing_failureprove/
-cd onchain_timing_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/onchain_timing_failureprove
 py verify.py O3
 ```
 
@@ -2288,8 +2288,8 @@ py verify.py O3
 - 剩下的线索：“收复并且价格确认”之后 90 天的涨幅比平时高（中位数 +22% 对 +10%），这是事后看到的描述，能算的只有 24 次。要当成候选，需要另外登记成一条完整的规则（买入后持有多久、什么时候卖）。
 
 ```bash
-git clone repos/onchain_timing_failureprove/
-cd onchain_timing_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/onchain_timing_failureprove
 py verify.py O4
 ```
 
@@ -2304,8 +2304,8 @@ py verify.py O4
 - **变体。** 顶部线 3、顶部线 5、底部线 0.6、底部线 0.4，依次是 +16.3%、+23.1%、+16.1%、+26.6%，t 最高 2.42。
 
 ```bash
-git clone repos/onchain_timing_failureprove/
-cd onchain_timing_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/onchain_timing_failureprove
 py verify.py O5
 ```
 
@@ -2330,8 +2330,8 @@ py verify.py O5
 - **顺着 4 小时方向做没有帮助。** 去掉 4 小时方向的变体每笔 −0.282R，比主规则（−0.315R）亏得少；对照只从 4 小时方向相同的时刻里抽，按规则进场仍然差 0.043R（t = −2.81）。
 
 ```bash
-git clone repos/h1_price_action_failureprove/
-cd h1_price_action_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_price_action_failureprove
 py verify.py P1
 ```
 
@@ -2347,8 +2347,8 @@ py verify.py P1
 - **顺着 4 小时方向做没有帮助。** 去掉 4 小时方向的变体每笔 −0.152R，比主规则（−0.174R）亏得少；对照只从 4 小时方向相同的时刻里抽，按规则进场仍然差 0.048R（t = −3.31）。
 
 ```bash
-git clone repos/h1_price_action_failureprove/
-cd h1_price_action_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_price_action_failureprove
 py verify.py P2
 ```
 
@@ -2363,8 +2363,8 @@ py verify.py P2
 - **4 小时方向拖了后腿。** 对照只从 4 小时方向相同的时刻里抽，超出变成 +0.033R（t = 1.99，没到门槛）：顺着 4 小时方向随手进场（每笔毛 R −0.020）本身就比不看方向随手进场（+0.009）差，FVG 只是把这一点差距补了回来。去掉 4 小时方向的变体也比主规则亏得少（−0.054R 对 −0.068R）。
 
 ```bash
-git clone repos/h1_price_action_failureprove/
-cd h1_price_action_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_price_action_failureprove
 py verify.py P3
 ```
 
@@ -2380,8 +2380,8 @@ py verify.py P3
 - **顺着 4 小时方向做没有帮助。** 去掉 4 小时方向的变体每笔 −0.140R，比主规则（−0.162R）亏得少；对照只从 4 小时方向相同的时刻里抽，按规则进场仍然差 0.024R（t = −1.58）。
 
 ```bash
-git clone repos/h1_price_action_failureprove/
-cd h1_price_action_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_price_action_failureprove
 py verify.py P4
 ```
 
@@ -2396,8 +2396,8 @@ py verify.py P4
 - **多空都亏，加上 4 小时方向更差。** 做多 5,702 笔，每笔 −0.256R；做空 4,579 笔，每笔 −0.169R。只做 4 小时方向那一边：每笔 −0.248R，比主规则（−0.217R）还差。
 
 ```bash
-git clone repos/h1_price_action_failureprove/
-cd h1_price_action_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_price_action_failureprove
 py verify.py P5
 ```
 
@@ -2412,8 +2412,8 @@ py verify.py P5
 - **多空都亏，加上 4 小时方向更差。** 做多 3,274 笔，每笔 −0.124R；做空 3,913 笔，每笔 −0.080R。只做 4 小时方向那一边：每笔 −0.108R，比主规则（−0.100R）还差。
 
 ```bash
-git clone repos/h1_price_action_failureprove/
-cd h1_price_action_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_price_action_failureprove
 py verify.py P6
 ```
 
@@ -2437,8 +2437,8 @@ py verify.py P6
 - **乐观的算法会把随手挂的单也算成赚钱。** 如果限价单成交的那一根 K 线里也算止盈，这一条扣成本后每笔变成 +0.060R（t = 3.25）；但随手挂的单在同样的算法下每笔毛 R 是 +0.213，比按规则挂单（+0.180）还高。成交的那一根里，有 3.8% 一开盘就已经越过止盈价：价格先经过止盈、再回落到挂单价成交，乐观的算法照样把它算成止盈。
 
 ```bash
-git clone repos/h1_levels_divergence_failureprove/
-cd h1_levels_divergence_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_levels_divergence_failureprove
 py verify.py F1
 ```
 
@@ -2452,8 +2452,8 @@ py verify.py F1
 - **邻近变体、压力测试全是负的。** 只用一位有效数字的整数 −0.100R，挂在关口上 −0.113R，挂在关口外 0.3 个 ATR −0.087R，止损 1.5 个 ATR −0.079R；成本翻倍 −0.193R，晚一根 K 线 −0.109R。手续费、滑点都记 0（资金费照算）也是亏的：每笔 −0.029R（t = −4.74）。
 
 ```bash
-git clone repos/h1_levels_divergence_failureprove/
-cd h1_levels_divergence_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_levels_divergence_failureprove
 py verify.py F2
 ```
 
@@ -2469,8 +2469,8 @@ py verify.py F2
 - **顺着 4 小时方向做更差。** 只做 4 小时方向那一边：每笔 −0.161R，比主规则（−0.127R）亏得更多。
 
 ```bash
-git clone repos/h1_levels_divergence_failureprove/
-cd h1_levels_divergence_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_levels_divergence_failureprove
 py verify.py F3
 ```
 
@@ -2485,8 +2485,8 @@ py verify.py F3
 - **顺着 4 小时方向做更差。** 只做 4 小时方向那一边：每笔 −0.088R，比主规则（−0.078R）亏得更多。
 
 ```bash
-git clone repos/h1_levels_divergence_failureprove/
-cd h1_levels_divergence_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_levels_divergence_failureprove
 py verify.py F4
 ```
 
@@ -2502,8 +2502,8 @@ py verify.py F4
 - **这一点信息付不起成本。** 每笔成本 0.132R，是超出随手进场那部分的 4 倍。
 
 ```bash
-git clone repos/h1_levels_divergence_failureprove/
-cd h1_levels_divergence_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_levels_divergence_failureprove
 py verify.py F5
 ```
 
@@ -2519,8 +2519,8 @@ py verify.py F5
 - **这一点信息付不起成本。** 每笔成本 0.143R，是超出随手进场那部分的 5 倍。
 
 ```bash
-git clone repos/h1_levels_divergence_failureprove/
-cd h1_levels_divergence_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_levels_divergence_failureprove
 py verify.py F6
 ```
 
@@ -2544,8 +2544,8 @@ py verify.py F6
 - **邻近变体、压力测试全是负的。** 两个低点相差不超过 0.25 个 ATR −0.053R，形态高度至少 1 个 ATR −0.095R，止盈按形态高度 −0.083R，摆动点左右各 5 根 −0.071R；成本翻倍 −0.176R，晚一根 K 线 −0.138R。手续费、滑点都记 0（资金费照算）也是亏的：每笔 −0.018R（t = −0.65）。
 
 ```bash
-git clone repos/h1_patterns_chan_failureprove/
-cd h1_patterns_chan_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_patterns_chan_failureprove
 py verify.py G1
 ```
 
@@ -2560,8 +2560,8 @@ py verify.py G1
 - **邻近变体、压力测试全是负的。** 两肩相差不超过 0.5 个 ATR −0.071R，水平颈线 −0.087R，止损在头的外面 −0.007R，摆动点左右各 5 根 −0.234R；成本翻倍 −0.160R，晚一根 K 线 −0.063R。手续费、滑点都记 0（资金费照算），每笔 +0.045R（t = 0.94），也不显著。
 
 ```bash
-git clone repos/h1_patterns_chan_failureprove/
-cd h1_patterns_chan_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_patterns_chan_failureprove
 py verify.py G2
 ```
 
@@ -2576,8 +2576,8 @@ py verify.py G2
 - **邻近变体、压力测试全是负的。** 四个点在最近 240 根以内 −0.081R，止损在另一条边线外面 −0.084R，起点宽度至少 3 个 ATR −0.073R，摆动点左右各 5 根 −0.064R；成本翻倍 −0.185R，晚一根 K 线 −0.106R。手续费、滑点都记 0（资金费照算），每笔 +0.023R（t = 1.07），也不显著。
 
 ```bash
-git clone repos/h1_patterns_chan_failureprove/
-cd h1_patterns_chan_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_patterns_chan_failureprove
 py verify.py G3
 ```
 
@@ -2593,8 +2593,8 @@ py verify.py G3
 - **止损紧，成本吃掉一大块。** 止损放在笔的端点外面 0.1 个 ATR，中位数只有价格的 1.54%（1.31 个 ATR），一进一出的手续费和滑点就是每笔 0.151R；不扣成本时，它和随手进场一样接近 0。
 
 ```bash
-git clone repos/h1_patterns_chan_failureprove/
-cd h1_patterns_chan_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_patterns_chan_failureprove
 py verify.py C1
 ```
 
@@ -2610,8 +2610,8 @@ py verify.py C1
 - **止损紧，成本吃掉一大块。** 止损放在笔的端点外面 0.1 个 ATR，中位数只有价格的 1.11%（0.99 个 ATR），一进一出的手续费和滑点就是每笔 0.203R；不扣成本时，它和随手进场一样接近 0。
 
 ```bash
-git clone repos/h1_patterns_chan_failureprove/
-cd h1_patterns_chan_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_patterns_chan_failureprove
 py verify.py C2
 ```
 
@@ -2627,8 +2627,8 @@ py verify.py C2
 - **止损紧，成本吃掉一大块。** 止损放在笔的端点外面 0.1 个 ATR，中位数只有价格的 1.15%（0.95 个 ATR），一进一出的手续费和滑点就是每笔 0.193R；不扣成本时，它和随手进场一样接近 0。
 
 ```bash
-git clone repos/h1_patterns_chan_failureprove/
-cd h1_patterns_chan_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_patterns_chan_failureprove
 py verify.py C3
 ```
 
@@ -2653,8 +2653,8 @@ py verify.py C3
 - **这里没有算爆仓。** 15 个网格一个季度亏掉超过本金（最多 −614%，BNB 2021Q1 涨了 709%）。如果亏到本金就爆仓，平均每个季度 −10.7%，仍然是大亏。
 
 ```bash
-git clone repos/h1_position_mgmt_failureprove/
-cd h1_position_mgmt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_position_mgmt_failureprove
 py verify.py E1
 ```
 
@@ -2669,8 +2669,8 @@ py verify.py E1
 - **邻近变体、压力测试都没有过门槛。** 每跌 3% 补一次 +19.3%（t 2.04），补仓金额每次 1.5 倍 +14.5%（t 0.90），止盈 1% +12.9%（t 1.15），加满后再跌 5% 止损 −7.7%（t −0.92）；成本翻倍 +12.0%（t 0.87），补仓改成下一根开盘市价 +4.4%（t 0.45）。不算资金费是年化 +16.6%。
 
 ```bash
-git clone repos/h1_position_mgmt_failureprove/
-cd h1_position_mgmt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_position_mgmt_failureprove
 py verify.py E2
 ```
 
@@ -2685,8 +2685,8 @@ py verify.py E2
 - **邻近变体、压力测试全是负的。** 2 个 ATR −0.082（t −6.40），4 个 ATR −0.022（t −1.07），从最高价（最低价）算 −0.053（t −5.80），最长持有 120 根 −0.040（t −2.79）；成本翻倍 −0.111（t −7.47），移动止损晚一根更新 −0.042（t −2.94）。做多每笔 −0.069R，做空 −0.015R。
 
 ```bash
-git clone repos/h1_position_mgmt_failureprove/
-cd h1_position_mgmt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_position_mgmt_failureprove
 py verify.py E3
 ```
 
@@ -2701,8 +2701,8 @@ py verify.py E3
 - **压力测试也是负的。** 成本翻倍 −0.006（t −2.07），止损晚一根移到进场价 −0.003（t −0.97）。
 
 ```bash
-git clone repos/h1_position_mgmt_failureprove/
-cd h1_position_mgmt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_position_mgmt_failureprove
 py verify.py E4
 ```
 
@@ -2717,8 +2717,8 @@ py verify.py E4
 - **压力测试：** 成本翻倍 +0.003（t 0.51），第一半改成下一根开盘市价平 −0.001（t −0.19）。
 
 ```bash
-git clone repos/h1_position_mgmt_failureprove/
-cd h1_position_mgmt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_position_mgmt_failureprove
 py verify.py E5
 ```
 
@@ -2733,8 +2733,8 @@ py verify.py E5
 - **邻近变体、压力测试：** 每 0.5A 加一次 −0.059（t −1.05），最多 2 份 −0.014（t −0.64），止损 1A −0.080（t −1.96），加仓后止损不移 +0.003（t 0.04）；成本翻倍 −0.143（t −3.17），加仓改成下一根开盘市价 −0.014（t −0.33）。
 
 ```bash
-git clone repos/h1_position_mgmt_failureprove/
-cd h1_position_mgmt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_position_mgmt_failureprove
 py verify.py E6
 ```
 
@@ -2758,8 +2758,8 @@ py verify.py E6
 - **集中在少数几个币。** BNB 一个币就有 177 笔（22%），每笔 +1.36%。
 
 ```bash
-git clone repos/d1_funding_rotation_factors_failureprove/
-cd d1_funding_rotation_factors_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_funding_rotation_factors_failureprove
 py verify.py H1
 ```
 
@@ -2774,8 +2774,8 @@ py verify.py H1
 - **邻近变体、压力测试全是负的。** 门槛 +0.1% 873 笔 −1.11%（t −1.67），门槛 +0.3% 52 笔 −0.12%（t −0.04），拿 1 天 519 笔 −0.15%（t −0.33），拿 7 天 257 笔 −2.48%（t −0.96）；成本翻倍 −1.07%（t −0.89），晚一天进场 −1.28%（t −0.97）。
 
 ```bash
-git clone repos/d1_funding_rotation_factors_failureprove/
-cd d1_funding_rotation_factors_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_funding_rotation_factors_failureprove
 py verify.py H2
 ```
 
@@ -2789,8 +2789,8 @@ py verify.py H2
 - **两段都亏，压力测试也是负的。** 训练段每笔 −0.30%（t −1.19），验证段 −0.34%（t −1.22）；成本翻倍 −0.51%（t −2.62），晚一根进场 −0.33%（t −1.70）。
 
 ```bash
-git clone repos/d1_funding_rotation_factors_failureprove/
-cd d1_funding_rotation_factors_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_funding_rotation_factors_failureprove
 py verify.py H3
 ```
 
@@ -2804,8 +2804,8 @@ py verify.py H3
 - **邻近变体大多为负。** 门槛 10% 169 笔 −0.52%（t −0.93），门槛 25% 42 笔 −1.93%（t −1.51），用 60 天的涨幅 158 笔 −0.75%（t −1.16），拿 14 天 70 笔 +0.39%（t 0.26）；压力测试 成本翻倍 −0.35%（t −0.45），晚一天进场 +0.04%（t 0.05）。
 
 ```bash
-git clone repos/d1_funding_rotation_factors_failureprove/
-cd d1_funding_rotation_factors_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_funding_rotation_factors_failureprove
 py verify.py H4
 ```
 
@@ -2819,8 +2819,8 @@ py verify.py H4
 - **邻近变体：** 用过去 120 天 +27.1%（t 2.41），对 BTC 算贝塔 +28.4%（t 2.05），多空各 2 个 +29.2%（t 1.96），多空等额 +0.9%（t 0.07）；压力测试 成本翻倍 +19.3%（t 1.62），晚一天调仓 +24.2%（t 2.02）。
 
 ```bash
-git clone repos/d1_funding_rotation_factors_failureprove/
-cd d1_funding_rotation_factors_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_funding_rotation_factors_failureprove
 py verify.py H5
 ```
 
@@ -2834,8 +2834,8 @@ py verify.py H5
 - **邻近变体、压力测试全是负的。** 用 MAX 代替偏度 −12.4%（t −0.90），用过去 60 天 −6.4%（t −0.53），多空各 2 个 −12.0%（t −0.76），每两周调一次仓 −1.9%（t −0.15）；成本翻倍 −19.2%（t −1.52），晚一天调仓 −16.1%（t −1.35）。
 
 ```bash
-git clone repos/d1_funding_rotation_factors_failureprove/
-cd d1_funding_rotation_factors_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_funding_rotation_factors_failureprove
 py verify.py H6
 ```
 
@@ -2859,8 +2859,8 @@ py verify.py H6
 - **邻近变体：** 只看过去 1 天 +14.1%（t 1.31），看过去 30 天 +19.4%（t 1.68），减去自己过去 90 天的平均占比 +8.9%（t 0.71），多空各 2 个 +15.4%（t 1.10）；压力测试 成本翻倍 +17.0%（t 1.47），晚一天调仓 +20.8%（t 1.84）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py OF1
 ```
 
@@ -2875,8 +2875,8 @@ py verify.py OF1
 - **邻近变体：** 门槛 1.5 个标准差 2,526 笔 −0.25%（t −1.08），门槛 3 个标准差 226 笔 +1.34%（t 2.26），拿 1 天 1,498 笔 −0.01%（t −0.06），拿 7 天 1,082 笔 +0.59%（t 1.15）；压力测试 成本翻倍 −0.19%（t −0.66），晚一天进场 +0.03%（t 0.11）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py OF2
 ```
 
@@ -2891,8 +2891,8 @@ py verify.py OF2
 - **邻近变体：** 门槛 1.5 个标准差 1,354 笔 +0.62%（t 1.75），门槛 3 个标准差 288 笔 +0.50%（t 0.68），拿 1 天 1,083 笔 +0.14%（t 0.62），拿 7 天 657 笔 +1.70%（t 2.18）；压力测试 成本翻倍 +0.28%（t 0.62），晚一天进场 +0.73%（t 1.61）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py OF3
 ```
 
@@ -2907,8 +2907,8 @@ py verify.py OF3
 - **邻近变体：** λ = 0.1 × 样本数 +22.9%（t 1.76），只用最近 104 周训练 +3.1%（t 0.23），多空各 2 个 +15.7%（t 1.08），每 4 周重新训练 +18.3%（t 1.41）；压力测试 成本翻倍 +13.3%（t 1.03），晚一天调仓 +13.7%（t 1.07）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py ML1
 ```
 
@@ -2923,8 +2923,8 @@ py verify.py ML1
 - **邻近变体：** 200 棵树 +2.5%（t 0.19），深度 3 −0.4%（t −0.03），只用最近 104 周训练 −11.4%（t −0.90），多空各 2 个 +12.3%（t 0.79）；压力测试 成本翻倍 −1.8%（t −0.14），晚一天调仓 +2.8%（t 0.22）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py ML2
 ```
 
@@ -2939,8 +2939,8 @@ py verify.py ML2
 - **邻近变体：** 第 80 百分位 54 笔 +1.21%（t 1.34），第 95 百分位 25 笔 +2.75%（t 2.29），拿 3 天 53 笔 +0.33%（t 0.58），拿 14 天 23 笔 +2.40%（t 1.29）；压力测试 成本翻倍 +0.85%（t 0.79），晚一天进场 +1.30%（t 1.21）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py V1
 ```
 
@@ -2954,8 +2954,8 @@ py verify.py V1
 - **邻近变体：** 已实现波动率用 14 天 −12.4%（t −1.38），用 60 天 −16.8%（t −1.84），溢价 > 5 才持有 −3.6%（t −0.34），溢价高于前 90 天的中位数 +10.9%（t 0.89）；压力测试 成本翻倍 −0.1%（t −0.01），指标再晚一天 −6.6%（t −0.79）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py V2
 ```
 
@@ -2969,8 +2969,8 @@ py verify.py V2
 - **邻近变体：** 和第 10 个观测前比 +9.4%（t 0.83），和第 60 个观测前比 +21.5%（t 1.90），用 5 年期 −1.5%（t −0.14），低于最近 50 个观测的平均 +9.1%（t 0.79）；压力测试 成本翻倍 −1.2%（t −0.11），指标再晚一天 −6.6%（t −0.59）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py M1
 ```
 
@@ -2984,8 +2984,8 @@ py verify.py M1
 - **邻近变体：** 20 个观测的平均 −8.3%（t −0.69），100 个观测的平均 +19.6%（t 1.76），和第 20 个观测前比 −17.2%（t −1.55），只用 t−14 天及以前的值 +6.7%（t 0.59）；压力测试 成本翻倍 +3.6%（t 0.31），指标再晚一天 +6.3%（t 0.54）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py M2
 ```
 
@@ -3000,8 +3000,8 @@ py verify.py M2
 - **邻近变体：** 公布前 12 小时进场 73 笔 +0.35%（t 1.21），公布前 48 小时进场 73 笔 +0.29%（t 0.55），公布后 2 小时才平仓 73 笔 +0.50%（t 1.21），拿到公布那天的 UTC 收盘 73 笔 +0.88%（t 1.96）；压力测试 成本翻倍 +0.29%（t 0.78），晚一根进场 +0.65%（t 1.75）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py M3
 ```
 
@@ -3015,8 +3015,8 @@ py verify.py M3
 - **邻近变体：** 20 / 80 −6.7%（t −0.77），30 / 70 −22.0%（t −2.24），用 7 天平均 −6.9%（t −0.68），到“贪婪”（≥ 55）就卖 −19.6%（t −1.93）；压力测试 成本翻倍 −17.2%（t −1.86），指标再晚一天 −15.9%（t −1.66）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py download_data.py fng && py build_data.py fng
 py verify.py S1
 ```
@@ -3032,8 +3032,8 @@ py verify.py S1
 - **邻近变体：** 门槛 1 个百分点 229 笔 −0.62%（t −1.42），门槛 3 个百分点 83 笔 −0.32%（t −0.44），用 60 天的变化 183 笔 −0.54%（t −1.11），拿 14 天 83 笔 −0.71%（t −0.64）；压力测试 成本翻倍 −0.90%（t −1.46），晚一天进场 −0.86%（t −1.47）。
 
 ```bash
-git clone repos/orderflow_ml_macro_failureprove/
-cd orderflow_ml_macro_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/orderflow_ml_macro_failureprove
 py verify.py D1
 ```
 
@@ -3056,8 +3056,8 @@ py verify.py D1
 - **换起点、拿掉一段时期都不显著（登记之外）：** 2014 年 t 0.58、2015 年 t 0.39、2016 年 t 0.43、2017 年 t 0.26、2018 年 t 1.54；拿掉 2013–2015 t 0.44、拿掉 2016–2019 t 1.05、拿掉 2020–2022 t 1.57、拿掉 2023–2026 t 1.02。
 
 ```bash
-git clone repos/d1_btc_cycle_seasonality_failureprove/
-cd d1_btc_cycle_seasonality_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_btc_cycle_seasonality_failureprove
 py verify.py P1
 ```
 
@@ -3071,8 +3071,8 @@ py verify.py P1
 - **换起点、拿掉一段时期都不显著（登记之外）：** 2014 年 t 1.69、2015 年 t 0.91、2016 年 t 0.93、2017 年 t 0.80、2018 年 t 1.68；拿掉 2013–2015 t 0.95、拿掉 2016–2019 t 0.56、拿掉 2020–2022 t 1.66、拿掉 2023–2026 t 0.95。
 
 ```bash
-git clone repos/d1_btc_cycle_seasonality_failureprove/
-cd d1_btc_cycle_seasonality_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_btc_cycle_seasonality_failureprove
 py verify.py P3
 ```
 
@@ -3086,8 +3086,8 @@ py verify.py P3
 - **换起点、拿掉一段时期都不显著（登记之外）：** 2014 年 t −0.61、2015 年 t −0.50、2016 年 t −0.29、2017 年 t −0.27、2018 年 t 0.16；拿掉 2013–2015 t −0.28、拿掉 2016–2019 t 0.73、拿掉 2020–2022 t −0.44、拿掉 2023–2026 t −0.04。
 
 ```bash
-git clone repos/d1_btc_cycle_seasonality_failureprove/
-cd d1_btc_cycle_seasonality_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_btc_cycle_seasonality_failureprove
 py verify.py S1
 ```
 
@@ -3111,8 +3111,8 @@ py verify.py S1
 - **邻近变体：** 用过去 180 天的最高价 +23.7%（t 1.85），用上线以来的最高价 +16.7%（t 1.42），多空各 2 个 +19.4%（t 1.33），每两周调一次仓 +20.5%（t 1.83）；压力测试 成本翻倍 +20.5%（t 1.70），晚一天调仓 +25.5%（t 2.19）。
 
 ```bash
-git clone repos/resid_mom_usdt_failureprove/
-cd resid_mom_usdt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/resid_mom_usdt_failureprove
 py verify.py X1
 ```
 
@@ -3127,8 +3127,8 @@ py verify.py X1
 - **邻近变体：** 残差之和用最近 56 天 +8.0%（t 0.68），用最近 14 天 +7.9%（t 0.63），回归用过去 180 天 +10.9%（t 0.88），多空各 2 个 −15.4%（t −0.99）；压力测试 成本翻倍 −2.8%（t −0.23），晚一天调仓 +7.0%（t 0.58）。
 
 ```bash
-git clone repos/resid_mom_usdt_failureprove/
-cd resid_mom_usdt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/resid_mom_usdt_failureprove
 py verify.py X2
 ```
 
@@ -3143,8 +3143,8 @@ py verify.py X2
 - **邻近变体：** 残差之和用最近 3 天 −8.2%（t −0.69），用最近 14 天 −18.5%（t −1.48），回归用过去 180 天 −19.3%（t −1.62），多空各 2 个 −25.1%（t −1.64）；压力测试 成本翻倍 −23.0%（t −1.86），晚一天调仓 −24.3%（t −2.06）。
 
 ```bash
-git clone repos/resid_mom_usdt_failureprove/
-cd resid_mom_usdt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/resid_mom_usdt_failureprove
 py verify.py X3
 ```
 
@@ -3159,8 +3159,8 @@ py verify.py X3
 - **邻近变体：** 门槛 0.2% 126 笔 +1.72%（t 2.36），门槛 1% 84 笔 +1.43%（t 1.54），拿 3 天 175 笔 +0.88%（t 2.22），拿 14 天 87 笔 +2.61%（t 2.10）；压力测试 成本翻倍 +1.59%（t 2.13），晚一天进场 +1.67%（t 2.24）。
 
 ```bash
-git clone repos/resid_mom_usdt_failureprove/
-cd resid_mom_usdt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/resid_mom_usdt_failureprove
 py verify.py E1
 ```
 
@@ -3175,8 +3175,8 @@ py verify.py E1
 - **邻近变体：** 门槛 8% 938 笔 −0.26%（t −0.53），门槛 10% 630 笔 −0.56%（t −0.91），拿 1 天 2,267 笔 −0.32%（t −2.02），拿 7 天 1,328 笔 +0.12%（t 0.23）；压力测试 成本翻倍 −0.17%（t −0.57），晚一天进场 +0.12%（t 0.45）。
 
 ```bash
-git clone repos/resid_mom_usdt_failureprove/
-cd resid_mom_usdt_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/resid_mom_usdt_failureprove
 py verify.py E2
 ```
 
@@ -3200,8 +3200,8 @@ py verify.py E2
 - **邻近变体：** 拿 10 天 45 笔 +1.18%（t 0.90），拿 60 天 25 笔 +8.44%（t 1.40），门槛 0.45 / 0.60 54 笔 +3.36%（t 1.24），15 天之内 42 笔 +2.71%（t 0.87）；压力测试 成本翻倍 +1.84%（t 0.57），晚一天进场 +1.20%（t 0.40）。
 
 ```bash
-git clone repos/m2_orderbook_cny_failureprove/
-cd m2_orderbook_cny_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/m2_orderbook_cny_failureprove
 py verify.py B1
 ```
 
@@ -3215,8 +3215,8 @@ py verify.py B1
 - **邻近变体：** 滞后 30 天 −2.9%（t −0.64），滞后 100 天 −4.8%（t −1.04），和 6 个月前比 −8.4%（t −2.00），和 1 个月前比 −6.6%（t −1.53）；压力测试 成本翻倍 −3.0%（t −0.65），数据再晚一天 −2.9%（t −0.62）。
 
 ```bash
-git clone repos/m2_orderbook_cny_failureprove/
-cd m2_orderbook_cny_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/m2_orderbook_cny_failureprove
 py verify.py M4
 ```
 
@@ -3230,8 +3230,8 @@ py verify.py M4
 - **邻近变体：** 用 2% 以内 −16.1%（t −1.39），用 5% 以内 +6.7%（t 0.67），高于前 30 天的中位数 −11.4%（t −0.94），最近 3 天的平均 +0.2%（t 0.02）；压力测试 成本翻倍 −27.8%（t −2.55），数据再晚一天 −6.3%（t −0.63）。
 
 ```bash
-git clone repos/m2_orderbook_cny_failureprove/
-cd m2_orderbook_cny_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/m2_orderbook_cny_failureprove
 py verify.py OB1
 ```
 
@@ -3246,8 +3246,8 @@ py verify.py OB1
 - **邻近变体：** 门槛 1.5 个标准差 264 笔 +0.06%（t 0.20），门槛 3 个标准差 33 笔 −0.80%（t −0.70），拿 1 天 192 笔 −0.19%（t −0.91），拿 7 天 119 笔 +0.77%（t 1.04）；压力测试 成本翻倍 −0.05%（t −0.14），晚一天进场 +0.02%（t 0.04）。
 
 ```bash
-git clone repos/m2_orderbook_cny_failureprove/
-cd m2_orderbook_cny_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/m2_orderbook_cny_failureprove
 py verify.py OB2
 ```
 
@@ -3262,8 +3262,8 @@ py verify.py OB2
 - **邻近变体：** 门槛 0.03% 6,778 笔 −0.28%（t −3.86），门槛 0.1% 1,479 笔 −0.30%（t −1.69），只拿 1 根（结算那一刻平仓） 4,170 笔 −0.24%（t −3.74），提前 2 小时进场 4,170 笔 −0.30%（t −2.69）；压力测试 成本翻倍 −0.50%（t −4.06），晚一根进场 −0.39%（t −3.96）。
 
 ```bash
-git clone repos/m2_orderbook_cny_failureprove/
-cd m2_orderbook_cny_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/m2_orderbook_cny_failureprove
 py verify.py FS1
 ```
 
@@ -3277,8 +3277,8 @@ py verify.py FS1
 - **邻近变体：** 春节前 7 天 −5.2%（t −2.06），春节前 21 天 −3.4%（t −0.65），春节前 28 天 +2.2%（t 0.36），一直空仓到正月初七 −9.4%（t −1.97）；压力测试 成本翻倍 −5.6%（t −1.37），区间晚一天 −6.4%（t −1.63）。
 
 ```bash
-git clone repos/m2_orderbook_cny_failureprove/
-cd m2_orderbook_cny_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/m2_orderbook_cny_failureprove
 py verify.py CNY
 ```
 
@@ -3301,8 +3301,8 @@ py verify.py CNY
 - **邻近变体：** 和 1 周前比 −12.0%（t −1.16），和 13 周前比 +10.8%（t 1.02），高于最近 13 周的平均 +12.3%（t 1.17），只看总资产 −0.7%（t −0.07）；压力测试 成本翻倍 +11.4%（t 1.09），数据再晚一天 +12.3%（t 1.17）。
 
 ```bash
-git clone repos/fed_fees_stables_failureprove/
-cd fed_fees_stables_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/fed_fees_stables_failureprove
 py verify.py NL1
 ```
 
@@ -3317,8 +3317,8 @@ py verify.py NL1
 - **邻近变体：** 拿 10 天 24 笔 −0.81%（t −0.28），拿 60 天 13 笔 −9.00%（t −0.86），30 天的平均手续费 20 笔 −7.74%（t −1.42），创 90 天新高 40 笔 −4.19%（t −1.24）；压力测试 成本翻倍 −2.50%（t −0.60），晚一天进场 −4.52%（t −0.97）。
 
 ```bash
-git clone repos/fed_fees_stables_failureprove/
-cd fed_fees_stables_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/fed_fees_stables_failureprove
 py verify.py FE
 ```
 
@@ -3332,8 +3332,8 @@ py verify.py FE
 - **邻近变体：** 20 天平均 +9.3%（t 0.84），100 天平均 +7.9%（t 0.73），200 天平均 −5.8%（t −0.54），USDT 加 USDC +19.1%（t 1.67）；压力测试 成本翻倍 +16.7%（t 1.44），数据再晚一天 +12.4%（t 1.07）。
 
 ```bash
-git clone repos/fed_fees_stables_failureprove/
-cd fed_fees_stables_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/fed_fees_stables_failureprove
 py verify.py UD1
 ```
 
@@ -3347,8 +3347,8 @@ py verify.py UD1
 - **邻近变体：** 50 天平均 −16.4%（t −1.44），100 天平均 −18.6%（t −1.69），365 天平均 −11.2%（t −1.02），只用 USDT −13.0%（t −1.18）；压力测试 成本翻倍 −13.4%（t −1.19），数据再晚一天 −11.2%（t −0.98）。
 
 ```bash
-git clone repos/fed_fees_stables_failureprove/
-cd fed_fees_stables_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/fed_fees_stables_failureprove
 py verify.py SSR1
 ```
 
@@ -3373,8 +3373,8 @@ py verify.py SSR1
 - **邻近变体：** 门槛 5% 139 笔 +1.09%（t 1.38），门槛 12% 26 笔 +1.64%（t 0.92），拿 3 天 70 笔 +2.31%（t 2.72），拿 14 天 55 笔 +1.16%（t 0.76）；压力测试 成本翻倍 +0.98%（t 0.90），晚一天进场 +0.21%（t 0.24）。
 
 ```bash
-git clone repos/oi_moon_calendar_failureprove/
-cd oi_moon_calendar_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/oi_moon_calendar_failureprove
 py verify.py OI1
 ```
 
@@ -3388,8 +3388,8 @@ py verify.py OI1
 - **邻近变体：** 新月前后 3 天 −11.1%（t −1.12），只在满月前后 3 天空仓 +1.0%（t 0.11），新月到之后 14 天 −3.7%（t −0.30），ETH +2.7%（t 0.18）；压力测试 成本翻倍 −3.6%（t −0.32），换成币安 BTCUSDT 永续合约的价格 +8.2%（t 0.73）。
 
 ```bash
-git clone repos/oi_moon_calendar_failureprove/
-cd oi_moon_calendar_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/oi_moon_calendar_failureprove
 py verify.py MOON1
 ```
 
@@ -3403,8 +3403,8 @@ py verify.py MOON1
 - **邻近变体：** 周日和周一 +4.8%（t 0.56），周一和周二 +7.6%（t 0.80），周一到周五 −12.2%（t −1.74），ETH 的周一 −7.2%（t −0.68）；压力测试 成本翻倍 −4.2%（t −0.61），换成币安 BTCUSDT 永续合约的价格 +1.2%（t 0.14）。
 
 ```bash
-git clone repos/oi_moon_calendar_failureprove/
-cd oi_moon_calendar_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/oi_moon_calendar_failureprove
 py verify.py DOW1
 ```
 
@@ -3418,8 +3418,8 @@ py verify.py DOW1
 - **邻近变体：** 月末最后一天到月初第 2 天 +4.7%（t 0.79），月末最后两天到月初第 3 天 +9.4%（t 1.35），月初第 1 到第 5 天 +5.0%（t 0.62），ETH +13.6%（t 1.56）；压力测试 成本翻倍 +4.6%（t 0.68），换成币安 BTCUSDT 永续合约的价格 −3.5%（t −0.51）。
 
 ```bash
-git clone repos/oi_moon_calendar_failureprove/
-cd oi_moon_calendar_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/oi_moon_calendar_failureprove
 py verify.py TOM1
 ```
 
@@ -3442,8 +3442,8 @@ py verify.py TOM1
 - 剩下的线索：趋势类作为一类是正的：均线的变种 7 种、趋势状态 12 种，19 种里 18 种 t 的中位数在 0.5 以上，例外是平均 K 线（两条一正一负，中位数约为 0）；两大类的中位数 1.07、1.39。145 条里 t > 2 的有 29 条（20%）。规则之间高度相关，这个比例不能当成 29 个独立的证据。这和第三轮 BTC 那一组（“待观察”，不在失败档案里）的读法一样：作为一类有一点择时能力，单独哪一条都和运气分不出来。
 
 ```bash
-git clone repos/d1_indicator_zoo2_failureprove/
-cd d1_indicator_zoo2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_indicator_zoo2_failureprove
 py verify.py
 ```
 
@@ -3458,8 +3458,8 @@ py verify.py
 - 剩下的线索：降回撤：一直持有这 10 个币（等权，按价格算）：夏普 0.65、最大回撤 −90%；夏普最高的一条（CHOP(14) < 38.2 且收盘 > 20 日均线）：夏普 1.17、最大回撤 −11%，平均只有 5.5% 的资金在场；145 条里夏普超过持有的占 43%。
 
 ```bash
-git clone repos/d1_indicator_zoo2_failureprove/
-cd d1_indicator_zoo2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/d1_indicator_zoo2_failureprove
 py verify.py
 ```
 
@@ -3482,8 +3482,8 @@ TradingView 社区里流传最广、前两批指标大全（第 30 条、第 118
 - 剩下的线索：顺势的脚本作为一类是正的：AlphaTrend、MavilimW、Hull Suite、Pivot Point SuperTrend、Squeeze Momentum、Coral Trend、Range Filter、Waddah Attar、Trend Magic 这 9 种，t 的中位数在 1.07 到 2.22 之间；QQE 0.44、HalfTrend 0.10、OTT −0.06 基本没有。这和第三、二十一轮的读法一样：作为一类有一点择时能力，单独哪一条都和运气分不出来。
 
 ```bash
-git clone repos/tradingview_scripts_failureprove/
-cd tradingview_scripts_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tradingview_scripts_failureprove
 py verify.py
 ```
 
@@ -3498,8 +3498,8 @@ py verify.py
 - 剩下的线索：降回撤：一直持有这 10 个币（等权，按价格算）：夏普 0.65、最大回撤 −90%；夏普最高的一条（QQE(14,5,4.236) 趋势向上且 RSI 均线 > 50 持有）：夏普 0.93、最大回撤 −40%；36 条里夏普超过持有的占 42%。
 
 ```bash
-git clone repos/tradingview_scripts_failureprove/
-cd tradingview_scripts_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tradingview_scripts_failureprove
 py verify.py
 ```
 
@@ -3523,8 +3523,8 @@ py verify.py
   - 单独哪一条都和运气分不出来。
 
 ```bash
-git clone repos/h4_indicator_zoo_failureprove/
-cd h4_indicator_zoo_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h4_indicator_zoo_failureprove
 py verify.py
 ```
 
@@ -3554,8 +3554,8 @@ py verify.py
 - 第 122 条是第二十三轮（4 小时 K 线的指标大全）的 BTC 组；第 123 条留给同一轮的另一组，它没有放进失败档案。
 
 ```bash
-git clone repos/pump_fade_tradingview_failureprove/
-cd pump_fade_tradingview_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/pump_fade_tradingview_failureprove
 py verify.py
 ```
 
@@ -3586,8 +3586,8 @@ py verify.py
 - **等持仓量回落再空，比一涨就空好。** 每次多 9.3%（t 3.31），但扣完成本和资金费，自己还是不显著。
 
 ```bash
-git clone repos/oi_ls_pump_fade_failureprove/
-cd oi_ls_pump_fade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/oi_ls_pump_fade_failureprove
 py verify.py
 ```
 
@@ -3614,8 +3614,8 @@ py verify.py
 - **PORTAL 那次（样板，不计入检验）。** 只有 Tops/Bottoms 的红星"抓到了顶"，中途要扛 46% 的浮亏。它在 268 次暴涨里持有 24 小时平均 −0.8%，t −0.33。背离和反转脚本在 PORTAL 上都没出信号：那次一小时内就跌掉了六成。
 
 ```bash
-git clone repos/tv_reversal_divergence_failureprove/
-cd tv_reversal_divergence_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tv_reversal_divergence_failureprove
 py verify.py
 ```
 
@@ -3638,8 +3638,8 @@ py verify.py
 - **PORTAL 那次（样板，不计入检验）。** 反转 K 线、Top G 的 Top、RSI 看跌背离都在 11-27 晚上 0.038 到 0.039 给出信号。但中途都要扛 46% 到 48% 的浮亏，放到 268 次暴涨里也都不显著。
 
 ```bash
-git clone repos/tv_batch3_pump_fade_failureprove/
-cd tv_batch3_pump_fade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tv_batch3_pump_fade_failureprove
 py verify.py
 ```
 
@@ -3664,8 +3664,8 @@ py verify.py
 - **PORTAL 那次（样板，不计入检验）。** 布林反转 R、Fun_Trades Sell 在 11-27 晚上 0.038 到 0.039 给出信号，中途要扛 46% 到 48% 的浮亏。放到 268 次暴涨里，这两个持有 72 小时平均分别是 -3.0% 和 -1.9%。268 次里最好的两个，在 PORTAL 上都没出信号。
 
 ```bash
-git clone repos/tv_batch4_pump_fade_failureprove/
-cd tv_batch4_pump_fade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tv_batch4_pump_fade_failureprove
 py verify.py
 ```
 
@@ -3693,8 +3693,8 @@ py verify.py
 - **PORTAL 那次（样板，不计入检验）。** 只有 LOKEN Sell 在 11-27 18:00、0.039 给出信号，中途要扛 46% 的浮亏。
 
 ```bash
-git clone repos/tv_batch5_pump_fade_failureprove/
-cd tv_batch5_pump_fade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tv_batch5_pump_fade_failureprove
 py verify.py
 ```
 
@@ -3719,8 +3719,8 @@ py verify.py
 - **PORTAL 那次（样板，不计入检验）。** 只有 dump K 线在 11-27 19:00、0.039 给出信号，中途要扛 46% 的浮亏。放到 268 次里，它持有 72 小时平均 +1.7%，t 0.70。
 
 ```bash
-git clone repos/tv_batch6_pump_fade_failureprove/
-cd tv_batch6_pump_fade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tv_batch6_pump_fade_failureprove
 py verify.py
 ```
 
@@ -3750,8 +3750,8 @@ py verify.py
   - 信号出来以后还能再拉 20% 的，常常是正在被轧空的币。
 
 ```bash
-git clone repos/signal_pump20_short_failureprove/
-cd signal_pump20_short_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/signal_pump20_short_failureprove
 py verify.py
 ```
 
@@ -3781,8 +3781,8 @@ py verify.py
   - 15% 止损没有改善。
 
 ```bash
-git clone repos/alt_crash_bounce_pump_chase_failureprove/
-cd alt_crash_bounce_pump_chase_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/alt_crash_bounce_pump_chase_failureprove
 py verify.py
 ```
 
@@ -3810,8 +3810,8 @@ py verify.py
   - 向上突破做多每笔净 −0.01%，向下突破做空每笔净 −0.21%。
 
 ```bash
-git clone repos/h1_intraday_sessions_failureprove/
-cd h1_intraday_sessions_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_intraday_sessions_failureprove
 py verify.py
 ```
 
@@ -3833,8 +3833,8 @@ py verify.py
   - 持有 72 小时更差：−1.30%。
 
 ```bash
-git clone repos/liquidation_cascade_failureprove/
-cd liquidation_cascade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/liquidation_cascade_failureprove
 py verify.py
 ```
 
@@ -3861,8 +3861,8 @@ py verify.py
   - 变体的 t：7 天前 -1.49、90 天前 0.92。
 
 ```bash
-git clone repos/onchain_flows_holders_failureprove/
-cd onchain_flows_holders_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/onchain_flows_holders_failureprove
 py verify.py
 ```
 
@@ -3883,8 +3883,8 @@ py verify.py
   - 浏览量暴增发生在行情最快的那一段中间，不在顶上：2017-11-29 离场、12-27 回场，正好错过冲顶的那一段，回场时又接在高位。
 
 ```bash
-git clone repos/wikipedia_attention_failureprove/
-cd wikipedia_attention_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/wikipedia_attention_failureprove
 py verify.py
 ```
 
@@ -3900,8 +3900,8 @@ py verify.py
   - 分年度：2020 年 −42%、2021 年 +51%、2022 年 −0%、2023 年 −3%、2024 年 −54%、2025 年 −36%、2026 年 +7%。
 
 ```bash
-git clone repos/size_factor_failureprove/
-cd size_factor_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/size_factor_failureprove
 py verify.py
 ```
 
@@ -3933,8 +3933,8 @@ py verify.py
 S1（SMT 背离）在自检时发现程序里的一个窗口写成了 50 根（登记是 48 根），改正后重跑，前后都是失败，两组数字都在仓库的 FAILURE_REPORT.md 里。
 
 ```bash
-git clone repos/tv_ict_harmonic_ml_failureprove/
-cd tv_ict_harmonic_ml_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tv_ict_harmonic_ml_failureprove
 py verify.py
 ```
 
@@ -3952,8 +3952,8 @@ py verify.py
   - “价涨仓降”时做空每次 −2.02%（持有 24 小时）。
 
 ```bash
-git clone repos/avwap_cvd_oi_pump_fade_failureprove/
-cd avwap_cvd_oi_pump_fade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/avwap_cvd_oi_pump_fade_failureprove
 py verify.py
 ```
 
@@ -3979,8 +3979,8 @@ py verify.py
 - **178 · 折价区顺势做多、溢价区顺势做空**：6,598 笔，胜率 39%，每笔净 R −0.171（t −8.09）；不扣成本 −0.045；和随手进场比 −0.049R（t −2.34）；训练段 −0.202，验证段 −0.132。
 
 ```bash
-git clone repos/h1_avwap_cvd_ehlers_failureprove/
-cd h1_avwap_cvd_ehlers_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/h1_avwap_cvd_ehlers_failureprove
 py verify.py
 ```
 
@@ -4010,8 +4010,8 @@ py verify.py
 - **200 · ETH 每周风险逆转（卖 5% 虚值看跌、买 5% 虚值看涨）**：对标的涨跌回归后的超额每年 −24.4%（t = −2.86）；最差的一周 −44.6%。
 
 ```bash
-git clone repos/btc_eth_six_directions_failureprove/
-cd btc_eth_six_directions_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/btc_eth_six_directions_failureprove
 py verify.py
 ```
 
@@ -4047,8 +4047,8 @@ py verify.py
 - **233 · 安德鲁音叉回中线（BTC、ETH）**：扣成本后每笔亏 0.161R（t = −6.96）；和随手进场比 −0.036R（t = −1.51）。
 
 ```bash
-git clone repos/tv_weekly_valuation_h1_rules_failureprove/
-cd tv_weekly_valuation_h1_rules_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/tv_weekly_valuation_h1_rules_failureprove
 py verify.py
 ```
 
@@ -4062,8 +4062,8 @@ py verify.py
 - **238 · ETH：23 点的 Coinbase 溢价高于自己 30 天平均，0 点起持有一天（晚一小时照做）**：择时超额每年 +18.0%（t = 1.22），训练段 −18.7%、验证段 +49.4%，平移检验 p = 0.025。
 
 ```bash
-git clone repos/camarilla_limit_coinbase_hourly_failureprove/
-cd camarilla_limit_coinbase_hourly_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/camarilla_limit_coinbase_hourly_failureprove
 py verify.py
 ```
 
@@ -4085,8 +4085,8 @@ py verify.py
 - **250 · ETH：币安和 Deribit 永续的资金费差，哪边高空哪边**：年化 +4.32%（t = 4.70）；训练段 +8.01%，验证段 −0.58%（t = −0.66）。
 
 ```bash
-git clone repos/footprint_combo_dca_termstructure_funding_failureprove/
-cd footprint_combo_dca_termstructure_funding_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/footprint_combo_dca_termstructure_funding_failureprove
 py verify.py
 ```
 
@@ -4100,8 +4100,8 @@ py verify.py
 - **255 · EUL 型：结算后开空，拿 24 小时（出货说）**：每笔净收益 −5.47%（t = −1.65），中位数 +4.65%，胜率 61%。
 
 ```bash
-git clone repos/negative_funding_eul_type_failureprove/
-cd negative_funding_eul_type_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/negative_funding_eul_type_failureprove
 py verify.py
 ```
 
@@ -4112,8 +4112,8 @@ py verify.py
 - **256 · Multi-Factor Scalping System v2.3**：每笔净收益 −0.183%（t = −4.01），和同一天随机时刻进场比 +0.023%（t = 1.04）。
 
 ```bash
-git clone repos/multifactor_scalping_v23_failureprove/
-cd multifactor_scalping_v23_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/multifactor_scalping_v23_failureprove
 py verify.py
 ```
 
@@ -4125,8 +4125,8 @@ py verify.py
 - **258 · CVD 背离、订单簿失衡同方向就反着做，拿 15 分钟**：每笔净收益 −0.119%（t = −5.05）；不扣成本 −0.009%；和随机时刻进场比 −0.005%（t = −0.24）。
 
 ```bash
-git clone repos/cvd_obi_two_signals_failureprove/
-cd cvd_obi_two_signals_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/cvd_obi_two_signals_failureprove
 py verify.py
 ```
 
@@ -4144,8 +4144,8 @@ py verify.py
 - **268 · 隐马尔可夫两状态模型，方差小的状态概率过半就持有 BTC**：择时超额 −0.7%/年（t = −0.06）；训练段 / 验证段 t 0.40 / −0.96；平移检验 p = 0.32；换仓 670 次。
 
 ```bash
-git clone repos/holiday_session_macd_hmm_failureprove/
-cd holiday_session_macd_hmm_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/holiday_session_macd_hmm_failureprove
 py verify.py
 ```
 
@@ -4165,8 +4165,8 @@ py verify.py
 - **279 · 泡菜溢价（7 天平均）低于之前一年的中位数就持有 ETH**：择时超额 −7.7%/年（t = −0.51）；训练段 / 验证段 t 0.19 / −0.65；平移检验 p = 0.71。
 
 ```bash
-git clone repos/nasdaq_cot_kimchi_maker_failureprove/
-cd nasdaq_cot_kimchi_maker_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/nasdaq_cot_kimchi_maker_failureprove
 py verify.py
 ```
 
@@ -4179,8 +4179,8 @@ py verify.py
 - **282 · Bitfinex 的 BTC 保证金空头仓位创一年新高，之后做多 BTC 30 天（等轧空）**：6 个事件，每笔净收益 +2.3%（t = 0.54）；随手挑日子 +6.7%，差 −4.2%。
 
 ```bash
-git clone repos/bitfinex_margin_positions_failureprove/
-cd bitfinex_margin_positions_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/bitfinex_margin_positions_failureprove
 py verify.py
 ```
 
@@ -4194,8 +4194,8 @@ py verify.py
 - **290 · 0 点到 19 点开始的每个整点，在开盘价下方 0.20% 挂买单，2 小时后市价卖（43 个永续，每天等权）**：每天组合净收益 −0.053%（t = −8.00）；不扣成本 +0.027%；比对照多 +0.018%（t = 8.57）。
 
 ```bash
-git clone repos/trend_session_dip_limit_failureprove/
-cd trend_session_dip_limit_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/trend_session_dip_limit_failureprove
 py verify.py
 ```
 
@@ -4216,8 +4216,8 @@ py verify.py
 - **303 · Faber 10 个月均线：月末收盘高于 10 个月平均就持有纳指一个月**：择时超额 +2.7%/年（t = 1.85）；训练段 / 验证段 t 0.80 / 1.67；平移检验 p = 0.040。
 
 ```bash
-git clone repos/vix_funding_lowvol_nasdaq_failureprove/
-cd vix_funding_lowvol_nasdaq_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/vix_funding_lowvol_nasdaq_failureprove
 py verify.py
 ```
 
@@ -4250,8 +4250,8 @@ py verify.py
 - **338 · PAY 加趋势过滤：市场收盘在 200 日均线上方时才按规则持有**：择时超额 −1.2%/年（t = −2.84）；训练段 / 验证段 t −1.68 / −2.34；平移检验 p = 0.156。
 
 ```bash
-git clone repos/arima_garch_calendar_vix_auction_failureprove/
-cd arima_garch_calendar_vix_auction_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/arima_garch_calendar_vix_auction_failureprove
 py verify.py
 ```
 
@@ -4278,8 +4278,8 @@ py verify.py
 - **358 · 到期后 1 秒起买币安判断的赢家**：18 笔，每笔净 −6.4%（t = −0.77）。
 
 ```bash
-git clone repos/predictfun_btc5m_failureprove/
-cd predictfun_btc5m_failureprove/r92
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/predictfun_btc5m_failureprove/r92
 py verify.py
 ```
 
@@ -4297,8 +4297,8 @@ py verify.py
 - **378 · 币安季度合约交割日 07:00–08:00 UTC 做空 BTC**：25 次，每次净 −0.10%（t = −0.64）。
 
 ```bash
-git clone repos/trend_listing_expiry_failureprove/
-cd trend_listing_expiry_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/trend_listing_expiry_failureprove
 py verify.py              # 第 98、100 轮自带数据
 py verify.py --download   # 五轮全部重跑
 ```
@@ -4317,8 +4317,8 @@ py verify.py --download   # 五轮全部重跑
 - **386 · 同上，做空模型、做空**：14,271 笔，每笔净 −0.15%（t = −6.55）；AUC 0.515。
 
 ```bash
-git clone repos/hl_liq_basis_featurepool_failureprove/
-cd hl_liq_basis_featurepool_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/hl_liq_basis_featurepool_failureprove
 py verify.py
 ```
 
@@ -4340,8 +4340,8 @@ py verify.py
 附带："缓慢上涨"的日子（43% 的交易日）QQQ 年化约 10%，其余日子约 21%。
 
 ```bash
-git clone repos/ndx_price_action_swing_failureprove/
-cd ndx_price_action_swing_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/ndx_price_action_swing_failureprove
 py verify.py
 ```
 
@@ -4356,8 +4356,8 @@ py verify.py
 对照：不分谁带动的全部大波动，顺着做 −0.11%（t −1.48），反着做 −0.29%（t −3.85）。
 
 ```bash
-git clone repos/spot_perp_flow_leader_failureprove/
-cd spot_perp_flow_leader_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/spot_perp_flow_leader_failureprove
 py verify.py
 ```
 
@@ -4371,8 +4371,8 @@ py verify.py
 分年合计（本金的倍数）：2020 年 −0.68，2021 年 −2.92，2022 年 +1.18，2023 年 −0.73，2024 年 −0.30，2025 年 +0.70，2026 年 +0.34。对做空 BTC 回归后的截距不显著（t 0.94）。
 
 ```bash
-git clone repos/short_top20_perps_hold_failureprove/
-cd short_top20_perps_hold_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/short_top20_perps_hold_failureprove
 py verify.py
 ```
 
@@ -4386,8 +4386,8 @@ py verify.py
 对照：区间改成 UTC+2 是 −0.09% / −0.13%，UTC+3 是 −0.15% / −0.23%；正着做（碰高点买、碰低点卖）是 −0.20% / −0.23%。两个方向扣成本前都在 0 附近，扣掉来回 0.14% 的成本后都亏。
 
 ```bash
-git clone repos/mql5_range_fade_failureprove/
-cd mql5_range_fade_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_range_fade_failureprove
 py verify.py
 ```
 
@@ -4402,8 +4402,8 @@ py verify.py
 加 4 小时结构同向过滤，四种都没有变好。
 
 ```bash
-git clone repos/mql5_smc_ob_fvg_bos_failureprove/
-cd mql5_smc_ob_fvg_bos_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_smc_ob_fvg_bos_failureprove
 py verify.py
 ```
 
@@ -4412,8 +4412,8 @@ py verify.py
 把 MQL5 中文站 MT4 代码库 EA 分类的 378 个全部抓下来，按下载次数从高往低读源码，留下规则写死、用标准指标、一次一单、不加倍加仓的，照源码搬到币安永续上。这些 EA 原本是给欧元美元写的，点数统一换成 ATR 倍数（1 小时 1 点 = ATR14÷12，5 分钟 ÷3.5），服务器时间按 GMT+2。7 个全部扣费后为负，没有一个接近门槛 3.89。DayTrading 胜率 82.5% 却每笔亏 1.31%：没有止损，偶尔一笔亏光前面所有。Moving Average、PROphet、MA2CCI 费前有 0.03–0.09%，扣掉 0.14% 来回费用就没了。
 
 ```bash
-git clone repos/mql5_codebase_top_ea_failureprove/
-cd mql5_codebase_top_ea_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_top_ea_failureprove
 py verify.py
 ```
 
@@ -4422,8 +4422,8 @@ py verify.py
 把 MQL5 中文站 MT4、MT5 两边的 EA 全部 1,858 个抓下来，按代码特征分类，规则型的按下载次数排队一批批测。这一批是下载量前 60 名里能写成明确规则的 13 个，做法同 410–416。全部扣费后不显著为正：费前大多在 0 附近，扣掉手续费就是负的；胜率高的（10 pips 83%、OpenTiks 81%）都是小止盈大止损或没有止损。Universum 3.0 扣费后 +0.19% 但 t 只有 1.37，2023 年以后为负。
 
 ```bash
-git clone repos/mql5_codebase_batch1_failureprove/
-cd mql5_codebase_batch1_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch1_failureprove
 py verify.py
 ```
 
@@ -4432,8 +4432,8 @@ py verify.py
 排队清单接着往下 100 个 EA，4 个子助手按同一份说明读源码翻成函数（只读源码、不碰行情、合成数据自检），我核对后登记再跑。登记 67 个，这里是 63 个失败的；费前大多在 0 附近，扣掉来回 0.14% 就是负的，13 个显著为负。
 
 ```bash
-git clone repos/mql5_codebase_batch2_failureprove/
-cd mql5_codebase_batch2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch2_failureprove
 py verify.py
 ```
 
@@ -4442,8 +4442,8 @@ py verify.py
 接着第 2 批往下 100 个 EA，同样由 4 个子助手翻译、我核对后登记再跑。登记 55 个，54 个有交易，全部失败；几个费前比随机略好的（海龟、3 Screens、3sma 等），多出的那点不够付手续费。
 
 ```bash
-git clone repos/mql5_codebase_batch3_failureprove/
-cd mql5_codebase_batch3_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch3_failureprove
 py verify.py
 ```
 
@@ -4452,8 +4452,8 @@ py verify.py
 接着第 3 批往下 100 个 EA，同样由 4 个子助手翻译、我核对后登记再跑。登记 64 个，全部失败；扣费后为正的 11 个，t 都不到 1.3。
 
 ```bash
-git clone repos/mql5_codebase_batch4_failureprove/
-cd mql5_codebase_batch4_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch4_failureprove
 py verify.py
 ```
 
@@ -4462,8 +4462,8 @@ py verify.py
 接着第 4 批往下 100 个 EA（这批 95 个是 MT5），同样由 4 个子助手翻译、我核对后登记再跑。登记 62 个，这里是 61 个失败的。
 
 ```bash
-git clone repos/mql5_codebase_batch5_failureprove/
-cd mql5_codebase_batch5_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch5_failureprove
 py verify.py
 ```
 
@@ -4472,8 +4472,8 @@ py verify.py
 接着第 5 批往下 100 个 EA，同样由 4 个子助手翻译、我核对后登记再跑。登记 53 个，全部失败。
 
 ```bash
-git clone repos/mql5_codebase_batch6_failureprove/
-cd mql5_codebase_batch6_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch6_failureprove
 py verify.py
 ```
 
@@ -4482,8 +4482,8 @@ py verify.py
 接着第 6 批往下 100 个 EA，同样由 4 个子助手翻译、我核对后登记再跑。登记 50 个，这里是 49 个失败的。
 
 ```bash
-git clone repos/mql5_codebase_batch7_failureprove/
-cd mql5_codebase_batch7_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch7_failureprove
 py verify.py
 ```
 
@@ -4492,8 +4492,8 @@ py verify.py
 排队清单剩下的 60 个 EA，3 个子助手翻译、我核对后登记再跑。登记 25 个，这里是 24 个失败的。到这里规则型 EA 全部读完。
 
 ```bash
-git clone repos/mql5_codebase_batch8_failureprove/
-cd mql5_codebase_batch8_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_batch8_failureprove
 py verify.py
 ```
 
@@ -4502,8 +4502,8 @@ py verify.py
 第二阶段测要自定义指标的 EA（按下载量前 100 个），4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 50 个：49 个有交易全部失败，1 个（MT5 318）没有交易。MQL5 向导「K 线形态 + 振荡器」那批在加密货币上形态很少出现，单子主要靠振荡器穿 20/80 开，全部为负。
 
 ```bash
-git clone repos/mql5_codebase_p2batch1_failureprove/
-cd mql5_codebase_p2batch1_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p2batch1_failureprove
 py verify.py
 ```
 
@@ -4512,8 +4512,8 @@ py verify.py
 第二阶段要自定义指标的 EA，按下载量第 101–200 个，4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 81 个，77 个失败；多数是 Kositsin 的 Exp_ 系列（指标颜色翻转开平仓），扣费后都不显著为正。
 
 ```bash
-git clone repos/mql5_codebase_p2batch2_failureprove/
-cd mql5_codebase_p2batch2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p2batch2_failureprove
 py verify.py
 ```
 
@@ -4522,8 +4522,8 @@ py verify.py
 第二阶段要自定义指标的 EA，按下载量第 201–300 个，4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 82 个，81 个失败，扣费后都不显著为正。
 
 ```bash
-git clone https://github.com/runningshark/mql5_codebase_p2batch3_failureprove
-cd mql5_codebase_p2batch3_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p2batch3_failureprove
 py verify.py
 ```
 
@@ -4532,8 +4532,8 @@ py verify.py
 第二阶段要自定义指标的 EA，按下载量第 301–400 个，4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 85 个，82 个失败，扣费后都不显著为正。
 
 ```bash
-git clone https://github.com/runningshark/mql5_codebase_p2batch4_failureprove
-cd mql5_codebase_p2batch4_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p2batch4_failureprove
 py verify.py
 ```
 
@@ -4542,8 +4542,8 @@ py verify.py
 第二阶段要自定义指标的 EA，按下载量第 401–511 个，4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 100 个，99 个失败，扣费后都不显著为正。
 
 ```bash
-git clone https://github.com/runningshark/mql5_codebase_p2batch5_failureprove
-cd mql5_codebase_p2batch5_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p2batch5_failureprove
 py verify.py
 ```
 
@@ -4552,8 +4552,8 @@ py verify.py
 第三阶段：当初被自动粗筛整类排除（马丁/网格、工具、多品种、新闻、机器学习、画线）的 639 个 EA 逐个读源码复查，321 个判为可测。这一批是按下载量前 100 个，4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 85 个，80 个失败，扣费后都不显著为正。
 
 ```bash
-git clone https://github.com/runningshark/mql5_codebase_p3batch1_failureprove
-cd mql5_codebase_p3batch1_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p3batch1_failureprove
 py verify.py
 ```
 
@@ -4562,8 +4562,8 @@ py verify.py
 第三阶段（自动粗筛误排除、复查判为可测的 321 个 EA）按下载量第 101–200 个，4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 87 个，84 个失败，扣费后都不显著为正。
 
 ```bash
-git clone https://github.com/runningshark/mql5_codebase_p3batch2_failureprove
-cd mql5_codebase_p3batch2_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p3batch2_failureprove
 py verify.py
 ```
 
@@ -4572,8 +4572,8 @@ py verify.py
 第三阶段（自动粗筛误排除、复查判为可测的 321 个 EA）按下载量第 201–321 个，4 个子助手把 EA 和指标一起从源码翻成 Python，先登记再跑。登记 114 个，111 个失败，扣费后都不显著为正。至此 MQL5 代码库 1,858 个 EA 全部看完。
 
 ```bash
-git clone https://github.com/runningshark/mql5_codebase_p3batch3_failureprove
-cd mql5_codebase_p3batch3_failureprove
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/mql5_codebase_p3batch3_failureprove
 py verify.py
 ```
 

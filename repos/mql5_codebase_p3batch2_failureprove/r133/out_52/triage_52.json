@@ -1,0 +1,202 @@
+[
+ {
+  "id": "71467",
+  "plat": "mt5",
+  "title": "KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode",
+  "status": "测",
+  "reason": "FVG 回踩（扫描 200 根、最多 50 个、按开盘价判回补）+ H4 EMA50/200 与 ADX 环境过滤；止损 1.5ATR、止盈 3ATR，开盘保本/中点平仓/ATR 移动",
+  "func": "X71467"
+ },
+ {
+  "id": "17156",
+  "plat": "mt5",
+  "title": "鳄鱼",
+  "status": "测",
+  "reason": "鳄鱼(加权价)唇颚张口状态由 0 变 1 开仓，多空各一本账；止损止盈 80 点、逐 tick 移动止损；马丁梯子按关掉测",
+  "func": "X17156"
+ },
+ {
+  "id": "21523",
+  "plat": "mt5",
+  "title": "独立交易",
+  "status": "测",
+  "reason": "EMA14/65 位置 + ATR26/StdDev54 低波动过滤（外汇绝对阈值换成点数），SL/TP 50 点+移动止损，按单仓",
+  "func": "X21523"
+ },
+ {
+  "id": "2164",
+  "plat": "mt5",
+  "title": "Exp_AltrTrend_Signal_v2_2",
+  "status": "测",
+  "reason": "AltrTrend_Signal_v2_2 指标翻成函数：自适应窗口(150/ADX)通道翻转箭头开仓并反手，H1",
+  "func": "X2164"
+ },
+ {
+  "id": "20886",
+  "plat": "mt5",
+  "title": "两条均线一条 RSI",
+  "status": "测",
+  "reason": "SMA10(右移3)/SMA20 交叉 + RSI10 >70/<30 顺势，多空各单仓，SL50/TP150+移动止损；总浮盈平仓忽略",
+  "func": "X20886"
+ },
+ {
+  "id": "18222",
+  "plat": "mt5",
+  "title": "Breakthrough_BB",
+  "status": "测",
+  "reason": "收盘上破 BB(28,1.6) 且 SMA9 上升买、下破卖，收盘回到中轨另一侧平仓，无止损止盈",
+  "func": "X18222"
+ },
+ {
+  "id": "77691",
+  "plat": "mt5",
+  "title": "Gold Breakout EA for XAUUSD H4 +90 Percent in a 2020 to 2026 Backtest",
+  "status": "测",
+  "reason": "H4 唐奇安 20 根突破 + EMA200，只做多（默认关空），止损 2ATR20、止盈 2R",
+  "func": "X77691"
+ },
+ {
+  "id": "19469",
+  "plat": "mt5",
+  "title": "GreenTrade",
+  "status": "测",
+  "reason": "SMMA67(中价) 连续上升且 RSI57>60 买、连续下降且 <36 卖，SL/TP 300 点、开盘移动止损，按单仓",
+  "func": "X19469"
+ },
+ {
+  "id": "17489",
+  "plat": "mt5",
+  "title": "MQL5 向导 MA RSI",
+  "status": "不测",
+  "reason": "MQL5 向导 EA，信号模块 SignalMA.mqh / SignalRSI.mqh 是终端标准库，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "22884",
+  "plat": "mt5",
+  "title": "LBS",
+  "status": "测",
+  "reason": "服务器 10/11/12 点在前一根高低点(至少离开盘 10 点)挂双向止损单，止损 50 点+移动止损，先成交删其余",
+  "func": "X22884"
+ },
+ {
+  "id": "19940",
+  "plat": "mt5",
+  "title": "SAR RSI MTS",
+  "status": "测",
+  "reason": "SAR(0.05,0.5) 在价下且上升 + RSI14>50 且上升（开盘那一刻的 shift 0）买，对称卖；SL10/TP40，开盘移动止损",
+  "func": "X19940"
+ },
+ {
+  "id": "20752",
+  "plat": "mt5",
+  "title": "波带 2",
+  "status": "测",
+  "reason": "时段内开盘价在 BB(15,2) 内时在上/下轨挂突破单（只测第一档），止损另一侧轨、止盈 21 点，每次成交独立一笔",
+  "func": "X20752"
+ },
+ {
+  "id": "19166",
+  "plat": "mt5",
+  "title": "HarVesteR",
+  "status": "测",
+  "reason": "MACD 刚翻负 + 收盘贴近 SMA50/100 做空（ADX 关时源码 adxbuy 恒假，只做空），止损近 6 根最高，2R 分批平仓按整单",
+  "func": "X19166"
+ },
+ {
+  "id": "22595",
+  "plat": "mt5",
+  "title": "成分 EA",
+  "status": "不测",
+  "reason": "默认止损止盈为 0，成交后永不平仓且每天叠加新挂单，默认参数下不是可测策略",
+  "func": null
+ },
+ {
+  "id": "1096",
+  "plat": "mt5",
+  "title": "Exp_XMACD",
+  "status": "测",
+  "reason": "XMACD（EMA12/26、信号 SMA9，Kositsin 平滑库）主线穿信号线开仓反手，H4",
+  "func": "X1096"
+ },
+ {
+  "id": "20877",
+  "plat": "mt5",
+  "title": "深度缩水均线",
+  "status": "不测",
+  "reason": "核心是亏损单不平、改保本止盈继续加开（InpLosses=no）；改成 yes 后空单平仓条件写反，几乎一直持空，无有效信号",
+  "func": null
+ },
+ {
+  "id": "1253",
+  "plat": "mt5",
+  "title": "Exp_GG-RSI-CCI",
+  "status": "测",
+  "reason": "GG-RSI-CCI（RSI8/CCI8 各 SMMA14 对 SMMA20）颜色翻转开仓、中性色全平，H4",
+  "func": "X1253"
+ },
+ {
+  "id": "20492",
+  "plat": "mt5",
+  "title": "TrueSort_1100",
+  "status": "测",
+  "reason": "EMA10/20/50/100/200 完全多/空排列（开盘那一刻 shift0 与 shift1）且 ADX24>20 开仓，排列破坏平仓；SL50/TP150",
+  "func": "X20492"
+ },
+ {
+  "id": "22138",
+  "plat": "mt5",
+  "title": "EA Close",
+  "status": "测",
+  "reason": "CCI14±120 + Stoch(5,3,3) 30/70 + 开/收盘相对加权价，平反向并开仓，每个信号一笔，SL35/TP75",
+  "func": "X22138"
+ },
+ {
+  "id": "1459",
+  "plat": "mt5",
+  "title": "Exp_MBKAsctrend3",
+  "status": "测",
+  "reason": "MBKAsctrend3（三条 WPR 加权）趋势翻转箭头开仓并反手，H4",
+  "func": "X1459"
+ },
+ {
+  "id": "2035",
+  "plat": "mt5",
+  "title": "Exp_BlauTSStochastic",
+  "status": "测",
+  "reason": "BlauTSStochastic 直方图拐头开仓反手（默认 twist 模式），H4",
+  "func": "X2035"
+ },
+ {
+  "id": "20208",
+  "plat": "mt5",
+  "title": "SV v.4.2.5",
+  "status": "不测",
+  "reason": "「每天一单」判断写成 BUY&&SELL 恒假，19 点后每个 tick 都开新仓直到保证金耗尽，属按保证金堆仓，无法按单仓或逐信号近似",
+  "func": null
+ },
+ {
+  "id": "11213",
+  "plat": "mt5",
+  "title": "Exp_HullTrend",
+  "status": "测",
+  "reason": "HullTrend（2·LWMA10−LWMA20 与其 LWMA4）交叉开仓反手，H4",
+  "func": "X11213"
+ },
+ {
+  "id": "1363",
+  "plat": "mt5",
+  "title": "Exp_CorrectedAverage",
+  "status": "测",
+  "reason": "收盘上穿/下穿 CorrectedAverage(SMA12 自适应修正) ±30 点开仓反手，H4",
+  "func": "X1363"
+ },
+ {
+  "id": "1296",
+  "plat": "mt5",
+  "title": "Exp_ColorNonLagDotMACD",
+  "status": "测",
+  "reason": "ColorNonLagDotMACD（NonLagDot12−NonLagDot26 与 EMA9 信号线）交叉开仓反手，H4",
+  "func": "X1296"
+ }
+]

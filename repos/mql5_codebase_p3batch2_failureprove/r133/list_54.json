@@ -1,0 +1,360 @@
+[
+ {
+  "plat": "mt5",
+  "id": "22573",
+  "title": "RNN",
+  "downloads": 2620,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/22573_RNN.mq5"
+  ],
+  "desc": "基于 iRSI（相对强弱指数，RSI）指标和小型神经网络的智能交易系统 - 在MQL5代码库免费下载MetaTrader 5的&#x27;RNN&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.12.23",
+  "p3_reason": "Reshetov RNN：RSI在0/p/2p三个时点的概率组合，8个固定权重(输入参数)，无外部文件，单仓",
+  "p3_rule": "新K线无持仓：由RSI(9)在三个时点算出做空概率，>0.5卖、否则买；SL=TP=100点；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "20444",
+  "title": "唐奇安 (Donchain) 顺势交易",
+  "downloads": 2556,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20444_Donchain_counter.mq5",
+   "./mql5_src/src5/20444_donchian_channel.mq5"
+  ],
+  "desc": "一款基于唐奇安 (Donchain) 通道指标的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;唐奇安 (Donchain) 顺势交易&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.11",
+  "p3_reason": "唐奇安通道突破，指标源码在files",
+  "p3_rule": "H1唐奇安(20)上轨抬升时开多、下轨下移时开空；用通道对侧轨道做追踪止损；24小时内只开一单"
+ },
+ {
+  "plat": "mt5",
+  "id": "11429",
+  "title": "Exp_SimpleBars",
+  "downloads": 2443,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/11429_SimpleBars.mq5",
+   "./mql5_src/src5/11429_exp_simplebars.mq5",
+   "./mql5_src/src5/11429_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_SimpleBars EA 基于趋势指标 SimpleBars 的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_SimpleBars&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.08.18",
+  "p3_reason": "SimpleBars 指标(源码在 files)颜色翻转开仓，单品种",
+  "p3_rule": "H6：SimpleBars 颜色由多转空/空转多时开空/开多并平反向仓；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "6981",
+  "title": "Exp_TrendMagic",
+  "downloads": 2384,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/6981_exp_trendmagic.mq5",
+   "./mql5_src/src5/6981_tradealgorithms.mqh",
+   "./mql5_src/src5/6981_trendmagic.mq5"
+  ],
+  "desc": "交易系统采用 TrendMagic 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TrendMagic&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.06.23",
+  "p3_reason": "TrendMagic 指标(源码在 files，CCI+ATR 趋势线)颜色翻转开仓",
+  "p3_rule": "H4：TrendMagic 颜色转多做多(平空)、转空做空(平多)；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "17057",
+  "title": "BreakOut15",
+  "downloads": 2352,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/17057_BreakOut15.mq5"
+  ],
+  "desc": "一款基于两条 iMA (移动平均线，MA) 均线的智能交易系统。 在交叉点，我们自价格回移一定距离，并期待突破获得的价位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;BreakOut15&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.07.13",
+  "p3_reason": "M15 SMA10/80 方向 + 突破确认开仓，单仓",
+  "p3_rule": "M15 新柱：SMA10>SMA80 时记录 Ask+10 点为突破价，价格到达则做多（空头对称）；均线反向或周五 20 点平仓；7-16 点开仓；SL/TP 50 点+跟踪"
+ },
+ {
+  "plat": "mt5",
+  "id": "22353",
+  "title": "MA Envelopes",
+  "downloads": 2218,
+  "cat": "不下单(工具/面板)",
+  "files": [
+   "./mql5_src/src5/22353_MA_Envelopes.mq5"
+  ],
+  "desc": "这个 EA 交易设置限价买入和止损限价订单。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MA Envelopes&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08",
+  "p3_reason": "均线+包络线的回调限价单（3张同信号不同止盈），按单仓测",
+  "p3_rule": "20-22点，新K线：收盘在 EMA109 之上且低于包络上轨(0.05%)→在 EMA109 挂 Buy Limit，SL=包络下轨，TP=上轨+8点（另两张+13/+21）；对称卖"
+ },
+ {
+  "plat": "mt5",
+  "id": "23199",
+  "title": "jMaster RSI",
+  "downloads": 2187,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/23199_RSI_Custom_Smoothing.mq5",
+   "./mql5_src/src5/23199_jMaster_RSI.mq5"
+  ],
+  "desc": "基于自定义平滑 RSI 指标的智能交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;jMaster RSI&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.21",
+  "p3_reason": "长/短两个周期的平滑RSI(指标源码在files里)+H4线性回归通道斜率过滤，单仓，马丁标签只是资金管理",
+  "p3_rule": "新K线无持仓：H4回归斜率>阈值时，长周期平滑RSI>买阈值且上升、短周期RSI<阈值且回升买，反之卖；反向条件平仓；SL/TP按点数或高低点；移动止损"
+ },
+ {
+  "plat": "mt5",
+  "id": "22718",
+  "title": "NRTR_Revers",
+  "downloads": 2159,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/22718_NRTR_Revers.mq5"
+  ],
+  "desc": "这个EA交易是基于 iATR (平均真实范围, ATR) 指标的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;NRTR_Revers&#x27; (&#x27;barabashkakvn&#x27;)EA, 2019.01.04",
+  "p3_reason": "NRTR（ATR 跟踪反转线）翻转信号，单仓反手",
+  "p3_rule": "ATR(3)×系数 构造 NRTR 线：收盘跌破多头线或满足反转距离→平多开空，对称开多；SL50/TP1000点，追踪；新K线；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "22647",
+  "title": "Starter",
+  "downloads": 2055,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/22647_Starter.mq5"
+  ],
+  "desc": "根据交易历史计算仓位交易量。 智能交易系统中利用了 iCCI（商品通道指数）和 iMA（移动平均线）指标。 还有尾随也存在。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Starter&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.12.23",
+  "p3_reason": "SMA120 斜率 + CCI 穿越 ±100 开仓，单仓，手数按历史亏损递减（不影响信号）",
+  "p3_rule": "当前周期新柱：SMA120 本柱-上柱>0.001 且 CCI14(典型价) 由 -100 下方上穿 -100 做多；SMA 斜率<-0.001 且 CCI 由 +100 上方下穿 +100 做空；跟踪止损 5 点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1448",
+  "title": "Exp_SuperWoodiesCCI",
+  "downloads": 2040,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1448_exp_superwoodiescci.mq5",
+   "./mql5_src/src5/1448_superwoodiescci.mq5",
+   "./mql5_src/src5/1448_tradealgorithms.mqh"
+  ],
+  "desc": "本交易系统，基于 SuperWoodiesCCI 指标的信号基础上实现 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_SuperWoodiesCCI&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.09",
+  "p3_reason": "SuperWoodiesCCI 指标(源码在 files)直方图过零开仓",
+  "p3_rule": "H4：SuperWoodiesCCI 由负翻正做多(平空)、由正翻负做空(平多)；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "22261",
+  "title": "freeman",
+  "downloads": 2009,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/22261_freeman.mq5"
+  ],
+  "desc": "基于 iMA (移动平均, MA) 和 iRSI (相对强弱指数, RSI) 的策略 - 在MQL5代码库免费下载MetaTrader 5的&#x27;freeman&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.11.08",
+  "p3_reason": "MA斜率+RSI过滤，同向按间距加仓需同时有信号，按单仓测",
+  "p3_rule": "SMA(30,中价,平移1)上升且价格高于MA 5点以上、RSI(25)<25开多；MA下降且RSI>65开空（源码笔误-11导致双过滤时空单不触发）；SL=3×ATR(9)、TP=2×ATR"
+ },
+ {
+  "plat": "mt5",
+  "id": "74840",
+  "title": "EA KCI N-Matrix engine",
+  "downloads": 1967,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/74840_EA_KCI_N-Matrix_engine.mq5"
+  ],
+  "desc": "算法网格与动量交易的精髓。&#xD;&#xA;欢迎使用 KCI 原生矩阵引擎——一款专为 MetaTrader 5 原生打造、由数学驱动且毫不留情的算法巨兽。该引擎专为高频交易（HFT）环境设计，摒弃了臃肿的标准库，直接在服务器路由层运行。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;EA KCI N-Matrix engine&#x27; (&#x27;RitzFalih&#x27;)EA, 2026.08.09",
+  "p3_reason": "信号是程序自算的效率比/Z分数(KCI)动量，加仓和对冲参数默认关闭",
+  "p3_rule": "KCI 状态>0（默认持续入场）且均值斜率≥500点、H1 KCI 趋势向上、价格离均值不超1000点→买，对称卖；SL=KVR×2、TP=KVR×3（KVR=StdDev×(2-效率比)），追踪"
+ },
+ {
+  "plat": "mt5",
+  "id": "1524",
+  "title": "Exp_JMASlope",
+  "downloads": 1940,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/1524_exp_jmaslope.mq5",
+   "./mql5_src/src5/1524_jmaslope.mq5",
+   "./mql5_src/src5/1524_smoothalgorithms.mqh",
+   "./mql5_src/src5/1524_tradealgorithms.mqh"
+  ],
+  "desc": "本交易系统，基于 JMASlope 指标的信号基础上实现。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_JMASlope&#x27; (&#x27;GODZILLA&#x27;)EA, 2013.11.25",
+  "p3_reason": "JMASlope 指标(源码在 files)过零/拐头开仓",
+  "p3_rule": "H4：默认 JMA 斜率由负转正做多、由正转负做空（可选拐头模式）；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "20827",
+  "title": "MACD 和 SAR",
+  "downloads": 1878,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20827_MACD_and_SAR.mq5"
+  ],
+  "desc": "一套基于 MACD 和 SAR 指标的交易系统。 信号接收公式是完全可优化的。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;MACD 和 SAR&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.25",
+  "p3_reason": "MACD 与 SAR 条件组合，反向平仓",
+  "p3_rule": "新K线：MACD 主线>信号线、信号线<0、SAR 在价格下方→平空开多；全部相反→平多开空；最多10张同向；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "1294",
+  "title": "Exp_ADX_Smoothed",
+  "downloads": 1851,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1294_adx_smoothed.mq5",
+   "./mql5_src/src5/1294_exp_adx_smoothed.mq5",
+   "./mql5_src/src5/1294_tradealgorithms.mqh"
+  ],
+  "desc": "此交易系统基于 ADX_Smoothed 指标的  DI&#x2B; 和 DI 线交叉 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ADX_Smoothed&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.09",
+  "p3_reason": "GODZILLA Exp系列：ADX_Smoothed(源码在files里)的+DI/-DI交叉，单仓，\"多品种\"为误判",
+  "p3_rule": "H4：平滑+DI上穿-DI买、下穿卖，反向平仓；SL1000/TP2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "17227",
+  "title": "SendClose",
+  "downloads": 1826,
+  "cat": "靠图上画线",
+  "files": [
+   "./mql5_src/src5/17227_SendClose.mq5"
+  ],
+  "desc": "本EA交易在线型交叉时建立和关闭仓位。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;SendClose&#x27; (&#x27;barabashkakvn&#x27;)EA, 2017.04.21",
+  "p3_reason": "程序按分形自动画支撑/阻力趋势线(非人手画)，价格触线开仓、触平仓线平仓，单仓；线只在不存在时画一次且需线段覆盖当前K线才判定，实现需按原意改成射线",
+  "p3_rule": "以最近两个上分形连阻力线，价格碰到时卖；以两个下分形连支撑线，碰到时买；阻力线上方/支撑线下方15点的平仓线被触及时全平；最多1单，无SL/TP；图表周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "2277",
+  "title": "Exp_VolatilityPivot",
+  "downloads": 1819,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/2277_exp_volatilitypivot.mq5",
+   "./mql5_src/src5/2277_tradealgorithms.mqh",
+   "./mql5_src/src5/2277_volatilitypivot.mq5"
+  ],
+  "desc": "一款使用 VolatilityPivot NRTR 指标的交易系统。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_VolatilityPivot&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.06.18",
+  "p3_reason": "VolatilityPivot源码在files，缺的SmoothAlgorithms.mqh只用来算ATR的EMA，可自行实现（拿不准）（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "p3_rule": "H4：ATR(100)的EMA(10)×3做跟踪止损线，价格翻到线上方出买入箭头开多平空，翻到下方开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "20621",
+  "title": "UniversalMACrossEA",
+  "downloads": 1814,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/20621_UniversalMACrossEA.mq5"
+  ],
+  "desc": "EA 基于两条 iMA (移动平均，MA) 指标。 选择手数计算模式: 手工或每笔交易的风险所占百分比。 持仓尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;UniversalMACrossEA&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20",
+  "p3_reason": "双EMA交叉止损反手",
+  "p3_rule": "EMA(10)与EMA(80)交叉开仓，反向交叉平仓并反手；SL 100点、TP 200点、追踪40点；可选时段；任意周期"
+ },
+ {
+  "plat": "mt5",
+  "id": "11415",
+  "title": "Exp_BvsB",
+  "downloads": 1790,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/11415_bvsb.mq5",
+   "./mql5_src/src5/11415_exp_bvsb.mq5",
+   "./mql5_src/src5/11415_smoothalgorithms.mqh",
+   "./mql5_src/src5/11415_tradealgorithms.mqh"
+  ],
+  "desc": "这款 Exp_BvsB EA 基于趋势指标 BvsB 的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_BvsB&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.08.18",
+  "p3_reason": "BvsB 指标源码在 files，单品种",
+  "p3_rule": "H4：BvsB 线上穿信号线→买、下穿→卖，反向信号平仓；SL1000/TP2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "73210",
+  "title": "V1N1 LONNY MT5",
+  "downloads": 1772,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/73210_V1N1_LONNY.mq5"
+  ],
+  "desc": "亚洲区间突破日间交易自动交易系统。支持多品种交易，时间周期为M15/M30/H1。在伦敦交易时段开始前，根据PSAR &#x2B; MACD &#x2B; 随机指标的信号，在亚洲交易时段的预设区间外设置挂单止损单，并自动处理伦敦/纽约夏令时调整，支持结构化止损、追踪止损和盈亏平衡止损。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;V1N1 LONNY MT5&#x27; (&#x27;vinicius-fx&#x27;)EA, 2026.07.28",
+  "p3_reason": "多品种列表但每个品种独立判断，可只填一个品种运行；PSAR翻转+MACD+随机过滤，挂单在前一个SAR翻转点，无马丁网格",
+  "p3_rule": "各周期新K线：SAR由上翻到下(收盘上穿SAR)且MACD>信号线且Stoch不超买时，在最近SAR高点挂买入止损单、SL在SAR低点(空对称)；要求亚盘区间占ADR一定比例、上根K线振幅>ATR；日盈亏上限与收盘前平仓"
+ },
+ {
+  "plat": "mt5",
+  "id": "1223",
+  "title": "Exp_TrendValue",
+  "downloads": 1762,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1223_exp_trendvalue.mq5",
+   "./mql5_src/src5/1223_tradealgorithms.mqh",
+   "./mql5_src/src5/1223_trendvalue.mq5"
+  ],
+  "desc": "交易系统，在 TrendValue 指标的信号基础上绘制。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_TrendValue&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.08",
+  "p3_reason": "TrendValue 指标源码在 files，单品种",
+  "p3_rule": "H4：TrendValue 出现上涨信号点→买、下跌信号点→卖，趋势线反向时平仓；SL1000/TP2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1158",
+  "title": "Exp_2pbIdealMA",
+  "downloads": 1751,
+  "cat": "多品种/对冲",
+  "files": [
+   "./mql5_src/src5/1158_2pbideal1ma.mq5",
+   "./mql5_src/src5/1158_2pbideal3ma.mq5",
+   "./mql5_src/src5/1158_exp_2pbidealma.mq5",
+   "./mql5_src/src5/1158_tradealgorithms.mqh"
+  ],
+  "desc": "此 Exp_2pbIdealMA 指标基于两条均线交叉。在柱线收盘时，如果快速 2pbIdeal1MA 均线和慢速 2pbIdeal3MA 均线交叉，则形成执行交易的信号。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_2pbIdealMA&#x27; (&#x27;GODZILLA&#x27;)EA, 2014.01.08",
+  "p3_reason": "2pbIdeal1MA/3MA源码都在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "p3_rule": "H4：2pbIdeal1MA(10,10)与2pbIdeal3MA交叉，1MA上穿3MA开多平空，下穿开空平多；SL 1000、TP 2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1469",
+  "title": "Exp_ADX_Cross_Hull_Style",
+  "downloads": 1742,
+  "cat": "马丁/网格/加仓",
+  "files": [
+   "./mql5_src/src5/1469_adx_cross_hull_style.mq5",
+   "./mql5_src/src5/1469_adx_smoothed.mq5",
+   "./mql5_src/src5/1469_exp_adx_cross_hull_style.mq5",
+   "./mql5_src/src5/1469_exp_adx_cross_hull_style_.mq5",
+   "./mql5_src/src5/1469_smoothalgorithms.mqh",
+   "./mql5_src/src5/1469_tradealgorithms.mqh",
+   "./mql5_src/src5/1469_ultraxma.mq5"
+  ],
+  "desc": "此自动交易程序的实现基于 ADX_Cross_Hull_Style 和 UltraXMA 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_ADX_Cross_Hull_Style&#x27; (&#x27;GODZILLA&#x27;)EA, 2013.11.25",
+  "p3_reason": "ADX_Cross_Hull_Style和UltraXMA源码都在files（Kositsin的Exp_系列；归类马丁/多品种是因为通用TradeAlgorithms.mqh里的资金管理代码被关键词误判，实际单品种单仓）",
+  "p3_rule": "H4：ADX(14)的+DI/-DI按Hull方式交叉出箭头，上箭头开多、下箭头开空；UltraXMA方向作为平仓/禁止开仓过滤；SL 1000、TP 2000点"
+ },
+ {
+  "plat": "mt5",
+  "id": "1676",
+  "title": "Exp_MUV_NorDIFF_Cloud",
+  "downloads": 1733,
+  "cat": "神经网络/机器学习",
+  "files": [
+   "./mql5_src/src5/1676_exp_muv_nordiff_cloud.mq5",
+   "./mql5_src/src5/1676_muv_nordiff_cloud.mq5",
+   "./mql5_src/src5/1676_smoothalgorithms.mqh",
+   "./mql5_src/src5/1676_tradealgorithms.mqh",
+   "./mql5_src/src5/1676_xmuv.mq5"
+  ],
+  "desc": "交易系统使用 XMUV 和 MUV_NorDIFF_Cloud 指标。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;Exp_MUV_NorDIFF_Cloud&#x27; (&#x27;GODZILLA&#x27;)EA, 2013.11.28",
+  "p3_reason": "MUV_NorDIFF_Cloud 指标(源码在 files，含 XMUV)信号开仓，名为“神经”但只是指标计算无模型",
+  "p3_rule": "H4：指标出现向上信号做多(平空)、向下信号做空(平多)；SL/TP 参数"
+ },
+ {
+  "plat": "mt5",
+  "id": "20637",
+  "title": "e-News-Lucky",
+  "downloads": 1710,
+  "cat": "不下单(工具/面板)",
+  "files": [
+   "./mql5_src/src5/20637_e-News-Lucky.mq5"
+  ],
+  "desc": "智能交易系统放置 Buy Stop 和 Sell Stop 挂单。 如果订单执行，则运行持仓尾随。 - 在MQL5代码库免费下载MetaTrader 5的&#x27;e-News-Lucky&#x27; (&#x27;barabashkakvn&#x27;)EA, 2018.06.20",
+  "p3_reason": "归为工具是误判：固定时刻双向突破挂单（OCO），不需要新闻日历",
+  "p3_rule": "每天10:30在现价上下各20点挂BuyStop/SellStop，一张成交后删另一张；SL 50点、TP 150点、追踪；22:30删单并平仓"
+ }
+]

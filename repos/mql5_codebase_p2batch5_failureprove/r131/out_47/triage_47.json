@@ -1,0 +1,218 @@
+[
+ {
+  "id": "13895",
+  "plat": "mt5",
+  "title": "Exp_KalmanFilter",
+  "status": "测",
+  "reason": "KalmanFilter（H3）速度 V 的正负颜色：转正开多/转负开空（源码 CopyBuffer 下标错位，用第 j−1、j−2 根颜色，照字面）",
+  "func": "X13895"
+ },
+ {
+  "id": "19653",
+  "plat": "mt5",
+  "title": "Exp_ColorJFatl_Digit_Tm_Plus",
+  "status": "测",
+  "reason": "ColorJFatl_Digit（H4）取整后 JFATL 转升开多/转降开空，持仓满 240 分钟平",
+  "func": "X19653"
+ },
+ {
+  "id": "15873",
+  "plat": "mt5",
+  "title": "Exp_Fisher_org_v1",
+  "status": "测",
+  "reason": "Fisher_org_v1（H8）Fish 与触发线（前一根 Fish）交叉开仓/反向平仓",
+  "func": "X15873"
+ },
+ {
+  "id": "19628",
+  "plat": "mt5",
+  "title": "Exp_XFatlXSatlCloud_Duplex",
+  "status": "测",
+  "reason": "XFatlXSatlCloud（H4）XFATL 与 XSATL 交叉，多空两个 magic 独立两本账",
+  "func": "X19628"
+ },
+ {
+  "id": "15575",
+  "plat": "mt5",
+  "title": "Exp_Directed_Movement",
+  "status": "测",
+  "reason": "Directed_Movement（H4）SMA12(RSI14) 与其 JJMA5 平滑线交叉",
+  "func": "X15575"
+ },
+ {
+  "id": "13997",
+  "plat": "mt5",
+  "title": "Exp_Laguerre_ADX",
+  "status": "测",
+  "reason": "Laguerre_ADX（H4）Laguerre 滤波后的 +DI 与 −DI 交叉",
+  "func": "X13997"
+ },
+ {
+  "id": "15771",
+  "plat": "mt5",
+  "title": "Exp_iWPRSign",
+  "status": "测",
+  "reason": "iWPRSign（H1）WPR 上穿 −70 买箭头、下穿 −30 卖箭头，反向箭头平仓",
+  "func": "X15771"
+ },
+ {
+  "id": "16100",
+  "plat": "mt5",
+  "title": "Exp_RAVI_Histogram",
+  "status": "测",
+  "reason": "RAVI_Histogram（H4）RAVI 上穿 +0.1% 开多、下穿 −0.1% 开空，越过对面阈值平仓",
+  "func": "X16100"
+ },
+ {
+  "id": "16872",
+  "plat": "mt5",
+  "title": "Exp_ColorJFatl_Digit_ReOpen",
+  "status": "测",
+  "reason": "ColorJFatl_Digit（H4）同 19653 的信号，无持仓时间限制；盈利加仓（每 30 点、最多 10 次）按单仓忽略，等于基础版",
+  "func": "X16872"
+ },
+ {
+  "id": "14107",
+  "plat": "mt5",
+  "title": "Exp_TriXCandle",
+  "status": "测",
+  "reason": "TriXCandle（H4）开盘价 TriX 与收盘价 TriX 的颜色翻转开仓/反向平仓",
+  "func": "X14107"
+ },
+ {
+  "id": "14380",
+  "plat": "mt5",
+  "title": "Exp_Laguerre_ROC",
+  "status": "测",
+  "reason": "Laguerre_ROC（H8）LROC 上穿 0.75 开多、下穿 0.25 开空，越过 0.5 平仓",
+  "func": "X14380"
+ },
+ {
+  "id": "16418",
+  "plat": "mt5",
+  "title": "Exp_i4_DRF_v2",
+  "status": "测",
+  "reason": "i4_DRF_v2（H4）11 根涨跌计数的正负颜色翻转（DIRECT）",
+  "func": "X16418"
+ },
+ {
+  "id": "16478",
+  "plat": "mt5",
+  "title": "Exp_ColorXvaMA_Digit_StDev",
+  "status": "测",
+  "reason": "ColorXvaMA_Digit_StDev（H4）XvaMA 逐根差超过 1.5 倍标准差的点开仓，颜色反向平仓",
+  "func": "X16478"
+ },
+ {
+  "id": "15640",
+  "plat": "mt5",
+  "title": "Exp_ROC2_VG",
+  "status": "测",
+  "reason": "ROC2_VG（H4）MOM8 与 MOM14 交叉",
+  "func": "X15640"
+ },
+ {
+  "id": "16438",
+  "plat": "mt5",
+  "title": "Exp_i4_DRF_v3",
+  "status": "测",
+  "reason": "i4_DRF_v3（H4）11 根高低点计数的正负颜色翻转（DIRECT）；指标和 16418 不同",
+  "func": "X16438"
+ },
+ {
+  "id": "13635",
+  "plat": "mt5",
+  "title": "Exp_Force_DiverSign",
+  "status": "不测",
+  "reason": "指标用 iForce（tick volume 成交量），按规则要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "15219",
+  "plat": "mt5",
+  "title": "Exp_LeManSignal",
+  "status": "测",
+  "reason": "LeManSignal（H4）前后两段 12 根高低点突破箭头，单独箭头开仓/反向平仓",
+  "func": "X15219"
+ },
+ {
+  "id": "13928",
+  "plat": "mt5",
+  "title": "Exp_KPrmSt",
+  "status": "测",
+  "reason": "KPrmSt（H6）18 根随机值的 EMA3 与再 EMA3 交叉（取整值）",
+  "func": "X13928"
+ },
+ {
+  "id": "15190",
+  "plat": "mt5",
+  "title": "Exp_Go",
+  "status": "测",
+  "reason": "Go（H1）SMA174(收−开) 正负翻转开仓/反向平仓",
+  "func": "X15190"
+ },
+ {
+  "id": "13729",
+  "plat": "mt5",
+  "title": "Exp_i-BandsPrice",
+  "status": "测",
+  "reason": "i-BandsPrice（H1）布林位置振荡器 JJMA 平滑后上穿 25 开多、下穿 −25 开空，过 0 平仓",
+  "func": "X13729"
+ },
+ {
+  "id": "15304",
+  "plat": "mt5",
+  "title": "Exp_ColorXdinMA_StDev",
+  "status": "测",
+  "reason": "ColorXdinMA_StDev（H4）2·SMA10−SMA20 逐根差超过 1.5 倍标准差的点开仓，线反向平仓",
+  "func": "X15304"
+ },
+ {
+  "id": "13340",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagMomentumOSMA",
+  "status": "测",
+  "reason": "ColorZerolagMomentumOSMA（H4）多周期动量 OSMA 的转折",
+  "func": "X13340"
+ },
+ {
+  "id": "13488",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffTriXTrendCycle",
+  "status": "测",
+  "reason": "ColorSchaffTriXTrendCycle（H4）TriX MACD 的 Schaff 周期上穿 60 开多、下穿 −60 开空",
+  "func": "X13488"
+ },
+ {
+  "id": "13462",
+  "plat": "mt5",
+  "title": "Exp_ColorSchaffMFITrendCycle",
+  "status": "不测",
+  "reason": "指标用 iMFI（tick volume 成交量），按规则要成交量的不测",
+  "func": null
+ },
+ {
+  "id": "15331",
+  "plat": "mt5",
+  "title": "Exp_ColorJ2JMAStDev",
+  "status": "测",
+  "reason": "ColorJ2JMAStDev（H4）双 JJMA 逐根差超过 1.5 倍标准差的点开仓，线反向平仓",
+  "func": "X15331"
+ },
+ {
+  "id": "13525",
+  "plat": "mt5",
+  "title": "Exp_ColorXXDPO",
+  "status": "测",
+  "reason": "ColorXXDPO（H6）T3 去趋势后 JJMA 平滑线的转折",
+  "func": "X13525"
+ },
+ {
+  "id": "13854",
+  "plat": "mt5",
+  "title": "Exp_ColorZerolagJJRSX",
+  "status": "测",
+  "reason": "ColorZerolagJJRSX（H4）五周期 JJRSX 加权快线与其平滑慢线交叉",
+  "func": "X13854"
+ }
+]
