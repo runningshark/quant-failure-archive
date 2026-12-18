@@ -1421,6 +1421,7 @@
 | 1458 | MQL5 代码库 EA · WaveMaster Pro EA（MT5 77918，下载 627）：SAR(0.02,0.2) 收盘在上持多、在下持空，服务器 2–22 点内翻转平仓反手，H1，无止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 26,694 笔，每笔净 −0.07%（t = −2.38） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
 | 1459 | MQL5 代码库 EA · Session Range Desk MT5（MT5 76927，下载 569）：01:15 取前 8 根 H1 高低为区间，宽度在 D1 ATR 的 0.1–0.4 倍才有效；H1 收盘突破开仓，SL 区间对侧，TP 2R、1R 保本，23 点平仓，每天一单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,550 笔，每笔净 −0.14%（t = −2.57） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
 | 1460 | MQL5 代码库 EA · 纽约开盘K线基础（MT5 78392，下载 451）：服务器 16:30 那根 M5 K 线实体大于上下影线之和时按其方向开仓，止损 30 / 止盈 120 价格单位（价格 <5000 时按 价格/20000 缩放），19:00 强平，每天一笔；成交量过滤按关闭测；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,642 笔，每笔净 −0.13%（t = −23.66） | [mql5_codebase_p3batch3_failureprove · r134](repos/mql5_codebase_p3batch3_failureprove/r134/) |
+| 1461 | 日频 · 币安永续"低波动多因子"只做多（外部复核 DanyangDai2000/crypto-multifactor）：每 3 天做多 30 天波动最低、少暴涨暴跌、资金费不高的 10 个币 | **确认失败**（收益来自市场 beta，作者已自判 No-Go） | 逐日复现一致；全样本 +190% 输给 BTC +565%；相对 BTC alpha **−5.6%/年（t −0.34）**，相对同池等权 +19.7%/年（t 2.24）；2024-07 起 **−12.8%** | [crypto_multifactor_lowvol_failureprove](repos/crypto_multifactor_lowvol_failureprove/) |
 
 ### 01 · ETH 择时（遗传规划）
 
@@ -4574,6 +4575,16 @@ py verify.py
 ```bash
 git clone https://github.com/runningshark/quant-failure-archive
 cd quant-failure-archive/repos/mql5_codebase_p3batch3_failureprove
+py verify.py
+```
+
+### 1461 · 币安永续日频"低波动多因子"只做多（外部复核）
+
+[DanyangDai2000/crypto-multifactor](https://github.com/DanyangDai2000/crypto-multifactor) 的作者 2026-12-07 已经自己判了 No-Go，这里按我们的规矩再走一遍：先登记，用作者发布的冻结数据独立重写，不 import 他的代码。币池 74 个月、逐日净值都和作者一致（期末 2.900，差 1e-16）。全样本 +190%、回撤 −82%，输给 BTC 持有的 +565%；对 BTC 回归 beta 1.07、alpha −5.6%/年（t −0.34）。相对同池等权每年多 +19.7%（t 2.24），是"低波币比山寨篮子跌得少"，多空对冲后只剩年化 +8.8%（t 1.16），和第 82 条低贝塔是同一件事。2024-07 起 −12.8%，2025 起 −44.3%。
+
+```bash
+git clone https://github.com/runningshark/quant-failure-archive
+cd quant-failure-archive/repos/crypto_multifactor_lowvol_failureprove
 py verify.py
 ```
 
