@@ -1,0 +1,64 @@
+# 支撑阻力和 SMC
+
+枢轴点、斐波那契、整数关口、VWAP、FVG、订单块、扫流动性。共 49 条。
+
+[← 回总表](../README.md)　本页由 `categories/build.py` 生成，不要手改。
+
+## 研究条目（33 条）
+
+| # | 策略 | 结论 | 关键数字 | 仓库 |
+|---|---|---|---|---|
+| 38 | 1 小时 · CME 缺口回补 | **确认失败**（高胜率陷阱） | 赚钱的占 72%，年化 **−19.5%**，回撤 −88.0%；回补的平均赚 2.4%，没回补的平均亏 7.9%；零成本也是 −14.0% | [h1_calendar_failureprove · G1](../repos/h1_calendar_failureprove/reports/38_G1_cme_gap.md) |
+| 54 | 1 小时 · 扫前低（前高）后收回 | **确认失败**（比随手进场还差） | 每笔净 R **−0.315**（其中成本 0.253R），t −18.53；比随手进场差 0.054R（t −3.58） | [h1_price_action_failureprove · P1](../repos/h1_price_action_failureprove/reports/54_P1_liquidity_sweep.md) |
+| 55 | 1 小时 · 前低下方挂单接针 | **确认失败**（比随手进场还差） | 每笔净 R **−0.174**，t −12.38；比随手进场差 0.065R（t −4.65）；“K 线里先算止盈”时随手挂单也赚钱 | [h1_price_action_failureprove · P2](../repos/h1_price_action_failureprove/reports/55_P2_limit_below_swing_low.md) |
+| 56 | 1 小时 · FVG（失衡缺口）回踩 | **确认失败**（和随手进场一样） | 每笔净 R **−0.068**，t −4.11；和随手进场比 +0.004R（t 0.26） | [h1_price_action_failureprove · P3](../repos/h1_price_action_failureprove/reports/56_P3_fair_value_gap.md) |
+| 57 | 1 小时 · 订单块回踩 | **确认失败**（比随手进场还差） | 每笔净 R **−0.162**，t −10.40；比随手进场差 0.042R（t −2.70）；“K 线里先算止盈”时随手挂单也赚钱 | [h1_price_action_failureprove · P4](../repos/h1_price_action_failureprove/reports/57_P4_order_block.md) |
+| 60 | 1 小时 · 斐波那契 0.618 回撤挂单 | **确认失败**（和随手进场一样） | 每笔净 R **−0.143**，t −7.76；和随手挂单比 +0.002R（t 0.11）；“K 线里先算止盈”时随手挂单也赚钱 | [h1_levels_divergence_failureprove · F1](../repos/h1_levels_divergence_failureprove/reports/60_F1_fibonacci_618.md) |
+| 61 | 1 小时 · 整数关口挂单 | **确认失败**（比随手进场还差） | 每笔净 R **−0.111**，t −16.67；比随手挂单差 0.024R（t −3.89），每一年都差 | [h1_levels_divergence_failureprove · F2](../repos/h1_levels_divergence_failureprove/reports/61_F2_round_numbers.md) |
+| 62 | 1 小时 · 枢轴点 S1、R1 挂单 | **确认失败**（和随手进场一样） | 每笔净 R **−0.127**，t −9.16；和随手挂单比 +0.002R（t 0.17）；“K 线里先算止盈”时 t 12.14，但随手挂单赚得更多 | [h1_levels_divergence_failureprove · F3](../repos/h1_levels_divergence_failureprove/reports/62_F3_pivot_points.md) |
+| 63 | 1 小时 · VWAP 回踩 | **确认失败**（2024 年起不比随手进场好） | 每笔净 R **−0.078**，t −6.07；比随手挂单好 +0.025R（t 2.08），2024 年起没有了 | [h1_levels_divergence_failureprove · F4](../repos/h1_levels_divergence_failureprove/reports/63_F4_vwap_pullback.md) |
+| 145 | 1 小时 · AMD / Power of Three（亚洲时段区间被扫以后反着做） | **确认失败**（比随手进场还差一点） | 每笔净 R **−0.256**，t −15.17；和随手进场比 −0.030R（t −1.96）；每笔成本 0.225R | [tv_ict_harmonic_ml_failureprove · I1](../repos/tv_ict_harmonic_ml_failureprove/reports/145_I1_amd_power_of_three.md) |
+| 148 | 1 小时 · 结构突破 BOS（顺势） | **确认失败**（和随手进场一样） | 每笔净 R **−0.086**，t −3.80；和随手进场比 −0.008R（t −0.36）；每笔成本 0.083R | [tv_ict_harmonic_ml_failureprove · I4](../repos/tv_ict_harmonic_ml_failureprove/reports/148_I4_bos.md) |
+| 149 | 1 小时 · 结构转变 CHoCH（反转） | **确认失败**（好一点但不显著） | 每笔净 R **−0.052**，t −3.07；和随手进场比 +0.026R（t 1.54）；每笔成本 0.085R | [tv_ict_harmonic_ml_failureprove · I5](../repos/tv_ict_harmonic_ml_failureprove/reports/149_I5_choch.md) |
+| 150 | 1 小时 · OTE 最佳入场区（回撤 0.62–0.79） | **确认失败**（扣成本后亏） | 每笔净 R **−0.157**，t −11.75；和随手进场比 −0.046R（t −3.60）；每笔成本 0.118R | [tv_ict_harmonic_ml_failureprove · I6](../repos/tv_ict_harmonic_ml_failureprove/reports/150_I6_ote.md) |
+| 151 | 1 小时 · SMT 背离（BTC 和 ETH） | **确认失败**（和随手进场一样） | 每笔净 R **−0.182**，t −3.85；和随手进场比 +0.021R（t 0.45）；每笔成本 0.198R | [tv_ict_harmonic_ml_failureprove · S1](../repos/tv_ict_harmonic_ml_failureprove/reports/151_S1_smt_divergence_btc_eth.md) |
+| 152 | 1 小时 · 成交量分布：POC 回踩 | **确认失败**（比随手进场还差一点） | 每笔净 R **−0.159**，t −9.24；和随手进场比 −0.031R（t −1.95）；每笔成本 0.138R | [tv_ict_harmonic_ml_failureprove · V1](../repos/tv_ict_harmonic_ml_failureprove/reports/152_V1_poc_retest.md) |
+| 153 | 1 小时 · 成交量分布：收回价值区 | **确认失败**（扣成本后亏） | 每笔净 R **−0.218**，t −12.27；和随手进场比 −0.015R（t −0.89）；每笔成本 0.193R | [tv_ict_harmonic_ml_failureprove · V2](../repos/tv_ict_harmonic_ml_failureprove/reports/153_V2_value_area_reentry.md) |
+| 162 | 1 小时 · 江恩 1×1 角度线回踩 | **确认失败**（和随手进场一样） | 每笔净 R **−0.139**，t −6.87；和随手进场比 −0.014R（t −0.72）；每笔成本 0.125R | [tv_ict_harmonic_ml_failureprove · N1](../repos/tv_ict_harmonic_ml_failureprove/reports/162_N1_gann_1x1.md) |
+| 165 | 1 小时 · 摆动点锚定 VWAP 收复 / 跌破 | **确认失败**（好一点但不显著） | 每笔净 R **−0.108**，t −8.29；和随手进场比 +0.027R（t 2.25）；每笔成本 0.135R | [h1_avwap_cvd_ehlers_failureprove · X1](../repos/h1_avwap_cvd_ehlers_failureprove/reports/165_X1_swing_anchored_vwap.md) |
+| 167 | 1 小时 · 高成交量节点回踩 | **确认失败**（比随手进场还差） | 每笔净 R **−0.188**，t −9.47；和随手进场比 −0.078R（t −4.08）；每笔成本 0.116R | [h1_avwap_cvd_ehlers_failureprove · X3](../repos/h1_avwap_cvd_ehlers_failureprove/reports/167_X3_high_volume_node_retest.md) |
+| 177 | 1 小时 · 等高、等低被扫后反着做 | **确认失败**（和随手进场一样） | 每笔净 R **−0.240**，t −6.98；和随手进场比 +0.005R（t 0.16）；每笔成本 0.245R | [h1_avwap_cvd_ehlers_failureprove · X13](../repos/h1_avwap_cvd_ehlers_failureprove/reports/177_X13_equal_highs_lows_sweep.md) |
+| 178 | 1 小时 · 折价区顺势做多、溢价区顺势做空 | **确认失败**（扣成本后亏） | 每笔净 R **−0.171**，t −8.09；和随手进场比 −0.049R（t −2.34）；每笔成本 0.126R | [h1_avwap_cvd_ehlers_failureprove · X14](../repos/h1_avwap_cvd_ehlers_failureprove/reports/178_X14_premium_discount.md) |
+| 215 | 1 小时 · Camarilla H3 / L3 反着做（BTC、ETH） | **确认失败**（不扣成本比随手进场好一点，但不够付成本） | 扣成本后每笔亏 0.070R（t = −2.35）；和随手进场比 +0.084R（t = 2.93） | [tv_weekly_valuation_h1_rules_failureprove · P1](../repos/tv_weekly_valuation_h1_rules_failureprove/reports/215_P1_camarilla_h3_l3_fade.md) |
+| 216 | 1 小时 · Camarilla H4 / L4 突破（BTC、ETH） | **确认失败**（不扣成本比随手进场好一点，但不够付成本） | 扣成本后每笔亏 0.050R（t = −1.52）；和随手进场比 +0.101R（t = 3.10） | [tv_weekly_valuation_h1_rules_failureprove · P2](../repos/tv_weekly_valuation_h1_rules_failureprove/reports/216_P2_camarilla_h4_l4_breakout.md) |
+| 217 | 1 小时 · 中枢区间 CPR 回踩（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.222R（t = −7.04）；和随手进场比 +0.024R（t = 0.86） | [tv_weekly_valuation_h1_rules_failureprove · P3](../repos/tv_weekly_valuation_h1_rules_failureprove/reports/217_P3_cpr_retest.md) |
+| 219 | 1 小时 · 周开盘价回踩（BTC、ETH） | **确认失败**（比随手进场还差） | 扣成本后每笔亏 0.435R（t = −11.26）；和随手进场比 −0.093R（t = −2.86） | [tv_weekly_valuation_h1_rules_failureprove · K2](../repos/tv_weekly_valuation_h1_rules_failureprove/reports/219_K2_weekly_open_retest.md) |
+| 220 | 1 小时 · 月开盘价回踩（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.390R（t = −7.18）；和随手进场比 −0.043R（t = −1.01） | [tv_weekly_valuation_h1_rules_failureprove · K3](../repos/tv_weekly_valuation_h1_rules_failureprove/reports/220_K3_monthly_open_retest.md) |
+| 233 | 1 小时 · 安德鲁音叉回中线（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔亏 0.161R（t = −6.96）；和随手进场比 −0.036R（t = −1.51） | [tv_weekly_valuation_h1_rules_failureprove · G4](../repos/tv_weekly_valuation_h1_rules_failureprove/reports/233_G4_andrews_pitchfork_median.md) |
+| 234 | 1 小时 · Camarilla H3 / L3 挂限价单反着做（BTC、ETH） | **确认失败**（扣成本后亏，和随手挂单没有可靠的分别） | 扣成本后每笔 −0.087R（t = −4.41）；和随手挂单比 +0.032R（t = 1.68） | [camarilla_limit_coinbase_hourly_failureprove · Q1](../repos/camarilla_limit_coinbase_hourly_failureprove/reports/234_Q1_camarilla_h3_l3_limit_fade.md) |
+| 235 | 1 小时 · Camarilla H4 / L4 突破后在 H4 / L4 挂限价单等回踩（BTC、ETH） | **确认失败**（不扣成本比随手挂单好一点，刚够付成本） | 扣成本后每笔 +0.005R（t = 0.13）；和随手挂单比 +0.124R（t = 3.18） | [camarilla_limit_coinbase_hourly_failureprove · Q2](../repos/camarilla_limit_coinbase_hourly_failureprove/reports/235_Q2_camarilla_h4_l4_limit_retest.md) |
+| 241 | 1 小时 · Camarilla H4 / L4 突破 + 4 小时方向一致（BTC、ETH） | **确认失败**（扣成本后亏，和随手进场没有可靠的分别） | 扣成本后每笔 −0.060R（t = −1.41）；和随手进场比 +0.070R（t = 1.64） | [footprint_combo_dca_termstructure_funding_failureprove · M1](../repos/footprint_combo_dca_termstructure_funding_failureprove/reports/241_M1_camarilla_h4_breakout_4h_bias.md) |
+| 407 | SMC · MQL5 文章 16340：顺趋势订单块回踩，且已从最近 20 根高点回撤 61.8% 才进场，止损区域外 0.2 ATR、止盈 2R，BTC/ETH/SOL/BNB/XRP/DOGE 永续 1 小时（1 分钟判先后）2020-01 到 2026-11 | **确认失败**（显著为负） | 5,827 笔，每笔净 −0.161R（t = −7.64） | [mql5_smc_ob_fvg_bos_failureprove · r117](../repos/mql5_smc_ob_fvg_bos_failureprove/r117) |
+| 408 | SMC · 同上，顺趋势公允价值缺口一形成就在中点挂限价单 | **确认失败**（显著为负） | 31,629 笔，每笔净 −0.231R（t = −20.36） | [mql5_smc_ob_fvg_bos_failureprove · r117](../repos/mql5_smc_ob_fvg_bos_failureprove/r117) |
+| 409 | SMC · 同上，收盘越过最近摆动高点（低点）就追，止损在最近摆动低点（高点）外 | **确认失败**（为负） | 24,088 笔，每笔净 −0.017R（t = −1.05） | [mql5_smc_ob_fvg_bos_failureprove · r117](../repos/mql5_smc_ob_fvg_bos_failureprove/r117) |
+
+## MQL5 代码库 EA（16 条）
+
+| # | 策略 | 结论 | 关键数字 | 仓库 |
+|---|---|---|---|---|
+| 432 | MQL5 代码库 EA · 一个使用抛物线和斐波那契线的优秀EA（MT4 8666，下载 37,555）：抛物线快慢线 + 斐波那契 50% 限价单，规则清楚，可按 1 分钟线模拟挂单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,880 笔，每笔净 −0.17%（t = −1.16） | [mql5_codebase_batch2_failureprove · r120](../repos/mql5_codebase_batch2_failureprove/r120) |
+| 437 | MQL5 代码库 EA · gpfTCPivotLimit（MT4 8068，下载 21,508）：日枢轴点 R1/S1 假突破回收进场，止损止盈在枢轴位，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 6,024 笔，每笔净 −0.17%（t = −2.44） | [mql5_codebase_batch2_failureprove · r120](../repos/mql5_codebase_batch2_failureprove/r120) |
+| 454 | MQL5 代码库 EA · gpfTCPivotStop（MT4 8060，下载 14,716）：前一日枢轴点，每天 01:00 收盘穿越枢轴开仓，止损止盈 R1/S1；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,933 笔，每笔净 −0.07%（t = −0.67） | [mql5_codebase_batch2_failureprove · r120](../repos/mql5_codebase_batch2_failureprove/r120) |
+| 534 | MQL5 代码库 EA · Support and Resistance Trader（MT5 22304，下载 5,958）：500 根收盘价密集区当支撑阻力 + SMA25/30 方向，固定止损止盈；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 3,824 笔，每笔净 +0.08%（t = 0.51） | [mql5_codebase_batch3_failureprove · r121](../repos/mql5_codebase_batch3_failureprove/r121) |
+| 536 | MQL5 代码库 EA · MostasHaR15 Pivot（MT4 7817，下载 5,913）：日枢轴区间定止盈 + ADX/EMA/OsMA 过滤，规则清楚；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,432 笔，每笔净 −0.13%（t = −3.38） | [mql5_codebase_batch3_failureprove · r121](../repos/mql5_codebase_batch3_failureprove/r121) |
+| 544 | MQL5 代码库 EA · AOCCI（MT4 7649，下载 5,658）：AO>0、CCI(55)≥0、价格在日枢轴上方刚同时满足 → 买（源码卖条件写错只会买）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 4,145 笔，每笔净 −0.00%（t = −0.02） | [mql5_codebase_batch3_failureprove · r121](../repos/mql5_codebase_batch3_failureprove/r121) |
+| 594 | MQL5 代码库 EA · FitFul 13（MT4 7681，下载 4,224）：上周周线枢轴各级，H1/M15 穿越级别后开仓，止损止盈在相邻级别，阶梯移动止损和定时平仓；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 8,027 笔，每笔净 −0.09%（t = −1.47） | [mql5_codebase_batch4_failureprove · r122](../repos/mql5_codebase_batch4_failureprove/r122) |
+| 607 | MQL5 代码库 EA · gpfTCPivotLimit（MT5 1054，下载 3,577）：日枢轴 S2/R2 假突破回收进场，止损 S3/R3、止盈 R2/S2（TgtProfit=4，与已测 8068 参数和移动止损不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,408 笔，每笔净 −0.05%（t = −0.28） | [mql5_codebase_batch4_failureprove · r122](../repos/mql5_codebase_batch4_failureprove/r122) |
+| 611 | MQL5 代码库 EA · Wss_trader（MT4 7591，下载 3,496）：前一日轴点±20点穿越进场，止损在另一条线、止盈按昨日振幅，8–16点交易17点全平，移动止损20点；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 12,976 笔，每笔净 −0.14%（t = −6.40） | [mql5_codebase_batch5_failureprove · r123](../repos/mql5_codebase_batch5_failureprove/r123) |
+| 617 | MQL5 代码库 EA · gpfTCPivotStop（MT5 1053，下载 3,379）：收盘穿越前一日轴点开仓，止损S3/R3止盈R3/S3；和已测mt4 8060同名但默认TgtProfit和轴点算法不同；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,351 笔，每笔净 −0.80%（t = −1.88） | [mql5_codebase_batch5_failureprove · r123](../repos/mql5_codebase_batch5_failureprove/r123) |
+| 622 | MQL5 代码库 EA · gpfTCPivotLimit（MT4 8164，下载 3,302）：前一日轴点 R1/S1 假突破收回时反向开仓，止损 R2/S2、止盈 S1/R1，H1 开盘移动止损 30；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 5,597 笔，每笔净 −0.18%（t = −2.26） | [mql5_codebase_batch5_failureprove · r123](../repos/mql5_codebase_batch5_failureprove/r123) |
+| 752 | MQL5 代码库 EA · Stoch（MT5 16983，下载 1,533）：Camarilla H4/L4 日内限价单，止损 7 止盈 57（和 9562 参数不同）；6 个币永续 2020-01 到 2026-11 | **确认失败**（显著为负） | 10,904 笔，每笔净 −0.10%（t = −4.68） | [mql5_codebase_batch7_failureprove · r125](../repos/mql5_codebase_batch7_failureprove/r125) |
+| 1245 | MQL5 代码库 EA · Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5（MT5 68951，下载 3272）：H4 左右各 21 根的摆动高低点，M15 刺破后收回反向开仓，止损止盈各 10 点，可多单；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 1,088 笔，每笔净 −0.15%（t = −1.16） | [mql5_codebase_p3batch1_failureprove · r132](../repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1246 | MQL5 代码库 EA · Raymond Cloudy Day For EA（MT5 50850，下载 3271）：上一根 K 线最低价低于昨日 TPS1 且收盘高于它就买（卖出条件不可能成立），每根 K 线可再开一单，SL/TP 以收盘价为基准各 50 点；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 11,057 笔，每笔净 +0.01%（t = 0.04） | [mql5_codebase_p3batch1_failureprove · r132](../repos/mql5_codebase_p3batch1_failureprove/r132/) |
+| 1266 | MQL5 代码库 EA · KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode（MT5 71467，下载 2648）：FVG 回踩（扫描 200 根、最多 50 个、按开盘价判回补）+ H4 EMA50/200 与 ADX 环境过滤；止损 1.5ATR、止盈 3ATR，开盘保本/中点平仓/ATR 移动；6 个币永续 2020-01 到 2026-11 | **确认失败**（为负） | 2,422 笔，每笔净 −0.04%（t = −0.74） | [mql5_codebase_p3batch2_failureprove · r133](../repos/mql5_codebase_p3batch2_failureprove/r133/) |
+| 1361 | MQL5 代码库 EA · SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)（MT5 77094，下载 1658）：自算摆动高低点（左右各 5 根）被刺破后收回 → 3 根内收盘突破刺破那根实体确认反向进场，止损 = 刺破极值 ± 0.1 ATR、止盈 2R，H1 EMA50 顺势过滤；6 个币永续 2020-01 到 2026-11 | **确认失败**（不显著） | 1,807 笔，每笔净 +0.28%（t = 1.32） | [mql5_codebase_p3batch3_failureprove · r134](../repos/mql5_codebase_p3batch3_failureprove/r134/) |
